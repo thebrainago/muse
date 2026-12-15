@@ -1,0 +1,110 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0008",
+  "alias": "muse05",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T04:41:24Z",
+  "finished_at": "2026-12-15T07:29:40Z",
+  "inputs": [
+    {
+      "name": "段建业 2022元月盲派 — 北京元月盲派高级班培训资料 (Ứng kỳ, Tượng pháp, Nghề nghiệp, Tài quan, Tai họa)",
+      "source": "thebrainago/muse-inbox books/manh-phai-2022-bac-kinh-cao-cap @ eeb0be3f6096cb4d981fd8e4baa6dcfcf834a8fa",
+      "sha256": "06961ec8f576ae608df563e77b6fc65ac3c205dd0138abb4b0aff5bf58e95e34",
+      "pages": "219"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 43887,
+      "sha256": "3fb6066bce56f93788a89d3914e72de272251e45223d6534c49ccb200dcc07c1"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 3275,
+      "sha256": "5e180054d6fdf5367a2aa2054b800b793f6276942baae2ea675994a7fae972c4"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 4139,
+      "sha256": "be150248291c37e1415daa97d2df5dd15daf6b4d938f29d21cf6d4542b127697"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 3146,
+      "sha256": "67e1f6f89b7982baa385976b93e1cdc564250e99b8a6baf455e2f84287ef59fc"
+    },
+    {
+      "path": "notes/01_ung_ky.md",
+      "bytes": 25850,
+      "sha256": "80e4d2c70713ce3f5c9923ade94fc9d9db1154d921884447286cc031e6005c6c"
+    },
+    {
+      "path": "notes/02_tuong_can_chi.md",
+      "bytes": 60724,
+      "sha256": "d0a4918be2b2863235ca17bf5a850bd05bdeb4baf17809d684cb4743bd784914"
+    },
+    {
+      "path": "notes/03_than_sat_va_ung_dung_tuong.md",
+      "bytes": 35350,
+      "sha256": "757c63e34f2b1656c4e35b7031ce3e22683e76acc63aae66636c3e8d993e575d"
+    },
+    {
+      "path": "notes/04_thuong_quan_va_qua_cau_rut_van.md",
+      "bytes": 31128,
+      "sha256": "ea7a52a952bfbb32494d5e498ae0fd62a3d009075ebb4df547e963e0a0bc593b"
+    },
+    {
+      "path": "notes/05_quan_menh.md",
+      "bytes": 28436,
+      "sha256": "72909ffb7562f812e17ee392abf58b5de627db6e2b1d4caec2684e4878fa6e28"
+    },
+    {
+      "path": "notes/06_tai_menh.md",
+      "bytes": 47626,
+      "sha256": "56335a461ad504c1a168594f36d62f740a61790bbeaf910dbab10077007054e5"
+    },
+    {
+      "path": "notes/07_lao_tu.md",
+      "bytes": 26009,
+      "sha256": "662a315de2a31ac6a154e49fafe87c83e31126fcdf29dd7e66405924a6e06b18"
+    },
+    {
+      "path": "notes/08_benh_tat.md",
+      "bytes": 35437,
+      "sha256": "7057da34335515672fd98afaf7012dc352f1f0a054faf89f6d8fdb7c58eea440"
+    },
+    {
+      "path": "notes/09_tai_nan_xe_va_lien_the.md",
+      "bytes": 32986,
+      "sha256": "28b29fc2be9c77cad34bc5bede3b9d8ab33b341e0fe4ad1f65b5e2545e63de62"
+    },
+    {
+      "path": "notes/10_tho_nguyen_va_hoc_lich.md",
+      "bytes": 35218,
+      "sha256": "64a1affa18664ee0cf4fb94bc358bae7c501fdaf5df30f2aea4f36ce70a5df72"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 34061,
+      "sha256": "45bb3f2b3c876d9f6400803397f9232109730bb0be82e0cce6c88ffb0aa7ce1f"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 17698,
+      "sha256": "4922d83030ca23f223fee14d4065cb9c78b2822ae603461f2d1725a995180947"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 46887,
+      "sha256": "a2428c30cd12797ef2094646d593850a9056fa31b7a35c114175e131a6a85651"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 174100,
+      "sha256": "ec95fab33fcc737d17eb92f45c202e7651c51332821d7f53ac9b75042d8f7210"
+    }
+  ],
+  "notes": "219 trang PDF, lớp chữ text (PDF 1 bìa xem ảnh, không OCR); Stage A 10 notes QT1-QT225, 349 mục ca; Stage B TONG_HOP/DOI_CHIEU/MAU_THUAN/VI_DU_THUC_TE; không kèm PDF/ảnh trang/toàn văn thô/khóa."
+}

@@ -1,0 +1,25 @@
+# J0008 — Tóm tắt kết quả
+
+- Trạng thái: hoàn thành Stage A và Stage B trên toàn bộ 219 trang PDF.
+- Sách: Đoàn Kiến Nghiệp (段建业), *2022元月盲派 — 北京元月盲派高级班培训资料* (Ứng kỳ, Tượng pháp, Nghề nghiệp, Tài quan, Tai họa), chữ Hán giản thể.
+- Cách lấy chữ: lớp chữ text bằng pdftotext -layout; PDF 1 bìa xem ảnh trực tiếp, không OCR. SHA-256 khớp INFO.md.
+- Stage A: 10 file notes theo chương/mảng, PDF 5–219, mỗi file đủ khái niệm, cách áp dụng, ví dụ, bảng quy tắc, chưa chắc.
+- Quy tắc tái sử dụng: QT1–QT225 liên tục, mỗi quy tắc kèm điều kiện và trang PDF; danh sách gom trong INDEX.md.
+- Số mục ca đã tóm tắt: 349 mục ở mục 3 các notes (ứng kỳ 15, tượng can chi 57, thần sát/ứng dụng 25, Thương quan/Qua cầu 30, quan 24, tài 61, lao tù 30, bệnh 52, xe 26, thọ 29; học lịch không có ca).
+- Trục hệ thống: nguyên cục định phú quý bần tiện và mầm sự việc, đại vận định cát hung giai đoạn, lưu niên chốt ứng kỳ.
+- Ba cách ứng kỳ: xuất hiện là ứng, dẫn động là ứng, can chi đối ứng; mộ khố được dẫn động bởi hợp cục/khí mộ đáo vị.
+- Tượng pháp: thể là can chi, dụng là sinh khắc/thập thần/cung vị, tượng là kết luận; tượng phái sinh chỉ chốt khi có tổ hợp nâng đỡ.
+- Thần Sát lấy tượng gồm 7 loại: Lộc, Dương Nhẫn, Mộ Khố, Dịch Mã, Không Thần/Vong Thần, Kiếp Sát; cộng/hóa/mộ/đổi/liên đới/cục/mượn tượng là nguyên tắc ứng dụng.
+- Thương Quan hỷ kỵ theo 5 cặp ngũ hành; Qua cầu rút ván là Tài chủ vị sinh Quan khách vị rồi Quan bị chế/hợp/xuyên, quyền tài quay về chủ vị.
+- Quan mệnh đọc từ Quan Sát (chức vụ) và Ấn (quyền lực), Thương quan thành cách, chế cục; loại quan theo thần tố công và tổ hợp Thân Dậu/Dần Sửu.
+- Tài mệnh phân loại theo yếu tố đương tài (Quan Sát > Thương Thực > Tài tinh, Tỷ/Lộc thay thế), rồi cách lấy tài: kinh doanh, rủi ro, trí lực, kỹ thuật, thể lực.
+- Lao tù, bệnh tật, tai nạn xe đều đọc bằng tượng tổ hợp + cung vị + ứng kỳ vận năm; đây là luận đoán của sách, chưa kiểm chứng độc lập.
+- Thọ nguyên: sao thọ gồm Thực Thương, Ấn, Lộc/Nhật chủ, Tài; định sao theo tổ hợp, sao bị phá/mộ/tuyệt và vận năm dẫn động là ứng kỳ.
+- Học lịch chỉ PDF 218–219: Quan Sát/Ấn/Thực là sao học, Tài/Thương/Tỷ Kiếp thường hại học, môn học theo tượng can chi; sách không cho ca ví dụ.
+- Stage B: TONG_HOP dựng trình tự luận đoán; DOI_CHIEU đối chiếu J0005/J0007/J0003; MAU_THUAN ghi điểm chưa kết luận; VI_DU_THUC_TE gom 349 mục ca kèm cơ chế QT.
+- Đối chiếu chính: khớp chặt nhất với J0005 (cùng hệ giáo trình Đoàn Kiến Nghiệp, bản tiếng Việt nâng cao); sách này bổ sung Thọ nguyên và Học lịch mà J0005 không có chương riêng.
+- J0007 trung cao cấp bổ sung khung chính cục/phản cục, cung vị và thập thần loại tượng, hôn nhân; nhưng chỉ xếp 5 thần sát dùng chính so 7 loại ở sách này.
+- J0003 Kỳ Môn khác hệ (Can Mệnh/Cửa Mệnh trên bàn Kỳ Môn), chỉ khớp nền can chi ngũ hành và tượng Giáp Mộc.
+- Hạn chế: tượng phái sinh rất rộng, sách không cho thang đo lực thống nhất cho chế sạch/không sạch, cấp tài/quan, mức bệnh/tai nạn.
+- Chưa chắc đáng kể: metadata PDF khác trang tựa; ca trùng tứ trụ khác vận; đánh số ca thiếu/trùng; bảng liên thể khuyết; học lịch quá ngắn; chữ 已/己 và tứ trụ dính chữ.
+- Không nộp PDF, ảnh trang, toàn văn thô hay khóa; chỉ nộp ghi chú/tổng hợp tự viết và manifest.
