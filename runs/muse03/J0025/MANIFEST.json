@@ -1,0 +1,105 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0025",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:33:35Z",
+  "finished_at": "2026-12-15T08:39:47Z",
+  "inputs": [
+    {
+      "name": "Doan thi Ly Tuong hoc",
+      "source": "muse-inbox books/manh-phai-doan-thi-ly-tuong-hoc @ bec5e31",
+      "sha256": "a403f020ce4f8552d0851d9417ae7bfc448e3b8b9b419481d12e71ec3b84a3a1",
+      "pages": "121-240"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 9516,
+      "sha256": "0b0db0f904d88913ab2bf4008ae02b19c285f508e4ddaefcf62f486686f35ea3"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 9017,
+      "sha256": "ac5beab8310f3b05db2c1f0790bf707194f98a2e6931933ce00012940fcf3890"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 45,
+      "sha256": "def28ef7a020558c3e4e16dc54af2b7348ec089dc1c72944ed89eeb068810806"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 131,
+      "sha256": "28edd4e38f4d0ec5c80b1522b78865b72c0e01839a74e1ca6e63bce7f5dfcb49"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 378,
+      "sha256": "752ae00e43e675f8d8b962c7b72f7d16813c1bbe5fb9001ab70e6731cf0a33f4"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 7769,
+      "sha256": "c6232e336bf2930927d22cead5be02038260c33d5689171efb0270185a90fa63"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 92,
+      "sha256": "9fd3687ff220455fce6f140da5c6eb54f0488c69c300cca7f957a2744183f512"
+    },
+    {
+      "path": "notes/01_ch6_hop_mo_che.md",
+      "bytes": 15885,
+      "sha256": "ab01fed54e13221e848fce8ce84db44062b5b5d7b94b4c78c7141557d6baf7ff"
+    },
+    {
+      "path": "notes/02_ch7_8_hoi_dap_ca.md",
+      "bytes": 17486,
+      "sha256": "9b7a2e7b3dae9be2871167a63476a3448c5496c9e48b0c2916ba9b86d0e94030"
+    },
+    {
+      "path": "notes/03_thuc_chien_blog_dau.md",
+      "bytes": 16202,
+      "sha256": "b2848aeb4610e53e2a37fb64fd692550e16dfbc27bb3fcaf92e9a8bed1260ad1"
+    },
+    {
+      "path": "notes/04_blog_nhan_vat_1.md",
+      "bytes": 9786,
+      "sha256": "cc344566bcccf5358844d52fb6c2d7a04c06ca7cff442978433043b1ed1c4367"
+    },
+    {
+      "path": "notes/05_blog_nhan_vat_2.md",
+      "bytes": 10516,
+      "sha256": "832e13a9501c42eb1fd42f8364e6070525d3fe39012425a147aeb70432750a51"
+    },
+    {
+      "path": "notes/06_blog_nhan_vat_3.md",
+      "bytes": 11041,
+      "sha256": "62eccc456d00192eac939f5d8543bc5aeb6fcfaf7fd1c9bfd8ce0eaf2c634226"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 6370,
+      "sha256": "b75ecf7795427044d419dd4412a473626e51b288b0a151620018e1cb0d97d295"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 6431,
+      "sha256": "a51ab92699b6cbea0cdd985ccb1fb740c62342cb3e9bac8d92a3e73698a531dc"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 18146,
+      "sha256": "830c9827098a4ee032421f13b9e789481ed3c3fac5f96a03d871497f32178447"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 5921,
+      "sha256": "66bd8a9e07c96bdc2650dcedf209f58786793fbed1afe1a0a50dac2ba5745836"
+    }
+  ],
+  "notes": "Stage A QT1-QT84 + Stage B."
+}
