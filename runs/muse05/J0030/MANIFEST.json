@@ -1,0 +1,100 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0030",
+  "alias": "muse05",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:00:26Z",
+  "finished_at": "2026-12-15T08:10:06Z",
+  "inputs": [
+    {
+      "name": "神奇之门 — 奇门遁甲入门教程 (Thần Kỳ Chi Môn)",
+      "source": "thebrainago/muse-inbox books/ky-mon-than-ky-chi-mon @ d69e7d281f06618fbd2aa6804b19dcf0632a273c",
+      "sha256": "507852339d4205bee3ab7f9b009888e77c551bfb1ff0c627d0a07a7b01c4a96f",
+      "pages": "361-460"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 33788,
+      "sha256": "35e3daecc8f7fd1a866a9c15479c343a1140e878e1e8bf17f9e47bf958d967ef"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 841,
+      "sha256": "f2c7b134a9bdfbc6d5528c91fdfa4f51f6ea05ac41a92dc8966ce0639027ab3a"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1441,
+      "sha256": "39d409b814123c172b56c112996b73987b826fa42a7cfdb01d4ded5eab3d6328"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 1977,
+      "sha256": "4aadcbc5ec8afb98327c8e88366747c75648e7d2a049cb7b049968d4e438dfb2"
+    },
+    {
+      "path": "notes/01_duoi_chuong_tuc_tung.md",
+      "bytes": 18535,
+      "sha256": "c30ddddeb3a7bd2bff81d9cfe4f5b1954d4c7a27256e0158fa25ca536a6a32e4"
+    },
+    {
+      "path": "notes/02_the_thao.md",
+      "bytes": 19965,
+      "sha256": "5fdf63e1c8d5574a70b0ce04373640c8d73c4dde389c9c4de441e04f738b37be"
+    },
+    {
+      "path": "notes/03_quan_su.md",
+      "bytes": 19733,
+      "sha256": "d84278a88575c0ab84d888ba08c88ee890ee9985d49f0a1d77b02ea8edc9069c"
+    },
+    {
+      "path": "notes/04_ch14_thien_thoi_khi_tuong.md",
+      "bytes": 18304,
+      "sha256": "a68bd3c7660cb8fc103097d891b3194da6eb85f1b7bf7d3abf0412a5d4c86604"
+    },
+    {
+      "path": "notes/05_ch15_dia_ly_moi_truong.md",
+      "bytes": 14130,
+      "sha256": "ac21bb6e2eb3c3d06832f862920e473a952b8d44166aa958a2d58f72dfaab5cf"
+    },
+    {
+      "path": "notes/06_ch16_nhan_sinh_co_duyen.md",
+      "bytes": 32950,
+      "sha256": "675f96931629947da89624411033a1373b34ffa9528aae80211e1c5d17b76858"
+    },
+    {
+      "path": "notes/07_ch17_tap_hang.md",
+      "bytes": 16209,
+      "sha256": "93d9e461371efdc81df6613c15a3df29f79c51407ae74523ae8200033f80794f"
+    },
+    {
+      "path": "notes/08_ket_luan_phu_luc.md",
+      "bytes": 15832,
+      "sha256": "ecdaad982f2bdd4aedb4f6214ca616b80b8ef4a660ec43330c0839de1a744d85"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 12579,
+      "sha256": "5950e82f7c72929eff186081432632b19de6d1cbfb1709546fab93f45bbbed39"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 12495,
+      "sha256": "72be3409e9b9abd9a1f798dd5c94d59fad73db7697b9d0676ba5d417194d6d89"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 20686,
+      "sha256": "3d9c8ff589bdc1eaa574aad923c6f79ef336b8474ad01d55206c3826ff21b278"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 79026,
+      "sha256": "81a4e119cd47a07cd1c1d6b0a63fa154d21c1ae2ccaa7402ef59a1e1ffb6698d"
+    }
+  ],
+  "notes": "100 trang PDF361-460 scan OCR eng+chi_tra psm4, Stage A 8 notes QT1-QT170 va Stage B day du."
+}
