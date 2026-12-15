@@ -1,0 +1,95 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0016",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:30:29Z",
+  "finished_at": "2026-12-15T08:33:29Z",
+  "inputs": [
+    {
+      "name": "BPHS Santhanam Vol1",
+      "source": "muse-inbox books/chiem-tinh-bphs-santhanam-vol1 @ bec5e31",
+      "sha256": "13609f1af89541e070c798b8c70c6bfd74a8b9a71a71388913bf898e9f9ddf3f",
+      "pages": "195-291"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 7641,
+      "sha256": "badaecdd3bd5c0165918d2bf7b92470e1afb6e7d86f96b141e30f28bc1e6492e"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 19995,
+      "sha256": "f945d57cb0d419fb5a18a6c3af4f9636efb1aa95026d53586bd61f059d6e629c"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 57,
+      "sha256": "04356669555af8ed7260c4f21afcf119ea506a905607270829b3b05ae18a14f8"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 118,
+      "sha256": "36fe9be2d85788137b8d5815c5b7f44a668afbc2a2c776d4e23510b0629d5f6f"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 309,
+      "sha256": "bc5300723d1d653f66af85218853a7a5dbdecc35394dd9173a36e499485c39f5"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 8860,
+      "sha256": "e63bb1edb9cfb449ecca4af5d100948903d1b51170c530df8490ea5d283c18cf"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 92,
+      "sha256": "aaa7c205f64b9153ab353d3c8926aaec0a5a979db57b8ea84859290cd983a51e"
+    },
+    {
+      "path": "notes/01_ch24_bhava_phala.md",
+      "bytes": 17102,
+      "sha256": "3c9266212d27afd75e6ec409de40cf5e8c1d6df98e8d116b3e3cb4b355605d1d"
+    },
+    {
+      "path": "notes/02_ch25.md",
+      "bytes": 15111,
+      "sha256": "5e85641043f2d93d98f24d146a82855980435b8abcf2e08ca38ac76c19e1438f"
+    },
+    {
+      "path": "notes/03_ch26_argala.md",
+      "bytes": 8550,
+      "sha256": "5b2b44aea0f06f3882e0d07117b78839dc5ca8cd8e7c1c2d530d840f9abddaff"
+    },
+    {
+      "path": "notes/04_ch27_dasha.md",
+      "bytes": 15301,
+      "sha256": "583bbb1d2bd06d5a78f44a4577096bbf43c0449ad877071d7f49567ec88cfb62"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 8646,
+      "sha256": "e7e2f5a7d0b76ca60bab00464ce5fe93440db0c76aab65312be60b12cbead60b"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 7622,
+      "sha256": "00d51197d2a244c7a2662694b57045fc66721b4d335f22bb9e5f656ff88b30fe"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 17190,
+      "sha256": "e88cefbc26f2b69d32e265fe7d618166763d1ace1cc834035e25a5b56d0d0d53"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 6717,
+      "sha256": "23d52e1c1870201ac44951abecd796df0096df78b4cd9e45bb479ede42cf0b91"
+    }
+  ],
+  "notes": "Stage A QT1-QT52 + Stage B."
+}
