@@ -1,0 +1,71 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0056",
+  "alias": "muse05",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T08:10:24Z",
+  "finished_at": "2026-12-15T08:12:06Z",
+  "inputs": [
+    {
+      "name": "khung/TUA_PHAP_KHUNG.md + khung/THUC_CHIEN_CHUAN.md",
+      "source": "thebrainago/muse-inbox @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "",
+      "pages": ""
+    },
+    {
+      "name": "runs J0005/J0007/J0008 cases",
+      "source": "thebrainago/muse runs/muse02/J0005, runs/muse04/J0007, runs/muse05/J0008",
+      "sha256": "",
+      "pages": "24 ca"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 4068,
+      "sha256": "96968aa4ce6a705c7b52a8a9638207c8b9e84c03d1e7940e06f26c61efa7215d"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 8165,
+      "sha256": "1d6843f6527018b331b18a1979e35b897934a038c2520d2fd0e3ff3cfa946289"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 995,
+      "sha256": "037f28611159d0765c3038a123c22a63e82f771494b16d249aca30990cf066f4"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 476,
+      "sha256": "968889a7da9d15f3b7990c504a5e4df105fb3b1a004bf9761f7533f1e6843b8e"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1126,
+      "sha256": "2715d3dab9c78b0b02c3dc651c5bb640a27b45db4b02437519c243616cac786c"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 693,
+      "sha256": "6ab247fe3633f8468f4a3b577b5f0b7088aa21628bf1683d19dc3f52eb36730a"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 14603,
+      "sha256": "b91631ea7a03308a6570f840dc84ada6c7b260c0449ae2f64b23555642b4f727"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 12918,
+      "sha256": "27bef9f637164f39e818aee80dffa549c4ccc0e79914f2fea5d9ca470703efda"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 977,
+      "sha256": "e0bfe243e542a50abb5d6ade5070d2fee0b197d8001c59a938121fe35d5260c7"
+    }
+  ],
+  "notes": "6 cau hinh thap than, 24 ca, bang bien the, thuc chien 8 buoc va 3 vi du gia dinh."
+}
