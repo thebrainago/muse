@@ -1,0 +1,62 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0053",
+  "alias": "muse04",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T07:44:58Z",
+  "finished_at": "2026-12-15T08:26:23Z",
+  "inputs": [
+    {
+      "name": "khung/TUA_PHAP_KHUNG.md + THUC_CHIEN_CHUAN + mau Ky Mon/Chiem tinh",
+      "source": "thebrainago/muse-inbox @ bec5e311155cb598061e3d55eb8b5415bde8a423"
+    },
+    {
+      "name": "runs da nop Manh/Ky Mon/Vedic (J0007,J0005,J0011,J0031,J0010,J0003,J0015,J0022,J0013,J0017,J0018,J0021,J0012,J0023)",
+      "source": "thebrainago/muse runs/"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "CA.md",
+      "bytes": 49361,
+      "sha256": "e5839cfd2d407c799853e9fb6af685068ab2d1e88f2686cf58bf967440351566"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 1011,
+      "sha256": "1cee9efaf5d85a0bb26305abd5135ed59f9fa9439b59ae215d3edd3b4c33d5f9"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 641,
+      "sha256": "90d25263178ff96c149b0066c0150fa7f287dd86c26e6ef31fbe44710e5738c0"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1269,
+      "sha256": "dba4fd26a60ff95bd22bb3868c24ff1974aec3beab10543134dec49a7d7bbda9"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 1229,
+      "sha256": "3fa17424b354c8ca62c1ff5cca2c9ac8be42dbd47312cfcd9b15c07f77f3dd77"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 27449,
+      "sha256": "916d1aa0828ac2155cee676bda24419ab081eb11bc2e1ce72db8524ee2f05849"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 67396,
+      "sha256": "441d2dde29d77d08161fd789671381ec3d7b57f8553b28a9855bb4cdc178ebe8"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 10046,
+      "sha256": "aeb616c6562085e83d206ddda1c264708434a122f3c163cd239479e8d62c0b95"
+    }
+  ],
+  "notes": "Pilot Tuong phap lien mon 8 ban chat, CA 38 muc, TUONG bang bien the, THUC_CHIEN 3 gia dinh, TU_KIEM 34 tieu chi; Ky Mon 0 ca that ghi ro."
+}
