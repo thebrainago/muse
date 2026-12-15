@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0046",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T09:08:12Z",
+  "finished_at": "2026-12-15T09:11:13Z",
+  "inputs": [
+    {
+      "name": "Jataka Parijata VSS vol2",
+      "source": "muse-inbox books/chiem-tinh-jataka-parijata-vss-vol2 @ 15d8347",
+      "sha256": "74a896fae34e0be26b29880721625710123d28c8de00bda148d21c3f9f845598",
+      "pages": "361-480"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 11833,
+      "sha256": "30c63983e19e88e2ba6fec6701d404ac1515b1ea9e6b40dc2c8d15b2704d0c51"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 5433,
+      "sha256": "8b39a477d05597db4550645d2bd88a44e93e07617890e39f33f9da755955e4a5"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 45,
+      "sha256": "fe75b0024274563e303b213014a915f6d81ae882b3b060c33889177a7bcfd4e1"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 58,
+      "sha256": "b5b894a4feaa63fcec1842f895cc50005074cfb76262d959e7e4a28ec676436c"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 272,
+      "sha256": "83f8ccc4cf6f0ed810ea8c6023ad87cea2e9042693628cd81bb3d1c38ed0dea8"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 13424,
+      "sha256": "6c4c789dd00716774e7261c3ec24c50443a869af4f284c3ceeb0fa9244bfe9e7"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 77,
+      "sha256": "04d6e85dd50d6fd76ebf860d19f631721b51d301e3edeff57488f7b153027fcd"
+    },
+    {
+      "path": "notes/01_pdf361_420.md",
+      "bytes": 34514,
+      "sha256": "56f0773cca142983a48ac2fa866f89b31c80da9715270192d61d461830e7553a"
+    },
+    {
+      "path": "notes/02_pdf421_480.md",
+      "bytes": 30113,
+      "sha256": "541bc477877e1e2b260d9d0fa414c6776a8e82790fbd4d9f964644c624d72958"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 6877,
+      "sha256": "7607d5c539c1c4134efe8d0d24166fb2927daa595cbb4d5a32a968018f648b34"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 9589,
+      "sha256": "5e0203bfbc58e3f96c61164e06970d571fd93fa953088dd4e6f33eacc567a0b9"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 13636,
+      "sha256": "beba9dc9ac462f36a88740bbf246e2a86be4434a49108b1573ec2183ed6221fe"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 10433,
+      "sha256": "c83bbda8a25edc98642c3b6b9123116bc64645fd6b3c5e9d2e7999be7bd9df43"
+    }
+  ],
+  "notes": "Stage A QT1-QT32 + Stage B."
+}
