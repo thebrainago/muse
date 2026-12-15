@@ -1,0 +1,93 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0108",
+ "alias": "muse02",
+ "job_type": "kiem-dinh-ty-le-nen-manh-phai",
+ "status": "done",
+ "started_at": "2026-12-15T18:58:30Z",
+ "finished_at": "2026-12-15T19:16:26Z",
+ "inputs": [
+  {
+   "name": "J0084: 75 nhan dinh luan doan mu + cham diem + nhan vat",
+   "source": "thebrainago/muse runs/muse02/J0084 @ c3e95a85a36573e59a479c5523ffb8422970ac87",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "J0085: 17 ca luan hoi to, 54 nhan dinh da cham",
+   "source": "thebrainago/muse runs/muse03/J0085",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "J0107: bo cau hoi Q1-Q8 + nen so sanh; J0009 QUY_TRINH_LUAN",
+   "source": "thebrainago/muse runs/muse02/J0107 @ 241b9c06c58c7f6c578b906b7f44eb902c98618f; runs/muse02/J0009",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "Nhom doi chung 12 hoc gia it noi tieng: ngay sinh + tieu su cong khai co URL",
+   "source": "VAST, Bo Y te, Britannica, NASA, MacTutor, Wikipedia kem nguon dan (DOI_CHUNG.csv)",
+   "sha256": "",
+   "pages": "n/a"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "ANH_XA_NHAN_DINH.csv",
+   "bytes": 47498,
+   "sha256": "91991141dd167f219ee2393bb814dffcfb3fabaa1b61b4370261f27a0c2e1b9d"
+  },
+  {
+   "path": "CHAM_LAI.md",
+   "bytes": 3888,
+   "sha256": "530aa31c98854a3dfb90697d3cd19134282b1f76f6945483272883fbc1ccd85b"
+  },
+  {
+   "path": "DOI_CHUNG.csv",
+   "bytes": 5049,
+   "sha256": "7172df2aad13e136db080cf3fa1b72263893230d9bb2e7b96041459b5cf82a4f"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1146,
+   "sha256": "2c64f32a809849fd35afe4a128ae21034e1a8a69375de4a8a5739e4ad03712a8"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 3041,
+   "sha256": "b0ba53a317119af1f0180c56d57aed36f44883e722eec8c3d413f88419e28934"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2853,
+   "sha256": "c7a0517c576196fb15ec1ac61d01b46b76c9a6ee0f8a30d11f39a3240fe8e49a"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1505,
+   "sha256": "5f3580a9adad6b08ee480e67124e805bbbb4348a31eefcb210022bb4ada2fbde"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 2180,
+   "sha256": "cfe44d523e7133c7b1e1d2de5b6df205ef2c027f2da299fdce28578f8da5c2b3"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 4497,
+   "sha256": "0efaa49d6993a5f421db9c054d3c5552df1920263e15536da0d976433e509af1"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 2184,
+   "sha256": "05ca220c0a3bd94e08a3ce6aefa37eef5b0fd2ebb9f07f173c82ff1726abb71c"
+  },
+  {
+   "path": "TY_LE_NEN.md",
+   "bytes": 7148,
+   "sha256": "221f7e61d74346601e11eff98436f9e276959c013bd8301f0f45e199580d5551"
+  }
+ ],
+ "notes": "Kiem dinh ty le nen: 170 menh de nhi phan (J0084 75 + J0085 95), cham lai 121/158=76.6%, hoan vi 1000 lan seed 20261216 TB 48.3% p95 53.8%; J0084 66.2% vuot hoan vi nho menh de ung ky (83.3%), phi ung ky 54.5% khong vuot; J0085 hoi to khong tinh G1; doi chung 12 nguoi 60.0% duoi nen 78.9%; ket luan G1 CHUA DAT; khong kem PDF/anh trang/toan van tho/khoa"
+}
