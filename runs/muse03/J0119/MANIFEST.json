@@ -1,0 +1,23 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0119",
+  "alias": "muse03",
+  "job_type": "nghiem-ly-ca-that-ky-mon-menh",
+  "status": "done",
+  "started_at": "2026-12-15T20:43:26Z",
+  "finished_at": "2026-12-15T20:43:30Z",
+  "inputs": [
+    {
+      "name": "dang ky truoc",
+      "source": "this file"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 2401,
+      "sha256": "1781de9cd094bed540f4203b82a4c97d702bde407e381ea4b11d1dc021018d5a"
+    }
+  ],
+  "notes": "Pre-registration commit before predictions."
+}
