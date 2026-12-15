@@ -1,0 +1,125 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0022",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T07:28:14Z",
+  "finished_at": "2026-12-15T07:52:31Z",
+  "inputs": [
+    {
+      "name": "Brihat Parashar Hora Shastram, R. Santhanam Vol. 2",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol2 @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "a58075b74372b0dda9ab91c301abe1158b0d490d0762301f7e949d9568187ad7",
+      "pages": "334-444"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 29123,
+      "sha256": "51cbdc782b010f3ecdfe37aa77ef6aae4d8f2ba2bc59104bee0a68c1e8b65929"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 3475,
+      "sha256": "089cd8bd6862e3c03f3523325b8e77be5557873c2615b50a3333cd58d367cf89"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1594,
+      "sha256": "fc585aa7ce096de7be9be0080ed34462d835c7f87e1d975301768d69e54c147d"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1879,
+      "sha256": "c6f97ef2999a7bedfd2f6097ac1503f61828da0dcc0d9988ae00d16db2cce678"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 2055,
+      "sha256": "0530e1b1abe706c5be892f387d4c67547cca88f3d048f1541e945680bf568b23"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 29697,
+      "sha256": "2c7057a28820c3967d5d1e133f91c961c0fd74534b8d3ff8f7c0dc76c7ff9617"
+    },
+    {
+      "path": "notes/01_ch64_antardasa_kalachakra.md",
+      "bytes": 26740,
+      "sha256": "2fe8692cf12f5b8f1ccc30ecb8bc8f832081aeb3a39c819823f6970d5e8fdede"
+    },
+    {
+      "path": "notes/02_ch65_dasa_cua_cung.md",
+      "bytes": 20804,
+      "sha256": "5602e02dae7783e2c7af2187f98cb5fb8311655b4fb8c1f2df8f83af31c1d2cb"
+    },
+    {
+      "path": "notes/03_ch66_ashtakavarga.md",
+      "bytes": 33209,
+      "sha256": "e6ecb6a1ff346300a1b00eaf45ef5f5259820db44ffb1213a46d1fb0d9ccee9b"
+    },
+    {
+      "path": "notes/04_ch67_trikona_shodhana.md",
+      "bytes": 13237,
+      "sha256": "55dbaff7a048a94f0c42165cefe123235fdd23b78935f3b76837aa39429d96df"
+    },
+    {
+      "path": "notes/05_ch68_69_ekadhipatya_pinda.md",
+      "bytes": 17244,
+      "sha256": "80a7dc4c1301fd629a8ab12024662fe681295d096e40c761116f26b10ac8f923"
+    },
+    {
+      "path": "notes/06_ch70_hieu_qua_ashtakavarga.md",
+      "bytes": 27147,
+      "sha256": "c7f7e5cefa5646c6077a0378d36d3647aacdaeb054a1e14e2d7d62768b726105"
+    },
+    {
+      "path": "notes/07_ch71_72_tho_va_samudaya.md",
+      "bytes": 25965,
+      "sha256": "309486aae5bc1538cd26c9241e229f7bd2b939be9c7b740e0ddd9d6c9fa9ec52"
+    },
+    {
+      "path": "notes/08_ch73_tia_hanh_tinh.md",
+      "bytes": 19824,
+      "sha256": "474984d24ad3446c24316348c8f4082b17ed44a786e670bcc43a2b2dceb0a1e3"
+    },
+    {
+      "path": "notes/09_ch74_sudarshana_chakra.md",
+      "bytes": 25238,
+      "sha256": "f48a8fe3a2ccb23c8b4d8b582f70da76b32ab96a0c7251f983bf69415caad6a0"
+    },
+    {
+      "path": "notes/10_ch75_panchamahapurushas.md",
+      "bytes": 19549,
+      "sha256": "fe9bbef116eec9ef15aa73100f885085363748d10e779a2b8af80d45e88f0639"
+    },
+    {
+      "path": "notes/11_ch76_77_ngu_hanh_va_guna.md",
+      "bytes": 21343,
+      "sha256": "84f86ab4b5f057b75725a4a69421bbd063674feea9f70954c8c2c0726fe91a44"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 25964,
+      "sha256": "4c7aa3ae491114f17629428b8999523ce94ed43bf1d35b5674540cc51f2d6ccd"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 22525,
+      "sha256": "d469ba096c624140890d4f8df804958a4f467e373ecf9b85303178056606d7af"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 38080,
+      "sha256": "7eccb76ceec980a1a33c4c5f4ff1a13e7d1793cd22acb69d06d70c24b6bc32ab"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 37406,
+      "sha256": "64ab3b2bb9a18883c2ee6e0fa06ab520978c7d4b5179db89149998d957f2c55a"
+    }
+  ],
+  "notes": "111 trang PDF 334-444 (Ch.64 duoi-Ch.77 dau), Stage A 11 notes QT1-QT491, Stage B + thuc chien; lop chu OCR cu doi chieu anh 300dpi, cai tesseract that bai do proxy apt (ghi ro)."
+}
