@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0079",
+  "alias": "muse01",
+  "job_type": "co-thu-ky-mon",
+  "status": "done",
+  "started_at": "2026-12-15T16:18:45Z",
+  "finished_at": "2026-12-15T16:20:22Z",
+  "inputs": [
+    {
+      "name": "Wikisource Yanbo + Dunjia Yanyi q1-2",
+      "source": "zh.wikisource.org public domain",
+      "sha256": "",
+      "pages": "toan bo"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 1056,
+      "sha256": "338c509032083bd23bb7d0879d3de9b8a752f889a36e4db7d00c1e5ef2ef2583"
+    },
+    {
+      "path": "DOI_CHIEU.md",
+      "bytes": 885,
+      "sha256": "fba6be49121e0cf82258e459e5fb662b482488891746310a0b023d25ed3a6599"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 159,
+      "sha256": "11c9a852f6346f23ba5b9e73eb7511f6445f03481f9b1775268822d999d303dd"
+    },
+    {
+      "path": "MAU_THUAN.md",
+      "bytes": 527,
+      "sha256": "4b10a0b17eb949c40ed3ee35541276b20431a5e73c276f73079ac2c439c7d852"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 115,
+      "sha256": "f66ae4d3c8b0a76313397ae032a211b9b9b9ece0dbe5d1731f775ffae39128f2"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 160,
+      "sha256": "5f1d47fa72e5e391d2a32a7e1bf17616e61a22f8f6f2033c39689be017ff15c5"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 227,
+      "sha256": "07d1924fd559c25588a19f61d467eb51ce952fd07de9e96a6325c42f7acb158a"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 845,
+      "sha256": "a70d929adeba9ffb846120db1e601e0353341639ffc27badfff63e00ad1818cd"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 931,
+      "sha256": "601d079b003a107ce26518ff909992070cc84f6a0d99e30e3124c583780848bb"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 426,
+      "sha256": "4317534447e87c3b1b0fe81391362d0e1f3810f84ffd2f6a5e455a9cb4828af7"
+    },
+    {
+      "path": "VI_DU_THUC_TE.md",
+      "bytes": 465,
+      "sha256": "f941e687722fb2c284c4f21755965fa67c50567bf518cc37a03768335c17fcfb"
+    },
+    {
+      "path": "notes/01_yen_ba_dieu_tau_ca.md",
+      "bytes": 12771,
+      "sha256": "06b9e0ed2ccaedc64e80181670aed29b610998b30e860076a055f89d6fdbb4ef"
+    },
+    {
+      "path": "notes/02_don_giap_dien_nghia_quyen1.md",
+      "bytes": 14592,
+      "sha256": "a650610fee0a4e4e8e500533c50fd8e4a832914954a4dff156ff51f496b11caa"
+    },
+    {
+      "path": "notes/03_don_giap_dien_nghia_quyen2.md",
+      "bytes": 18823,
+      "sha256": "204e1b2632daec4d6476ef8ea08d9f8d79f86a86e63d49db094f761423d1be7c"
+    }
+  ],
+  "notes": "QT1-QT118 Stage A+B."
+}
