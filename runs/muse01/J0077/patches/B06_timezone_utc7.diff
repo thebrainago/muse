@@ -1,0 +1,170 @@
+--- a/code/xau_engine.py
++++ b/code/xau_engine.py
+@@ -55,7 +55,9 @@
+     # v1.3 add-on (Dồn lệnh): same-direction alert near an open tracked trade is pushed only with new evidence
+     "add_enabled": True, "add_zone_ticks": 60, "add_max_per_parent": 2, "add_gap_min": 2,
+ }
+-LOCAL_OFF = dt.timedelta(hours=7)
++LOCAL_OFF = dt.timedelta(hours=7)
++def now_local():
++    return dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + LOCAL_OFF
+ EPOCH = dt.datetime(1899, 12, 30)
+ CHI = ZoneInfo("America/Chicago")
+ REC = struct.Struct("<qffffIIII")
+@@ -66,7 +68,7 @@
+         if os.path.exists(p) and os.path.getsize(p) > 2_000_000:
+             os.replace(p, p + ".1")
+         with open(p, "a", encoding="utf-8") as f:
+-            f.write(f"{dt.datetime.now():%Y-%m-%d %H:%M:%S} {msg}\n")
++            f.write(f"{now_local():%Y-%m-%d %H:%M:%S} {msg}\n")
+     except Exception:
+         pass
+ 
+@@ -506,7 +508,7 @@
+ 
+     # ---------- output ----------
+     def state(self):
+-        cfg = self.cfg; now = dt.datetime.now()
++        cfg = self.cfg; now = now_local()
+         tds = sorted(self.days)
+         if not tds or self.last_us is None:
+             return {"updated_local": now.strftime("%Y-%m-%d %H:%M:%S"), "status": "NO_DATA"}
+@@ -600,7 +602,7 @@
+         """Set C: stacked imbalance in the direction of a recent IB break (price beyond IB) or of a bar crossing a prior-day level."""
+         us = s["us"]; d = s["dir"]; day = self.days.get(s["td"]); b = self._fin_bar
+         if day is None or self.last_tick is None: return
+-        if (dt.datetime.now() - us_to_local(us)).total_seconds() > 180: return  # live only, never during history load
++        if (now_local() - us_to_local(us)).total_seconds() > 180: return  # live only, never during history load
+         P = self.last_tick; why = None; ref = None
+         if us - self.ib_break_us.get(d, 0) <= self.cfg["c_ib_break_min"] * 60e6:
+             for nm in ("london", "ny"):
+@@ -743,7 +745,7 @@
+         except Exception as e:
+             log(f"trades load {e}")
+         try:  # backfill pushed alerts of the last hours that are not tracked yet
+-            af = self.cfg["alerts_csv"]; now = dt.datetime.now(); tk = self.tick
++            af = self.cfg["alerts_csv"]; now = now_local(); tk = self.tick
+             if os.path.exists(af):
+                 with open(af, newline="", encoding="utf-8") as fh:
+                     for r in csv.DictReader(fh):
+@@ -835,7 +837,7 @@
+ 
+     def mon_emit(self, tr, kind, final, t, us, reason):
+         tk = self.tick; pnl = tr["sg"] * (t - tr["entry_t"])
+-        age = (dt.datetime.now() - us_to_local(us)).total_seconds()
++        age = (now_local() - us_to_local(us)).total_seconds()
+         push = 1 if age <= self.cfg["mon_push_max_age_sec"] else 0
+         eid = f"{tr['id']}_{kind}_{int(us // 1e6)}"
+         row = [eid, fmt_local(us), tr["id"], tr["alert_type"], tr["dir"], self.p(tr["entry_t"]), self.p(tr["sl_t"]), self.p(tr["tp_t"]),
+@@ -861,7 +863,7 @@
+         keep = sorted(self.trades.values(), key=lambda tr: tr["entry_us"])
+         keep = [tr for tr in keep if tr["status"] == "OPEN"] + [tr for tr in keep if tr["status"] != "OPEN"][-40:]
+         self.trades = {tr["id"]: tr for tr in keep}
+-        atomic_write(self.cfg["trades_file"], json.dumps({"updated_local": dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
++        atomic_write(self.cfg["trades_file"], json.dumps({"updated_local": now_local().strftime("%Y-%m-%d %H:%M:%S"),
+                      "tz": "UTC+7", "price_units": "GC futures", "open": len(self.open_tr), "trades": keep}, ensure_ascii=False, indent=1))
+         self._trades_dirty = False
+ 
+@@ -874,7 +876,7 @@
+             if os.path.exists(f):
+                 with open(f, encoding="utf-8") as fh: first = fh.readline()
+                 if "add_status" not in first:
+-                    os.replace(f, f[:-4] + f"_v1_{dt.datetime.now():%Y%m%d_%H%M%S}.csv")
++                    os.replace(f, f[:-4] + f"_v1_{now_local():%Y%m%d_%H%M%S}.csv")
+         except Exception as e:
+             log(f"alerts header check {e}")
+         new = not os.path.exists(f)
+@@ -892,7 +894,7 @@
+                      f'{a["id"]}|{a["dir"].upper()}|{a["price"]}|{a["score"]}|{a["state"]}|{",".join(a["levels"])}|{",".join(a["signals"])}\n')
+ 
+     def write_levels_file(self, lv):
+-        lines = [f"# XAU engine levels {dt.datetime.now():%Y-%m-%d %H:%M} UTC+7"]
++        lines = [f"# XAU engine levels {now_local():%Y-%m-%d %H:%M} UTC+7"]
+         for l in lv:
+             if l["name"].startswith("OTL_"): continue
+             lines.append(f"OTHER,{l['price']},medium,{l['name']}")
+--- a/code/idx_engine.py
++++ b/code/idx_engine.py
+@@ -56,7 +56,9 @@
+     # v1.3 add-on (Dồn lệnh): same-direction alert near an open tracked trade is pushed only with new evidence
+     "add_enabled": True, "add_zone_ticks": 60, "add_max_per_parent": 2, "add_gap_min": 2,
+ }
+-LOCAL_OFF = dt.timedelta(hours=7)
++LOCAL_OFF = dt.timedelta(hours=7)
++def now_local():
++    return dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) + LOCAL_OFF
+ EPOCH = dt.datetime(1899, 12, 30)
+ CHI = ZoneInfo("America/Chicago")
+ REC = struct.Struct("<qffffIIII")
+@@ -73,7 +75,7 @@
+         if os.path.exists(p) and os.path.getsize(p) > 2_000_000:
+             os.replace(p, p + ".1")
+         with open(p, "a", encoding="utf-8") as f:
+-            f.write(f"{dt.datetime.now():%Y-%m-%d %H:%M:%S} {msg}\n")
++            f.write(f"{now_local():%Y-%m-%d %H:%M:%S} {msg}\n")
+     except Exception:
+         pass
+ 
+@@ -517,7 +519,7 @@
+ 
+     # ---------- output ----------
+     def state(self):
+-        cfg = self.cfg; now = dt.datetime.now()
++        cfg = self.cfg; now = now_local()
+         tds = sorted(self.days)
+         if not tds or self.last_us is None:
+             return {"updated_local": now.strftime("%Y-%m-%d %H:%M:%S"), "status": "NO_DATA"}
+@@ -611,7 +613,7 @@
+         """Set C: stacked imbalance in the direction of a recent IB break (price beyond IB) or of a bar crossing a prior-day level."""
+         us = s["us"]; d = s["dir"]; day = self.days.get(s["td"]); b = self._fin_bar
+         if day is None or self.last_tick is None: return
+-        if (dt.datetime.now() - us_to_local(us)).total_seconds() > 180: return  # live only, never during history load
++        if (now_local() - us_to_local(us)).total_seconds() > 180: return  # live only, never during history load
+         P = self.last_tick; why = None; ref = None
+         if us - self.ib_break_us.get(d, 0) <= self.cfg["c_ib_break_min"] * 60e6:
+             for nm in ("london", "ny"):
+@@ -742,7 +744,7 @@
+         except Exception as e:
+             log(f"trades load {e}")
+         try:  # backfill pushed alerts of the last hours that are not tracked yet
+-            af = self.cfg["alerts_csv"]; now = dt.datetime.now(); tk = self.tick
++            af = self.cfg["alerts_csv"]; now = now_local(); tk = self.tick
+             if os.path.exists(af):
+                 with open(af, newline="", encoding="utf-8") as fh:
+                     for r in csv.DictReader(fh):
+@@ -834,7 +836,7 @@
+ 
+     def mon_emit(self, tr, kind, final, t, us, reason):
+         tk = self.tick; pnl = tr["sg"] * (t - tr["entry_t"])
+-        age = (dt.datetime.now() - us_to_local(us)).total_seconds()
++        age = (now_local() - us_to_local(us)).total_seconds()
+         push = 1 if age <= self.cfg["mon_push_max_age_sec"] else 0
+         eid = f"{tr['id']}_{kind}_{int(us // 1e6)}"
+         row = [eid, fmt_local(us), tr["id"], tr["alert_type"], tr["dir"], self.p(tr["entry_t"]), self.p(tr["sl_t"]), self.p(tr["tp_t"]),
+@@ -860,7 +862,7 @@
+         keep = sorted(self.trades.values(), key=lambda tr: tr["entry_us"])
+         keep = [tr for tr in keep if tr["status"] == "OPEN"] + [tr for tr in keep if tr["status"] != "OPEN"][-40:]
+         self.trades = {tr["id"]: tr for tr in keep}
+-        atomic_write(self.cfg["trades_file"], json.dumps({"updated_local": dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
++        atomic_write(self.cfg["trades_file"], json.dumps({"updated_local": now_local().strftime("%Y-%m-%d %H:%M:%S"),
+                      "tz": "UTC+7", "price_units": self.cfg["symbol"] + " futures", "open": len(self.open_tr), "trades": keep}, ensure_ascii=False, indent=1))
+         self._trades_dirty = False
+ 
+@@ -873,7 +875,7 @@
+             if os.path.exists(f):
+                 with open(f, encoding="utf-8") as fh: first = fh.readline()
+                 if "add_status" not in first:
+-                    os.replace(f, f[:-4] + f"_v1_{dt.datetime.now():%Y%m%d_%H%M%S}.csv")
++                    os.replace(f, f[:-4] + f"_v1_{now_local():%Y%m%d_%H%M%S}.csv")
+         except Exception as e:
+             log(f"alerts header check {e}")
+         new = not os.path.exists(f)
+@@ -891,7 +893,7 @@
+                      f'{a["id"]}|{a["dir"].upper()}|{a["price"]}|{a["score"]}|{a["state"]}|{",".join(a["levels"])}|{",".join(a["signals"])}\n')
+ 
+     def write_levels_file(self, lv):
+-        lines = [f"# XAU engine levels {dt.datetime.now():%Y-%m-%d %H:%M} UTC+7"]
++        lines = [f"# XAU engine levels {now_local():%Y-%m-%d %H:%M} UTC+7"]
+         for l in lv:
+             if l["name"].startswith("OTL_"): continue
+             lines.append(f"OTHER,{l['price']},medium,{l['name']}")

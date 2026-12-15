@@ -1,0 +1,25 @@
+--- a/code/he_run.py
++++ b/code/he_run.py
+@@ -13,8 +13,9 @@
+ import he_layer as LY   # lop quan ly chung: tran lot + trailing theo symbol (02/12/2026)
+ try:
+     import he_trail as TR   # trailing tung lenh (09/12/2026, config trail_pertrade, mode off/shadow/live)
+-except Exception:
++except Exception as e:
+     TR = None
++    print('TR_IMPORT_LOI', repr(e))  # trailing tat: phai thay duoc trong log/status
+ 
+ STATE_DIR = os.path.join(HERE, "state"); os.makedirs(STATE_DIR, exist_ok=True)
+ STATE = os.path.join(STATE_DIR, "he_state.json"); STATUS = os.path.join(STATE_DIR, "status.json"); LOCK = os.path.join(STATE_DIR, "he_run.lock")
+--- a/code/he_run.py
++++ b/code/he_run.py
+@@ -24,7 +24,8 @@
+     return json.load(open(os.path.join(HERE, "he_config.json"), encoding="utf-8"))
+ def lots():
+     try: return json.load(open(os.path.join(HERE, "he_lots.json"), encoding="utf-8"))["lots"]
+-    except Exception: return {}
++    except Exception as e:
++        log('lots loi: %s' % repr(e)[:200]); return {}
+ def log(msg):
+     try:
+         if os.path.exists(LOG) and os.path.getsize(LOG) > 3_000_000: os.replace(LOG, LOG + ".1")

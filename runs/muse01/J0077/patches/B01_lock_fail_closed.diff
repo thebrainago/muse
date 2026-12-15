@@ -1,0 +1,11 @@
+--- a/code/he_run.py
++++ b/code/he_run.py
+@@ -220,7 +220,7 @@
+             old = int(open(LOCK).read().strip() or 0)
+             if old and old != os.getpid() and pid_alive(old): return False
+         open(LOCK, "w").write(str(os.getpid())); return True
+-    except Exception: return True
++    except Exception: return False  # fail-closed: khong lay duoc lock thi khong chay
+ 
+ _CQ = {"mod": None, "err": 0}
+ def cfd_quotes_write(c):

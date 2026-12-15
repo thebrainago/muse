@@ -1,0 +1,10 @@
+--- a/code/he_trail.py
++++ b/code/he_trail.py
+@@ -189,6 +189,7 @@
+ 
+ def tick(c, m, LY):
+     cf = conf()
++    if cf["mode"] not in ("shadow", "live") or m is None: return
+     if _S["t_start"] is None:
+         try:
+             tk0 = m.symbol_info_tick(list(c["symbols"].values())[0]) if m is not None else None

@@ -1,0 +1,60 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0077",
+  "alias": "muse01",
+  "job_type": "soat-code",
+  "status": "done",
+  "started_at": "2026-12-15T10:28:16Z",
+  "finished_at": "2026-12-15T10:32:38Z",
+  "inputs": [
+    {
+      "name": "code + logs research_2026-12",
+      "source": "thebrainago/muse-inbox data/research_2026-12 @ 951e54e",
+      "sha256": "",
+      "pages": "6 py files"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "NOTES.md",
+      "bytes": 299,
+      "sha256": "3cea325787c5bc66f84f3aba62cf6e9b01ee4f2bbf6ebfba95fe036d36c22bf5"
+    },
+    {
+      "path": "SOAT_CODE.md",
+      "bytes": 6873,
+      "sha256": "4f9dd63c808ab28e9fa8aaa047b6f9c88ce5caf122239ae2513f5dfaebad70e0"
+    },
+    {
+      "path": "patches/B01_lock_fail_closed.diff",
+      "bytes": 444,
+      "sha256": "c92abbbe91510e9c7bedd38096574dbce77e8d7c8a9ab2a89cac3a8c675bb85c"
+    },
+    {
+      "path": "patches/B02_import_va_lots_log.diff",
+      "bytes": 1148,
+      "sha256": "355e4d675fa4dc98653b4c74d7ab107e137caf004b0305db0e7e111640f2e28c"
+    },
+    {
+      "path": "patches/B03_trail_positions_none.diff",
+      "bytes": 640,
+      "sha256": "298db89d5cf6c78e39b42bceb9b30e3a2a829469bfe095cb8a9b46e661ac3a48"
+    },
+    {
+      "path": "patches/B04_trail_t_start_live.diff",
+      "bytes": 314,
+      "sha256": "b10188d50e24d434f42a21111ff2ae510e0ab007992a53b719bf0b5ef6e7f5ce"
+    },
+    {
+      "path": "patches/B05_load_cfg_fail_closed.diff",
+      "bytes": 1620,
+      "sha256": "e59b2e03b1250a56714c70c8cf156d34ea56a3fdb29b80a9c0fa98960e6d47ff"
+    },
+    {
+      "path": "patches/B06_timezone_utc7.diff",
+      "bytes": 9419,
+      "sha256": "8f237a683687884a1a871d8afe939b751ef5a1a62b2ff4d0164a945329ce05db"
+    }
+  ],
+  "notes": "patches are proposals only, not applied"
+}

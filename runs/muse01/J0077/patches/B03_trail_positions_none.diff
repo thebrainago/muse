@@ -1,0 +1,13 @@
+--- a/code/he_trail.py
++++ b/code/he_trail.py
+@@ -201,8 +201,9 @@
+     if t - _S["last"] < float(cf["period_s"]): return
+     _S["last"] = t
+     dry = bool(cf.get("dry_run")); live = cf["mode"] == "live" and not dry; rx = re.compile(cf["comment_re"]); mags = set(int(x) for x in cf["magics"])
+-    try: ps = m.positions_get() or ()
++    try: ps = m.positions_get()
+     except Exception: return
++    if ps is None: return  # loi feed != khong co vi the; khong xoa state
+     cand = [p for p in ps if int(p.magic) in mags and p.symbol in c["symbols"].values() and rx.match(p.comment or "")]
+     seen = set(); rows = []
+     for p in cand:

@@ -1,0 +1,48 @@
+--- a/code/xau_engine.py
++++ b/code/xau_engine.py
+@@ -79,8 +79,7 @@
+         except Exception as e:
+             log(f"cfg error {e}")
+     else:
+-        with open(CFG_PATH, "w", encoding="utf-8") as f:
+-            json.dump(DEFAULT_CFG, f, indent=2)
++        raise SystemExit(f"thieu {CFG_PATH}: khong tu sinh DEFAULT_CFG (output dung chung live)")
+     return cfg
+ 
+ def us_to_utc(us):
+--- a/code/idx_engine.py
++++ b/code/idx_engine.py
+@@ -86,8 +86,7 @@
+         except Exception as e:
+             log(f"cfg error {e}")
+     else:
+-        with open(CFG_PATH, "w", encoding="utf-8") as f:
+-            json.dump(DEFAULT_CFG, f, indent=2)
++        raise SystemExit(f"thieu {CFG_PATH}: khong tu sinh DEFAULT_CFG (output dung chung live)")
+     return cfg
+ 
+ def us_to_utc(us):
+--- a/code/shadow_engine_ES.py
++++ b/code/shadow_engine_ES.py
+@@ -87,8 +87,7 @@
+         except Exception as e:
+             log(f"cfg error {e}")
+     else:
+-        with open(CFG_PATH, "w", encoding="utf-8") as f:
+-            json.dump(DEFAULT_CFG, f, indent=2)
++        raise SystemExit(f"thieu {CFG_PATH}: khong tu sinh DEFAULT_CFG (output dung chung live)")
+     return cfg
+ 
+ def us_to_utc(us):
+--- a/code/shadow_engine_GC.py
++++ b/code/shadow_engine_GC.py
+@@ -80,8 +80,7 @@
+         except Exception as e:
+             log(f"cfg error {e}")
+     else:
+-        with open(CFG_PATH, "w", encoding="utf-8") as f:
+-            json.dump(DEFAULT_CFG, f, indent=2)
++        raise SystemExit(f"thieu {CFG_PATH}: khong tu sinh DEFAULT_CFG (output dung chung live)")
+     return cfg
+ 
+ def us_to_utc(us):
