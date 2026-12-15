@@ -1,0 +1,52 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0068",
+  "alias": "muse04",
+  "job_type": "gop-ly-thuyet",
+  "status": "done",
+  "started_at": "2026-12-15T10:05:54Z",
+  "finished_at": "2026-12-15T10:53:40Z",
+  "inputs": [
+    {
+      "name": "runs da nop: muse01/J0003,muse01/J0004,muse01/J0017,muse01/J0018,muse01/J0026,muse01/J0027,muse01/J0054,muse01/J0060,muse01/J0061,muse01/J0073,muse01/J0077,muse02/J0005,muse02/J0010,muse02/J0013,muse02/J0019,muse02/J0028,muse02/J0052,muse03/J0006,muse03/J0012,muse03/J0016,muse03/J0020,muse03/J0023,muse03/J0025,muse03/J0029,muse03/J0032,muse03/J0036,muse03/J0041,muse03/J0046,muse03/J0051,muse03/J0055,muse03/J0057,muse03/J0059,muse03/J0062,muse04/J0007,muse04/J0011,muse04/J0015,muse04/J0022,muse04/J0031,muse04/J0037,muse04/J0042,muse04/J0047,muse04/J0053,muse05/J0008,muse05/J0014,muse05/J0021,muse05/J0024,muse05/J0030,muse05/J0033,muse05/J0056,muse05/J0058,muse05/J0063",
+      "source": "thebrainago/muse @ 56e030a825c808f6016f43eb458eb9fe98594338 (51 thu muc, dung 49)"
+    },
+    {
+      "name": "khung/TUA_PHAP_KHUNG.md + THUC_CHIEN_CHUAN.md",
+      "source": "thebrainago/muse-inbox"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "CHI_MUC_TUONG.md",
+      "bytes": 27296,
+      "sha256": "f3f7b60a6d17250558cde9c12d98f7e62ba84524738e6ea046feb444c05e1910"
+    },
+    {
+      "path": "LY_THUYET_CHIEM_TINH.md",
+      "bytes": 94128,
+      "sha256": "3afcff920180223058afd5e5e294008351aa9bebd3fee2f4762fd2a971444d03"
+    },
+    {
+      "path": "LY_THUYET_KY_MON.md",
+      "bytes": 93797,
+      "sha256": "c092ea19e18601ab0d387c30907594cac7a2bd1be385aaa9f2068dd891dea5cd"
+    },
+    {
+      "path": "LY_THUYET_MANH_PHAI.md",
+      "bytes": 70044,
+      "sha256": "efb258282bffa1eb34cea1c8e056da764b4644ade11f3fe803455e312bbe0ecb"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 20610,
+      "sha256": "70056362017a11a37cddd3a7e433946406a52d72250abc0ab1eb1de296bbc9c4"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 1409,
+      "sha256": "b2619be6840fa3298eff8a14c8beabf210d5e61e1a84c39f33bb15b25a2821a6"
+    }
+  ],
+  "notes": "Gop ly thuyet 3 mon: Manh 40 quy tac, Ky 56, Vedic 67, chi muc 8 tuong, kiem ke 51 runs."
+}
