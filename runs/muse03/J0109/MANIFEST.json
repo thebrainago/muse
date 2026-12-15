@@ -1,0 +1,83 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0109",
+  "alias": "muse03",
+  "job_type": "nghiem-ly-ca-that-vedic",
+  "status": "done",
+  "started_at": "2026-12-15T18:41:02Z",
+  "finished_at": "2026-12-15T18:44:04Z",
+  "inputs": [
+    {
+      "name": "Astro-Databank birth times",
+      "source": "astro.com URLs in NHAN_VAT.csv"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 11144,
+      "sha256": "3e73c223b1f48d84fae5010f9d1436ac4bac3c62cf788b271593add9d57df6dd"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 9344,
+      "sha256": "cb28d2001ee6a9182a745995e2311c22909e09442f3a1cd156f2807d15ddb172"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 292,
+      "sha256": "ea7309ad2793f40370c9b66cb349d389118c270778f9c4ff23d5b36474cbf2e6"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 201,
+      "sha256": "140776f2c0dec30bfa74d5d5353d2876b1d202132e2acdab18f93c201a180804"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 10586,
+      "sha256": "fce15521eb4510ea50851cf106f9137b132d7643bd89d0d0b6ab083de87cc461"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 790,
+      "sha256": "0689383d7d5dd7b7906fb3ac323863c798ff1cd9c56ff0c62aa34465725ab669"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 4112,
+      "sha256": "56138b2693e2f3a7209913869d61f45ed64b64e22873790166798b8836f5c391"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 670,
+      "sha256": "ead9bf13027054b8d03584551985a3fa715439c60316aaa7477d4b995e3c83ef"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 125,
+      "sha256": "51c6c9bfc1ddde77dfa6f236aedb49223eda81cdb149e0f73dc47ca6834fdc6b"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 146,
+      "sha256": "bdf74992b43a8255a26a28163941fe39729e4ec0ca21312cfc3e36ca920413ea"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 16081,
+      "sha256": "2edbe9be2f9fc38c478b785f6494c16a312dcb4fed1dd2ca2053d6e8d3056bab"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 209,
+      "sha256": "b194d2883b010765740fcbae720cfb2a4d4a0cfa1d0fc6785e76475aed263d09"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 1062,
+      "sha256": "4718640dd148f6e1fb7670752e2d205afe5dd7b6a71e5326e3e40ba55f888883"
+    }
+  ],
+  "notes": "24 cases, 49.2% vs base 71.7%, permutation 52.8%: not above base."
+}
