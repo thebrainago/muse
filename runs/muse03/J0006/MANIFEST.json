@@ -1,0 +1,120 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0006",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T04:27:30Z",
+  "finished_at": "2026-12-15T07:24:07Z",
+  "inputs": [
+    {
+      "name": "Manh Phái — Lục Thân Cao Cấp Diện Thụ",
+      "source": "thebrainago/muse-inbox books/manh-phai-luc-than-cao-cap @ eeb0be3f6096cb4d981fd8e4baa6dcfcf834a8fa",
+      "sha256": "41558fbbc36a0abdb7872fb37f0424ca459c44d376e7771cbc4ae8d48471aec9",
+      "pages": "112"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 30699,
+      "sha256": "84a323d0db3d7f93177a0a1cbd40ad71564cde4c9c98f7f0739629ca6e197b9d"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 4028,
+      "sha256": "4289ce917167903682c1f5f567fa2bef38ce2ac9c8654603617d727c3930bf0d"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 3750,
+      "sha256": "299a6c83a363bf735d29ffa5d2ec946c244fbb7310227bdf62bbb4d13abac798"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 2662,
+      "sha256": "f61659b6a8abc2f0ecc6ca87b71952a861416e2676c6b12ec482396100e0954c"
+    },
+    {
+      "path": "notes/01_khai_niem_va_ung_ky_ket_hon.md",
+      "bytes": 17363,
+      "sha256": "62dfe1d1f266a1af1fbd23338d4730ce48f3a0fd587715a54263b577d2d0f942"
+    },
+    {
+      "path": "notes/02_luyen_ai_va_o_chung.md",
+      "bytes": 13855,
+      "sha256": "2781652b929c27229121a25ab8130c43cbe4c43f1325be031a20b3c0ea149525"
+    },
+    {
+      "path": "notes/03_nhieu_hon_nhan_nam.md",
+      "bytes": 20575,
+      "sha256": "4770abfe84792262e42d8cf50e60c2ebdd5d1c7bde62fbd439d4a7f810efd331"
+    },
+    {
+      "path": "notes/04_nhieu_hon_nhan_nu.md",
+      "bytes": 14004,
+      "sha256": "7219ac04e4050b759432b8e3a9a60a0a0a2ee6ffa11d4de45fcc7aeb71100b95"
+    },
+    {
+      "path": "notes/05_dao_hoa_ngoai_gia_thu.md",
+      "bytes": 16382,
+      "sha256": "c9cb561449422d824daceddf9c0cfa4af2fb965f0246c098998f69d8bf34c67f"
+    },
+    {
+      "path": "notes/06_bao_cuc_hon_nhan.md",
+      "bytes": 13321,
+      "sha256": "4cf578f3c88e36f7917f6dc88561da34bbd2825e6638ae4d258fc76c0ebe44fa"
+    },
+    {
+      "path": "notes/07_tinh_huong_phoi_ngau.md",
+      "bytes": 16189,
+      "sha256": "3d608273097b671f540b1f60e2e5f94e6308f35fad1223cb6e00fb8775dad3fc"
+    },
+    {
+      "path": "notes/08_thuong_khac_phoi_ngau.md",
+      "bytes": 16032,
+      "sha256": "1a9771b21e20c3e3e27e3a4c730fc791d4df1747d209c62d03f0e677dd2c2f2d"
+    },
+    {
+      "path": "notes/09_doc_than.md",
+      "bytes": 14654,
+      "sha256": "3eb219284ad349b85852465f140fda67ccdfcf64e131deed2da84c7665d6b76e"
+    },
+    {
+      "path": "notes/10_ban_than_theo_sach.md",
+      "bytes": 15264,
+      "sha256": "16c79e54540f582fdf438f7a73fb53760a76b0f96ddfe95020e3b53eb6db46a5"
+    },
+    {
+      "path": "notes/11_hon_nhan_kem_va_tot.md",
+      "bytes": 16407,
+      "sha256": "fcd4ca91b9ec97bad89862c4f954287787658db08c0e0824ba2b9a5e32271092"
+    },
+    {
+      "path": "notes/12_phu_mau.md",
+      "bytes": 23813,
+      "sha256": "c47f2702d08423c262712e2311b13f2dabb49717eb513b0d7b2be4d0f97114bb"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 13858,
+      "sha256": "b8cd2336e2d2ddea7341030f318ce71e9ab02e707ea517ce8162bb5aad641615"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 21806,
+      "sha256": "21152850aeeac69389ae2e574417d65d2caaac2c8a28b025e14351efaffc1d8c"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 46374,
+      "sha256": "9ec820d1d85cd9c02e82e8d1c2fca9c7b9557096a75becba4ef0a5684d9c502a"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 25936,
+      "sha256": "498242a56d736af7d8746229ba54dfa68be7968d51dab3acc8462831d2e6dc42"
+    }
+  ],
+  "notes": "112 trang PDF, dùng lớp chữ pdftotext (không OCR), đã làm Stage A (12 file notes, QT1-QT118) và Stage B (tổng hợp, đối chiếu, mâu thuẫn, 62 ca); không kèm PDF/ảnh trang/toàn văn thô/khóa."
+}

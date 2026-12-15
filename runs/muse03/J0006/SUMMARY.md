@@ -1,0 +1,26 @@
+# J0006 — Tóm tắt kết quả
+
+- Trạng thái: hoàn thành Stage A và Stage B trên toàn bộ 112 trang PDF của *Manh Phái — Lục Thân Cao Cấp Diện Thụ*.
+- Cách lấy chữ: lớp chữ có sẵn bằng `pdftotext -layout`; 112/112 trang có chữ thật, không OCR trang nào.
+- Kiểm tra đầu vào: SHA-256 của PDF khớp `INFO.md` trong muse-inbox; muse-inbox ở commit eeb0be3 khi clone.
+- Stage A: 12 file ghi chú theo mục, từ khái niệm/ứng kỳ kết hôn đến chương phụ mẫu, quy tắc QT1–QT118 liên tục.
+- Mỗi file Stage A đủ 5 mục: khái niệm, cách áp dụng, ví dụ, bảng quy tắc kèm trang PDF, chỗ chưa chắc.
+- Stage B: TONG_HOP, DOI_CHIEU, MAU_THUAN (14 trục) và VI_DU_THUC_TE (62 ca chọn lọc, trang PDF 5–112).
+- Nội dung chính của sách: luận lục thân bằng cung phối ngẫu, phó cung và phối ngẫu tinh, không chỉ bằng thập thần đơn lẻ.
+- Nam phối ngẫu tinh là tài cùng thương/thực, nữ là quan cùng tài; tinh phụ thay vai khi tinh chính vắng/yếu (QT2, QT28).
+- Liên quan cung–tinh gồm liên thể, sinh, hợp, củng hợp và xung; hại/hình/phá là dấu hôn nhân có vấn đề (QT8).
+- Ứng kỳ cưới chủ yếu bằng hợp nối tinh–cung, xung dẫn động khi nguyên cục đã hợp, hoặc thái tuế tạo thế cung/tinh (QT11).
+- Nhiều hôn nhân đọc từ cung nhiều hiện bất ổn, cung/tinh bị phá, tinh nhiều hợp và tổ hợp cung–tinh thứ hai (QT24, QT35–QT44).
+- Đào hoa nam, theo sách, thường cần tỷ kiếp vượng; tài nhiều mà tỷ kiếp nhược chưa đủ thành đào hoa (QT46, QT106).
+- Bao cục hôn nhân được sách gắn với bị theo dõi chặt, khó ly; phản cục hoặc vận phá bao mới mở đường ly hôn (QT57–QT61).
+- Thương khắc phối ngẫu đọc từ cung/tinh lâm tử–mộ–tuyệt, dương nhận/kiếp tài, âm thương quan và cung tinh đồng hư (QT75–QT84).
+- Độc thân có bốn loại nền: tỷ kiếp/lộc chiếm cung, tinh phản phá cung, mộ không khai, mò trăng trong nước (QT86–QT89).
+- Hôn nhân kém là cung/tinh bị hại/phá nhưng chưa hư hẳn và còn cơ chế giữ; hôn nhân tốt thường do liên thể một người (QT99–QT105).
+- Chương phụ mẫu: phụ tinh là tài + quan sát, mẫu tinh ưu tiên lộc/thực/thương; xem cung năm–tháng trước, tinh sau (QT107–QT108).
+- Cha mẹ tử vong/ly dị/khí nuôi đều đọc bằng tinh nhiều tạp, không đặt chân, bị xung khắc hại hư, nhập mộ và ứng kỳ dẫn động (QT109–QT118).
+- Đối chiếu: J0003 Kỳ Môn khác hệ; pull trước khi nộp có thêm J0004/J0005/J0007 để đối chiếu lục thân/hôn nhân trực tiếp.
+- Đối chiếu sách khác trong inbox: khớp mạnh ở tá tượng/phó cung, thương/thực thay tài, cung tinh đồng hư, tỷ kiếp vượng cho đào hoa.
+- Điểm khác mức độ: Bắc Kinh nói tài/quan nhập mộ là không hôn nhân, sách này để cửa hình/xung khai mộ; nữ tinh phụ tài (J0006) vs ấn (J0007); chưa kết luận.
+- Hạn chế: sách là bài đăng diễn đàn chép lại, ca chọn lọc, nhiều ca lặp, dự đoán ứng/không ứng do chính sách ghi, thiếu kiểm chứng độc lập.
+- Chỗ chưa chắc: lỗi lớp chữ, tên phiên âm, tứ trụ không dấu, ca trùng lặp và các trục mâu thuẫn nội bộ được ghi riêng, không tự phân xử.
+- Không nộp kèm PDF gốc, ảnh trang, toàn văn thô hay khóa truy cập; chỉ ghi chú/tóm tắt tự viết.
