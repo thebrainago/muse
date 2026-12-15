@@ -1,0 +1,2 @@
+# CHAM_DIEM J0119
+A 65/120, B 74/120. Theo câu A: Q1 10, Q2 6, Q3 17, Q4 15, Q5 17 /24. B: Q1 16, Q2 17, Q3 14, Q4 12, Q5 15 /24. Chi tiết CA.md.

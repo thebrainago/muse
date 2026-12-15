@@ -5,24 +5,89 @@
   "job_type": "nghiem-ly-ca-that-ky-mon-menh",
   "status": "done",
   "started_at": "2026-12-15T20:43:26Z",
-  "finished_at": "2026-12-15T20:44:00Z",
+  "finished_at": "2026-12-15T20:44:22Z",
   "inputs": [
     {
-      "name": "predictions",
-      "source": "NHAN_DINH_TRUOC.csv sha256 f2649106cf6eb6125d5d5a636f1c4d577fdc119bc87be55efc8d18aeb65ddf39"
+      "name": "Astro-Databank",
+      "source": "URLs NHAN_VAT.csv"
     }
   ],
   "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 770,
+      "sha256": "a7737464f07df00bf44688533f876306bb32350a2976da2e4285f77c62480221"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 3266,
+      "sha256": "3d0df0826d6c37ea3bdef5a79841a89f556c785e1709603ddd929dc88be77950"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 149,
+      "sha256": "02fbe845b06aedc5c37fefdd0097547405ac09917b6e0a1a23c18b2d69a6c323"
+    },
     {
       "path": "DANG_KY_TRUOC.md",
       "bytes": 2401,
       "sha256": "1781de9cd094bed540f4203b82a4c97d702bde407e381ea4b11d1dc021018d5a"
     },
     {
+      "path": "INDEX.md",
+      "bytes": 198,
+      "sha256": "af11a4bf734d0d00bffd3b09d842b951d7d78de237de3381af4d2a5a5e6a7a4a"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 326,
+      "sha256": "0b4e1cfb142bb9f4ab2e63f15b6d1a5a2c660b08f84b3bc13f7429b5cbb8e856"
+    },
+    {
       "path": "NHAN_DINH_TRUOC.csv",
       "bytes": 1006,
       "sha256": "f2649106cf6eb6125d5d5a636f1c4d577fdc119bc87be55efc8d18aeb65ddf39"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 3922,
+      "sha256": "4b0a63b914d0338dd0b7377e8bf3a2716489daaec029cc8ba55581dc66591c93"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 259,
+      "sha256": "706d3066e3a249044fc3b0e1f9ed68efa383351e81a7144b588aafc09d8a2da5"
+    },
+    {
+      "path": "SO_SANH_J0106.md",
+      "bytes": 363,
+      "sha256": "477787206281b25ade2057d5378ffe88debdd6db8112a85e425e218a2bd91933"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 114,
+      "sha256": "6ee6b8bceb81e750313a234e7ba48b92e5ad70c3663672120ab27eaae91c9fd9"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 98,
+      "sha256": "6f9ff5a25c544662dc1f426e232dfa747fd711352672ca3611ca55c0a40fe930"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 437,
+      "sha256": "1ca95f95a84e6654deea3e8970da5f66fc0235f6e2709e9bd4729c9a21d04ba8"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 200,
+      "sha256": "fce1f8f6e99e253af3c9e2df8bb69f24ee8d02594012ae4216297998cb12768e"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 801,
+      "sha256": "576c29ed1d0b23c9e9c5fea6451d236e4fbd8d2767b5f9dbeed99e8c32768fa2"
     }
   ],
-  "notes": "Predictions commit before scoring; registration 292c366c."
+  "notes": "A 54.2 B 61.7 base 80: neither above base."
 }
