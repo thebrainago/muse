@@ -1,0 +1,379 @@
+# Ví dụ thực tế — J0038
+
+Mục ví dụ/ca/tổ hợp gom từ mục 3 của notes, kèm trang PDF và cơ chế QT tương ứng.
+
+## 01_adh2_cuoi_adh3_dau.md
+- Mẫu tính Avastha của Jupiter trong lá số lấy từ chú giải Sripathipaddhathi: sinh nửa ghatika trước mặt trời mọc, tức ghatika thứ 60 từ mặt trời mọc hôm trước, Jupiter ở 8 cung 1 độ 25 phút 1 giây (PDF121).
+- Jupiter trong mẫu trên ở Nakshatra Moola, độ thứ 2 của Dhanus; Jupiter là hành tinh thứ 5 tính từ Sun và Moola là Nakshatra thứ 19 tính từ Aswini, nên tích là 5 × 19 × 2 = 190 (PDF122).
+- Cộng Janmalagna Mesha là 1, Janma Nakshatra Sravana là 22 tính từ Aswini và ghatika là 60, được 190 + 1 + 22 + 60 = 273; chia 12 dư 9, nên Avastha của Jupiter là Bhojana (PDF122).
+- Bình phương 9 được 81; tên đương số bắt đầu bằng chữ ứng với số 1 nên 81 + 1 = 82; chia 12 dư 10; cộng Kshepa của Jupiter là 5 được 15; chia 3 dư 3, nên Jupiter ở tiểu trạng thái Vicheshta trong Bhojana Avastha (PDF122).
+- Bảng tổng kết mẫu lá số ghi Sun ở 0 cung 17 độ 43 phút 30 giây, Avastha Kauthula, tiểu trạng thái Drishti (PDF122).
+- Bảng tổng kết mẫu lá số ghi Moon ở 9 cung 14 độ 29 phút 39 giây, cùng Avastha và tiểu trạng thái như dòng trên theo dấu lặp trong bảng (PDF122).
+- Bảng tổng kết mẫu lá số ghi Mars ở 11 cung 27 độ 53 phút 9 giây, cùng Avastha và tiểu trạng thái như dòng trên theo dấu lặp trong bảng (PDF122).
+- Bảng tổng kết mẫu lá số ghi Mercury ở 11 cung 24 độ 13 phút 44 giây, cùng Avastha và tiểu trạng thái như dòng trên theo dấu lặp trong bảng (PDF122).
+- Bảng tổng kết mẫu lá số ghi Jupiter ở 8 cung 1 độ 25 phút 1 giây, Avastha Bhojana, tiểu trạng thái Vicheshta (PDF122).
+- Bảng tổng kết mẫu lá số ghi Venus ở 0 cung 14 độ 2 phút 51 giây, Avastha Kauthuka, tiểu trạng thái Cheshta (PDF122).
+- Bảng tổng kết mẫu lá số ghi Saturn ở 0 cung 27 độ 55 phút 46 giây, cùng Avastha và tiểu trạng thái như dòng Venus theo dấu lặp trong bảng (PDF122).
+- Tổ hợp Sirshodaya: hành tinh ở cung Sirshodaya trổ quả ở phần đầu thời kỳ của nó (PDF123).
+- Tổ hợp Prishtodaya: hành tinh ở cung Prishtodaya trổ quả ở giai đoạn cuối thời kỳ của nó (PDF123).
+- Tổ hợp cung hai tính: hành tinh ở cung vừa Sirshodaya vừa Prishtodaya trổ quả mọi lúc (PDF123).
+- Ca áp Viyonijanma vào lá số người: gặp vị thế hung mạnh cát yếu trong lá số một người thì đoán người ấy may mắn về súc vật (PDF125).
+- Ca câu hỏi trộm cắp: hình dạng theo Drekkanamsa Moon chiếm dùng để đoán hình dạng kẻ trộm (PDF125).
+- Lá số ví dụ Sloka 2: Moon ở 4 độ cho Dwadasamsa Vrishabha, đoán người thịnh vượng về bò; trong câu hỏi chiêm bốc cùng hình, đoán nuôi bò hoặc mất bò tùy câu hỏi (PDF125–126).
+- Giả định biến thể lá số ví dụ: Moon ở 20 độ Mesha thì ở Dwadasamsa Meena, rất tốt cho nghề cá (PDF126).
+- Ánh xạ cơ thể tứ túc: Mesha là đầu của loài bốn chân (PDF126).
+- Ánh xạ cơ thể tứ túc: Vrishabha là miệng và yếm cổ (PDF126).
+- Ánh xạ cơ thể tứ túc: Mithuna là chân trước và vai (PDF126).
+- Ánh xạ cơ thể tứ túc: Kataka là lưng (PDF126).
+- Ánh xạ cơ thể tứ túc: Simha là ngực (PDF126).
+- Ánh xạ cơ thể tứ túc: Kanya là hai sườn (PDF126).
+- Ánh xạ cơ thể tứ túc: Tula là bụng (PDF126).
+- Ánh xạ cơ thể tứ túc: Vrischika là hậu môn (PDF126).
+- Ánh xạ cơ thể tứ túc: Dhanus là chân sau (PDF126).
+- Ánh xạ cơ thể tứ túc: Makara là bộ phận sinh dục nam và bìu (PDF126).
+- Ánh xạ cơ thể tứ túc: Kumbha là mông (PDF126).
+- Ánh xạ cơ thể tứ túc: Meena là đuôi (PDF126).
+- Tổ hợp màu thú: nhiều hành tinh mạnh ở Lagna hoặc chiếu Lagna thì thú nhiều màu, ít hành tinh thì ít màu (PDF127).
+- Tổ hợp vệt lưng: hành tinh ở bhava thứ 7 quyết định màu vệt tự nhiên trên lưng thú (PDF127).
+- Tổ hợp tứ túc Sloka 5, dạng một: chủ nhà 4 ở nhà 1 và chủ nhà 1 ở nhà 4 thì có thể sinh loài bốn chân (PDF128).
+- Tổ hợp tứ túc Sloka 5, dạng hai: chủ Lagna và chủ nhà 4 hợp với Rahu và Ketu thì sinh loài thú (PDF128).
+- Tổ hợp loài Sloka 6: Lagna được Venus chiếu thì sinh loài bò (PDF128).
+- Tổ hợp loài Sloka 6: Lagna hợp hoặc được Saturn chiếu thì sinh loài trâu (PDF128).
+- Tổ hợp loài Sloka 6: Rahu hoặc Ketu ở Lagna thì sinh loài cừu hay dê (PDF128).
+- Tổ hợp loài Sloka 6: cung đang mọc nhiều hung tinh thì sinh loài khác hẳn bò, trâu, cừu và dê (PDF128).
+- Danh sách Pakshi Drekkana theo Varahamihira: Drekkana thứ 2 của Mithuna (PDF129).
+- Danh sách Pakshi Drekkana theo Varahamihira: Drekkana thứ 2 của Tula (PDF129).
+- Danh sách Pakshi Drekkana theo Varahamihira: Drekkana thứ 2 của Simha (PDF129).
+- Danh sách Pakshi Drekkana theo Varahamihira: Drekkana thứ 1 của Kumbha (PDF129).
+- Tổ hợp sinh chim, dạng một: Pakshi Drekkana đang mọc trên Lagna, được Saturn hoặc Moon chiếm hay chiếu, thì chim sinh ra hoặc được chỉ ra (PDF129).
+- Tổ hợp sinh chim, dạng hai: Dwadasamsa của Makara, Mesha, Kataka hoặc Tula đang mọc, được Saturn hoặc Moon chiếm hay chiếu, thì chim sinh ra hoặc được chỉ ra (PDF129).
+- Tổ hợp sinh chim, dạng ba: Dwadasamsa của Mercury, tức Mithuna hoặc Kanya, đang mọc, được Saturn hoặc Moon chiếm hay chiếu, thì chim sinh ra hoặc được chỉ ra (PDF129).
+- Phân biệt chim theo hành tinh: Saturn chỉ chim sống trên cạn, Moon chỉ chim sống trên nước (PDF129).
+- Ví dụ cây ở vườn: Dwadasamsa Makara, nửa đầu, đang mọc thì chỉ cây trong vườn hay công viên (PDF130).
+- Ví dụ cây ven sông: Lagna ở Kanya cho Dwadasamsa đang mọc là Meena thì chỉ cây gần sông (PDF130).
+- Mẫu đếm cây: độ 14 của Mithuna đang mọc cho Dwadasamsa thứ 6 trong Mithuna, tức Vrischika là cung nước; Mars chủ Vrischika ở Kumbha, khoảng cách Mithuna tới Kumbha là 9 nhà, nên số cây là 9 (PDF130).
+- Biến thể mẫu đếm cây: Mars nghịch hành thì nhân ba số 9 thành 27 theo quy tắc, nhưng sách viết kết quả 24 trong đoạn này nên cần đối chiếu lại (PDF130).
+- Biến thể mẫu đếm cây: Mars thay vì ở Kumbha mà ở Makara, cung vượng của Mars, khoảng cách từ Mithuna tới Makara được sách tính để nhân ba thành 24 (PDF130).
+- Biến thể mẫu đếm cây: Mars ở Navamsa Mesha hoặc Dwadasamsa Mesha của Kumbha, tức cung của chính nó, thì số cây là 9 × 2 = 18 (PDF130).
+- Suy luận về người từ Sloka 8: Lagna, Moon, Jupiter và Sun mạnh thì người mạnh mẽ, quyền lực; yếu thì người bất lực như cây và lệ thuộc người khác (PDF131).
+- Loại cây theo Sun: cây cứng chắc bên trong, cây gỗ (PDF131).
+- Loại cây theo Saturn: cây xấu xí, vô dụng (PDF131).
+- Loại cây theo Moon: cây nhiều nhựa, cây có dầu (PDF131).
+- Loại cây theo Mars: cây có gai, cành mùi mạnh, và chú giải còn gọi là cây xấu (PDF131).
+- Loại cây theo Jupiter: cây sinh quả (PDF131).
+- Loại cây theo Mercury: cây tốt nhưng không sinh quả (PDF131).
+- Loại cây theo Venus: cây chỉ nở hoa, không sinh quả, cây hoa (PDF131).
+- Tổ hợp cây Sloka 10, dạng một: hành tinh sinh cây là cát tinh ở nhà của hung tinh thì cây tốt mọc ở nơi xấu (PDF132).
+- Tổ hợp cây Sloka 10, dạng hai: hành tinh sinh cây là hung tinh ở nhà của cát tinh thì cây xấu mọc ở đất tốt (PDF132).
+- Mẫu đếm cây Sloka 10: số cây bằng số Dwadasamsa tính từ Dwadasamsa của chính hành tinh sinh cây trước đó tới Dwadasamsa xa lạ nó đang chiếm (PDF132).
+- Lá số phụ nữ mẫu Sloka 11: Mars chiếu Kumbha, Vrishabha và Mithuna, lần lượt là nhà 7, 10 và 11; bỏ nhà 10 và 11 là Upachaya, chỉ Kumbha là Rasi nơi Moon quá cảnh tới thì kinh nguyệt có khả năng gây thụ thai (PDF134).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được Jupiter mạnh chiếu thì giao hợp với chồng (PDF135; trùng PDF137).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được Sun chiếu thì giao hợp với quan chức của vua (PDF135; trùng PDF137).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được Mars chiếu thì giao hợp với kẻ ham lạc thú (PDF135; trùng PDF137).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được Mercury chiếu thì giao hợp với người tính khí thất thường (PDF135; trùng PDF137).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được Venus chiếu thì giao hợp với người tình đẹp (PDF135; trùng PDF137).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được Saturn chiếu thì giao hợp tội lỗi với đầy tớ thường (PDF135; trùng PDF137).
+- Tổ hợp đối tượng giao hợp: Moon ở Upachaya được nhiều hung tinh chiếu thì người phụ nữ bỏ nhà và thành gái mại dâm theo lời sách (PDF135; trùng PDF137).
+- Ánh xạ kiểu giao hợp: Mesha và Vrishabha ở cung thứ 7 chỉ kiểu bốn chân, loài cừu đực và trâu (PDF136; trùng PDF138).
+- Ánh xạ kiểu giao hợp: Mithuna, Kanya, Tula, nửa đầu Dhanus và Kumbha ở cung thứ 7 chỉ kiểu người (PDF136; trùng PDF138).
+- Ánh xạ kiểu giao hợp: Vrischika, nửa sau Makara, Kataka và Meena thuộc Keeta, chỉ kiểu giao hợp của loài rết và bị coi là xấu (PDF136; trùng PDF138).
+- Ánh xạ kiểu giao hợp: Simha ở cung thứ 7 chỉ giao hợp bằng vũ lực vì sư tử là loài dùng sức mạnh (PDF136; trùng PDF138).
+- Ánh xạ kiểu giao hợp: nửa đầu Makara ở cung thứ 7 rất tốt cho hưởng lạc (PDF136; trùng PDF138).
+- Ví dụ kết hợp đêm và loài: Mesha là nhà thứ 7 lúc giao hợp thì nam nữ hưởng nhau như loài bốn chân trong bóng tối (PDF136; trùng PDF138).
+- Tổ hợp cung thứ 7 bị hung tinh chiếm hay chiếu: giao hợp trái ý một trong hai người (PDF136; trùng PDF138).
+- Cách hiểu khác về hung tinh ở cung thứ 7, Mars: người phụ nữ giận sau khi thỏa mãn (PDF136; trùng PDF138).
+- Cách hiểu khác về hung tinh ở cung thứ 7, Saturn: giận vì không thỏa mãn hay không hưởng lạc (PDF136; trùng PDF138).
+- Cách hiểu khác về hung tinh ở cung thứ 7, Sun: khước từ ngay từ đầu (PDF136; trùng PDF138).
+- Tổ hợp cung thứ 7 được cát tinh chiếm hay chiếu: giao hợp kèm Vilasa và Hasa, tức hạnh phúc vợ chồng thực sự (PDF136; trùng PDF138).
+- Tổ hợp thụ thai Sloka 13, dạng nữ: Moon và Mars ở nhà riêng hoặc Navamsa của chúng thì thụ thai (PDF139).
+- Tổ hợp thụ thai Sloka 13, dạng nam: Sun và Venus ở nhà riêng hoặc Navamsa của chúng thì thụ thai (PDF139).
+- Tổ hợp thụ thai Sloka 13, dạng Jupiter: Jupiter ở Lagna hoặc nhà Trikona thì thụ thai (PDF139).
+- Ngoại lệ Sloka 13: người mất khả năng sinh sản do tuổi già, tai nạn hay phẫu thuật thì tổ hợp trên không hiệu nghiệm (PDF139).
+- Cách hiểu nadi, dạng một: gió mạnh qua nadi phải Pingala lúc giao hợp thì thai nam (PDF140).
+- Cách hiểu nadi, dạng hai: gió mạnh qua nadi trái Ida lúc giao hợp thì thai nữ (PDF140).
+- Cách hiểu tinh dịch–huyết, dạng một: tinh dịch nhiều hơn thì thai nam (PDF140).
+- Cách hiểu tinh dịch–huyết, dạng hai: huyết nhiều hơn thì thai nữ (PDF140).
+- Cách hiểu cân bằng: gió hai nadi bằng nhau hoặc tinh dịch và huyết bằng nhau thì thai là người lưỡng tính (PDF140).
+- Tổ hợp bệnh Sloka 14, dạng một: Mars và Saturn ở nhà thứ 7 từ Sun lúc giao hợp thì chồng bệnh, chú giải nói bệnh hoa liễu (PDF141).
+- Tổ hợp bệnh Sloka 14, dạng hai: Mars và Saturn ở nhà thứ 7 từ Moon lúc giao hợp thì vợ bệnh (PDF141).
+- Tổ hợp bệnh, cách hiểu thứ ba: Mars ở nhà thứ 7 từ Sun và Saturn ở nhà thứ 7 từ Moon thì chồng và vợ lần lượt bệnh (PDF142).
+- Tóm tắt tổ hợp bệnh a: Sun đối xung Mars và Saturn (PDF142).
+- Tóm tắt tổ hợp bệnh b: Moon đối xung Mars và Saturn (PDF142).
+- Tóm tắt tổ hợp bệnh c: Sun đối xung Mars và Moon đối xung Saturn (PDF142).
+- Áp tổ hợp bệnh vào lá số gốc: có yoga như trên trong lá số gốc thì đương số chắc chắn mắc bệnh hoa liễu theo lời sách (PDF142).
+- Tổ hợp tử vong hai bên: Mars và Saturn ở nhà 12 và 2 từ Sun thì chồng chết, ở nhà 12 và 2 từ Moon thì vợ chết, với Mars ở nhà 12 và Saturn ở nhà 2 (PDF141–142).
+- Tổ hợp tử vong 1: Sun hợp Mars, Saturn vuông góc Sun thì chồng chết (PDF142).
+- Tổ hợp tử vong 2: Sun hợp Mars, Saturn đối xung Sun thì chồng chết (PDF142).
+- Tổ hợp tử vong 3: Moon hợp Mars, Saturn vuông góc Moon thì vợ chết (PDF142–143).
+- Tổ hợp tử vong 4: Moon hợp Mars, Saturn đối xung Moon thì vợ chết (PDF143).
+- Tổ hợp tử vong 5: Sun hợp Saturn, Mars vuông góc Sun thì chồng chết, kèm lá số minh họa số 5 (PDF143).
+- Tổ hợp tử vong 6: Sun hợp Saturn, Mars đối xung Sun thì chồng chết, kèm lá số minh họa số 6 (PDF143).
+- Tổ hợp tử vong 7: Moon hợp Saturn, Mars vuông góc Moon thì vợ chết (PDF143).
+- Tổ hợp tử vong 8: Moon hợp Saturn, Mars đối xung Moon thì vợ chết (PDF143).
+
+## 02_adh3_thu_thai_cha_me.md
+### 3.1. Karaka cha mẹ, thụ thai và các đêm ritu
+
+- Gieo ban ngày: Sun = cha, Venus = mẹ, Saturn = chú bên nội, Moon = dì bên ngoại (PDF144).
+- Gieo ban đêm: Saturn = cha, Moon = mẹ, Sun = chú bên nội, Venus = dì bên ngoại (PDF144).
+- Sun ở Rasi lẻ và Venus ở Rasi chẵn được chú giải lấy làm tốt cho cả người nam và người nữ trong cặp cha mẹ ban ngày (PDF144).
+- Saturn ở Rasi lẻ và Moon ở Rasi chẵn được chú giải lấy làm tốt cho chú bên nội và dì bên ngoại trong cách đọc tương ứng (PDF144).
+- Phản ví dụ về độ dài transit: Sun ở một Rasi khoảng 30 ngày và Saturn khoảng 30 tháng, nên nếu chỉ dựa vào Rasi lẻ/chẵn sẽ suy ra quá nhiều cái chết trong cùng một khoảng transit; chú giải đề nghị đọc theo amsa lẻ/chẵn (PDF144).
+- Kinh bắt đầu khi Moon ở anupachaya và được Mars chiếu: thuận cho thụ thai; không có tổ hợp này thì không thuận theo sloka 16 (PDF145).
+- Gieo hạt khi Moon ở upachaya và được Jupiter chiếu, tại Lagna không có điểm xấu và có nhiều điểm tốt: cách chọn thời điểm được khuyến nghị (PDF145).
+- Thời đoạn nên tránh được chú giải nêu gồm một số Nakshatra, tithi, yoga, karana và các yếu tố tương tự mà OCR/Devanagari không đọc chắc toàn bộ (PDF145).
+- Thời đoạn nên tránh khác gồm Vishanadi/Vishaghatika và các khoảng độc tương tự theo chú giải (PDF145).
+- Thời đoạn nên tránh khác gồm Sankramana và các ngày thiêng, ngày chay, ngày sinh, ngày kỷ niệm cùng ngày liền trước chúng (PDF145).
+- Đêm 4 sau kinh: con trai đoản mệnh theo sloka 18, dù sloka 17 nói 4 đêm đầu không thích hợp thụ thai (PDF145–146).
+- Đêm 5 sau kinh: con gái (PDF146).
+- Đêm 6 sau kinh: người lập dòng họ/gia tộc (PDF146).
+- Đêm 7 sau kinh: nữ vô sinh theo nhãn của sách (PDF146).
+- Đêm 8 sau kinh: con trai (PDF146).
+- Đêm 9 sau kinh: nữ đẹp (PDF146).
+- Đêm 10 sau kinh: người làm chúa/lãnh đạo (PDF146).
+- Đêm 11 sau kinh: nữ dị dạng theo nhãn của sách (PDF146).
+- Đêm 12 sau kinh: con trai may mắn/hạnh phúc (PDF146).
+- Đêm 13 sau kinh: nữ bị mô tả rất xấu về phẩm hạnh/số phận theo nhãn cổ của sách (PDF146).
+- Đêm 14 sau kinh: con trai đức hạnh (PDF146).
+- Đêm 15 sau kinh: nữ được ví như nữ thần may mắn/thịnh vượng; bản in ghi “15th” trong ảnh trang dù lớp chữ OCR đọc lệch thành dạng giống 16th (PDF146).
+- Đêm 16 sau kinh: con trai toàn trí/uyên bác (PDF146).
+- Sun ở bhava 3 tính từ Nisheka-Lagna: gắn với việc sinh con (PDF146).
+- Sun ở Trikona-Rasi tính từ Adhana/Nisheka-Lagna: cũng gắn với việc sinh con (PDF146).
+- Adhana-Lagna được benefic chiếm hoặc chiếu: con trường thọ, thịnh vượng, thành thạo mọi ngành học (PDF147).
+
+### 3.2. Yoga nam/nữ, song thai theo Navamsa và cách đếm 14+14
+
+- Lagna, Sun, Jupiter và Moon mạnh, ở Rasi lẻ và Navamsa thuộc Rasi lẻ: tuyên bố sinh con trai (PDF147).
+- Lagna, Sun, Jupiter và Moon ở Rasi chẵn và Navamsa thuộc Rasi chẵn: tuyên bố sinh con gái (PDF147).
+- Jupiter và Sun ở Rasi lẻ, không xét Navamsa: sinh con trai (PDF147).
+- Moon, Venus và Mars ở Rasi chẵn, không xét Navamsa: sinh con gái (PDF147).
+- Năm hành tinh trên ở Navamsa thuộc Rasi song thể và được Mercury chiếu, Navamsa thuộc Mithuna hoặc Dhanus (song thể nam): song thai đều nam (PDF147).
+- Năm hành tinh trên ở Navamsa thuộc Rasi song thể và được Mercury chiếu, Navamsa thuộc Kanya hoặc Meena (song thể nữ): song thai đều nữ (PDF147).
+- Năm hành tinh trên ở các Navamsa song thể thuộc cả hai loại nam/nữ và được Mercury chiếu: song thai một nam một nữ (PDF147).
+- Chú giải ví dụ hành tinh nam và nữ cùng ở Navamsa song thể, một lẻ một chẵn như Mithuna và Meena: song thai một nam một nữ (PDF147–148).
+- Chú giải ví dụ Dhanus và Kanya trong cùng tình huống Navamsa song thể lẻ/chẵn: song thai một nam một nữ (PDF148).
+- Saturn không ở Rasi mọc nhưng ở bhava lẻ tính từ Lagna: cũng đưa tới sinh con trai (PDF148).
+- Cách đếm của chú giải: nửa đầu sloka 21 có 8 yoga nam và 8 yoga nữ (PDF148, PDF151).
+- Cách đếm của chú giải: phần tư thứ ba của sloka 21 có 3 yoga nam và 3 yoga nữ (PDF151).
+- Cách đếm của chú giải: phần tư thứ tư của sloka 21 có 2 yoga nam và 2 yoga nữ (PDF151).
+- Cách đếm của chú giải: sloka 22 có 1 yoga nam và 1 yoga nữ tương ứng, tổng cộng 14 yoga nam và 14 yoga nữ (PDF151).
+
+### 3.3. Sáu yoga “eunuch” của sloka 23, sơ đồ mẫu và bản đọc của nhà chú giải
+
+- Yoga 23(1): Sun và Moon đối xung, do đó chiếu lẫn nhau (PDF151).
+- Yoga 23(2): Mercury và Saturn đối xung, do đó chiếu lẫn nhau (PDF151).
+- Yoga 23(3a): Mars đối xung Sun, Sun ở Rasi chẵn (PDF151).
+- Yoga 23(3b): Sun ở Rasi chẵn được Mars chiếu, Mars ở Rasi bất kỳ; sách diễn giải gồm Sun ở Rasi chẵn đối xung, vuông góc hoặc quincunx với Mars (PDF151).
+- Yoga 23(4): Moon và Lagna đều ở Rasi lẻ và được Mars chiếu, tức Mars vuông góc với một điểm và quincunx với điểm còn lại theo giải thích trong ngoặc (PDF151).
+- Yoga 23(5): Moon ở Rasi chẵn, Mercury ở Rasi lẻ, cả hai được Mars chiếu (PDF151).
+- Yoga 23(6): Venus, Moon và Lagna ở Navamsa thuộc Rasi lẻ (PDF151).
+- Sơ đồ mẫu 3(1) trên trang ảnh: Sun ở ô trên, Mars ở ô dưới trong cùng một khung lá số minh họa cho trường hợp 3 (PDF152).
+- Sơ đồ mẫu 3(2) trên trang ảnh: Sun ở ô trên và Mars ở phía trái/trên của khung thứ hai minh họa cho trường hợp 3 (PDF152).
+- Sơ đồ mẫu 4(1) trên trang ảnh: Lagna ở ô trên, Mars ở phía trái và Moon ở phía phải của khung minh họa cho trường hợp 4 (PDF152).
+- Sơ đồ mẫu 4(2) trên trang ảnh: Lagna ở ô trên, Moon ở ô dưới và Mars ở phía phải/dưới của khung minh họa cho trường hợp 4 (PDF152).
+- Sơ đồ mẫu 5(1) trên trang ảnh: Moon ở ô trên trái, Mercury ở phía trái, Mars ở ô dưới phải của khung minh họa cho trường hợp 5 (PDF152).
+- Sơ đồ mẫu 5(2) trên trang ảnh: Mercury ở ô trên trái, Mars ở ô dưới trái và Moon ở phía phải của khung minh họa cho trường hợp 5 (PDF152).
+- Kết luận chú giải cho các yoga trên lúc giao hợp: việc giao hợp không kết quả, tức thụ thai không thành (PDF152–153).
+- Kết luận chú giải nếu một trong các yoga trên có trong lá số của nam hoặc nữ: người đó không có khả năng sinh/đẻ con, và sách nói đây là nghĩa thật của nhãn được OCR đọc lệch quanh “Kleeba” (PDF152).
+- Chú giải tóm tắt lại yoga 23(1) là Sun–Moon đối xung, gắn với Poornima (PDF153).
+- Chú giải tóm tắt lại yoga 23(2) là Saturn đối xung Mercury, hai hành tinh hermaphrodite đối xung nhau (PDF153).
+- Chú giải tóm tắt lại yoga 23(3) là Mars làm hại Sun ở Rasi chẵn (PDF153).
+- Chú giải tóm tắt lại yoga 23(4) là Moon và Lagna cùng ở Rasi lẻ và bị Mars làm hại (PDF153).
+- Chú giải tóm tắt lại yoga 23(5) là Mars làm hại Moon ở Rasi chẵn và Mercury ở Rasi lẻ (PDF153).
+- Chú giải tóm tắt lại yoga 23(6) là Venus, Moon và Lagna ở Navamsa thuộc Rasi lẻ/Rasi nam (PDF153).
+- Điều kiện áp dụng: các yoga “eunuch” chỉ có hiệu lực khi vắng yoga nam và yoga nữ (PDF153).
+- Điều kiện áp dụng: phải dự đoán từ Adhana-Lagna hoặc Prasna-Lagna, không phải từ lá số sinh thông thường (PDF153).
+- Trường hợp ngoại lệ theo chú giải: nếu dự đoán từ lá số của đứa con cuối và các yoga này có mặt, người mẹ sẽ không sinh thêm (PDF153).
+- Bản đọc theo nhà chú giải Brihat Jataka, yoga 1: Moon ở Rasi chẵn và Sun ở Rasi lẻ chiếu lẫn nhau (PDF154).
+- Bản đọc theo nhà chú giải Brihat Jataka, yoga 2: Saturn ở Rasi chẵn và Mercury ở Rasi lẻ chiếu lẫn nhau (PDF154).
+- Bản đọc theo nhà chú giải Brihat Jataka, yoga 3: Mars ở Rasi lẻ chiếu và được Sun ở Rasi chẵn chiếu lại (PDF154).
+- Bản đọc theo nhà chú giải Brihat Jataka, yoga 4: Mars ở Rasi chẵn chiếu Moon và Lagna ở Rasi lẻ (PDF154).
+- Bản đọc theo nhà chú giải Brihat Jataka, yoga 5: Moon ở Rasi chẵn và Mercury ở Rasi lẻ được Mars chiếu (PDF154).
+- Bản đọc theo nhà chú giải Brihat Jataka, yoga 6: Venus, Lagna và Moon ở Navamsa nam (PDF154).
+
+### 3.4. Song thai, ba thai, nhiều thai và hermaphrodite ở sloka 24–34
+
+- Song thai yoga 24(1): Moon và Venus ở Rasi chẵn, Mars/Mercury/Jupiter/Lagna ở Rasi lẻ (PDF154–155).
+- Song thai yoga 24(2): Rasi mọc và Moon ở Rasi chẵn, được một hành tinh nam bất kỳ chiếu; chú giải xác định hành tinh nam là Sun, Mars hoặc Jupiter và phải chiếu cả Lagna lẫn Moon (PDF154–155).
+- Song thai yoga 24(3): Mercury, Mars, Jupiter và Lagna ở Rasi chẵn và có sức mạnh (PDF154–155).
+- Ba thai yoga 24(a): Mercury ở Navamsa của chính mình chiếu mọi hành tinh và Lagna (PDF154–155).
+- Ba thai yoga 24(b): Lagna và mọi hành tinh ở Navamsa thuộc Rasi song thể (PDF155).
+- Ba thai, giới tính hai trong ba trẻ theo Navamsa của Mercury thuộc Mithuna: hai trẻ nam (PDF155).
+- Ba thai, giới tính hai trong ba trẻ theo Navamsa của Mercury thuộc Kanya: hai trẻ nữ (PDF155).
+- Ba thai cùng giới tính nam: mọi Navamsa liên quan thuộc Rasi song thể nam Mithuna/Dhanus (PDF155).
+- Ba thai cùng giới tính nữ: mọi Navamsa liên quan thuộc Rasi song thể nữ Kanya/Meena (PDF155).
+- Nhiều phôi trong một túi thai: Rasi mọc là Navamsa cuối của Dhanus, các hành tinh mạnh trong Navamsa thuộc Dhanus, Lagna được Mercury và Saturn mạnh chiếu (PDF156).
+- Chú giải về nhiều thai: nếu Navamsa cuối Dhanus mọc, hơn ba con có thể xảy ra ở chó và các loài tương tự (PDF156).
+- Chú giải Bhattotpala về từ Prabhutah trong ngữ cảnh nhiều thai: có thể nghĩa là 5 (PDF156).
+- Chú giải Bhattotpala về từ Prabhutah trong ngữ cảnh nhiều thai: có thể nghĩa là 7 (PDF156).
+- Chú giải Bhattotpala về từ Prabhutah trong ngữ cảnh nhiều thai: có thể nghĩa là 10 (PDF156).
+- Ba thai sloka 26: Mercury ở Navamsa thuộc Kanya chiếu các hành tinh khác và Rasi mọc, mỗi điểm này ở Navamsa thuộc Rasi song thể (PDF156).
+- Ba thai sloka 27(a): Mercury ở Navamsa Mithuna chiếu các hành tinh khác và Rasi mọc trong vị trí như sloka trước: một nữ và hai nam trong bụng (PDF156).
+- Ba thai sloka 27(b): Mercury ở Navamsa Mithuna chiếu các hành tinh và Rasi mọc, mọi điểm cũng ở Navamsa Mithuna: ba nam trong phôi (PDF157).
+- Ba thai sloka 28(a): Mercury ở Navamsa Mithuna chiếu các hành tinh khác và Rasi mọc ở Navamsa thuộc Kanya hoặc Mithuna: sách nói cho cùng kết quả như trường hợp trước, cần thận trọng vì “cùng kết quả” có thể chỉ ba nam (PDF157).
+- Ba thai sloka 28(b): Mercury ở Navamsa Kanya chiếu các hành tinh khác và Rasi mọc trong các vị trí đã mô tả: ba nữ trong bụng (PDF157).
+- Chú giải nhận xét sloka 26–28 chỉ lặp lại điều đã nói ở sloka 24 (PDF157).
+- Song thai nam sloka 29–30: Sun và Jupiter ở Rasi song thể, được Mercury chiếu (PDF157).
+- Song thai nữ sloka 29–30: Moon, Venus và Mars ở vị trí tương tự, tức Rasi song thể và được Mercury chiếu theo mạch câu (PDF157).
+- Hermaphrodite nữ sloka 29–30: trong các trường hợp trên, Mercury theo sức mạnh/yếu riêng của nó thiên về tạo hermaphrodite nữ (PDF157).
+- Hermaphrodite nam sloka 29–30: trong các trường hợp trên, Saturn thiên về tạo hermaphrodite nam (PDF157).
+- “Eunuch” sloka 31(a): lúc thụ thai Moon và Sun chiếu lẫn nhau (PDF158).
+- “Eunuch” sloka 31(b): lúc thụ thai Moon và Saturn chiếu lẫn nhau (PDF158).
+- Song thai sloka 32(a): chủ tinh bhava 3 và chủ tinh bhava 1 hội tụ (PDF158).
+- Song thai sloka 32(b): chủ tinh Rasi mọc ở Varga thuộc bhava 3 hoặc ở exaltation của chính nó (PDF158).
+- Hermaphrodite nữ sloka 33(a): Rasi thuộc Mercury làm Lagna, chủ tinh bhava 6 ở Lagna và Mercury ở bhava 6 (PDF158).
+- Hermaphrodite nam sloka 33(b): trong trường hợp trước, Saturn ở vị trí của Mercury, tức bhava 6, thay cho Mercury (PDF158).
+- Song thai sloka 34 phần còn đọc được: tại Nisheka, Rasi mọc có cả chủ tinh của chính nó và chủ tinh bhava 3 (PDF158).
+- Ghi chú về malefic trong đoạn bị thiếu trang in 128–129: chú giải ở đầu trang in 130 nói văn bản và các sloka trích dẫn không nêu vị trí malefic, nhưng phải hiểu malefic ở cùng Moon hoặc Lagna bằng phép bổ sung Adhyaharana (PDF159).
+
+### 3.5. Song thai một bọc, ca sinh đôi Madras 1932 và dây rốn quấn thân
+
+- Song thai một bọc sloka 39: Sun ở Rasi bốn chân, các hành tinh khác mạnh và ở Rasi song thể/mutable hoặc Navamsa tương ứng, trẻ sinh ra quấn trong một bọc/secundines (PDF159).
+- Ca minh họa song thai nam: sinh tại Madras ngày 19 tháng 1 năm 1932, thứ Ba, một trẻ lúc 11:19 tối và trẻ kia lúc 11:50 tối giờ Madras (PDF160).
+- Ca Madras 1932: Moon ở Pada thứ 3 của Nakshatra Rohini (PDF160).
+- Ca Madras 1932: Lagna/Ascendant của trẻ thứ nhất được in là 5—24°36′30″ (PDF160).
+- Ca Madras 1932: Lagna/Ascendant của trẻ thứ hai được in là 6—2°19′30″ (PDF160).
+- Ca Madras 1932, nhận xét tổng quát: hầu hết hành tinh ở Rasi song thể hoặc Navamsa song thể (PDF160).
+- Ca Madras 1932, Sun: ở nửa đầu Makara nên thuộc Rasi bốn chân (PDF160).
+- Ca Madras 1932, Moon: ở Rasi exaltation của mình, trong nửa sáng của tháng, nên mạnh (PDF160).
+- Ca Madras 1932, Mars: ở exaltation và trong Navamsa song thể (PDF160).
+- Ca Madras 1932, Mercury: ở Dhanus, một Rasi song thể (PDF160).
+- Ca Madras 1932, Jupiter: ở exaltation, trong Navamsa Meena thuộc loại song thể, và nghịch hành (PDF160).
+- Ca Madras 1932, Venus: ở Navamsa thuộc Dhanus, một Rasi song thể (PDF160).
+- Ca Madras 1932, Saturn: mạnh vì ở Vargottamamsa của mình (PDF160).
+- Ca Madras 1932, Rahu và Ketu: đều ở Rasi song thể (PDF160).
+- Dây rốn sloka 40(a): Lagna Mesha và Saturn hoặc Mars chiếm Lagna (PDF160–161).
+- Dây rốn sloka 40(b): Lagna Simha và Saturn hoặc Mars chiếm Lagna (PDF160–161).
+- Dây rốn sloka 40(c): Lagna Vrishabha và Saturn hoặc Mars chiếm Lagna (PDF160–161).
+- Dây rốn sloka 40, vị trí quấn: quanh phần thân do Rasi mọc chỉ định hoặc do Rasi chủ Navamsa của Lagna chỉ định (PDF161).
+- Dây rốn sloka 40, bản đọc khác: Mesha hoặc Simha làm Lagna và bị Saturn chiếm, hoặc Mars chiếm Vrishabha làm Lagna, và không hành tinh nào khác chiếm Lagna trong từng trường hợp (PDF161).
+- Dây rốn sloka 41(a): Rasi mọc có một malefic trong đó và được nhiều malefic chiếu (PDF161).
+- Dây rốn sloka 41(b): Rasi mọc có một malefic trong đó và còn bị Rahu hoặc Ketu chiếm thêm (PDF161).
+- Dây rốn sloka 41(c): Lagna thuộc một malefic và các điều kiện trước vẫn có mặt (PDF161).
+- Dây rốn sloka 42(a): một malefic khác Mars ở Lagna hội tụ với Rahu (PDF161–162).
+- Dây rốn sloka 42(b): Mars chiếm Lagna và được Rahu chiếu (PDF162).
+- Dây rốn sloka 42(c): Saturn ở Lagna và được Mars chiếu (PDF162).
+
+### 3.6. Tính thời điểm sinh bằng Dwadasamsa và ca mẫu sloka 43
+
+- Phương pháp Dwadasamsa bước 1: tìm Dwadasamsa cụ thể của một Rasi mà Moon đang chiếm (PDF162).
+- Phương pháp Dwadasamsa bước 2: tìm Rasi mà Dwadasamsa đó thuộc về (PDF162).
+- Phương pháp Dwadasamsa bước 3: đếm từ Rasi đó số Rasi bằng số thứ tự của Dwadasamsa; khi Moon ở Rasi tìm được trong tháng sinh thì dự kiến sinh (PDF162).
+- Phương pháp Dwadasamsa bước 4: tìm phần của Dwadasamsa Moon đã qua tại lúc hỏi hoặc Adhana; khi Moon qua đúng phần đó của Rasi trong tháng sinh thì dự đoán sinh, từ đó ra Nakshatra sinh (PDF162).
+- Phương pháp Dwadasamsa bước 5: xác định Rasi mọc lúc hỏi/Adhana là Rasi ngày hay đêm theo Adhyaya I sloka 14 và phần Lagna đã qua; khi phần tương ứng của ngày/đêm đã qua thì tuyên bố sinh vào lúc đó (PDF162).
+- Ca mẫu sloka 43, dữ kiện giả định: Adhana-Lagna hoặc Prasna-Lagna là 3 Rasi 8°12′20″ (PDF164).
+- Ca mẫu sloka 43, dữ kiện giả định: Moon lúc đó là 4 Rasi 10°25′35″ (PDF164).
+- Ca mẫu sloka 43, xác định Dwadasamsa: Moon ở Dwadasamsa thứ 5 của Simha, Dwadasamsa đó là Dhanus (PDF164).
+- Ca mẫu sloka 43, cách đọc thứ nhất: sinh khi Moon qua Rasi thứ 5 đếm từ Dhanus, tức Mesha (PDF164).
+- Ca mẫu sloka 43, cách đọc thứ hai: đếm từ Mesha thứ tự của Rasi đại diện Dwadasamsa, Dhanus là Rasi thứ 9 từ Mesha, nên sinh khi Moon ở Rasi thứ 9 từ Dhanus, tức Simha (PDF164).
+- Ca mẫu sloka 43, đánh giá của dịch giả: cách đọc thứ nhất hợp lý hơn (PDF164).
+- Ca mẫu sloka 43, vị trí Moon chính xác: phần đã qua được tính thành 5°11′6″ của Mesha lúc sinh theo cách in/OCR của trang, tương ứng Pada thứ hai của Nakshatra Aswini (PDF164).
+- Ca mẫu sloka 43, thời điểm trong đêm: Lagna 8°12′20″ trong Kataka, một Rasi đêm, nên thời điểm là 8°12′20″/30° × 30 ghatika của đêm, tức 8 ghatika và khoảng 12 vighatika trong đêm (PDF164).
+- Trường hợp Balabhadra bổ sung: chỉ khi Moon và chủ tinh bhava 5 lúc hỏi/Adhana cùng ở một Rasi mới dự đoán sản phụ sinh ngay lúc đó, không thì không (PDF165).
+
+### 3.7. Tính ngược thời điểm thụ thai theo Sepharial và ca sinh 1900
+
+- Nguyên tắc Sepharial 1: Moon lúc sinh waxing và visible, hoặc waning và invisible, thì khoảng Adhana–sinh ngắn hơn 10 vòng Moon/9 tháng mặt trời theo cách sách diễn đạt (PDF165).
+- Nguyên tắc Sepharial 2: Moon lúc sinh waxing và invisible (Adrisyardha) hoặc waning và visible thì khoảng thụ thai–sinh dài hơn 10 vòng Moon (PDF165).
+- Nguyên tắc Sepharial 3: số ngày ít/nhiều hơn được tính bằng khoảng cách Moon đến chân trời, đếm từ Lagna khi Moon invisible và từ bhava 7/Asta-Lagna khi Moon visible, đổi ra độ rồi chia 12 (PDF165).
+- Nguyên tắc Sepharial 4: sinh trong Suklapaksha, nửa sáng của tháng, thì Rasi của Lagna đại diện vị trí Moon tại Adhana (PDF165).
+- Nguyên tắc Sepharial 5: sinh trong Krishnapaksha, nửa tối của tháng, thì Rasi của bhava 7 chứa Moon tại Adhana (PDF165).
+- Nguyên tắc Sepharial 6: Rasi Moon chiếm lúc sinh sẽ đang mọc hoặc đang lặn tại Adhanakala tùy Moon waxing hay waning (PDF165).
+- Ca sinh 1900, dữ kiện: sinh lúc 4 giờ sáng ngày 8 tháng 1 năm 1900, Ayanamsa 22°26′4″, năm Vikari, tháng Dhanur ngày 25, đêm Chủ nhật/rạng sáng thứ Hai, vĩ độ 13° Bắc (PDF165–166).
+- Ca sinh 1900, vị trí: Moon 11 Rasi 21°15′, Sun 8 Rasi 24°22′, Lagna 7 Rasi 2°51′ (PDF166).
+- Ca sinh 1900, phân loại Moon: Moon waxing và ở dưới chân trời/invisible, nên khoảng thụ thai–sinh dài hơn 10 tháng âm lịch theo nguyên tắc 2 (PDF166).
+- Ca sinh 1900, khoảng cách Moon–chân trời: 11 Rasi 21°15′ trừ Lagna 7 Rasi 2°51′ bằng 3 Rasi 29°24′ theo sách (PDF166).
+- Ca sinh 1900, đổi ra ngày: 119,4/12 = 9,95 ngày theo nguyên tắc 3 (PDF166).
+- Ca sinh 1900, tổng khoảng cách: 10 × 27,32305 ngày của một vòng Moon cộng 9,95, khoảng 283,180 ngày trước sinh (PDF166).
+- Ca sinh 1900, suy Adhana-Lagna: Moon ở độ 22 của Meena lúc sinh nên Adhana-Lagna phải là Meena 22° theo sách (PDF166).
+- Ca sinh 1900, kết luận thời điểm thụ thai: khoảng rạng sáng ngày 1 tháng 4 năm 1899, khi Meena chưa mọc hết, đối chiếu Panchanga (PDF166).
+- Ca sinh 1900, ghi chú phụ: đứa trẻ mất lúc 3:30 chiều thứ Sáu ngày 22 tháng 3 năm 1901 khi Moon transit Pada 2 Aswini, bhava 6 từ Lagna (PDF166).
+
+### 3.8. Thai kỳ dài, Seemantha, người cha vắng mặt và thân phận đứa trẻ
+
+- Thai kỳ 3 năm: lúc thụ thai Navamsa mọc thuộc Saturn và Saturn chiếm bhava 7 (PDF167).
+- Thai kỳ 12 năm: lúc thụ thai Navamsa mọc thuộc Kataka và Moon chiếm bhava 7 (PDF167).
+- Nguyên tắc chuyển đổi mốc: hiệu ứng đã mô tả cho tổ hợp hành tinh tại Adhana cũng phải dự đoán cho thời điểm sinh khi cùng tổ hợp xuất hiện lúc sinh (PDF167).
+- Bản đọc Dasadhyayi cho phần ba của sloka 44: Navamsa-Rasi của Moon lúc thụ thai là một nhà của Saturn và Saturn ở bhava 7 tính từ Moon thì sinh vào năm thứ 12 (PDF167–168).
+- Bản trích Brihatprajapathya: Saturn ở Sapthama hoặc Hibuka, và chữ “cha” trong Sapthamasthecha được hiểu là Saturn ở bhava 7 và cả Hibuka (PDF168).
+- Lý do đặt Saturn ở bhava 7 theo chú giải: vừa được chiếu đầy đủ lên Lagna/Moon, vừa có Digbala đầy đủ vì Digbala của Saturn ở bhava 7 là trọn vẹn (PDF168).
+- Ý kiến bổ sung về yoga thai kỳ dài: nếu các yoga này có mặt, người nữ sẽ không sinh thêm (PDF168).
+- Không Seemantha, tổ hợp 1: chủ tinh bhava 9 và bhava 10 ở vị trí xấu, chủ tinh Rasi mọc mạnh, đứa trẻ sinh ra không có Seemantha và các lễ thanh tẩy khác (PDF168–169).
+- Không Seemantha, tổ hợp 2: một malefic ở bhava 11 và bhava 11 cũng thuộc malefic, đứa trẻ không được làm lễ Seemantha (PDF169).
+- Cha không chứng kiến sinh: Moon không chiếu Lagna (PDF169).
+- Cha ở nước ngoài: Moon không chiếu Lagna, Sun ở Rasi moveable và đã rời Madhya/bhava 10, tức ở bhava 8 hoặc 9 (PDF169).
+- Cha vắng mặt nhưng cùng thị trấn: Lagna không được Moon chiếu, Sun ở bhava 8/9 và ở Rasi immoveable, cha ở cùng thị trấn nhưng xa nơi sinh (PDF169–170).
+- Cha đang trên đường về: Lagna không được Moon chiếu, Sun ở bhava 8/9 và ở Rasi dual (PDF170).
+- Điều kiện cần cho yoga thứ hai của sloka 46 theo chú giải: Lagna không được Moon chiếu (PDF170).
+- Cha vắng mặt sloka 47(a): Saturn sắp mọc trên Lagna (PDF170).
+- Cha vắng mặt sloka 47(b): Mars đang lặn, tức chiếm bhava 7 (PDF170).
+- Cha vắng mặt sloka 47(c): Moon nằm giữa Mercury và Venus (PDF170).
+- Cha vắng mặt, bản Balabhadra: Moon nằm giữa Mars và Sun cũng gây cùng hiệu ứng (PDF170).
+- Cha vắng mặt theo Saravali, sinh ngày: Sun được Mars chiếu (PDF170).
+- Cha vắng mặt theo Saravali, sinh đêm: Saturn được Mars chiếu (PDF170).
+- Cha mất ở xứ lạ theo Saravali: Rasi mà Sun/Saturn tương ứng chiếm và được chiếu là Rasi moveable trong tổ hợp trên (PDF170).
+- Legitimate sloka 48(a): Moon ở Rasi thuộc benefic (PDF171).
+- Legitimate sloka 48(b): Moon ở Varga của Jupiter (PDF171).
+- Kshethraja sloka 49(a): Jupiter không được Mars chiếu, Sun và Moon ở Varga của chính chúng (PDF171).
+- Kshethraja sloka 49(b): Jupiter mạnh và hội tụ với Mercury (PDF171).
+- Pounarbhava sloka 50: Moon ở Varga của Saturn, bhava 5 bị Saturn chiếm và được Sun cùng Venus chiếu; sách giải thích là con của người phụ nữ tái hôn (PDF171).
+- “Bastard” sloka 51(a): bhava 10 được Sun chiếu (PDF171).
+- “Bastard” sloka 51(b): Sun và Moon ở Varga của Moon và Sun theo cách diễn đạt của bản dịch, thứ tự tương ứng cần kiểm tra thêm ở trang tiếp theo/nguyên văn (PDF171).
+
+## 03_adh3_sinh_no_co_the.md
+- Tổ hợp giả định sloka 52: Mandi được Moon hội chiếu và đồng cung hoặc được Saturn hội chiếu, đứa trẻ bị cha mẹ cho người khác nhận nuôi (PDF 172).
+- Tổ hợp giả định sloka 53: bhava 7 hoặc 5 có cả Saturn và Mars, không hành tinh nào khác hội chiếu, đứa trẻ được gọi là Kritrima, tức sẽ được người khác nhận nuôi (PDF 172).
+- Tổ hợp giả định sloka 54: chủ Hora và chủ bhava 4 tính từ Janmalagna ở cung của nhau, hoặc một trong hai đồng cung Rahu hay Ketu, sách suy đứa trẻ do người khác sinh thành (PDF 172).
+- Tổ hợp giả định sloka 55: Jupiter không hội chiếu Lagna hay Moon, không đồng cung với một trong hai, và Lagna hay Moon không ở Varga của Jupiter, sách suy quan hệ của mẹ với người khác (PDF 172).
+- Ba tổ hợp lịch giả định sloka 56: Dwitheeya–Chủ nhật–Swathee; Sapthami–thứ Tư–Revathee; Dwadasi–Chủ nhật–Sravishttha, đều bị sách xếp vào nhóm con do người khác sinh thành (PDF 173).
+- Tổ hợp lịch giả định sloka 57: thứ Bảy, Chủ nhật hoặc thứ Ba gặp Bhadra tithi và Tripada nakshatra Punarvasu, Visakha hay Poorvashadha (PDF 173).
+- Các yoga bổ sung về con ngoài hôn nhân được chú thích dẫn bằng Sanskrit ở cuối PDF 173 và đầu PDF 174 nhưng không dịch đầy đủ trong đoạn, nên không thể khôi phục chắc chắn từng điều kiện từ bản in này (PDF 173–174).
+- Tổ hợp giả định sloka 58 và cách phân tích lại: Jupiter không hội chiếu Lagna và Moon; hoặc Moon đồng cung Sun; hoặc Moon đồng cung Sun cùng hành tinh hung ác. Chú thích tách thành trường hợp Moon không đồng cung Sun và trường hợp Moon đồng cung Sun lại thêm hành tinh hung ác, đồng thời đòi xét Apavada (PDF 174–175).
+- Điều kiện chính danh theo chú thích sloka 58: Lagna hoặc Moon được Jupiter hội chiếu; Sun đồng cung Moon được Jupiter hội chiếu; hoặc không có hành tinh hung ác đi cùng Moon–Sun. Lagna và Moon ở Navamsa của Jupiter cũng ngăn kết luận bất lợi (PDF 174).
+- Bảng 44 Apavada yoga: sách gán Brahma, Subrahmanya và Surya 4; Vyasa 3; Vasishta 1; Attri 2; Parasara 2; Kasyapa 3; Narada 2; Garga 1; Marichi 12; Manu 1; Angiras 5; Lomasa 1; Paulasa 3; Chyavana 1; Saunaka 3. Đây là bảng kê số lượng, không liệt kê nội dung từng yoga (PDF 175).
+- Tổ hợp ngoại lệ sloka 59: Moon ở Rasi của Jupiter, ở Rasi khác nhưng đồng cung Jupiter, hoặc ở Drekkana hay Navamsa của Jupiter thì không bị coi là con của người tình (PDF 175–176).
+- Lá số minh họa sloka 60: hình vẽ đặt Saturn ở ô trên, Mars ở ô trái và Sun ở ô dưới; Saturn và Mars ở Mesha, Simha hay Kumbha, thuộc bhava 7, 9 hoặc 5 tính từ Sun, cha bị giữ ở nơi xa, ở nhà mình hay đang trên đường về tùy Sun ở cung động, cố định hay nhị thể. Đây là sơ đồ tổ hợp, không có độ số hay danh tính cá nhân (PDF 176).
+- Bổ sung cho sloka 60: nếu Sun ở Nigata drekkana thì cha bị giữ trái phép, Drekkana khác thì vì công việc hoặc hợp pháp, theo ý kiến được dẫn ở PDF 177.
+- Tổ hợp giả định sinh trên thuyền sloka 61: Moon tròn ở Kataka, Mercury ở Lagna và Jupiter ở bhava 4; hoặc Lagna là cung nước và Moon ở bhava 7. Chú thích còn đọc Saumya là hành tinh cát và Subha có thể gồm Venus, Poorna là Moon trong mười ngày quanh trăng tròn theo một ý kiến (PDF 177–178).
+- Tổ hợp giả định sinh gần nước sloka 62: Lagna cung nước có Moon tròn, hoặc Moon tròn đối xung Lagna, ở bhava 10 hay 4; cách đọc khác nhấn Moon cũng ở cung nước hoặc hội chiếu cung nước (PDF 178).
+- Tổ hợp giả định sinh nơi bí mật sloka 63: Lagna và Moon cùng Rasi, Saturn ở bhava 12 và được hành tinh hung ác hội chiếu; dịch giả gợi ý trường hợp góa phụ sinh con kín đáo (PDF 179).
+- Tổ hợp giả định sinh trong hố sloka 63: Lagna Vrischika hay Kataka có Saturn và được Moon hội chiếu (PDF 179).
+- Tổ hợp giả định sloka 64: Saturn ở Lagna cung nước, được Mercury, Sun hay Moon hội chiếu, nơi sinh lần lượt được sách gắn với nhà vui chơi, đền, đất mặn hay chỗ cát; chú thích đòi cả hành tinh hội chiếu và hành tinh bị hội chiếu đều mạnh (PDF 179–180).
+- Tổ hợp giả định sloka 65: Saturn ở Lagna cung người; Mars hội chiếu cho nghĩa trang, bãi hỏa táng hay bếp; Venus và Moon cho nơi đẹp; Jupiter cho nhà thờ lửa; Sun cho cung điện, đền hay chuồng bò; Mercury cho phòng tranh (PDF 180).
+- Tổ hợp giả định sloka 66: yếu tố mạnh hơn giữa Rasi và Navamsa của Lagna quyết định nơi sinh; cung động là nhà xa quê cha, cung cố định là nhà cha, cung nhị thể là nhà phụ, Navamsa Vargottama là nhà ông ngoại (PDF 181).
+- Tình huống giả định trong chú thích sloka 66: nếu Rasi và Amsa của Lagna hay Moon cho kết quả trái ngược, phải chọn yếu tố mạnh hơn trước, theo nguyên tắc được gán cho Varahamihira trong Brihat Jataka (PDF 182).
+- Tổ hợp giả định sloka 67: Moon ở bhava 7 và tam hợp Mars, Saturn thì bị mẹ bỏ; nếu Jupiter hội chiếu Moon thì trẻ sống lâu, hạnh phúc và được chăm sóc. Chú thích còn nêu cách đọc Moon ở bhava 5, 9 hay 7 so với Mars–Saturn đồng cung, dị bản Sun thay Moon, và Asthe là bị che khuất (PDF 182–183).
+- Ba sơ đồ minh họa sloka 68: hình (1) Lagna–Moon đối Mars, có Saturn ở vị trí riêng; hình (2) Lagna–Moon đối Mars và Saturn ở ô khác; hình (3) Lagna–Moon đối Mars–Saturn đồng cung. Các sơ đồ minh họa trẻ bị bỏ, được người thuộc đẳng cấp của hành tinh cát hội chiếu nhận nuôi, hoặc rơi vào tay người xấu và chết nếu thêm hành tinh hung ác hội chiếu Lagna (PDF 183–184).
+- Tổ hợp giả định sloka 69: nơi sinh là nhà cha, mẹ, chú bác bên nội hay dì bên ngoại theo hành tinh đại diện mạnh nhất; hành tinh cát ở cung suy yếu cho nơi phơi bày như mộ, lũy hay bờ sông; Moon ở Lagna không được hành tinh cát đồng cung hội chiếu cho nơi vắng vẻ (PDF 185).
+- Tổ hợp giả định sloka 70: Moon ở Navamsa của Saturn, bhava 4, được Saturn hội chiếu, ở cung nước hay đồng cung Saturn thì sinh trong bóng tối; ba hành tinh trở lên ở cung suy yếu thì sinh trên mặt đất; Lagna Seershodaya ra đầu trước, Prushtodaya ra chân trước, Ubhayodaya ra tay trước; hành tinh hung ác đồng cung Moon hay ở bhava 7, 4 từ Moon gây khổ cho mẹ (PDF 186).
+- Minh họa đèn và cửa sloka 71: lượng dầu theo phần Moon còn phải đi trong cung, bấc theo phần Lagna còn dưới chân trời, tính chất đèn theo Rasi của Sun, hướng cửa theo hành tinh Kendra mạnh nhất hoặc Kendra mạnh nhất (PDF 187–188).
+- Ví dụ giả định trong chú thích đèn: Moon khuyết thì ít dầu; Moon đầu cung thì đèn đầy dầu, giữa cung vừa, cuối cung ít; Sun ở cung động thì đèn di động được, cung cố định thì cố định, cung nhị thể thì tháo rời được; Sun ở cung lửa được dịch giả hiện đại hóa thành đèn điện, thêm tính động thì đèn điện di động (PDF 188).
+- Tổ hợp giả định phòng sinh sloka 72: Saturn mạnh cho nhà cũ đã sửa, Mars mạnh cho nhà hư vì lửa, Moon mạnh cho nhà mới, Sun mạnh cho nhà nhiều gỗ nhưng yếu, Mercury mạnh cho nhà do nhiều thợ làm, Venus mạnh cho phòng đẹp có tác phẩm nghệ thuật và mới, Jupiter mạnh cho nhà chắc bền (PDF 188–189).
+- Ví dụ giả định hướng phòng sinh: nếu Jupiter là hành tinh mạnh nhất thì phòng sinh ở phía bắc nhà, vì cung của Jupiter thuộc nhóm bắc trong sloka 73 (PDF 189–190).
+- Ý kiến đối lập được dẫn: Bhattotpala cho hướng phòng sinh theo Lagna lúc sinh thay vì cung của hành tinh mạnh nhất ở Kendra, nhưng dịch giả không chấp nhận (PDF 190).
+- Sơ đồ hướng Rasi sloka 74: các ô quanh sơ đồ ghi NE, E, SE, S, SW, W, NW và N; bốn cung nhị thể Mithuna, Kanya, Dhanus, Meena chỉ SE, SW, NW, NE, còn các cặp cung động–cố định chỉ hướng chính. Giường và thân người mẹ được chiếu theo bhava như quy tắc QT95 (PDF 190–191).
+- Ví dụ đếm người đỡ đẻ sloka 75: lá số minh họa có 5 hành tinh giữa Lagna và Moon nên dự đoán 5 phụ nữ; 4 hành tinh ở bán cầu thấy được nên ở ngoài phòng sinh và có thể nhìn thấy, hành tinh còn lại ở phía trong. Sơ đồ ghi Mercury, Venus, Sun, Mars, Moon, Saturn, Jupiter và Lagna nhưng không cho độ số (PDF 192).
+- Sáu tổ hợp giả định có nam đỡ đẻ: Saturn ở Lagna đối Sun; Sun ở Lagna đối Saturn; Mars ở Lagna đối Saturn; Mars ở Lagna đối Sun; Sun ở Lagna đối Mars; Saturn ở Lagna đối Mars. Điểm chung là hai trong ba hành tinh hung ác đối xung qua trục Lagna–bhava 7 (PDF 192–193).
+- Trường hợp biên và ý kiến ngược về người đỡ đẻ: một số tác giả đảo trong–ngoài giữa bán cầu thấy được và không thấy được; Varahamihira được cho là không chấp nhận cách đảo này. Nếu Lagna và Moon cùng một nhà, số người được dẫn theo Chandrika và Horarathna nhưng đoạn trích Sanskrit không được dịch trọn (PDF 193).
+- Sơ đồ ngắn–dài của Rasi sloka 76: các ô được ghi Short, Even và Long để suy tỉ lệ bộ phận cơ thể; sách dẫn Jatakaparijata I.13 cho phân loại này (PDF 194).
+- Ví dụ dung mạo và tỉ lệ cơ thể: Lagna Mesha là cung ngắn nên đầu nhỏ; bhava 3 Mithuna chỉ cổ khá dài, chịu ảnh hưởng Sun, Mercury, Venus cho dạng trung bình, Moon và Saturn cho dạng dài, Mars cho dạng ngắn. Sơ đồ đặt Lagna, Sun–Mercury–Venus, Jupiter, Mars, Moon–Saturn ở các ô tương ứng, không ghi độ số (PDF 194–195).
+- Sơ đồ Drekkana I và II sloka 77: Drekkana thứ nhất chiếu đầu, mắt, tai, lỗ mũi, má, hàm, miệng; thứ hai chiếu cổ, vai, tay, sườn, tim, ngực, rốn; thứ ba được mô tả trong văn bản cho vùng chậu, cơ quan sinh dục, hậu môn, tinh hoàn, đùi, gối, bắp chân và chân. Phía trái lấy từ các bhava 12, 11, 10, 9, 8, phía phải từ 2, 3, 4, 5, 6, bhava 7 là trục giữa như miệng và rốn (PDF 195–196).
+- Ví dụ xoay Drekkana: nếu Drekkana đầu của Lagna là Drekkana I của Rasi thì thứ tự I–II–III; nếu là Drekkana II thì II–III–I; nếu là Drekkana III thì III–I–II (PDF 197).
+- Lá số ví dụ dấu vết cơ thể sloka 78: Lagna Mesha 25°, Venus 7°, Sun 25°, Mercury 29°, Jupiter 25°, Mars khoảng 2° hoặc 22° theo bản in khó đọc, Moon 19°, Saturn 21°. Mọi hành tinh hung ác ở phần không thấy được nên dấu nếu có ở phía phải cơ thể (PDF 198–199).
+- Phân tích lá số ví dụ trên: Drekkana đầu của Lagna chạy từ 25° Mesha đến 5° Vrishabha, Drekkana thứ hai bắt đầu 6° Vrishabha, thứ ba từ 16° đến 25° Vrishabha; thứ tự III–I–II làm Drekkana đầu của Lagna chỉ vùng chậu, thứ hai chỉ đầu, thứ ba chỉ cổ. Sách gán Sun cho vai phải, Saturn cho phía phải, Mars cho tinh hoàn phải, Moon cho phía phải, Mercury cho tinh hoàn phải và Venus cho mắt phải (PDF 199).
+- Tiếp nối lá số ví dụ ở sloka 79: Venus ở cung trung tính, yếu hơn ở nhà mình hay cung vượng, sắp vào hội tụ cháy và ở Satru-navamsa nên là Asubha, do đó gây dấu ở mắt phải. Chú thích nói dấu loại này có từ lúc sinh và thời điểm bộc lộ xét Dasa, Antardasa (PDF 200).
+- Dị bản sloka 79 được nêu như ví dụ cách đọc khác: hành tinh hung ác ở bhava 6 từ Lagna gây loét hay vết ở bộ phận do Rasi chỉ, thay cho cách đọc Venus là hành tinh thứ sáu (PDF 200).
+
+## 04_adh4_tho_menh_tre_em.md
+- **Bảng chúa tháng thai kỳ (sloka 17):** tháng 1 Venus — tinh dịch còn lỏng; tháng 2 Mars — thai cứng lại; tháng 3 Jupiter — chi thể nảy mầm; tháng 4 Sun — xương hình thành; tháng 5 Moon — da xuất hiện; tháng 6 Saturn — tóc mọc; tháng 7 Mercury — ý thức xuất hiện; tháng 8 chúa của Adhana Lagna, tháng 9 Moon, tháng 10 Sun — thai sờ thấy được, biết khát đói, nhận dưỡng chất qua dây rốn, cử động và sẵn sàng sinh (PDF 211–212).
+- **Tương ứng hành tinh – người thân (sloka 6):** bhava 5 hoặc 9 từ Lagna là Krura-rasi (rashi hung) và lần lượt Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn chiếm thì người chết sớm tương ứng là cha, mẹ, anh em, cậu (maternal uncle), bà ngoại, ông ngoại, hoặc chính đứa trẻ (PDF 204–205).
+- **Lá số minh họa papakartari (sloka 10):** một ô ghi Saturn 13°, Lagna 9°, Mars 5°, Moon 2°; ô kề ghi Sun 29°, Mercury 20°, Venus 16°; Jupiter 6° ở ô khác. Ví dụ dùng để cho thấy Lagna/Moon nằm giữa hai malefic trong khoảng 5° mỗi phía và thiếu benefic aspect (PDF 206).
+- **Hai lá số minh họa sloka 32 (trái):** Moon hội Mars ở một ô; Lagna hội Saturn; Sun hội Venus, Mercury ở ô kề; Jupiter ở ô dưới. **(phải):** Moon hội Saturn; Lagna riêng một ô, Mars ở ô dưới Lagna; Sun hội Venus, Mercury; Jupiter ở ô dưới. Cả hai minh họa hai malefic ở Lagna và bhava 7 đối nhau, Moon hội malefic, không benefic chiếu (PDF 221).
+- **Lá số minh họa sloka 33:** Moon ở ô đầu hàng trên; Lagna hội Sun ở ô kế; Mercury, Venus ở ô tiếp; Jupiter ở ô cuối hàng trên; Mars, Saturn ở ô giữa hàng dưới. Chú thích bàn trường hợp Moon khuyết ở bhava 12 thì Sun phải ở Lagna, hai malefic ở Lagna chiếu quincunx tới malefic ở bhava 8 cũng xấu (PDF 221–222).
+- **Bốn tổ hợp mẫu đếm benefic/malefic chiếu Moon ở bhava 6/8 (sloka 35, phần chú thích):** 3 benefic + 1 malefic → sống 7 năm; 3 benefic + 2 malefic → 5 năm; 1 benefic + 3 malefic → 1 năm; 2 benefic + 3 malefic → 2 năm. Cùng đoạn: Moon bị cả benefic lẫn malefic đối chiếu thì thọ rút còn 4 năm, chỉ benefic chiếu thì 8 năm (PDF 223–224).
+- **Lá số minh họa nửa sau sloka 35:** Lagna hội Sun, Mercury; Venus ở ô kề; Mars ở ô dưới Lagna, ghi chú Mars có thể ở Kumbha, Meena hoặc Mithuna; Jupiter, Saturn cùng độ ở ô đối diện. Chúa Lagna là Jupiter ở bhava 7 hội Saturn (malefic) và bị ba malefic Mars, Sun, Mercury (tính là malefic vì hội malefic) afflict; kết luận chết trong một tháng (PDF 224–225).
+- **“Another example” của sloka 35:** Jupiter ở ô trên; Lagna hội Sun, Mercury ở ô dưới Jupiter; Venus ở ô kế; Moon hội Saturn ở phía đối diện; Mars ở ô dưới. Sách lưu ý cả hai ví dụ Mercury đều phải tính là malefic thì yoga mới đủ (PDF 225).
+- **Ba lá số I, II, III minh họa sloka 36:** lá I có Mars, Ketu ở hàng trên, Sun, Mercury, Venus, Rahu, Moon, Saturn tụ ở một phía, Lagna ở giữa, Jupiter ở ô dưới; lá II có Mars, Ketu, Mercury, Lagna, Sun, Rahu, Moon, Saturn, Jupiter, Venus phân bố quanh Lagna; lá III có Saturn, Jupiter, Ketu, Mars ở hàng trên và Venus, Lagna, Moon, Rahu, Mercury ở hàng dưới. Chú thích dùng chúng để bàn Asubha hội Grastha-Chandra có thể là Saturn hoặc Sun (PDF 228).
+- **Hai lá số “latter half of the sloka, example” của sloka 36:** lá trái ghi Lagna, Moon, Rahu ở ô trên, Sun, Saturn ở ô giữa, Jupiter, Mars ở ô dưới; lá phải ghi Moon, Rahu, Mars, Saturn ở hàng trên, Mercury 8°/19° (số độ OCR mờ), Lagna, Venus, Sun, Ketu ở hàng dưới. Minh họa trường hợp Sun hoặc Moon ở Lagna, malefic ở bhava 5, 9, 8, benefic mạnh không hội chiếu Sun/Moon (PDF 229).
+- **Lá số minh họa sloka 37:** Lagna hội Moon ở ô trái; Mars ở ô phải cùng hàng; Saturn ở ô dưới trái, Sun ở ô dưới phải; chú thích nói Sun square Saturn, Moon quincunx Mars, Sun đã qua thiên đỉnh trong khi Saturn đang lên, Moon đang mọc (PDF 230).
+- **Các tổ hợp mẫu biến thể của sloka 37 trong chú thích:** Saturn và Sun đổi chỗ cho nhau vẫn cùng kết quả theo Saravali; thứ tự ngược Saturn bhava 8, Sun Lagna, Moon bhava 9, Mars bhava 12; cặp Saturn–Sun ở bhava 12 với Moon–Mars ở bhava 9, hoặc Saturn–Sun ở Lagna với Moon–Mars ở bhava 8; và cách đọc bhava 8 tính từ bhava 12, 9, 1 tức bhava 7, 4, 8 từ Lagna (PDF 231–232).

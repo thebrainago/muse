@@ -1,0 +1,68 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0038",
+ "alias": "muse05",
+ "job_type": "book",
+ "status": "completed",
+ "started_at": "2026-12-15T09:08:02Z",
+ "finished_at": "2026-12-15T10:50:35Z",
+ "inputs": [
+  {
+   "title": "Jataka Parijata Vol.I Sastri 1932",
+   "source": "thebrainago/muse-inbox books/chiem-tinh-jataka-parijata-vss-vol1 @ 951e54ee49f99b9a5b19a461a8969b4b1a580c1e",
+   "sha256": "4e918350d562e5e404313e2bdc295bc72a5cb9243c9d2cb070501b65906c8a62",
+   "pages": "121-240"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "INDEX.md",
+   "bytes": 865
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 243
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 339
+  },
+  {
+   "path": "THONG_TIN_SACH.md",
+   "bytes": 969
+  },
+  {
+   "path": "notes/01_adh2_cuoi_adh3_dau.md",
+   "bytes": 36776
+  },
+  {
+   "path": "notes/02_adh3_thu_thai_cha_me.md",
+   "bytes": 45528
+  },
+  {
+   "path": "notes/03_adh3_sinh_no_co_the.md",
+   "bytes": 31913
+  },
+  {
+   "path": "notes/04_adh4_tho_menh_tre_em.md",
+   "bytes": 24799
+  },
+  {
+   "path": "synthesis/DOI_CHIEU.md",
+   "bytes": 14305
+  },
+  {
+   "path": "synthesis/MAU_THUAN.md",
+   "bytes": 11630
+  },
+  {
+   "path": "synthesis/TONG_HOP.md",
+   "bytes": 19853
+  },
+  {
+   "path": "synthesis/VI_DU_THUC_TE.md",
+   "bytes": 57331
+  }
+ ],
+ "notes": "Lop chu OCR cu + djvu, OCR lai PDF152 eng, Stage A QT1-QT145 Stage B day du."
+}
