@@ -1,0 +1,88 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0114",
+ "alias": "muse05",
+ "job_type": "co-thu-ky-mon-bo-sung",
+ "status": "done",
+ "started_at": "2026-12-15T18:42:03Z",
+ "finished_at": "2026-12-15T18:46:55Z",
+ "inputs": [
+  {
+   "title": "煙波釣叟歌",
+   "url": "https://zh.wikisource.org/wiki/煙波釣叟歌"
+  },
+  {
+   "title": "遁甲演義 quyển 1-2",
+   "url": "https://zh.wikisource.org/wiki/遁甲演義_(四庫全書本)"
+  },
+  {
+   "source": "runs/muse01/J0079, runs/muse03/J0080, runs/muse05/J0081, runs/muse01/J0105"
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0114_muse05.md @ 3eb93be558de223f4e9eef3386b146e8691eff38"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 16340,
+   "sha256": "5b02dd371e6c792df9c37250e6c08322236dd8421e4eaddf10f146310727dbab"
+  },
+  {
+   "path": "CUNG_MENH_CO_THU.md",
+   "bytes": 20764,
+   "sha256": "4a2c2087232a40b214f3513d3591b655157c72d11b9277f470d9896c36a2360b"
+  },
+  {
+   "path": "DOI_CHIEU.md",
+   "bytes": 24020,
+   "sha256": "4271f7710ffd3834ac015194093d3651e0e016cfc3f93808e820cc7c5d88e0c9"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 2302,
+   "sha256": "dc0db0e72e98c318d7c7cd328b50a285a43d3d6ce8fe69e3cdae1a86af8cf75a"
+  },
+  {
+   "path": "MAU_THUAN.md",
+   "bytes": 20389,
+   "sha256": "72a358a3b94244f1f9721c3db5a66ea49860bcebbce2177fb2944eaf36470e4d"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1575,
+   "sha256": "07ace485e3e8a37aeec52a9bf49ff4865556ad8215c10584462a45de19b132eb"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1023,
+   "sha256": "819d2a2827bc44c6c7ea17ff6894ff0be41c4ab6f61a928c7ac64f36c8afb2ce"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 4679,
+   "sha256": "422db0b507a7ddafd738060fe6c2b934ca2f7ba562701916bf8a0690e183ea7f"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 11995,
+   "sha256": "66c9658695505f6742915026a5909ccf4335e93afd2e8e17926153f0a8f4b0ef"
+  },
+  {
+   "path": "TONG_HOP.md",
+   "bytes": 37811,
+   "sha256": "d4c9ca4f1079f881d314ad9574e594ea85a715c23b15d13e30e985be4788f3c9"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 2389,
+   "sha256": "6588eb3672b768410633ba09b6736ff12ef297a9fca8615b331809272960cbd6"
+  },
+  {
+   "path": "VI_DU_THUC_TE.md",
+   "bytes": 41087,
+   "sha256": "2c2d6d669066c0eb9cfd284bef2e0211dc4c99d20fcab7d597e109677d0d326a"
+  }
+ ],
+ "notes": "Bo sung Stage B J0079 day du + CUNG_MENH_CO_THU gom J0079/J0080/J0081/J0105."
+}
