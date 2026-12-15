@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0115",
+  "alias": "muse01",
+  "job_type": "co-thu-ky-mon-wubeizhi-cung-menh",
+  "status": "done",
+  "started_at": "2026-12-15T20:42:20Z",
+  "finished_at": "2026-12-15T20:44:17Z",
+  "inputs": [
+    {
+      "name": "Wubei Zhi + Bi Cap + Chi Quy",
+      "source": "archive.org/shidianguji/ctext",
+      "sha256": "",
+      "pages": "vols 166-184"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BANG_CHUNG.md",
+      "bytes": 596,
+      "sha256": "0a08c0fdd11121e403d6d77e9158eaf0ef83a242bc705e91f524c1c3b722d14e"
+    },
+    {
+      "path": "DOAN_BANG_CHUNG.md",
+      "bytes": 3550,
+      "sha256": "59963a75c26bd34184b0b33fbaf35e440db77d051287985dfbe59e7ac0228790"
+    },
+    {
+      "path": "DOI_CHIEU.md",
+      "bytes": 420,
+      "sha256": "d6ea76d46d734cd208162e197c452a7438ec90f5543d3ff8eeb51fcd44f537b5"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 162,
+      "sha256": "d1e9db8e489fce93e6680affe02e84120326a874e37e2211aba3189dbc2910be"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 420,
+      "sha256": "8199080237bd4c4cb385474b86c9f9d7761c87c04904055e6b914a2a9ba561e1"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 239,
+      "sha256": "692f0b56c1f705a8e28c67a356076ff77048f663a57b3ecc09f64fa555b6a695"
+    },
+    {
+      "path": "MAU_THUAN.md",
+      "bytes": 350,
+      "sha256": "877aefa9388af528234321985252f7772365d3cce3067d728ba711d500f4e6a7"
+    },
+    {
+      "path": "NGUON.csv",
+      "bytes": 584,
+      "sha256": "32106cba249bd69032f4bcf65572368d7fabd7035b7b9adc28d3c0208aab1d15"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 145,
+      "sha256": "7f09407e93779dfd90021dd90799b149378dde7c5f4752268c9146164af30b1f"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 225,
+      "sha256": "5767e0b4c23b93c07e7ef65b0dcbcf348596b0d295b5b666ccb1a908144cf478"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 130,
+      "sha256": "2e6b5550c1c303ea240586d4c94877b5b6903585cfd0401324bde3e57ab6362c"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 790,
+      "sha256": "e3ab20a56abe566f15bfe67278216bf47ea987da38eaf4a6eccc5938393532a3"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 267,
+      "sha256": "dc1be9ada69e0e5762b8e3aee7962f0d2b317021d70a273b90657a12bca15006"
+    }
+  ],
+  "notes": "Qimen vols silent; benming year-based."
+}
