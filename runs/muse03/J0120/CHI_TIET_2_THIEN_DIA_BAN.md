@@ -1,0 +1,2 @@
+# CHI_TIET_2_THIEN_DIA_BAN
+Nguyên Linh 942 nói thiên bàn niên mệnh lạc cung trong/ngoài định về quê — bằng chứng trực tiếp nhất cho thiên bàn. Đoạn 848 bệnh bản mệnh niên can lạc cung không nói thiên/địa. Địa bàn dùng định ngày về (942 phần sau). Quy ước mạnh nhất: cung mệnh đọc thiên bàn, địa bàn phụ trợ ứng kỳ. Độ rõ trung-cao. Ảnh hưởng đổi: thiên/địa khác cung trừ khi trực phù không xoay, ước ~7/8 bàn.

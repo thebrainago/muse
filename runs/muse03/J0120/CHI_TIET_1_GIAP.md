@@ -1,0 +1,2 @@
+# CHI_TIET_1_GIAP
+Câu trực tiếp cho năm Giáp mệnh: không thấy trong Nguyên Linh/Diễn Nghĩa q3-4 đã rà (J0080/J0110). Cơ chế bàn: Giáp ẩn dưới lục nghi theo tuần giờ (Diễn Nghĩa q3 dòng 171 liệt kê Giáp Tý đồng Mậu... Giáp Dần đồng Quý). Suy ra cho mệnh: ba phương án — (a) nghi tuần năm (Giáp Tý năm→Mậu), (b) nghi tuần giờ sinh, (c) nghi tuần ngày sinh. J0119 dùng (a) đăng ký trước, mẫu không ca Giáp nên chưa kiểm. Độ rõ: thấp, là suy luận. Ảnh hưởng: năm Giáp 10% dân số; đổi phương án đổi cung gần như luôn trừ trùng hợp.

@@ -1,0 +1,88 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0120",
+  "alias": "muse03",
+  "job_type": "co-thu-ky-mon-chi-tiet-cung-menh",
+  "status": "done",
+  "started_at": "2026-12-15T20:44:32Z",
+  "finished_at": "2026-12-15T20:44:47Z",
+  "inputs": [
+    {
+      "name": "Wikisource",
+      "source": "NGUON.csv"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_QUYET_DINH.md",
+      "bytes": 593,
+      "sha256": "d0e445d34ccea5d0b8974c664df8c3046b8c1dc01acc237947c5f68863505ac0"
+    },
+    {
+      "path": "CHI_TIET_1_GIAP.md",
+      "bytes": 659,
+      "sha256": "61c8d5ca4d7347d1c4e8be9ff401c8a06f206374f3fbc43d9cae3e23d1829f88"
+    },
+    {
+      "path": "CHI_TIET_2_THIEN_DIA_BAN.md",
+      "bytes": 524,
+      "sha256": "5d39a6cf24e65c7495f1c895f8ce8b4b1c1e86db6898adb1b647c3f7492f644d"
+    },
+    {
+      "path": "CHI_TIET_3_KY_TRUNG_CUNG.md",
+      "bytes": 566,
+      "sha256": "03af648da97253a042053d945ba8e6d475bf0a2980c55887e2afcb792736abb4"
+    },
+    {
+      "path": "CHI_TIET_4_MOC_DOI_NAM.md",
+      "bytes": 595,
+      "sha256": "d6281e7415eba13e5f2453a1dae7815cf494ceba7db423d1a2beecc12da7d9a5"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 226,
+      "sha256": "0767b041847d6ebb46f777e69547b5f6d85763444ee18a34b8aa66deb3bf909f"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 245,
+      "sha256": "ebd35740d311266077e9b5c44061f0566edd8d556d3430627a3140fc46459f0e"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 244,
+      "sha256": "1cf82fa447c489abefb9c3b4685488ef4a482aaa38900d4d378f17b1ae4d59e5"
+    },
+    {
+      "path": "NGUON.csv",
+      "bytes": 480,
+      "sha256": "93d51b01c67c5e3cba0dd7e0638ec9f4cbd6f52052b8cb4077020a186cf07179"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 65,
+      "sha256": "3c16e7f2ad7ecf11c2e30a09a98dfffcd76b57fa769c734e856b4cc5b2e32dc8"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 114,
+      "sha256": "b1a9fe5c435777e726c6e1f08fb7aa31c87a5007c8a1cab284eb6698fee85da0"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 74,
+      "sha256": "299b34a74f4a55b34659ead669d19911563df782f48ac3c2896ffba70567d716"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 485,
+      "sha256": "6b47b6f3b922c7233a70c51d8256b26ae0be1404cfa0767a08bd3da697efa2d5"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 175,
+      "sha256": "f21ea6900a7457d800142a8bab1653cd02450c1559139cf526e4e1d99d061102"
+    }
+  ],
+  "notes": "Thien ban and ky Khon anchored; Giap and Lap Xuan inferred."
+}

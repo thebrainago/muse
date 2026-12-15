@@ -1,0 +1,2 @@
+# CHI_TIET_4_MOC_DOI_NAM
+Cổ thư Kỳ Môn lập cục theo tiết khí (Diễn Nghĩa q3 dòng 171 hai mươi bốn khí trực bát quái), hệ can chi tứ trụ đổi năm Lập Xuân. Không câu trực tiếp niên mệnh đổi Lập Xuân hay Tết trong nguồn đã rà. Suy ra: Lập Xuân nhất quán khí học; Tết là mốc dân gian/tử vi một số phái. J0106 dùng năm dương lịch bị ghi là hạn chế, J0119 dùng Lập Xuân. Ảnh hưởng: sinh giữa Tết và Lập Xuân hoặc ngược, cửa sổ ~2-4 tuần, ước 4-8% người, đổi can năm.

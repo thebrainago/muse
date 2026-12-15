@@ -1,0 +1,2 @@
+# CHI_TIET_3_KY_TRUNG_CUNG
+Diễn Nghĩa q3 dòng 171: bố ngũ cung tắc ký Khôn thổ, ký cung chung phi chính vị; ví dụ dòng 158 Giáp Ngọ Tân trung ký Khôn, 161 thời can bạc trung ký Khôn. J0105: Bảo Giám Thiên Cầm ký Khôn, ký Cấn không thấy. Quy ước mạnh nhất: ký Khôn (cung 2), ghi là ký không phải chính vị, đảng thế tính thổ Khôn nhưng hạ độ tin. Phương án ký Cấn là trường phái khác chưa nguồn trong lượt rà. Ảnh hưởng: can mệnh rơi trung cung ước 1/9 bàn.
