@@ -1,0 +1,80 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0026",
+  "alias": "muse01",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:07:31Z",
+  "finished_at": "2026-12-15T08:18:05Z",
+  "inputs": [
+    {
+      "name": "Doan thi Ly Tuong hoc phan 3/3",
+      "source": "thebrainago/muse-inbox books/manh-phai-doan-thi-ly-tuong-hoc @ bec5e31",
+      "sha256": "a403f020ce4f8552d0851d9417ae7bfc448e3b8b9b419481d12e71ec3b84a3a1",
+      "pages": "241-268"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 9372,
+      "sha256": "172e1146fd228422c4887c2222eda2a609eb51032257957e118332c731e125f8"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 105,
+      "sha256": "9e8b1cc15907bd92b7ce690cb12e704ad53bd6e40b06f66985996f5d79684edc"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 344,
+      "sha256": "a34735c9a145e87295d4a5eb64789358430586c48b53e373bdd49062e4496f89"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 596,
+      "sha256": "1800356d87e495077d2274d9709142024bd25f9cce60b432b04db4cdb4f73938"
+    },
+    {
+      "path": "notes/01_phu_luc_blog_ca_1.md",
+      "bytes": 9727,
+      "sha256": "403442c65991689924216443e477134ac71a5f43fd8bf7a019b4537911a1851a"
+    },
+    {
+      "path": "notes/02_phu_luc_blog_ca_2.md",
+      "bytes": 9536,
+      "sha256": "6ba087119849aaed4e13cc1ed022346e1927151d7b40eee453ca8c28507983b6"
+    },
+    {
+      "path": "notes/03_phu_luc_blog_ca_3.md",
+      "bytes": 12104,
+      "sha256": "0e30a293b3470cc799c2879b4521ab574e24d11b7176633b317c221b8f859bb5"
+    },
+    {
+      "path": "notes/04_phu_luc_ket_hau_ky.md",
+      "bytes": 11838,
+      "sha256": "553b25fa7792c7e19608cecf2f54eebc013a175ad48e7d3c6cebc2ff3c917a89"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 847,
+      "sha256": "06852036a674346163340d0c844985a5094dcce0ae395642a86c7f7445add784"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 525,
+      "sha256": "2c787091876bfe2fb5b70f6e35be65a0590fb764b9218e39fa88eac658422cd9"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 1177,
+      "sha256": "132464f99242972c6240f1ac0bca68283d11e43d832f06318548ccb5f6eb4084"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 930,
+      "sha256": "7aaa57c8a4628e02292ec33de1030e1a6e4f01a392643f231d793813182df5d5"
+    }
+  ],
+  "notes": "28 trang OCR chi_sim, Stage A+B QT1-QT82."
+}
