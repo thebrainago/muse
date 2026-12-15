@@ -1,0 +1,92 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0084",
+ "alias": "muse02",
+ "job_type": "nghiem-ly-ca-that-manh-phai",
+ "status": "done",
+ "started_at": "2026-12-15T18:01:10Z",
+ "finished_at": "2026-12-15T18:14:48Z",
+ "inputs": [
+  {
+   "name": "15 nhan vat chinh tri/quan su: ngay/gio sinh cong khai + tieu su co URL (NHAN_VAT.csv)",
+   "source": "nguon cong khai: Britannica, trang chinh phu/bao tang, Nelson Mandela Foundation, Nobel Prize, Wikipedia kem nguon dan",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "Khung quy tac: 16 quy tac chuan de bai J0084 + QUY_TRINH_LUAN J0009",
+   "source": "muse-inbox jobs/J0084_muse02.md; thebrainago/muse runs/muse02/J0009 @ 731f844cfbeadc4e4d57c5dd12078decc007043a",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "Bo ca nen Manh Phai: J0004-J0008 J0024-J0026 J0052 J0054-J0056 J0009",
+   "source": "thebrainago/muse runs/ @ 731f844cfbeadc4e4d57c5dd12078decc007043a",
+   "sha256": "",
+   "pages": "n/a"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 11675,
+   "sha256": "8350a968c1bcc46746596a71f988e73347f2dc1c4acff8c32584f5ec7c7c89fa"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 164350,
+   "sha256": "77f44f41a96c59c9fce8633d494be3e61ca60416caaaca0f4120bb8d8a955d4d"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 75129,
+   "sha256": "c218505ebb0d8c840902f4c9ae218da472ff60823fb00a17b94fa448333da515"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1340,
+   "sha256": "abbc4dd43d4127ecf9b647d1da70ce9b039938e0c37dd55f4e300bed7b9a300a"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 6122,
+   "sha256": "5318a971969c42688a30b7b227b62adc0f5594151606f9b855e27f6a243af96a"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 3659,
+   "sha256": "40669d797bfd64172d144198a6d5a55abfc88ef5ab40bbdf4fb09cb4632667fe"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2934,
+   "sha256": "2ef78ab83f437622e98719b5b63ecee9b9065d8a05ec722ecc298e1f0b50b996"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2219,
+   "sha256": "23be2ef1c5ab97d327e36d4c1a5b3f1688c793840c6348384ae35deb1cffa162"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 4476,
+   "sha256": "b2cca755cebdfdbd267405803c92130af59ed5066ad00ef6cb0689632218d6fe"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 11357,
+   "sha256": "d40b63afff60348cbbbc3411f50fed27006c57a49a3849bef7ddf83acaca45ae"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 3524,
+   "sha256": "1193b7c3b8f5ccdf352b01f77105430336dff4a1b2fd805e344fcc56a6b42565"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 2689,
+   "sha256": "c6a202b4c09777b184c832aeadfe6ecd2b10201c185e01afa2757905df74b686"
+  }
+ ],
+ "notes": "Nghiem ly ca that: 15 nhan vat, luan doan mu dong bang 75 nhan dinh truoc doi chieu, cham theo dieu kien phu dinh: trung 18, mot phan 42, truot 15; BANG_BIEN_THE 5 cau hinh; THUC_CHIEN + 3 la so gia dinh; KHOANG_TRONG; TU_KIEM; khong kem PDF/anh trang/toan van tho/khoa"
+}
