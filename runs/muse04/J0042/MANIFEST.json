@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0042",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T10:04:53Z",
+  "finished_at": "2026-12-15T10:38:00Z",
+  "inputs": [
+    {
+      "name": "Jataka Parijata VSS 1932 vol I",
+      "source": "muse-inbox books/chiem-tinh-jataka-parijata-vss-vol1/ @ 951e54ee49f99b9a5b19a461a8969b4b1a580c1e",
+      "sha256": "4e918350d562e5e404313e2bdc295bc72a5cb9243c9d2cb070501b65906c8a62",
+      "pages": "PDF 601-662"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 25395,
+      "sha256": "f1a181964724c61bc9e5e7d669e013b9efb58da0cc8ea1d78a0698292d14b33f"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 498,
+      "sha256": "b729711bbe5ceb49a1892600cf624fe404d21d10baf7df473bfb8818a08bb608"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 94,
+      "sha256": "18c998eae0b19fec8cf9b76af48020e5fc982d93d3944935462f67a7a5253146"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 255,
+      "sha256": "4609f22ee9d5ea92300c0fcd8c6ec616c05f788129110d50d7a1902110d90c14"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 523,
+      "sha256": "7df3bf8db46435ff412eb8906e2e994114be588c24451d653791049aedfc6a5e"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 21327,
+      "sha256": "2fd6a841e4539605afffef377a05554ec881ff474d1f2502d37174f11d15d900"
+    },
+    {
+      "path": "notes/01_adh9_nam.md",
+      "bytes": 18861,
+      "sha256": "7da818bc673f5ef6835515a56c30133bd90bf36820720b0112c6b347178785a5"
+    },
+    {
+      "path": "notes/02_adh9_nakshatra.md",
+      "bytes": 34361,
+      "sha256": "0832e19f3b9136708870b3ae62cca66c07e97fdcc8876f7ead72445d51c712e3"
+    },
+    {
+      "path": "notes/03_adh9_varga_lagna.md",
+      "bytes": 27822,
+      "sha256": "3b8738cbdb95b680ec7bd68e8e707b78d0c7feff3daa01d6cb443a9ab87b5599"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 24123,
+      "sha256": "1bde15166e6d9e2ff89206fe20ee6d648b2e7ec5ba7722aaeb636190b440dc82"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 17936,
+      "sha256": "f40468a462a0da9d102f238208f3de9195d2cca06e36f20646ba51a5966de94a"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 16115,
+      "sha256": "a5141ca7e2adf6139362db00e0f619216ea11095b68972930d86cb3a4d69a232"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 21262,
+      "sha256": "7a8308255d1e860132b411c04cc604ed126bb124920abb52fa1eb8817f3b9c09"
+    }
+  ],
+  "notes": "JP vol1 phan6/6 PDF601-662 QT1-160."
+}
