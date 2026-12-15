@@ -1,0 +1,1982 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0074",
+ "alias": "muse05",
+ "job_type": "gom-chien-luoc",
+ "status": "completed",
+ "started_at": "2026-12-15T10:31:01Z",
+ "finished_at": "2026-12-15T10:45:26Z",
+ "inputs": [
+  {
+   "source": "GitHub public search API + codeload tarballs",
+   "queries": 16,
+   "candidates": 89
+  },
+  {
+   "source": "mql5.com Code Base public pages",
+   "candidates": 20
+  },
+  {
+   "source": "OpenAlex/DOI (API 429, cross-checked)",
+   "candidates": 14
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0074_muse05.md @ 951e54ee49f99b9a5b19a461a8969b4b1a580c1e"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "DANH_SACH_NGAN.md",
+   "bytes": 22119
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2393
+  },
+  {
+   "path": "code/S01/Experts/XAUUSD_Adaptive_MeanReversion_EA.mq5",
+   "bytes": 41994
+  },
+  {
+   "path": "code/S01/Experts/XAUUSD_Advanced_Grid_EA.mq5",
+   "bytes": 40237
+  },
+  {
+   "path": "code/S01/LICENSE",
+   "bytes": 1066
+  },
+  {
+   "path": "code/S01/README.md",
+   "bytes": 3363
+  },
+  {
+   "path": "code/S01/presets/Advanced_Grid/Aggressive_XAUUSD.set",
+   "bytes": 1631
+  },
+  {
+   "path": "code/S01/presets/Advanced_Grid/Balanced_XAUUSD.set",
+   "bytes": 1674
+  },
+  {
+   "path": "code/S01/presets/Advanced_Grid/Conservative_XAUUSD.set",
+   "bytes": 1676
+  },
+  {
+   "path": "code/S01/presets/Advanced_Grid/FastScalp_XAUUSD.set",
+   "bytes": 1559
+  },
+  {
+   "path": "code/S01/presets/Advanced_Grid/Relaxed_Filter_XAUUSD.set",
+   "bytes": 1582
+  },
+  {
+   "path": "code/S01/presets/MeanReversion_Grid/Active_Scalp_XAUUSD.set",
+   "bytes": 1555
+  },
+  {
+   "path": "code/S01/presets/MeanReversion_Grid/Pro_5000USD.set",
+   "bytes": 1592
+  },
+  {
+   "path": "code/S01/presets/MeanReversion_Grid/Relaxed_Filter_XAUUSD.set",
+   "bytes": 1599
+  },
+  {
+   "path": "code/S01/presets/MeanReversion_Grid/SmallAccount_500USD.set",
+   "bytes": 1594
+  },
+  {
+   "path": "code/S01/presets/MeanReversion_Grid/Standard_2000USD.set",
+   "bytes": 1591
+  },
+  {
+   "path": "code/S04/EURUSD.set",
+   "bytes": 4858
+  },
+  {
+   "path": "code/S04/Gold.set",
+   "bytes": 4930
+  },
+  {
+   "path": "code/S04/LICENSE",
+   "bytes": 1071
+  },
+  {
+   "path": "code/S04/MultiAssetSniperMT5.mq5",
+   "bytes": 48685
+  },
+  {
+   "path": "code/S04/README.md",
+   "bytes": 4311
+  },
+  {
+   "path": "code/S05/Experts/XAU_Quant_Reversion_Breakout.mq5",
+   "bytes": 32257
+  },
+  {
+   "path": "code/S05/Experts/XAU_Quant_Reversion_M1_EveryTick.mq5",
+   "bytes": 22240
+  },
+  {
+   "path": "code/S05/Experts/XAU_Quant_Reversion_M1_OHLC.mq5",
+   "bytes": 47922
+  },
+  {
+   "path": "code/S05/Experts/XAU_Quant_Reversion_TickRobust.mq5",
+   "bytes": 31509
+  },
+  {
+   "path": "code/S05/LICENSE",
+   "bytes": 1088
+  },
+  {
+   "path": "code/S05/README.md",
+   "bytes": 11004
+  },
+  {
+   "path": "code/S06/LICENSE",
+   "bytes": 1067
+  },
+  {
+   "path": "code/S06/README.md",
+   "bytes": 6844
+  },
+  {
+   "path": "code/S06/XAU_Quant_Reversion_Breakout.mq5",
+   "bytes": 32257
+  },
+  {
+   "path": "code/S06/XAU_Quant_Reversion_TickRobust.mq5",
+   "bytes": 30793
+  },
+  {
+   "path": "code/S06/XAU_Quant_Reversion_m1_EveryTick.mq5",
+   "bytes": 21682
+  },
+  {
+   "path": "code/S06/XAU_Quant_Reversion_m1_OLHC.mq5",
+   "bytes": 46845
+  },
+  {
+   "path": "code/S08/GUI/ControlPanel.mqh",
+   "bytes": 2086
+  },
+  {
+   "path": "code/S08/GUI/StatsDashboard.mqh",
+   "bytes": 82010
+  },
+  {
+   "path": "code/S08/LICENSE",
+   "bytes": 1076
+  },
+  {
+   "path": "code/S08/Modules/Defines.mqh",
+   "bytes": 79606
+  },
+  {
+   "path": "code/S08/Modules/FVGValidator.mqh",
+   "bytes": 14321
+  },
+  {
+   "path": "code/S08/Modules/MSNREngine.mqh",
+   "bytes": 48994
+  },
+  {
+   "path": "code/S08/Modules/MTFTrendMeter.mqh",
+   "bytes": 5366
+  },
+  {
+   "path": "code/S08/Modules/NewsFilter.mqh",
+   "bytes": 20180
+  },
+  {
+   "path": "code/S08/Modules/OrderManager.mqh",
+   "bytes": 90739
+  },
+  {
+   "path": "code/S08/Modules/PartialClose.mqh",
+   "bytes": 11995
+  },
+  {
+   "path": "code/S08/Modules/RiskCalculator.mqh",
+   "bytes": 5670
+  },
+  {
+   "path": "code/S08/Modules/SMCLayerM15.mqh",
+   "bytes": 19826
+  },
+  {
+   "path": "code/S08/Modules/SessionManager.mqh",
+   "bytes": 6923
+  },
+  {
+   "path": "code/S08/Modules/SignalDiagnostics.mqh",
+   "bytes": 29612
+  },
+  {
+   "path": "code/S08/Modules/SignalEngine.mqh",
+   "bytes": 115522
+  },
+  {
+   "path": "code/S08/Modules/SmartBrain.mqh",
+   "bytes": 82110
+  },
+  {
+   "path": "code/S08/Modules/SpreadMonitor.mqh",
+   "bytes": 3267
+  },
+  {
+   "path": "code/S08/Modules/TrailingStop.mqh",
+   "bytes": 6016
+  },
+  {
+   "path": "code/S08/Modules/ZigZagEngine.mqh",
+   "bytes": 4805
+  },
+  {
+   "path": "code/S08/Presets/G27B_CHAMPION_XAUUSD.set",
+   "bytes": 4627
+  },
+  {
+   "path": "code/S08/Presets/L0_BASELINE_CONTROL.set",
+   "bytes": 4627
+  },
+  {
+   "path": "code/S08/Presets/L5_SCALPING_M2.set",
+   "bytes": 4630
+  },
+  {
+   "path": "code/S08/README.md",
+   "bytes": 15761
+  },
+  {
+   "path": "code/S08/Tests/RunUnitTests.mq5",
+   "bytes": 8857
+  },
+  {
+   "path": "code/S08/Tests/Test_SetupGradeLotMultiplier.mq5",
+   "bytes": 4856
+  },
+  {
+   "path": "code/S08/Tests/test_gen6b_attribution.py",
+   "bytes": 1405
+  },
+  {
+   "path": "code/S08/Tests/test_ob_color_attribution.py",
+   "bytes": 2187
+  },
+  {
+   "path": "code/S08/Tools/apply_cost_stress.py",
+   "bytes": 7819
+  },
+  {
+   "path": "code/S08/Tools/boundary_check.py",
+   "bytes": 3012
+  },
+  {
+   "path": "code/S08/Tools/check_gen4_fixed_lot.py",
+   "bytes": 965
+  },
+  {
+   "path": "code/S08/Tools/export_web_report.py",
+   "bytes": 14068
+  },
+  {
+   "path": "code/S08/Tools/extract_backtest_attribution.py",
+   "bytes": 19960
+  },
+  {
+   "path": "code/S08/Tools/generate_recommended_presets.py",
+   "bytes": 8027
+  },
+  {
+   "path": "code/S08/Tools/gui_wiring_check.py",
+   "bytes": 1446
+  },
+  {
+   "path": "code/S08/Tools/mkpreset.py",
+   "bytes": 1477
+  },
+  {
+   "path": "code/S08/Tools/parse_report.py",
+   "bytes": 1627
+  },
+  {
+   "path": "code/S08/Tools/report_row.py",
+   "bytes": 876
+  },
+  {
+   "path": "code/S08/Tools/robustness.py",
+   "bytes": 4182
+  },
+  {
+   "path": "code/S08/Tools/score_backtest_candidates.py",
+   "bytes": 4389
+  },
+  {
+   "path": "code/S08/Tools/sync_version.py",
+   "bytes": 2202
+  },
+  {
+   "path": "code/S08/Tools/trade_density.py",
+   "bytes": 1319
+  },
+  {
+   "path": "code/S08/Tools/yearly.py",
+   "bytes": 697
+  },
+  {
+   "path": "code/S08/YANSTD.mq5",
+   "bytes": 252140
+  },
+  {
+   "path": "code/S09/LICENSE",
+   "bytes": 1070
+  },
+  {
+   "path": "code/S09/README.md",
+   "bytes": 2149
+  },
+  {
+   "path": "code/S09/TRILLEX_10S_BASIC.mq5",
+   "bytes": 25570
+  },
+  {
+   "path": "code/S10/LICENSE",
+   "bytes": 1066
+  },
+  {
+   "path": "code/S10/README.md",
+   "bytes": 1759
+  },
+  {
+   "path": "code/S10/XAUUSD_Scalping_EA.mq5",
+   "bytes": 36491
+  },
+  {
+   "path": "code/S11/BakomeTrinityEA.mq5",
+   "bytes": 12883
+  },
+  {
+   "path": "code/S11/LICENSE",
+   "bytes": 1067
+  },
+  {
+   "path": "code/S11/README.md",
+   "bytes": 3364
+  },
+  {
+   "path": "code/S12/LICENSE",
+   "bytes": 35149
+  },
+  {
+   "path": "code/S12/README.md",
+   "bytes": 7335
+  },
+  {
+   "path": "code/S12/pine/README.md",
+   "bytes": 877
+  },
+  {
+   "path": "code/S12/src/RB_XAUUSD_MT5.mq5",
+   "bytes": 40998
+  },
+  {
+   "path": "code/S13/LICENSE",
+   "bytes": 35149
+  },
+  {
+   "path": "code/S13/README.md",
+   "bytes": 11848
+  },
+  {
+   "path": "code/S13/main.mq5",
+   "bytes": 19993
+  },
+  {
+   "path": "code/S14/GoldScalperM15.mq5",
+   "bytes": 140214
+  },
+  {
+   "path": "code/S14/LICENSE",
+   "bytes": 1064
+  },
+  {
+   "path": "code/S14/README.md",
+   "bytes": 11616
+  },
+  {
+   "path": "code/S14/presets/GoldScalperM15_Default.set",
+   "bytes": 2270
+  },
+  {
+   "path": "code/S14/tools/CreateGoldMicro.mq5",
+   "bytes": 4421
+  },
+  {
+   "path": "code/S14/tools/ExportNews.mq5",
+   "bytes": 2355
+  },
+  {
+   "path": "code/S14/tools/analyze_journal.py",
+   "bytes": 3008
+  },
+  {
+   "path": "code/S17/LICENSE",
+   "bytes": 1074
+  },
+  {
+   "path": "code/S17/config/backtest_grids/README.md",
+   "bytes": 4048
+  },
+  {
+   "path": "code/S17/docs/generate_equity_curve.py",
+   "bytes": 2342
+  },
+  {
+   "path": "code/S17/mt5_bridge/EA_DOMProbe.mq5",
+   "bytes": 1815
+  },
+  {
+   "path": "code/S17/mt5_bridge/EA_FileBridge.mq5",
+   "bytes": 53193
+  },
+  {
+   "path": "code/S17/mt5_bridge/EA_GoldM1RsiReversal.mq5",
+   "bytes": 14380
+  },
+  {
+   "path": "code/S17/mt5_bridge/EA_GoldTickScalper.mq5",
+   "bytes": 21739
+  },
+  {
+   "path": "code/S17/mt5_bridge/EA_KalmanRegime.mq5",
+   "bytes": 65247
+  },
+  {
+   "path": "code/S17/mt5_bridge/FVG_4H_Retracement_EA.mq5",
+   "bytes": 24401
+  },
+  {
+   "path": "code/S17/mt5_bridge/Fib_GoldenZone_EA.mq5",
+   "bytes": 34793
+  },
+  {
+   "path": "code/S17/mt5_bridge/GoldHTF_AutoOpt_EA.mq5",
+   "bytes": 55350
+  },
+  {
+   "path": "code/S17/mt5_bridge/GoldHTF_AutoOpt_EA_v2_baseline.mq5",
+   "bytes": 24658
+  },
+  {
+   "path": "code/S17/mt5_bridge/OB_MTF_Refine_EA.mq5",
+   "bytes": 29699
+  },
+  {
+   "path": "code/S17/mt5_bridge/README.md",
+   "bytes": 9846
+  },
+  {
+   "path": "code/S17/mt5_bridge/TapBarrel_ICT_Concept_EA.mq5",
+   "bytes": 13469
+  },
+  {
+   "path": "code/S17/mt5_bridge/TestHistory.mq5",
+   "bytes": 1477
+  },
+  {
+   "path": "code/S17/mt5_bridge/chart_signal_export.py",
+   "bytes": 5112
+  },
+  {
+   "path": "code/S17/mt5_bridge/mt5_file_client.py",
+   "bytes": 14454
+  },
+  {
+   "path": "code/S17/mt5_bridge/test_mt5_direct.py",
+   "bytes": 5674
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_Levels.mq5",
+   "bytes": 5140
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_Liquidity.mq5",
+   "bytes": 30939
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_MACD.mq5",
+   "bytes": 3879
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_PlanLevels.mq5",
+   "bytes": 5439
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_RSI.mq5",
+   "bytes": 3734
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_StochRSI.mq5",
+   "bytes": 5083
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_Trend.mq5",
+   "bytes": 6503
+  },
+  {
+   "path": "code/S17/mt5_indicators/GoldenChart_VolumeProfile.mq5",
+   "bytes": 47608
+  },
+  {
+   "path": "code/S17/mt5_indicators/README.md",
+   "bytes": 10817
+  },
+  {
+   "path": "code/S17/mt5_indicators/VPParityAttach.mq5",
+   "bytes": 3374
+  },
+  {
+   "path": "code/S17/mt5_indicators/liquidity_coefficients.mqh",
+   "bytes": 2690
+  },
+  {
+   "path": "code/S17/scripts/ai_trade_decision.py",
+   "bytes": 2430
+  },
+  {
+   "path": "code/S17/scripts/allocator_prototype.py",
+   "bytes": 9553
+  },
+  {
+   "path": "code/S17/scripts/analyze_kalman_losers.py",
+   "bytes": 5104
+  },
+  {
+   "path": "code/S17/scripts/analyze_logs.py",
+   "bytes": 2231
+  },
+  {
+   "path": "code/S17/scripts/analyze_raw_logs.py",
+   "bytes": 2340
+  },
+  {
+   "path": "code/S17/scripts/analyze_signal_forward_returns.py",
+   "bytes": 11448
+  },
+  {
+   "path": "code/S17/scripts/analyze_squeeze_losers.py",
+   "bytes": 5859
+  },
+  {
+   "path": "code/S17/scripts/analyze_stoch_losers.py",
+   "bytes": 4996
+  },
+  {
+   "path": "code/S17/scripts/animate_kalman_2026.py",
+   "bytes": 7558
+  },
+  {
+   "path": "code/S17/scripts/animate_kalman_setup_2026.py",
+   "bytes": 8540
+  },
+  {
+   "path": "code/S17/scripts/animate_squeeze_breakout.py",
+   "bytes": 10702
+  },
+  {
+   "path": "code/S17/scripts/backtest_atr_forecast.py",
+   "bytes": 8262
+  },
+  {
+   "path": "code/S17/scripts/backtest_combo.py",
+   "bytes": 7556
+  },
+  {
+   "path": "code/S17/scripts/backtest_gold_tick_scalper.py",
+   "bytes": 17899
+  },
+  {
+   "path": "code/S17/scripts/backtest_liquidity_sweeps.py",
+   "bytes": 7755
+  },
+  {
+   "path": "code/S17/scripts/backtest_mta_direction.py",
+   "bytes": 7256
+  },
+  {
+   "path": "code/S17/scripts/backtest_value_area.py",
+   "bytes": 8815
+  },
+  {
+   "path": "code/S17/scripts/calibrate_profile_shape.py",
+   "bytes": 6147
+  },
+  {
+   "path": "code/S17/scripts/check_account.py",
+   "bytes": 891
+  },
+  {
+   "path": "code/S17/scripts/check_bridge.py",
+   "bytes": 2056
+  },
+  {
+   "path": "code/S17/scripts/check_dom_probe.py",
+   "bytes": 3301
+  },
+  {
+   "path": "code/S17/scripts/check_kalman_ea_parity.py",
+   "bytes": 17386
+  },
+  {
+   "path": "code/S17/scripts/check_liquidity_parity.py",
+   "bytes": 6900
+  },
+  {
+   "path": "code/S17/scripts/check_regime_health.py",
+   "bytes": 4236
+  },
+  {
+   "path": "code/S17/scripts/check_volume_profile_parity.py",
+   "bytes": 7584
+  },
+  {
+   "path": "code/S17/scripts/clean_state.py",
+   "bytes": 1406
+  },
+  {
+   "path": "code/S17/scripts/close_all_positions.py",
+   "bytes": 2808
+  },
+  {
+   "path": "code/S17/scripts/convert_mt5_export.py",
+   "bytes": 5135
+  },
+  {
+   "path": "code/S17/scripts/daily_content_run.py",
+   "bytes": 2141
+  },
+  {
+   "path": "code/S17/scripts/dcb_aggressive.py",
+   "bytes": 7457
+  },
+  {
+   "path": "code/S17/scripts/dcb_validate.py",
+   "bytes": 4598
+  },
+  {
+   "path": "code/S17/scripts/debug_env.py",
+   "bytes": 700
+  },
+  {
+   "path": "code/S17/scripts/debug_mean_reversion.py",
+   "bytes": 1277
+  },
+  {
+   "path": "code/S17/scripts/debug_startup.py",
+   "bytes": 581
+  },
+  {
+   "path": "code/S17/scripts/diagnose_xauusd.py",
+   "bytes": 2201
+  },
+  {
+   "path": "code/S17/scripts/download_data.py",
+   "bytes": 2674
+  },
+  {
+   "path": "code/S17/scripts/download_historical_data.py",
+   "bytes": 7004
+  },
+  {
+   "path": "code/S17/scripts/evaluate_paper_forward.py",
+   "bytes": 13311
+  },
+  {
+   "path": "code/S17/scripts/fetch_daily_news.py",
+   "bytes": 11203
+  },
+  {
+   "path": "code/S17/scripts/fetch_dukascopy.py",
+   "bytes": 5670
+  },
+  {
+   "path": "code/S17/scripts/fetch_dukascopy_ticks.py",
+   "bytes": 5855
+  },
+  {
+   "path": "code/S17/scripts/fix_journal_broker_tz.py",
+   "bytes": 4761
+  },
+  {
+   "path": "code/S17/scripts/force_cleanup.py",
+   "bytes": 2277
+  },
+  {
+   "path": "code/S17/scripts/goldhtf_leg_information.py",
+   "bytes": 4821
+  },
+  {
+   "path": "code/S17/scripts/handcraft_weights.py",
+   "bytes": 13019
+  },
+  {
+   "path": "code/S17/scripts/health_check.py",
+   "bytes": 9301
+  },
+  {
+   "path": "code/S17/scripts/inspect_state.py",
+   "bytes": 974
+  },
+  {
+   "path": "code/S17/scripts/kronos/check_env.py",
+   "bytes": 1950
+  },
+  {
+   "path": "code/S17/scripts/kronos/kronos_cache.py",
+   "bytes": 1494
+  },
+  {
+   "path": "code/S17/scripts/kronos/kronos_forecast.py",
+   "bytes": 4446
+  },
+  {
+   "path": "code/S17/scripts/kronos/kronos_ic.py",
+   "bytes": 6202
+  },
+  {
+   "path": "code/S17/scripts/live_kalman_risk_overlay.py",
+   "bytes": 15533
+  },
+  {
+   "path": "code/S17/scripts/live_trade.py",
+   "bytes": 2572
+  },
+  {
+   "path": "code/S17/scripts/manual_trade.py",
+   "bytes": 8972
+  },
+  {
+   "path": "code/S17/scripts/mt5_dashboard.py",
+   "bytes": 16361
+  },
+  {
+   "path": "code/S17/scripts/nightly_ai_review.py",
+   "bytes": 8641
+  },
+  {
+   "path": "code/S17/scripts/orderflow_viewer.py",
+   "bytes": 14055
+  },
+  {
+   "path": "code/S17/scripts/paper_trade.py",
+   "bytes": 685
+  },
+  {
+   "path": "code/S17/scripts/plot_kalman_50k_lots.py",
+   "bytes": 3248
+  },
+  {
+   "path": "code/S17/scripts/refresh_historical_data.py",
+   "bytes": 6683
+  },
+  {
+   "path": "code/S17/scripts/research_basket_close_m1.py",
+   "bytes": 7789
+  },
+  {
+   "path": "code/S17/scripts/research_breakout_15m.py",
+   "bytes": 3628
+  },
+  {
+   "path": "code/S17/scripts/research_crypto.py",
+   "bytes": 12285
+  },
+  {
+   "path": "code/S17/scripts/research_ema200_nas.py",
+   "bytes": 9659
+  },
+  {
+   "path": "code/S17/scripts/research_ema200_v2.py",
+   "bytes": 10994
+  },
+  {
+   "path": "code/S17/scripts/research_eurusd.py",
+   "bytes": 13529
+  },
+  {
+   "path": "code/S17/scripts/research_eurusd_daily.py",
+   "bytes": 9249
+  },
+  {
+   "path": "code/S17/scripts/research_eurusd_streak.py",
+   "bytes": 5616
+  },
+  {
+   "path": "code/S17/scripts/research_fourier.py",
+   "bytes": 14315
+  },
+  {
+   "path": "code/S17/scripts/research_fx_majors.py",
+   "bytes": 14022
+  },
+  {
+   "path": "code/S17/scripts/research_gbpusd.py",
+   "bytes": 15018
+  },
+  {
+   "path": "code/S17/scripts/research_gold_macro_overlay.py",
+   "bytes": 4196
+  },
+  {
+   "path": "code/S17/scripts/research_goldhtf_entry_ablation.py",
+   "bytes": 10704
+  },
+  {
+   "path": "code/S17/scripts/research_hurst_gold.py",
+   "bytes": 5356
+  },
+  {
+   "path": "code/S17/scripts/research_hurst_strategy.py",
+   "bytes": 7971
+  },
+  {
+   "path": "code/S17/scripts/research_index_calendar.py",
+   "bytes": 4222
+  },
+  {
+   "path": "code/S17/scripts/research_index_overnight.py",
+   "bytes": 6388
+  },
+  {
+   "path": "code/S17/scripts/research_index_tuesday.py",
+   "bytes": 4792
+  },
+  {
+   "path": "code/S17/scripts/research_index_turnofmonth.py",
+   "bytes": 4331
+  },
+  {
+   "path": "code/S17/scripts/research_intraday_edge.py",
+   "bytes": 7284
+  },
+  {
+   "path": "code/S17/scripts/research_kalman_detrend.py",
+   "bytes": 17663
+  },
+  {
+   "path": "code/S17/scripts/research_kalman_liquidity.py",
+   "bytes": 9772
+  },
+  {
+   "path": "code/S17/scripts/research_kalman_situation_map.py",
+   "bytes": 12462
+  },
+  {
+   "path": "code/S17/scripts/research_lbo_frequency.py",
+   "bytes": 5942
+  },
+  {
+   "path": "code/S17/scripts/research_liquidity_race.py",
+   "bytes": 17070
+  },
+  {
+   "path": "code/S17/scripts/research_monday_drift.py",
+   "bytes": 5938
+  },
+  {
+   "path": "code/S17/scripts/research_newinstruments_calendar.py",
+   "bytes": 2838
+  },
+  {
+   "path": "code/S17/scripts/research_oil_calendar.py",
+   "bytes": 2328
+  },
+  {
+   "path": "code/S17/scripts/research_oil_thursday.py",
+   "bytes": 3008
+  },
+  {
+   "path": "code/S17/scripts/research_orb.py",
+   "bytes": 4323
+  },
+  {
+   "path": "code/S17/scripts/research_orb_eurusd.py",
+   "bytes": 2714
+  },
+  {
+   "path": "code/S17/scripts/research_pairs_ou.py",
+   "bytes": 5981
+  },
+  {
+   "path": "code/S17/scripts/research_portfolio_correlation.py",
+   "bytes": 10733
+  },
+  {
+   "path": "code/S17/scripts/research_regime_score.py",
+   "bytes": 8033
+  },
+  {
+   "path": "code/S17/scripts/research_rsi_reversal_m1.py",
+   "bytes": 12827
+  },
+  {
+   "path": "code/S17/scripts/research_session_fade.py",
+   "bytes": 5201
+  },
+  {
+   "path": "code/S17/scripts/research_squeeze_breakout.py",
+   "bytes": 9412
+  },
+  {
+   "path": "code/S17/scripts/research_squeeze_htf_gate.py",
+   "bytes": 3891
+  },
+  {
+   "path": "code/S17/scripts/research_squeeze_volume.py",
+   "bytes": 6763
+  },
+  {
+   "path": "code/S17/scripts/research_trend_continuation.py",
+   "bytes": 5011
+  },
+  {
+   "path": "code/S17/scripts/research_usdjpy_lbo.py",
+   "bytes": 5979
+  },
+  {
+   "path": "code/S17/scripts/research_vol_targeting.py",
+   "bytes": 6159
+  },
+  {
+   "path": "code/S17/scripts/research_voltarget_kalman.py",
+   "bytes": 3341
+  },
+  {
+   "path": "code/S17/scripts/research_vwap_regime.py",
+   "bytes": 6268
+  },
+  {
+   "path": "code/S17/scripts/research_vwap_reversion.py",
+   "bytes": 4495
+  },
+  {
+   "path": "code/S17/scripts/research_vwap_validate.py",
+   "bytes": 2311
+  },
+  {
+   "path": "code/S17/scripts/research_wavelet_cycle.py",
+   "bytes": 11371
+  },
+  {
+   "path": "code/S17/scripts/research_wavelet_meanrevert_funnel.py",
+   "bytes": 5470
+  },
+  {
+   "path": "code/S17/scripts/research_wavelet_scale.py",
+   "bytes": 12959
+  },
+  {
+   "path": "code/S17/scripts/reset_state.py",
+   "bytes": 1822
+  },
+  {
+   "path": "code/S17/scripts/run_sentiment_engine.py",
+   "bytes": 17696
+  },
+  {
+   "path": "code/S17/scripts/sentiment_cheatsheet.py",
+   "bytes": 5234
+  },
+  {
+   "path": "code/S17/scripts/sentiment_content.py",
+   "bytes": 15281
+  },
+  {
+   "path": "code/S17/scripts/strategy_allocator.py",
+   "bytes": 5662
+  },
+  {
+   "path": "code/S17/scripts/strategy_scorer.py",
+   "bytes": 7928
+  },
+  {
+   "path": "code/S17/scripts/sync_mt5_history.py",
+   "bytes": 6903
+  },
+  {
+   "path": "code/S17/scripts/test_breakout_configs.py",
+   "bytes": 4103
+  },
+  {
+   "path": "code/S17/scripts/test_indicators.py",
+   "bytes": 5241
+  },
+  {
+   "path": "code/S17/scripts/test_indicators_quick.py",
+   "bytes": 6927
+  },
+  {
+   "path": "code/S17/scripts/test_indicators_synthetic.py",
+   "bytes": 3892
+  },
+  {
+   "path": "code/S17/scripts/tune_dcb.py",
+   "bytes": 11276
+  },
+  {
+   "path": "code/S17/scripts/tune_dcb_freq.py",
+   "bytes": 8430
+  },
+  {
+   "path": "code/S17/scripts/validate_kalman_buygate.py",
+   "bytes": 8641
+  },
+  {
+   "path": "code/S17/scripts/validate_kalman_range.py",
+   "bytes": 8032
+  },
+  {
+   "path": "code/S17/scripts/validate_kalman_range_drop.py",
+   "bytes": 6042
+  },
+  {
+   "path": "code/S17/scripts/validate_squeeze_diversifier.py",
+   "bytes": 7041
+  },
+  {
+   "path": "code/S17/scripts/validate_squeeze_longoos.py",
+   "bytes": 7886
+  },
+  {
+   "path": "code/S17/scripts/validate_squeeze_session.py",
+   "bytes": 7661
+  },
+  {
+   "path": "code/S17/scripts/validate_trend_quality_gate.py",
+   "bytes": 6717
+  },
+  {
+   "path": "code/S17/scripts/verify_indicators.py",
+   "bytes": 1408
+  },
+  {
+   "path": "code/S17/scripts/verify_tick_data.py",
+   "bytes": 1337
+  },
+  {
+   "path": "code/S17/scripts/viz_kalman_2026.py",
+   "bytes": 11534
+  },
+  {
+   "path": "code/S17/scripts/viz_kalman_setup_2026.py",
+   "bytes": 9742
+  },
+  {
+   "path": "code/S17/scripts/volatility_monitor.py",
+   "bytes": 11550
+  },
+  {
+   "path": "code/S17/scripts/weekly_ai_review.py",
+   "bytes": 8941
+  },
+  {
+   "path": "code/S17/scripts/weekly_pr.py",
+   "bytes": 6041
+  },
+  {
+   "path": "code/S17/scripts/weekly_report.py",
+   "bytes": 14292
+  },
+  {
+   "path": "code/S17/src/__init__.py",
+   "bytes": 19
+  },
+  {
+   "path": "code/S17/src/backtest/__init__.py",
+   "bytes": 486
+  },
+  {
+   "path": "code/S17/src/backtest/fill_model.py",
+   "bytes": 8526
+  },
+  {
+   "path": "code/S17/src/backtest/grid_loader.py",
+   "bytes": 8652
+  },
+  {
+   "path": "code/S17/src/backtest/metrics.py",
+   "bytes": 7591
+  },
+  {
+   "path": "code/S17/src/backtest/news_replay.py",
+   "bytes": 6394
+  },
+  {
+   "path": "code/S17/src/backtest/report.py",
+   "bytes": 14868
+  },
+  {
+   "path": "code/S17/src/backtest/tiered_retune.py",
+   "bytes": 16567
+  },
+  {
+   "path": "code/S17/src/backtest/walk_forward.py",
+   "bytes": 8850
+  },
+  {
+   "path": "code/S17/src/backtest/walk_forward_driver.py",
+   "bytes": 13038
+  },
+  {
+   "path": "code/S17/src/connectors/__init__.py",
+   "bytes": 26
+  },
+  {
+   "path": "code/S17/src/connectors/heartbeat.py",
+   "bytes": 7251
+  },
+  {
+   "path": "code/S17/src/core/__init__.py",
+   "bytes": 39
+  },
+  {
+   "path": "code/S17/src/core/constants.py",
+   "bytes": 8921
+  },
+  {
+   "path": "code/S17/src/core/exceptions.py",
+   "bytes": 12776
+  },
+  {
+   "path": "code/S17/src/core/session_manager.py",
+   "bytes": 5237
+  },
+  {
+   "path": "code/S17/src/core/types.py",
+   "bytes": 16458
+  },
+  {
+   "path": "code/S17/src/cycles/__init__.py",
+   "bytes": 214
+  },
+  {
+   "path": "code/S17/src/cycles/causal_dwt.py",
+   "bytes": 5688
+  },
+  {
+   "path": "code/S17/src/cycles/correlation.py",
+   "bytes": 3304
+  },
+  {
+   "path": "code/S17/src/cycles/cycle_tracker.py",
+   "bytes": 7943
+  },
+  {
+   "path": "code/S17/src/cycles/goertzel.py",
+   "bytes": 4866
+  },
+  {
+   "path": "code/S17/src/cycles/regime.py",
+   "bytes": 4641
+  },
+  {
+   "path": "code/S17/src/cycles/spectral.py",
+   "bytes": 8177
+  },
+  {
+   "path": "code/S17/src/cycles/validation.py",
+   "bytes": 1668
+  },
+  {
+   "path": "code/S17/src/data/__init__.py",
+   "bytes": 951
+  },
+  {
+   "path": "code/S17/src/data/candle_store.py",
+   "bytes": 5131
+  },
+  {
+   "path": "code/S17/src/data/data_validator.py",
+   "bytes": 4234
+  },
+  {
+   "path": "code/S17/src/data/news_filter.py",
+   "bytes": 4206
+  },
+  {
+   "path": "code/S17/src/data/session_tagger.py",
+   "bytes": 1272
+  },
+  {
+   "path": "code/S17/src/data/tick_handler.py",
+   "bytes": 1480
+  },
+  {
+   "path": "code/S17/src/execution/__init__.py",
+   "bytes": 268
+  },
+  {
+   "path": "code/S17/src/execution/fill_handler.py",
+   "bytes": 4505
+  },
+  {
+   "path": "code/S17/src/execution/order_manager.py",
+   "bytes": 4749
+  },
+  {
+   "path": "code/S17/src/indicators/__init__.py",
+   "bytes": 365
+  },
+  {
+   "path": "code/S17/src/indicators/kalman.py",
+   "bytes": 10965
+  },
+  {
+   "path": "code/S17/src/indicators/ou_model.py",
+   "bytes": 2483
+  },
+  {
+   "path": "code/S17/src/indicators/volatility.py",
+   "bytes": 1368
+  },
+  {
+   "path": "code/S17/src/microstructure/__init__.py",
+   "bytes": 0
+  },
+  {
+   "path": "code/S17/src/microstructure/features.py",
+   "bytes": 10188
+  },
+  {
+   "path": "code/S17/src/microstructure/forward_returns.py",
+   "bytes": 5547
+  },
+  {
+   "path": "code/S17/src/microstructure/liquidity_race.py",
+   "bytes": 9379
+  },
+  {
+   "path": "code/S17/src/microstructure/live_feed.py",
+   "bytes": 10696
+  },
+  {
+   "path": "code/S17/src/microstructure/live_marks.py",
+   "bytes": 8111
+  },
+  {
+   "path": "code/S17/src/microstructure/pool_gate.py",
+   "bytes": 2194
+  },
+  {
+   "path": "code/S17/src/microstructure/profile_context.py",
+   "bytes": 6212
+  },
+  {
+   "path": "code/S17/src/microstructure/squeeze_volume.py",
+   "bytes": 4981
+  },
+  {
+   "path": "code/S17/src/microstructure/tp_overlay.py",
+   "bytes": 3073
+  },
+  {
+   "path": "code/S17/src/microstructure/volume_profile.py",
+   "bytes": 16875
+  },
+  {
+   "path": "code/S17/src/monitoring/__init__.py",
+   "bytes": 294
+  },
+  {
+   "path": "code/S17/src/monitoring/atr_forecast.py",
+   "bytes": 14053
+  },
+  {
+   "path": "code/S17/src/monitoring/liquidity_levels.py",
+   "bytes": 11926
+  },
+  {
+   "path": "code/S17/src/monitoring/logger.py",
+   "bytes": 5250
+  },
+  {
+   "path": "code/S17/src/monitoring/manual_position_tracker.py",
+   "bytes": 4597
+  },
+  {
+   "path": "code/S17/src/monitoring/manual_trade_monitor.py",
+   "bytes": 8404
+  },
+  {
+   "path": "code/S17/src/monitoring/performance_dashboard.py",
+   "bytes": 13992
+  },
+  {
+   "path": "code/S17/src/monitoring/trade_journal.py",
+   "bytes": 16649
+  },
+  {
+   "path": "code/S17/src/monitoring/value_area.py",
+   "bytes": 5323
+  },
+  {
+   "path": "code/S17/src/monitoring/volatility_monitor.py",
+   "bytes": 8932
+  },
+  {
+   "path": "code/S17/src/optimization/__init__.py",
+   "bytes": 149
+  },
+  {
+   "path": "code/S17/src/optimization/bayesian.py",
+   "bytes": 2554
+  },
+  {
+   "path": "code/S17/src/optimization/genetic.py",
+   "bytes": 6292
+  },
+  {
+   "path": "code/S17/src/portfolio/__init__.py",
+   "bytes": 416
+  },
+  {
+   "path": "code/S17/src/portfolio/pnl_calculator.py",
+   "bytes": 2511
+  },
+  {
+   "path": "code/S17/src/portfolio/position_tracker.py",
+   "bytes": 2718
+  },
+  {
+   "path": "code/S17/src/portfolio/reconciliation.py",
+   "bytes": 3371
+  },
+  {
+   "path": "code/S17/src/risk/__init__.py",
+   "bytes": 694
+  },
+  {
+   "path": "code/S17/src/risk/circuit_breaker.py",
+   "bytes": 3224
+  },
+  {
+   "path": "code/S17/src/risk/drawdown_tracker.py",
+   "bytes": 1735
+  },
+  {
+   "path": "code/S17/src/risk/exposure_manager.py",
+   "bytes": 5570
+  },
+  {
+   "path": "code/S17/src/risk/kelly.py",
+   "bytes": 2138
+  },
+  {
+   "path": "code/S17/src/risk/kill_switch.py",
+   "bytes": 3296
+  },
+  {
+   "path": "code/S17/src/risk/position_sizer.py",
+   "bytes": 5386
+  },
+  {
+   "path": "code/S17/src/risk/trailing_stop_manager.py",
+   "bytes": 16209
+  },
+  {
+   "path": "code/S17/src/risk/volatility_breaker.py",
+   "bytes": 4456
+  },
+  {
+   "path": "code/S17/src/sentiment/__init__.py",
+   "bytes": 1114
+  },
+  {
+   "path": "code/S17/src/sentiment/decision.py",
+   "bytes": 7697
+  },
+  {
+   "path": "code/S17/src/sentiment/gss.py",
+   "bytes": 10365
+  },
+  {
+   "path": "code/S17/src/sentiment/notify.py",
+   "bytes": 5097
+  },
+  {
+   "path": "code/S17/src/sentiment/opportunity.py",
+   "bytes": 3067
+  },
+  {
+   "path": "code/S17/src/sentiment/paper_broker.py",
+   "bytes": 7119
+  },
+  {
+   "path": "code/S17/src/sentiment/store.py",
+   "bytes": 4334
+  },
+  {
+   "path": "code/S17/src/sentiment/technical.py",
+   "bytes": 7022
+  },
+  {
+   "path": "code/S17/src/signals/__init__.py",
+   "bytes": 83
+  },
+  {
+   "path": "code/S17/src/signals/regime_switch.py",
+   "bytes": 2740
+  },
+  {
+   "path": "code/S17/src/state/__init__.py",
+   "bytes": 216
+  },
+  {
+   "path": "code/S17/src/state/state_store.py",
+   "bytes": 5735
+  },
+  {
+   "path": "code/S17/src/strategies/base_strategy.py",
+   "bytes": 8031
+  },
+  {
+   "path": "code/S17/src/strategies/bos_structure_strategy.py",
+   "bytes": 15936
+  },
+  {
+   "path": "code/S17/src/strategies/index_overnight_strategy.py",
+   "bytes": 6575
+  },
+  {
+   "path": "code/S17/src/strategies/london_breakout_strategy.py",
+   "bytes": 5707
+  },
+  {
+   "path": "code/S17/src/strategies/monday_drift_strategy.py",
+   "bytes": 6356
+  },
+  {
+   "path": "code/S17/src/strategies/opening_range_breakout_strategy.py",
+   "bytes": 10931
+  },
+  {
+   "path": "code/S17/src/strategies/squeeze_breakout_strategy.py",
+   "bytes": 11877
+  },
+  {
+   "path": "code/S17/src/strategies/stoch_pullback_strategy.py",
+   "bytes": 10405
+  },
+  {
+   "path": "code/S17/src/strategies/strategy_allowlist.py",
+   "bytes": 3359
+  },
+  {
+   "path": "code/S17/src/strategies/strategy_manager.py",
+   "bytes": 8525
+  },
+  {
+   "path": "code/S17/src/strategies/symbol_reconciler.py",
+   "bytes": 5965
+  },
+  {
+   "path": "code/S17/src/strategies/wednesday_drift_strategy.py",
+   "bytes": 5257
+  },
+  {
+   "path": "code/S17/src/validation/__init__.py",
+   "bytes": 184
+  },
+  {
+   "path": "code/S17/src/validation/monte_carlo.py",
+   "bytes": 2767
+  },
+  {
+   "path": "code/S17/src/validation/walk_forward.py",
+   "bytes": 4578
+  },
+  {
+   "path": "code/S17/test_min_stops.py",
+   "bytes": 716
+  },
+  {
+   "path": "code/S17/tests/__init__.py",
+   "bytes": 40
+  },
+  {
+   "path": "code/S17/tests/integration/README.md",
+   "bytes": 5115
+  },
+  {
+   "path": "code/S17/tests/integration/__init__.py",
+   "bytes": 33
+  },
+  {
+   "path": "code/S17/tests/integration/conftest.py",
+   "bytes": 1363
+  },
+  {
+   "path": "code/S17/tests/integration/test_execution_engine.py",
+   "bytes": 4225
+  },
+  {
+   "path": "code/S17/tests/integration/test_mt5_connector.py",
+   "bytes": 14100
+  },
+  {
+   "path": "code/S17/tests/integration/test_portfolio_engine.py",
+   "bytes": 4866
+  },
+  {
+   "path": "code/S17/tests/integration/test_state_manager.py",
+   "bytes": 3833
+  },
+  {
+   "path": "code/S17/tests/test_manual_position_tracker.py",
+   "bytes": 6378
+  },
+  {
+   "path": "code/S17/tests/unit/test_backtest_regime_column.py",
+   "bytes": 5344
+  },
+  {
+   "path": "code/S17/tests/unit/test_bos_structure.py",
+   "bytes": 6114
+  },
+  {
+   "path": "code/S17/tests/unit/test_budget_sl_rr_tp.py",
+   "bytes": 8560
+  },
+  {
+   "path": "code/S17/tests/unit/test_causal_dwt.py",
+   "bytes": 5001
+  },
+  {
+   "path": "code/S17/tests/unit/test_check_dom_probe.py",
+   "bytes": 1878
+  },
+  {
+   "path": "code/S17/tests/unit/test_correlation_guard.py",
+   "bytes": 3579
+  },
+  {
+   "path": "code/S17/tests/unit/test_cycle_causality.py",
+   "bytes": 6179
+  },
+  {
+   "path": "code/S17/tests/unit/test_cycle_correlation.py",
+   "bytes": 3678
+  },
+  {
+   "path": "code/S17/tests/unit/test_cycle_regime.py",
+   "bytes": 4296
+  },
+  {
+   "path": "code/S17/tests/unit/test_cycle_tracker.py",
+   "bytes": 5456
+  },
+  {
+   "path": "code/S17/tests/unit/test_decay_floor.py",
+   "bytes": 3775
+  },
+  {
+   "path": "code/S17/tests/unit/test_engine_time_stop_plumbing.py",
+   "bytes": 4531
+  },
+  {
+   "path": "code/S17/tests/unit/test_ensemble_engine.py",
+   "bytes": 4874
+  },
+  {
+   "path": "code/S17/tests/unit/test_fetch_dukascopy_ticks.py",
+   "bytes": 2167
+  },
+  {
+   "path": "code/S17/tests/unit/test_fill_model.py",
+   "bytes": 5045
+  },
+  {
+   "path": "code/S17/tests/unit/test_forward_returns.py",
+   "bytes": 8957
+  },
+  {
+   "path": "code/S17/tests/unit/test_goertzel.py",
+   "bytes": 3771
+  },
+  {
+   "path": "code/S17/tests/unit/test_goldhtf_ablation_flags.py",
+   "bytes": 2787
+  },
+  {
+   "path": "code/S17/tests/unit/test_goldhtf_ablation_zone.py",
+   "bytes": 853
+  },
+  {
+   "path": "code/S17/tests/unit/test_goldhtf_control_stats.py",
+   "bytes": 3828
+  },
+  {
+   "path": "code/S17/tests/unit/test_goldhtf_entry_ablation.py",
+   "bytes": 4606
+  },
+  {
+   "path": "code/S17/tests/unit/test_goldhtf_leg_information.py",
+   "bytes": 6444
+  },
+  {
+   "path": "code/S17/tests/unit/test_gss.py",
+   "bytes": 4618
+  },
+  {
+   "path": "code/S17/tests/unit/test_handcraft_weights.py",
+   "bytes": 3111
+  },
+  {
+   "path": "code/S17/tests/unit/test_index_overnight.py",
+   "bytes": 4979
+  },
+  {
+   "path": "code/S17/tests/unit/test_indicators.py",
+   "bytes": 10512
+  },
+  {
+   "path": "code/S17/tests/unit/test_instruct_modules.py",
+   "bytes": 15221
+  },
+  {
+   "path": "code/S17/tests/unit/test_kronos_cache.py",
+   "bytes": 1932
+  },
+  {
+   "path": "code/S17/tests/unit/test_kronos_ic.py",
+   "bytes": 2943
+  },
+  {
+   "path": "code/S17/tests/unit/test_kronos_windows.py",
+   "bytes": 725
+  },
+  {
+   "path": "code/S17/tests/unit/test_liquidity_parity.py",
+   "bytes": 8187
+  },
+  {
+   "path": "code/S17/tests/unit/test_live_feed.py",
+   "bytes": 6717
+  },
+  {
+   "path": "code/S17/tests/unit/test_live_marks.py",
+   "bytes": 7314
+  },
+  {
+   "path": "code/S17/tests/unit/test_load_symbols_broker_spec.py",
+   "bytes": 6292
+  },
+  {
+   "path": "code/S17/tests/unit/test_local_trend_kalman_dt.py",
+   "bytes": 2976
+  },
+  {
+   "path": "code/S17/tests/unit/test_london_breakout.py",
+   "bytes": 6232
+  },
+  {
+   "path": "code/S17/tests/unit/test_metrics_r.py",
+   "bytes": 3389
+  },
+  {
+   "path": "code/S17/tests/unit/test_microstructure_features.py",
+   "bytes": 8320
+  },
+  {
+   "path": "code/S17/tests/unit/test_monday_drift.py",
+   "bytes": 5038
+  },
+  {
+   "path": "code/S17/tests/unit/test_news_replay.py",
+   "bytes": 4858
+  },
+  {
+   "path": "code/S17/tests/unit/test_notify.py",
+   "bytes": 1487
+  },
+  {
+   "path": "code/S17/tests/unit/test_opportunity.py",
+   "bytes": 2480
+  },
+  {
+   "path": "code/S17/tests/unit/test_paper_broker.py",
+   "bytes": 2127
+  },
+  {
+   "path": "code/S17/tests/unit/test_pool_gate.py",
+   "bytes": 5286
+  },
+  {
+   "path": "code/S17/tests/unit/test_position_sizer.py",
+   "bytes": 3296
+  },
+  {
+   "path": "code/S17/tests/unit/test_profile_context.py",
+   "bytes": 9255
+  },
+  {
+   "path": "code/S17/tests/unit/test_quote_staleness.py",
+   "bytes": 3015
+  },
+  {
+   "path": "code/S17/tests/unit/test_regime_classifier.py",
+   "bytes": 15789
+  },
+  {
+   "path": "code/S17/tests/unit/test_register_position_context.py",
+   "bytes": 3669
+  },
+  {
+   "path": "code/S17/tests/unit/test_report.py",
+   "bytes": 6098
+  },
+  {
+   "path": "code/S17/tests/unit/test_risk_processor_overlay.py",
+   "bytes": 6262
+  },
+  {
+   "path": "code/S17/tests/unit/test_sentiment_engine.py",
+   "bytes": 3634
+  },
+  {
+   "path": "code/S17/tests/unit/test_sentiment_feeds.py",
+   "bytes": 4322
+  },
+  {
+   "path": "code/S17/tests/unit/test_simulation_time_stop.py",
+   "bytes": 3776
+  },
+  {
+   "path": "code/S17/tests/unit/test_spectral.py",
+   "bytes": 4949
+  },
+  {
+   "path": "code/S17/tests/unit/test_squeeze_breakout.py",
+   "bytes": 7397
+  },
+  {
+   "path": "code/S17/tests/unit/test_squeeze_volume.py",
+   "bytes": 6370
+  },
+  {
+   "path": "code/S17/tests/unit/test_stoch_pullback.py",
+   "bytes": 6372
+  },
+  {
+   "path": "code/S17/tests/unit/test_strategies.py",
+   "bytes": 14618
+  },
+  {
+   "path": "code/S17/tests/unit/test_strategy_allowlist.py",
+   "bytes": 3010
+  },
+  {
+   "path": "code/S17/tests/unit/test_symbol_reconciler.py",
+   "bytes": 4059
+  },
+  {
+   "path": "code/S17/tests/unit/test_tiered_retune_escalation.py",
+   "bytes": 5892
+  },
+  {
+   "path": "code/S17/tests/unit/test_tp_overlay.py",
+   "bytes": 3942
+  },
+  {
+   "path": "code/S17/tests/unit/test_trailing_stop_manager.py",
+   "bytes": 5299
+  },
+  {
+   "path": "code/S17/tests/unit/test_volatility_breaker.py",
+   "bytes": 2779
+  },
+  {
+   "path": "code/S17/tests/unit/test_volatility_monitor.py",
+   "bytes": 5577
+  },
+  {
+   "path": "code/S17/tests/unit/test_walk_forward_driver.py",
+   "bytes": 6815
+  },
+  {
+   "path": "code/S17/tests/unit/test_wednesday_drift.py",
+   "bytes": 3531
+  },
+  {
+   "path": "code/S18/ExpertAdvisory.py",
+   "bytes": 36724
+  },
+  {
+   "path": "code/S18/LICENSE",
+   "bytes": 11357
+  },
+  {
+   "path": "code/S18/README.md",
+   "bytes": 1816
+  },
+  {
+   "path": "code/S19/ExtractTrades.py",
+   "bytes": 1973
+  },
+  {
+   "path": "code/S19/LICENSE",
+   "bytes": 1064
+  },
+  {
+   "path": "code/S19/README.md",
+   "bytes": 6323
+  },
+  {
+   "path": "code/S19/TradeSimulation.py",
+   "bytes": 7701
+  },
+  {
+   "path": "code/S20/LICENSE",
+   "bytes": 1070
+  },
+  {
+   "path": "code/S20/README.md",
+   "bytes": 7839
+  },
+  {
+   "path": "code/S20/conftest.py",
+   "bytes": 0
+  },
+  {
+   "path": "code/S20/garb/__init__.py",
+   "bytes": 77
+  },
+  {
+   "path": "code/S20/garb/analysis.py",
+   "bytes": 7412
+  },
+  {
+   "path": "code/S20/garb/backtest.py",
+   "bytes": 12591
+  },
+  {
+   "path": "code/S20/garb/data.py",
+   "bytes": 7655
+  },
+  {
+   "path": "code/S20/run_study.py",
+   "bytes": 5009
+  },
+  {
+   "path": "code/S20/tests/test_backtest.py",
+   "bytes": 3759
+  },
+  {
+   "path": "code/S21/LICENSE",
+   "bytes": 1061
+  },
+  {
+   "path": "code/S21/README.md",
+   "bytes": 3239
+  },
+  {
+   "path": "code/S21/tools/prop_challenge_sim.py",
+   "bytes": 7038
+  },
+  {
+   "path": "code/S22/LICENSE",
+   "bytes": 1071
+  },
+  {
+   "path": "code/S22/README.md",
+   "bytes": 1069
+  },
+  {
+   "path": "code/S22/experiments/__init__.py",
+   "bytes": 1
+  },
+  {
+   "path": "code/S22/experiments/mean_reversion.py",
+   "bytes": 1852
+  },
+  {
+   "path": "code/S22/experiments/momentum.py",
+   "bytes": 1800
+  },
+  {
+   "path": "code/S22/experiments/moving_average.py",
+   "bytes": 1762
+  },
+  {
+   "path": "code/S22/src/__init__.py",
+   "bytes": 1
+  },
+  {
+   "path": "code/S22/src/backtest.py",
+   "bytes": 657
+  },
+  {
+   "path": "code/S22/src/data.py",
+   "bytes": 871
+  },
+  {
+   "path": "code/S22/src/metrics.py",
+   "bytes": 2595
+  },
+  {
+   "path": "code/S22/src/signals.py",
+   "bytes": 1576
+  },
+  {
+   "path": "code/S22/src/transaction_costs.py",
+   "bytes": 2129
+  },
+  {
+   "path": "code/S23/01_buy_and_hold.py",
+   "bytes": 1287
+  },
+  {
+   "path": "code/S23/02_signal.py",
+   "bytes": 1229
+  },
+  {
+   "path": "code/S23/03_backtest.py",
+   "bytes": 3409
+  },
+  {
+   "path": "code/S23/LICENSE",
+   "bytes": 1071
+  },
+  {
+   "path": "code/S23/README.md",
+   "bytes": 1558
+  },
+  {
+   "path": "code/S25/LICENSE",
+   "bytes": 1073
+  },
+  {
+   "path": "code/S25/README.md",
+   "bytes": 6658
+  },
+  {
+   "path": "code/S25/data/README.md",
+   "bytes": 1946
+  },
+  {
+   "path": "code/S25/src/zarattini_intraday_momentum.py",
+   "bytes": 17008
+  },
+  {
+   "path": "code/S25/src/zarattini_paper_analysis.py",
+   "bytes": 12377
+  },
+  {
+   "path": "danh_sach_ngan.csv",
+   "bytes": 20087
+  }
+ ],
+ "notes": "41 muc co file chay duoc; ma chep kem chi khi giay phep ro; MQL5 chi lien ket do CDN chan; khong EA crack/tra phi."
+}
