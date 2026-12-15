@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0118",
+  "alias": "muse02",
+  "job_type": "dang-the-dinh-luong-manh-phai",
+  "started_at": "2026-12-16T04:05:00+07:00",
+  "finished_at": "2026-12-16T04:16:30+07:00",
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 6356,
+      "sha256": "54d4a6a40d9f3568dee62286fa2b5c37c0955a3f883adc7818de2f29991584fe"
+    },
+    {
+      "path": "CHI_SO_DANG_THE.csv",
+      "bytes": 18994,
+      "sha256": "b22b15409b7f826dc2a0d1f5631ab45f61b3eb35b1a15a3f2f232361bccc1718"
+    },
+    {
+      "path": "CHI_SO_TRUOC.csv",
+      "bytes": 15646,
+      "sha256": "f618d284b6856185ec0babde75cf8827562f43ff0e01d3c9a4d25415c3133901"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 13847,
+      "sha256": "30667b33d9ffeb966af8d6bb717c7466c4a90a48f209b577aee9f40b21c26728"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 1782,
+      "sha256": "6e26cbda947e7a066e5124536c0db241fc62886ec380bef70ef1b7d499e3f441"
+    },
+    {
+      "path": "KET_QUA_THAT.csv",
+      "bytes": 99737,
+      "sha256": "e20b3c583125203bf449e793622ea1b5f0214344ce7f22dcf0834e8f6a2d460f"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 3797,
+      "sha256": "c5160592f7f24e4a6534eaf4a5de2eaf6b2dece5568f12f1728ff8f2cac53252"
+    },
+    {
+      "path": "KIEM_DINH.md",
+      "bytes": 8497,
+      "sha256": "55dad8d4f4017aad971260416c714289f06eed83ea068096748c3d7bc3de74fb"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 2892,
+      "sha256": "9b7a838d24b972982f3e32adb85249be3581e8477a8ff27f45bdbdb3842db508"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 2757,
+      "sha256": "26be6bd41c76b167e12342ecd3fe46233c8956253a3e5abfa197161e9eaec17a"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 2057,
+      "sha256": "3b825915ffde821ba81044c7ab56295cd3d133938b55cf6cf5918177eb445c3f"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 5583,
+      "sha256": "4d61c7a2446e1829bd8ed166ffaacfba0360d4b4bff1951e68bd998073217f90"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 2849,
+      "sha256": "cfce07ea996852c92cac7e9e219d798eb499e7045cf48f05378b0f4c41d038b6"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 3097,
+      "sha256": "d6d247374bba49254e98dae0db3e846c9d6ccb23a139b280115e25ebb4bc2626"
+    },
+    {
+      "path": "scripts/dang_the.py",
+      "bytes": 6949,
+      "sha256": "b4d49e04b659fc2aad17fc435e264557a2648a56612846af5423181d1a636bea"
+    }
+  ]
+}
