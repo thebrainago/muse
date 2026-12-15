@@ -1,0 +1,113 @@
+ma_nguoi,bo_ca,ma_goc,ten,gioi,ngay_sinh,co_gio,tu_tru,THE,DUNG,R,diem_quan_sat,diem_an,CHE_THAN,du_doan_H1,du_doan_H2,du_doan_H3
+P001,J0084,NV01,Ho Chi Minh,nam,1890-05-19,KHONG,Canh Dần / Tân Tỵ / Canh Tý / -,5.28,4.15,0.4401,2.0,0.75,1,KHONG,CO,KHONG
+P002,J0084,NV02,Vo Nguyen Giap,nam,1911-08-25,KHONG,Tân Hợi / Bính Thân / Đinh Mão / -,4.55,4.9,0.5185,1.75,2.4,0,KHONG,KHONG,KHONG
+P003,J0084,NV03,Phan Boi Chau,nam,1867-12-26,KHONG,Đinh Mão / Nhâm Tý / Canh Thìn / -,2.3,6.87,0.7492,1.0,1.15,0,CO,KHONG,CO
+P004,J0084,NV04,Phan Chau Trinh,nam,1872-09-09,KHONG,Nhâm Thân / Kỷ Dậu / Kỷ Mùi / -,4.605,5.045,0.5228,0.345,0.575,0,KHONG,KHONG,KHONG
+P005,J0084,NV05,Ton Trung Son,nam,1866-11-12,KHONG,Bính Dần / Kỷ Hợi / Tân Mão / -,2.65,7.85,0.7476,1.7,1.5,0,CO,KHONG,CO
+P006,J0084,NV06,Tuong Gioi Thach,nam,1887-10-31,KHONG,Đinh Hợi / Canh Tuất / Kỷ Tỵ / -,5.525,3.525,0.3895,0.5,2.3,0,KHONG,KHONG,KHONG
+P007,J0084,NV07,Mao Trach Dong,nam,1893-12-26,KHONG,Quý Tỵ / Giáp Tý / Đinh Dậu / -,3.38,5.4,0.615,2.7,1.0,1,CO,CO,CO
+P008,J0084,NV08,Dang Tieu Binh,nam,1904-08-22,KHONG,Giáp Thìn / Nhâm Thân / Mậu Tý / -,2.83,8.1,0.7411,1.7,0.0,0,CO,KHONG,CO
+P009,J0084,NV09,Napoleon Bonaparte,nam,1769-08-15,KHONG,Kỷ Sửu / Nhâm Thân / Giáp Ngọ / -,3.6,6.175,0.6317,1.8,2.45,0,CO,KHONG,CO
+P010,J0084,NV10,Abraham Lincoln,nam,1809-02-12,KHONG,Kỷ Tỵ / Bính Dần / Kỷ Mùi / -,8.505,2.345,0.2161,1.845,4.025,0,KHONG,KHONG,KHONG
+P011,J0084,NV11,Winston Churchill,nam,1874-11-30,KHONG,Giáp Tuất / Ất Hợi / Tân Mão / -,2.88,7.35,0.7185,0.8,1.0,0,CO,KHONG,CO
+P012,J0084,NV12,Charles de Gaulle,nam,1890-11-22,KHONG,Canh Dần / Đinh Hợi / Đinh Mùi / -,6.65,3.95,0.3726,1.5,2.995,0,KHONG,KHONG,KHONG
+P013,J0084,NV13,Mahatma Gandhi,nam,1869-10-02,KHONG,Kỷ Tỵ / Quý Dậu / Bính Dần / -,5.105,5.595,0.5229,1.0,1.15,0,KHONG,KHONG,KHONG
+P014,J0084,NV14,Indira Gandhi,nu,1917-11-19,KHONG,Đinh Tỵ / Tân Hợi / Ất Sửu / -,4.205,5.595,0.5709,2.445,2.075,1,CO,CO,CO
+P015,J0084,NV15,Nelson Mandela,nam,1918-07-18,KHONG,Mậu Ngọ / Kỷ Mùi / Bính Dần / -,7.055,4.745,0.4021,0.0,1.6,0,KHONG,KHONG,KHONG
+P016,J0085,NV01,John D. Rockefeller,nam,1839-07-08,KHONG,Kỷ Hợi / Tân Mùi / Nhâm Tuất / -,5.155,6.295,0.5498,3.85,1.775,1,KHONG,CO,KHONG
+P017,J0085,NV02,Henry Ford,nam,1863-07-30,KHONG,Quý Hợi / Kỷ Mùi / Canh Dần / -,4.195,6.525,0.6087,1.325,3.045,0,CO,KHONG,CO
+P018,J0085,NV03,Steve Jobs,nam,1955-02-24,KHONG,Ất Mùi / Mậu Dần / Bính Thìn / -,6.705,4.145,0.382,0.345,4.075,0,KHONG,KHONG,KHONG
+P019,J0085,NV04,Bill Gates,nam,1955-10-28,KHONG,Ất Mùi / Bính Tuất / Nhâm Tuất / -,2.475,7.645,0.7554,3.65,1.325,1,CO,CO,CO
+P020,J0085,NV05,Albert Einstein,nam,1879-03-14,KHONG,Kỷ Mão / Đinh Mão / Bính Thân / -,4.65,3.27,0.4129,0.575,2.5,0,KHONG,KHONG,KHONG
+P021,J0085,NV06,Marie Curie,nu,1867-11-07,KHONG,Đinh Mão / Canh Tuất / Tân Mão / -,4.83,4.3,0.471,2.15,1.5,1,KHONG,CO,KHONG
+P022,J0085,NV07,Thomas Edison,nam,1847-02-11,KHONG,Đinh Mùi / Nhâm Dần / Đinh Sửu / -,5.63,3.72,0.3979,1.775,1.8,0,KHONG,KHONG,KHONG
+P023,J0085,NV08,Stephen Hawking,nam,1942-01-08,KHONG,Tân Tỵ / Tân Sửu / Tân Dậu / -,10.18,1.75,0.1467,1.0,1.8,0,KHONG,KHONG,KHONG
+P024,J0085,NV09,Pablo Picasso,nam,1881-10-25,KHONG,Tân Tỵ / Mậu Tuất / Nhâm Thìn / -,4.175,5.175,0.5535,3.15,2.45,1,CO,CO,CO
+P025,J0085,NV10,Marilyn Monroe,nu,1926-06-01,KHONG,Bính Dần / Quý Tỵ / Tân Dậu / -,5.78,5.2,0.4736,3.2,0.75,1,KHONG,CO,KHONG
+P026,J0085,NV11,Trinh Cong Son,nam,1939-02-28,KHONG,Kỷ Mão / Bính Dần / Bính Thân / -,5.83,3.22,0.3558,0.575,2.5,0,KHONG,KHONG,KHONG
+P027,J0085,NV12,Xuan Quynh,nu,1942-10-06,KHONG,Nhâm Ngọ / Kỷ Dậu / Nhâm Thìn / -,4.925,4.425,0.4733,2.85,2.0,1,KHONG,CO,KHONG
+P028,J0085,NV13,Muhammad Ali,nam,1942-01-17,KHONG,Tân Tỵ / Tân Sửu / Canh Ngọ / -,7.505,3.4,0.3118,2.65,2.375,1,KHONG,CO,KHONG
+P029,J0085,NV14,Pele,nam,1940-10-23,KHONG,Canh Thìn / Bính Tuất / Kỷ Hợi / -,4.53,4.475,0.4969,1.075,1.65,0,KHONG,KHONG,KHONG
+P030,J0085,NV15,Margaret Thatcher,nu,1925-10-13,KHONG,Ất Sửu / Bính Tuất / Canh Ngọ / -,5.505,5.05,0.4784,3.55,3.075,1,KHONG,CO,KHONG
+P031,J0085,NV16,Coco Chanel,nu,1883-08-19,KHONG,Quý Mùi / Canh Thân / Ất Mùi / -,3.975,6.375,0.6159,2.7,1.95,1,CO,CO,CO
+P032,J0107,NV01,Martin Luther King Jr.,nam,1929-01-15,CO,Mậu Thìn / Ất Sửu / Canh Thân / Nhâm Ngọ,8.6,6.255,0.4211,1.15,4.62,0,KHONG,KHONG,KHONG
+P033,J0107,NV02,Anne Frank,nu,1929-06-12,CO,Kỷ Tỵ / Canh Ngọ / Mậu Tý / Bính Thìn,9.66,4.02,0.2939,0.575,3.88,0,KHONG,KHONG,KHONG
+P034,J0107,NV03,Salvador Dali,nam,1904-05-11,CO,Giáp Thìn / Kỷ Tỵ / Ất Tỵ / Canh Thìn,4.3,9.5,0.6884,2.705,0.645,1,CO,CO,CO
+P035,J0107,NV04,Simone de Beauvoir,nu,1908-01-09,CO,Đinh Mùi / Quý Sửu / Quý Hợi / Giáp Dần,5.43,8.425,0.6081,1.845,0.45,0,CO,KHONG,CO
+P036,J0107,NV05,Ernest Hemingway,nam,1899-07-21,CO,Kỷ Hợi / Tân Mùi / Canh Dần / Canh Thìn,7.495,6.745,0.4737,1.325,4.195,0,KHONG,KHONG,KHONG
+P037,J0107,NV06,Charles Darwin,nam,1809-02-12,KHONG,Kỷ Tỵ / Bính Dần / Kỷ Mùi / -,8.505,2.345,0.2161,1.845,4.025,0,KHONG,KHONG,KHONG
+P038,J0107,NV07,John F. Kennedy,nam,1917-05-29,KHONG,Đinh Tỵ / Ất Tỵ / Tân Mùi / -,4.53,6.32,0.5825,4.775,1.9,1,CO,CO,CO
+P039,J0107,NV08,Vincent van Gogh,nam,1853-03-30,KHONG,Quý Sửu / Ất Mão / Bính Thân / -,3.85,5.07,0.5684,2.275,2.7,0,CO,KHONG,CO
+P040,J0107,NV09,Edith Piaf,nu,1915-12-19,CO,Ất Mão / Mậu Tý / Giáp Thân / Đinh Mão,7.555,3.845,0.3373,1.15,2.825,0,KHONG,KHONG,KHONG
+P041,J0107,NV10,Walt Disney,nam,1901-12-05,KHONG,Tân Sửu / Kỷ Hợi / Đinh Tỵ / -,2.78,7.02,0.7163,2.0,0.75,1,CO,CO,CO
+P042,J0107,NV11,Franklin D. Roosevelt,nam,1882-01-30,CO,Tân Tỵ / Tân Sửu / Kỷ Tỵ / Giáp Tuất,7.17,6.8,0.4868,1.15,2.495,0,KHONG,KHONG,KHONG
+P043,J0107,NV12,Amelia Earhart,nu,1897-07-24,KHONG,Đinh Dậu / Đinh Mùi / Quý Mùi / -,2.15,7.17,0.7693,2.65,1.0,1,CO,CO,CO
+P044,J0107,NV13,Sigmund Freud,nam,1856-05-06,CO,Bính Thìn / Quý Tỵ / Kỷ Sửu / Quý Dậu,6.68,8.2,0.5511,0.5,2.7,0,CO,KHONG,CO
+P045,J0107,NV14,Elvis Presley,nam,1935-01-08,CO,Giáp Tuất / Đinh Sửu / Giáp Thân / Bính Dần,5.555,9.145,0.6221,2.1,1.325,1,CO,CO,CO
+P046,J0107,NV15,Queen Victoria,nu,1819-05-24,CO,Kỷ Mão / Kỷ Tỵ / Nhâm Thìn / Nhâm Dần,3.855,10.645,0.7341,4.345,0.75,1,CO,CO,CO
+P047,J0107,NV16,Richard Nixon,nam,1913-01-09,CO,Nhâm Tý / Quý Sửu / Canh Dần / Đinh Hợi,4.175,10.98,0.7245,1.955,2.345,0,CO,KHONG,CO
+P048,J0107,NV17,Greta Garbo,nu,1905-09-18,CO,Ất Tỵ / Ất Dậu / Canh Thân / Bính Tuất,10.15,5.8,0.3636,2.725,1.795,1,KHONG,CO,KHONG
+P049,J0107,NV18,Audrey Hepburn,nu,1929-05-04,KHONG,Kỷ Tỵ / Mậu Thìn / Kỷ Dậu / -,6.58,4.1,0.3839,0.75,1.0,0,KHONG,KHONG,KHONG
+P050,J0107,NV19,Eleanor Roosevelt,nu,1884-10-11,CO,Giáp Thân / Giáp Tuất / Giáp Ngọ / Canh Ngọ,3.65,10.08,0.7342,3.63,0.5,1,CO,CO,CO
+P051,J0107,NV20,Diana Princess of Wales,nu,1961-07-01,KHONG,Tân Sửu / Giáp Ngọ / Ất Mùi / -,3.425,6.475,0.654,1.5,0.5,0,CO,KHONG,CO
+P052,J0107,NV21,Josephine Baker,nu,1906-06-03,KHONG,Bính Ngọ / Quý Tỵ / Mậu Dần / -,9.2,2.9,0.2397,1.15,5.525,0,KHONG,KHONG,KHONG
+P053,J0107,NV22,Frida Kahlo,nu,1907-07-06,CO,Đinh Mùi / Bính Ngọ / Bính Thìn / Nhâm Thìn,8.23,6.12,0.4265,2.07,1.45,1,KHONG,CO,KHONG
+P054,J0107,NV23,Bruce Lee,nam,1940-11-27,CO,Canh Thìn / Đinh Hợi / Giáp Tuất / Mậu Thìn,5.35,7.0,0.5668,1.775,2.145,0,CO,KHONG,CO
+P055,J0107,NV24,Judy Garland,nu,1922-06-10,CO,Nhâm Tuất / Bính Ngọ / Kỷ Dậu / Đinh Mão,9.76,3.3,0.2527,0.65,5.63,0,KHONG,KHONG,KHONG
+P056,J0113,N02,Whitney Houston,nu,1963-08-09,KHONG,Quý Mão / Canh Thân / Giáp Thân / -,4.905,4.645,0.4864,3.85,2.525,1,KHONG,CO,KHONG
+P057,J0113,N03,Amy Winehouse,nu,1983-09-14,KHONG,Quý Hợi / Tân Dậu / Ất Tỵ / -,3.58,5.02,0.5837,4.025,1.7,1,CO,CO,CO
+P058,J0113,N04,Selena Quintanilla,nu,1971-04-16,KHONG,Tân Hợi / Nhâm Thìn / Tân Mùi / -,4.8,5.22,0.521,0.575,2.65,0,KHONG,KHONG,KHONG
+P059,J0113,N05,Carrie Fisher,nu,1956-10-21,KHONG,Bính Thân / Mậu Tuất / Tân Dậu / -,9.78,2.15,0.1802,1.65,3.0,0,KHONG,KHONG,KHONG
+P060,J0113,N06,Aretha Franklin,nu,1942-03-25,KHONG,Nhâm Ngọ / Quý Mão / Đinh Sửu / -,4.88,4.97,0.5046,2.975,1.5,1,KHONG,CO,KHONG
+P061,J0113,N07,Janis Joplin,nu,1943-01-19,KHONG,Nhâm Ngọ / Quý Sửu / Đinh Sửu / -,3.38,7.67,0.6941,3.725,0.0,1,CO,CO,CO
+P062,J0113,N08,Karen Carpenter,nu,1950-03-02,KHONG,Canh Dần / Mậu Dần / Bính Thân / -,4.63,4.72,0.5048,0.575,2.0,0,KHONG,KHONG,KHONG
+P063,J0113,N09,Benazir Bhutto,nu,1953-06-21,KHONG,Quý Tỵ / Mậu Ngọ / Quý Mão / -,2.65,6.4,0.7072,2.25,0.5,1,CO,CO,CO
+P064,J0113,N11,Virginia Woolf,nu,1882-01-25,KHONG,Tân Tỵ / Tân Sửu / Giáp Tý / -,3.55,7.05,0.6651,3.75,2.4,1,CO,CO,CO
+P065,J0113,N13,Golda Meir,nu,1898-05-03,KHONG,Mậu Tuất / Bính Thìn / Bính Dần / -,6.255,3.995,0.3898,0.45,2.4,0,KHONG,KHONG,KHONG
+P066,J0113,N14,Corazon Aquino,nu,1933-01-25,KHONG,Nhâm Thân / Quý Sửu / Tân Mão / -,4.63,4.8,0.509,0.0,1.8,0,KHONG,KHONG,KHONG
+P067,J0113,N15,Michael Jackson,nam,1958-08-29,KHONG,Mậu Tuất / Canh Thân / Mậu Dần / -,5.65,4.6,0.4488,0.65,1.275,0,KHONG,KHONG,KHONG
+P068,J0113,N16,Prince,nam,1958-06-07,KHONG,Mậu Tuất / Mậu Ngọ / Ất Mão / -,3.53,7.7,0.6857,0.5,0.0,0,CO,KHONG,CO
+P069,J0113,N17,David Bowie,nam,1947-01-08,KHONG,Bính Tuất / Tân Sửu / Đinh Hợi / -,3.455,7.05,0.6711,2.4,0.575,1,CO,CO,CO
+P070,J0113,N18,Freddie Mercury,nam,1946-09-05,KHONG,Bính Tuất / Bính Thân / Nhâm Ngọ / -,4.63,6.625,0.5886,2.025,2.5,0,CO,KHONG,CO
+P071,J0113,N19,Bob Marley,nam,1945-02-06,KHONG,Ất Dậu / Mậu Dần / Bính Ngọ / -,6.73,3.225,0.324,0.0,2.7,0,KHONG,KHONG,KHONG
+P072,J0113,N23,Mikhail Gorbachev,nam,1931-03-02,KHONG,Tân Mùi / Canh Dần / Bính Thìn / -,5.505,4.945,0.4732,0.345,2.875,0,KHONG,KHONG,KHONG
+P073,J0113,N24,Fidel Castro,nam,1926-08-13,KHONG,Bính Dần / Bính Thân / Giáp Tuất / -,3.63,7.62,0.6773,2.075,0.75,1,CO,CO,CO
+P074,J0108,DC01,Tran Dai Nghia,nam,1913-09-13,KHONG,Quý Sửu / Tân Dậu / Đinh Dậu / -,1.15,7.6,0.8686,1.7,0.0,0,CO,KHONG,CO
+P075,J0108,DC02,Ton That Tung,nam,1912-05-10,KHONG,Nhâm Tý / Ất Tỵ / Bính Tuất / -,5.225,5.125,0.4952,2.2,1.0,1,KHONG,CO,KHONG
+P076,J0108,DC03,Hoang Tuy,nam,1927-12-17,KHONG,Đinh Mão / Nhâm Tý / Ất Dậu / -,5.58,1.65,0.2282,0.65,2.7,0,KHONG,KHONG,KHONG
+P077,J0108,DC04,Le Van Thiem,nam,1918-03-29,KHONG,Mậu Ngọ / Ất Mão / Ất Hợi / -,7.555,2.7,0.2633,0.0,1.15,0,KHONG,KHONG,KHONG
+P078,J0108,DC05,Ta Quang Buu,nam,1910-07-23,KHONG,Canh Tuất / Quý Mùi / Kỷ Sửu / -,5.08,4.27,0.4567,0.45,1.05,0,KHONG,KHONG,KHONG
+P079,J0108,DC06,Nguyen Van Huyen,nam,1905-11-16,KHONG,Ất Tỵ / Đinh Hợi / Kỷ Mùi / -,5.605,4.195,0.4281,2.695,2.775,0,KHONG,KHONG,KHONG
+P080,J0108,DC07,Maryam Mirzakhani,nu,1977-05-12,KHONG,Đinh Tỵ / Ất Tỵ / Kỷ Tỵ / -,7.325,2.825,0.2783,1.0,4.85,0,KHONG,KHONG,KHONG
+P081,J0108,DC08,Rosalind Franklin,nu,1920-07-25,KHONG,Canh Thân / Quý Mùi / Giáp Thân / -,4.105,6.245,0.6034,3.35,2.275,1,CO,CO,CO
+P082,J0108,DC09,Lise Meitner,nu,1878-11-17,KHONG,Mậu Dần / Quý Hợi / Kỷ Hợi / -,3.38,6.675,0.6638,2.825,0.5,1,CO,CO,CO
+P083,J0108,DC10,Emmy Noether,nu,1882-03-23,CO,Nhâm Ngọ / Quý Mão / Tân Dậu / Mậu Tuất,7.135,5.595,0.4395,2.595,3.03,0,KHONG,KHONG,KHONG
+P084,J0108,DC11,Vera Rubin,nu,1928-07-23,KHONG,Mậu Thìn / Kỷ Mùi / Giáp Tý / -,4.53,5.65,0.555,0.0,2.2,0,CO,KHONG,CO
+P085,J0108,DC12,Katherine Johnson,nu,1918-08-26,KHONG,Mậu Ngọ / Canh Thân / Ất Tỵ / -,2.4,8.42,0.7782,3.275,1.25,1,CO,CO,CO
+P086,J0117,NV01,Valentin Arbakov,nam,1952-01-28,KHONG,Tân Mão / Tân Sửu / Quý Dậu / -,6.38,2.0,0.2387,1.5,4.25,0,KHONG,KHONG,KHONG
+P087,J0117,NV02,Đặng Vũ Hỷ,nam,1910-03-17,KHONG,Canh Tuất / Kỷ Mão / Tân Tỵ / -,6.2,3.45,0.3575,1.95,2.545,0,KHONG,KHONG,KHONG
+P088,J0117,NV03,Ardiansyah,nam,1951-12-05,KHONG,Tân Mão / Kỷ Hợi / Kỷ Mão / -,2.15,6.15,0.741,3.65,0.0,1,CO,CO,CO
+P089,J0117,NV04,Ashot Anastasian,nam,1964-07-16,KHONG,Giáp Thìn / Tân Mùi / Bính Dần / -,6.505,4.145,0.3892,0.3,3.8,0,KHONG,KHONG,KHONG
+P090,J0117,NV05,Marian Ewurama Addy,nu,1942-02-07,KHONG,Nhâm Ngọ / Nhâm Dần / Tân Mão / -,2.1,7.65,0.7846,2.5,0.95,1,CO,CO,CO
+P091,J0117,NV06,Đặng Văn Ngữ,nam,1910-04-04,KHONG,Canh Tuất / Kỷ Mão / Kỷ Hợi / -,4.38,5.675,0.5644,2.825,0.8,1,CO,CO,CO
+P092,J0117,NV07,Vladimir Antoshin,nam,1929-05-14,KHONG,Kỷ Tỵ / Kỷ Tỵ / Kỷ Mùi / -,9.255,1.595,0.147,0.345,3.575,0,KHONG,KHONG,KHONG
+P093,J0117,NV08,Nora Lilian Alcock,nu,1874-08-18,KHONG,Giáp Tuất / Nhâm Thân / Đinh Mùi / -,3.8,7.05,0.6498,1.95,1.545,0,CO,KHONG,CO
+P094,J0117,NV09,Konstantin Aseev,nam,1960-10-20,KHONG,Canh Tý / Bính Tuất / Tân Tỵ / -,5.75,3.8,0.3979,2.8,1.845,1,KHONG,CO,KHONG
+P095,J0117,NV10,Claudia Alexander,nu,1959-05-30,KHONG,Kỷ Hợi / Kỷ Tỵ / Nhâm Tý / -,5.28,4.35,0.4517,2.85,0.75,1,KHONG,CO,KHONG
+P096,J0117,NV11,Georgy Agzamov,nam,1954-09-06,KHONG,Giáp Ngọ / Nhâm Thân / Ất Sửu / -,4.675,4.945,0.514,1.845,2.525,0,KHONG,KHONG,KHONG
+P097,J0117,NV12,Betsy Ancker-Johnson,nu,1927-04-29,KHONG,Đinh Mão / Giáp Thìn / Quý Tỵ / -,2.405,7.645,0.7607,1.845,0.575,0,CO,KHONG,CO
+P098,J0117,NV13,June Almeida,nu,1930-10-05,KHONG,Canh Ngọ / Ất Dậu / Mậu Tý / -,2.38,4.35,0.6464,1.0,0.5,0,CO,KHONG,CO
+P099,J0117,NV14,Janaki Ammal,nu,1897-11-04,KHONG,Đinh Dậu / Canh Tuất / Bính Dần / -,5.155,5.295,0.5067,0.0,1.15,0,KHONG,KHONG,KHONG
+P100,J0117,NV15,Đặng Văn Chung,nam,1913-03-08,KHONG,Quý Sửu / Ất Mão / Mậu Tý / -,2.88,6.35,0.688,2.7,0.0,1,CO,CO,CO
+P101,J0117,NV16,Hoàng Tích Trí,nam,1903-08-05,KHONG,Quý Mão / Kỷ Mùi / Ất Sửu / -,6.355,3.945,0.383,0.345,1.775,0,KHONG,KHONG,KHONG
+P102,J0117,NV17,Hồ Đắc Di,nam,1900-05-11,KHONG,Canh Tý / Tân Tỵ / Giáp Thân / -,3.975,6.595,0.6239,4.3,2.825,1,CO,CO,CO
+P103,J0117,NV18,Đỗ Xuân Hợp,nam,1906-07-08,KHONG,Bính Ngọ / Ất Mùi / Quý Sửu / -,2.3,7.75,0.7711,2.15,0.345,1,CO,CO,CO
+P104,J0117,NV19,Đào Duy Anh,nam,1904-04-25,KHONG,Giáp Thìn / Mậu Thìn / Kỷ Sửu / -,6.23,4.12,0.3981,2.45,0.0,1,KHONG,CO,KHONG
+P105,J0117,NV20,Giuseppina Aliverti,nu,1894-12-04,KHONG,Giáp Ngọ / Ất Hợi / Canh Thìn / -,2.8,6.57,0.7012,1.0,1.65,0,CO,KHONG,CO
+P106,J0117,NV21,Đinh Văn Thắng,nam,1910-02-04,KHONG,Kỷ Dậu / Đinh Sửu / Canh Tý / -,6.78,3.4,0.334,1.0,3.2,0,KHONG,KHONG,KHONG
+P107,J0117,NV22,Boško Abramović,nam,1951-02-14,KHONG,Tân Mão / Canh Dần / Ất Dậu / -,4.88,4.25,0.4655,3.05,0.0,1,KHONG,CO,KHONG
+P108,J0117,NV23,Mary Ainsworth,nu,1913-12-01,KHONG,Quý Sửu / Quý Hợi / Bính Thìn / -,2.475,7.695,0.7566,5.245,1.325,1,CO,CO,CO
+P109,J0117,NV24,Vladimir Alatortsev,nam,1909-05-14,KHONG,Kỷ Dậu / Kỷ Tỵ / Giáp Tuất / -,1.15,9.42,0.8912,3.575,0.0,1,CO,CO,CO
+P110,J0117,NV25,András Adorján,nam,1950-03-31,KHONG,Canh Dần / Kỷ Mão / Ất Sửu / -,5.955,4.695,0.4408,1.545,0.575,0,KHONG,KHONG,KHONG
+P111,J0117,NV26,Đặng Thai Mai,nam,1902-12-25,KHONG,Nhâm Dần / Nhâm Tý / Nhâm Ngọ / -,4.78,3.775,0.4413,0.875,0.0,0,KHONG,KHONG,KHONG
+P112,J0117,NV27,Fay Ajzenberg-Selove,nu,1926-02-13,KHONG,Bính Dần / Canh Dần / Quý Dậu / -,3.5,5.7,0.6196,0.75,2.35,0,CO,KHONG,CO
