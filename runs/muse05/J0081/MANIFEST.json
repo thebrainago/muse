@@ -1,0 +1,110 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0081",
+ "alias": "muse05",
+ "job_type": "co-thu-ky-mon",
+ "status": "done",
+ "started_at": "2026-12-15T16:23:35Z",
+ "finished_at": "2026-12-15T16:30:45Z",
+ "inputs": [
+  {
+   "title": "奇門遁甲統宗",
+   "url": "https://zh.wikisource.org/wiki/奇門遁甲統宗"
+  },
+  {
+   "title": "奇門寶鑑御定",
+   "url": "https://zh.wikisource.org/wiki/奇門寶鑑御定"
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0081_muse05.md @ 442fa19cf31bd2099619b15ec114e5eb713450ee"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 26778,
+   "sha256": "4a6d21fe70a31d3786b026e56faa4585e9c8804a2df83f730a11aedd8400dd31"
+  },
+  {
+   "path": "DOI_CHIEU.md",
+   "bytes": 29358,
+   "sha256": "e3626c5fb68552099b5c4fcf88bc04f65fb7f2fa4fb27e63cac16652847a64ab"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 843,
+   "sha256": "351de8ea69ff26e5e3f6a85f8f9ce221d0106238bbba355bf993ccb65cee6607"
+  },
+  {
+   "path": "MAU_THUAN.md",
+   "bytes": 33950,
+   "sha256": "1cbc4cec896e9b0694043b446ef9901bb184935efbcec984e8fe13f288eda63b"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 183,
+   "sha256": "0a27f3674a0c3d2ad8e1091aaa39425f97b97805627838a8796b5921790ceffd"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 334,
+   "sha256": "400e7baf299c46556da3322368798998e7c4c9d9bb704d8628365f66ab1c7f9f"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 1058,
+   "sha256": "e24ab17aef08cf3f4208260c3d554d0f617e57c6629d572958b6497311a82a41"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 19548,
+   "sha256": "599e784bad5357131405848f34092cbbc221bfd3a686d0a4b01a6f9d8f93c5c4"
+  },
+  {
+   "path": "TONG_HOP.md",
+   "bytes": 35579,
+   "sha256": "60b54caa10b275c0b6ba25407bad3b7bf9602031f87e34808f8871bd75b57845"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 2109,
+   "sha256": "076359f67246753904252e7a5b02b1180a7bb607fa85121744ddabf919b5e46f"
+  },
+  {
+   "path": "VI_DU_THUC_TE.md",
+   "bytes": 44199,
+   "sha256": "3f75c49c2fed2d95fd24a3b9e83f6838af44b27772d035cd511213befc557c78"
+  },
+  {
+   "path": "notes/01_thong_tong_quyen1_2.md",
+   "bytes": 55181,
+   "sha256": "7b5f399cc1163894d0a170c2e63fcc8c4c7989130d02567afac493754b42a9d5"
+  },
+  {
+   "path": "notes/02_thong_tong_quyen3.md",
+   "bytes": 36873,
+   "sha256": "0709169c45465f3764c62d0d0985f16211246dbd956cda214702e634067daa54"
+  },
+  {
+   "path": "notes/03_thong_tong_huyen_co_phu.md",
+   "bytes": 63867,
+   "sha256": "3f862cf27649564841db7669fc16a08fdadaf537f1bd6d6babaafb2301b301dd"
+  },
+  {
+   "path": "notes/04_bao_giam_thich_nghia_44.md",
+   "bytes": 110503,
+   "sha256": "09a69e82a27d10f35a74a8107a6f5fa582eb54b54e4e4fbf2dc63b0ac840fe84"
+  },
+  {
+   "path": "notes/05_bao_giam_yen_ba_ca.md",
+   "bytes": 39516,
+   "sha256": "b4f3d8a4df43efc97dad3c8605fcd6bb99b1cdd3dfbbe1070f98ed0f9b215e10"
+  },
+  {
+   "path": "notes/06_bao_giam_phu_hon_hop.md",
+   "bytes": 38179,
+   "sha256": "29281a3c980df1a13d7d69206f4c949162510f900cd6af74242f8fcf295740f8"
+  }
+ ],
+ "notes": "Stage A QT1-QT240, Stage B + thuc chien; Thong Tong quyen4-9 Wikisource luoc."
+}
