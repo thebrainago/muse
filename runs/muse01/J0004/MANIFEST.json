@@ -1,0 +1,105 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0004",
+  "alias": "muse01",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T05:22:25Z",
+  "finished_at": "2026-12-15T07:20:17Z",
+  "inputs": [
+    {
+      "name": "淵海子平 (Uyên Hải Tử Bình)",
+      "source": "thebrainago/muse-inbox books/yuanhai_ziping @ eeb0be3f6096cb4d981fd8e4baa6dcfcf834a8fa",
+      "sha256": "6ef2d69dd2b5bb88afb024f90a4d70771066a5a0b96971cda2972e98518e982e",
+      "pages": "109"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 30774,
+      "sha256": "b96c1ead706c409574e888470077333a80ae5d4cd290f8401dd449818960285d"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1957,
+      "sha256": "976017964f9d8494827f791322105b65644323f95aece36a31882cd332c5e509"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 2867,
+      "sha256": "f6c3bfd65313c34654066ff30a27829f40415625a273986a8857387cd8c41a65"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 2979,
+      "sha256": "c8b9d5fdbd017e299f21259e0aa0ced75688c9e5f520f592933b71419f7a2659"
+    },
+    {
+      "path": "notes/01_nen_tang_thap_than_va_nhat_chu.md",
+      "bytes": 13394,
+      "sha256": "f09a54b17bf3b9f10a7662067ddc38177500e0ef374c9b3b42e75e1aca1120f0"
+    },
+    {
+      "path": "notes/02_thuong_quan_thuc_than_tai_quan_sat.md",
+      "bytes": 14315,
+      "sha256": "a574cc8a0f2bb48a12e122651920dbfeaa6dcd850643c56ec164b68e848bd6c2"
+    },
+    {
+      "path": "notes/03_quan_an_kiep_duong_nhan_va_cach_dac_biet.md",
+      "bytes": 13040,
+      "sha256": "a9ca9992f69f978e09acaff3e45e8bc1019ffdc859328986a787b972129b4404"
+    },
+    {
+      "path": "notes/04_luc_than_va_nu_menh.md",
+      "bytes": 13162,
+      "sha256": "b25a9cedef5ebeffa2513b5837a008324ffd11c784d847d1b1fcc73d8109c243"
+    },
+    {
+      "path": "notes/05_hy_ky_ke_thien_khan_menh_hung_vong.md",
+      "bytes": 9638,
+      "sha256": "ececa4121c878593ffdd94e39701b8594d515444b27b8e7556c5e801d3ac6953"
+    },
+    {
+      "path": "notes/06_luan_menh_te_phap_va_cac_phu.md",
+      "bytes": 10434,
+      "sha256": "7ad485d3df695e38cbc963b00eca613a8614fcbf5db88f2906a6f7852cbf5e20"
+    },
+    {
+      "path": "notes/07_ngu_hanh_nguyen_ly_tieu_tuc_phu.md",
+      "bytes": 11687,
+      "sha256": "4cb72415a1223d980e4e6c3d7285dee2b1b0ebca3a9726a70b35cda5f8c37123"
+    },
+    {
+      "path": "notes/08_tao_vi_van_kim_uyen_nguyen.md",
+      "bytes": 11330,
+      "sha256": "dd29a6ac0b6df519a4f2e38dce82845239e09cc64e5c69c3bc2efaeaa9f122f0"
+    },
+    {
+      "path": "notes/09_khoa_giap_doc_bo_va_toat_yeu.md",
+      "bytes": 14646,
+      "sha256": "9d343b96bb81615c876cb15539201ec3c51d3577b1c5a6a177052e8faa44b38c"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 7076,
+      "sha256": "fcd98b9bc610b026a2ca0b996f9ba2b295518f4cea439f95ad6bfb3b1728872c"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 4977,
+      "sha256": "302df8a5bf3afb1fba35672c629e36b84075619a7c9140aa8ac5ddd03fee2940"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 9070,
+      "sha256": "4c961add0d25798831cf361dba582a92e1d415d95a3bdd28ac785d86ee3d71e5"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 8164,
+      "sha256": "d94900f9b5e645dad622b94ac8c3ac9d28161a3a8f6aa843131f85297e88aa33"
+    }
+  ],
+  "notes": "109 trang PDF, lớp chữ text pdftotext, không OCR; Stage A 9 file notes QT1-QT183 và Stage B TONG_HOP/DOI_CHIEU/MAU_THUAN/VI_DU_THUC_TE."
+}

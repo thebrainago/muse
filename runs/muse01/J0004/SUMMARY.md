@@ -1,0 +1,28 @@
+# J0004 — Tóm tắt kết quả
+
+- Hoàn thành Stage A và Stage B trên toàn bộ 109 trang PDF của 淵海子平 (Uyên Hải Tử Bình).
+- Lớp chữ text bằng pdftotext, không OCR; SHA-256 PDF/TXT khớp INFO.md.
+- Stage A: 9 file `notes/` phủ PDF 1–109, QT1–QT183 liên tục, quy tắc/ví dụ kèm trang PDF.
+- Ví dụ: 24 ca tứ trụ đầy đủ (Nhạc Phi PDF 20, Cát Tham chính PDF 20, chinh thái tuế PDF 5) và tổ hợp minh họa phú quyết, trong `synthesis/VI_DU_THUC_TE.md`.
+- Trục: nhật can làm chủ, nguyệt lệnh đề cương, tàng can và tiết khí quyết khí cầm quyền.
+- Ngũ hành sinh khắc chế hóa lấy trung hòa làm chuẩn; thái quá/bất cập đều hại.
+- Trình tự: thân vượng nhược, cách cục địa chi, số ngũ hành, khí nguyệt lệnh, khí tuế vận.
+- Dụng thần tự hiện từ cấu trúc; có bệnh phải trừ bệnh mới phát.
+- Thương quan thương tận hoặc tài/ấn cứu; hỷ kỵ theo cặp hành nhật can.
+- Thực thần sinh tài, chế sát; kỵ thiên ấn đoạt thực.
+- Tài đắc thời, thân gánh được tài; tài nhiều thân nhược phú ốc bần nhân.
+- Chính quan kỵ hình xung phá hại, thương quan, dương nhận, sát lẫn; quan nhiều không phải phúc.
+- Có chế thiên quan, không chế thất sát; chế quá mức phản hung; sát ấn tương sinh công danh.
+- Ấn hỷ quan sinh kỵ tài phá; đảo thực cắt thực sinh tài.
+- Dương nhận không mặc định hung; sát nhận đủ có chế quý, tuế vận trùng họa.
+- Lục thân sao cố định kèm cung vị; nữ mệnh/tiểu nhi thiên riêng sách cổ.
+- Cách đặc biệt đủ điều kiện riêng, tránh điều kỵ; tài quan lâm khố không xung không phát.
+- Thân cực nhược phân cứu/tòng; chuyên vượng vận tiết tú.
+- Đại vận xem chi, thái tuế xem can; phạm thái tuế có cứu chiêu tài.
+- Stage B: TONG_HOP hệ kiến thức/trình tự luận; DOI_CHIEU J0005/J0007/J0003; MAU_THUAN 18 điểm; VI_DU_THUC_TE ca/cơ chế.
+- Khớp Manh Phái: nhật chủ, thương quan cặp hành, sát ấn tương sinh, tài quan nhập khố xung, can phối tạng phủ.
+- Khác hệ: cách cục/vượng suy/dụng thần/sao cố định so với làm công/chủ tân/tượng pháp/ứng kỳ/đương tài.
+- J0003 Kỳ Môn chỉ khớp nền can chi ngũ hành, can ngày làm khóa.
+- Hạn chế: Wikisource chưa hoàn thành, nguồn chưa rõ, trang PDF là trang dựng lại; ca thiếu danh tính/ngày tháng.
+- Chưa chắc: Độc Bộ ngược vận ấn–tài; ca PDF 11 thiếu Sửu; ngưỡng tòng/xung khố không định lượng.
+- Không nộp PDF/EPUB/TXT/ảnh/toàn văn thô/khóa; chỉ ghi chú tự viết.
