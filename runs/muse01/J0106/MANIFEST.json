@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0106",
+  "alias": "muse01",
+  "job_type": "nghiem-ly-ca-that-ky-mon-menh",
+  "status": "done",
+  "started_at": "2026-12-15T18:39:44Z",
+  "finished_at": "2026-12-15T18:41:02Z",
+  "inputs": [
+    {
+      "name": "22 public birth times",
+      "source": "Wikipedia",
+      "sha256": "",
+      "pages": "22 people"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 2266,
+      "sha256": "bc7ebf782a1ae8b016d8b8dc73b7ddae5b688725d7dd62b136650598e3658715"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 21664,
+      "sha256": "a910c66fa77e918bea874d18a94bb2e874e6daf6ba3406ff976f404bd9384d3c"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 802,
+      "sha256": "51176f44fab73a9a4d060b906fb1e4affca0d9a5b6b8330dd64e8c7849289b49"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 170,
+      "sha256": "2188c9520ecdeeb9da650d57e729027107d283adb2bc215de1cdbac62bbb733b"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 364,
+      "sha256": "591250d030e6d26916bb462d0b9e12124bbc7a4c789abafb3ff116000afb1612"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 728,
+      "sha256": "c0edf561de45c64f25267a17b933efb2f6f5d5d3accc9ec761c8b9bfdbb3b11b"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 4516,
+      "sha256": "51ccccc3c9fa655ffdd309ab86184d43c63804db735b1409a65a73b43a38ceb7"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 231,
+      "sha256": "4db476eb3ef95543cd796be10340331e86e850f12484291e497b221897ca1ec9"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 105,
+      "sha256": "f8d622929d9186cd3300bdfa494d7c4e5a830d1cfe6d201506199862754a5af6"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 168,
+      "sha256": "408fea12de2e805c8eaded11578ea82ab9a2b87b3a7a5eb67a5cfd6fe9bf52b2"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 418,
+      "sha256": "279075da585dc1d1af0de6c03e3306fac672cd10017e0bcf93ca1c6528c975ca"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 360,
+      "sha256": "72acc8cd75fa4a24da8806355c81a96a22cba0dee8d802c037c3425b5cc1b4e1"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 766,
+      "sha256": "9fd8190bf8814859e1c31a11717d821777236bdf57f81cceacfbfa79631966a5"
+    }
+  ],
+  "notes": "A 51.1 B 45.5 base 63.6 not above base."
+}

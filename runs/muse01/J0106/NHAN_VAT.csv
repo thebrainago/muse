@@ -1,0 +1,23 @@
+ma_ca,ten,gioi,ngay_sinh,gio_sinh,do_tin_cay_gio,noi_sinh,can_nam,can_ngay,cung_menh_nhanh_A,cung_menh_nhanh_B,nguon_url
+P01,Albert Einstein,M,1879-03-14,11:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Ulm,Kỷ,Bính,2 Khôn,8 Cấn,https://en.wikipedia.org/wiki/Albert_Einstein
+P02,Adolf Hitler,M,1889-04-20,18:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Braunau,Kỷ,Bính,4 Tốn,7 Đoài,https://en.wikipedia.org/wiki/Adolf_Hitler
+P03,Winston Churchill,M,1874-11-30,01:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Woodstock,Giáp,Tân,8 Cấn,2 Khôn,https://en.wikipedia.org/wiki/Winston_Churchill
+P04,Pablo Picasso,M,1881-10-25,23:15,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Malaga,Tân,Nhâm,9 Ly,8 Cấn,https://en.wikipedia.org/wiki/Pablo_Picasso
+P05,Marilyn Monroe,F,1926-06-01,09:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Los Angeles,Bính,Tân,3 Chấn,1 Khảm,https://en.wikipedia.org/wiki/Marilyn_Monroe
+P06,Elvis Presley,M,1935-01-08,04:35,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Tupelo,Ất,Giáp,9 Ly,6 Càn,https://en.wikipedia.org/wiki/Elvis_Presley
+P07,John Lennon,M,1940-10-09,18:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Liverpool,Canh,Ất,1 Khảm,3 Chấn,https://en.wikipedia.org/wiki/John_Lennon
+P08,Bruce Lee,M,1940-11-27,07:12,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",San Francisco,Canh,Giáp,9 Ly,2 Khôn,https://en.wikipedia.org/wiki/Bruce_Lee
+P09,Michael Jackson,M,1958-08-29,19:33,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Gary,Mậu,Mậu,4 Tốn,4 Tốn,https://en.wikipedia.org/wiki/Michael_Jackson
+P10,Diana Spencer,F,1961-07-01,19:45,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Sandringham,Tân,Ất,7 Đoài,6 Càn,"https://en.wikipedia.org/wiki/Diana,_Princess_of_Wales"
+P11,Steve Jobs,M,1955-02-24,19:15,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",San Francisco,Ất,Bính,5 Trung,7 Đoài,https://en.wikipedia.org/wiki/Steve_Jobs
+P12,Walt Disney,M,1901-12-05,00:35,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Chicago,Tân,Đinh,5 Trung,6 Càn,https://en.wikipedia.org/wiki/Walt_Disney
+P13,Napoleon Bonaparte,M,1769-08-15,11:00,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Ajaccio,Kỷ,Giáp,6 Càn,9 Ly,https://en.wikipedia.org/wiki/Napoleon
+P14,Sigmund Freud,M,1856-05-06,18:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Freiberg,Bính,Kỷ,5 Trung,2 Khôn,https://en.wikipedia.org/wiki/Sigmund_Freud
+P15,Carl Jung,M,1875-07-26,19:29,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Kesswil,Ất,Kỷ,5 Trung,3 Chấn,https://en.wikipedia.org/wiki/Carl_Jung
+P16,Nikola Tesla,M,1856-07-10,23:00,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Smiljan,Bính,Giáp,1 Khảm,8 Cấn,https://en.wikipedia.org/wiki/Nikola_Tesla
+P17,Vincent van Gogh,M,1853-03-30,11:00,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Zundert,Quý,Bính,8 Cấn,1 Khảm,https://en.wikipedia.org/wiki/Vincent_van_Gogh
+P18,Frida Kahlo,F,1907-07-06,08:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Mexico City,Đinh,Bính,1 Khảm,5 Trung,https://en.wikipedia.org/wiki/Frida_Kahlo
+P19,Audrey Hepburn,F,1929-05-04,03:00,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Brussels,Kỷ,Kỷ,9 Ly,9 Ly,https://en.wikipedia.org/wiki/Audrey_Hepburn
+P20,Elizabeth Taylor,F,1932-02-27,02:30,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",London,Nhâm,Mậu,2 Khôn,9 Ly,https://en.wikipedia.org/wiki/Elizabeth_Taylor
+P21,Muhammad Ali,M,1942-01-17,18:35,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Louisville,Nhâm,Canh,1 Khảm,7 Đoài,https://en.wikipedia.org/wiki/Muhammad_Ali
+P22,Diego Maradona,M,1960-10-30,07:05,"trung bình (giờ công khai phổ biến, cần đối chiếu Astrodatabank)",Lanus,Canh,Tân,7 Đoài,4 Tốn,https://en.wikipedia.org/wiki/Diego_Maradona
