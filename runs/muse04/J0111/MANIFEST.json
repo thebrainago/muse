@@ -1,0 +1,88 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0111",
+  "alias": "muse04",
+  "job_type": "kiem-dinh-ty-le-nen-vedic",
+  "status": "done",
+  "started_at": "2026-12-15T18:41:20Z",
+  "finished_at": "2026-12-15T18:44:51Z",
+  "inputs": [
+    {
+      "name": "J0086 15 ca + 8 ca moi",
+      "source": "runs/muse04/J0086 + nguon cong khai"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "ANH_XA_NHAN_DINH.csv",
+      "bytes": 11673,
+      "sha256": "280eabfb287c73456bc5284af4d55e78f764b53f62df86652255e2f03f1541b6"
+    },
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 30631,
+      "sha256": "6664b9d8cf566fee243c13217251b6f9ad826a71e516720851a0daed74fa04cd"
+    },
+    {
+      "path": "CA_MOI.md",
+      "bytes": 36951,
+      "sha256": "69ec228431c8374d46f7d46004cb03b5977802d3c143711bde76ae52be4a5b2e"
+    },
+    {
+      "path": "CHAM_LAI.md",
+      "bytes": 14792,
+      "sha256": "84f2fb3519e7fbe5ed76f75e343cb3bae5aed57ac7e296ae89b22931505fea8e"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 161,
+      "sha256": "e464bd8a3fac02cef280ff557210b60ca5cbfd9ada45b08e6f7d79517916275a"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 14303,
+      "sha256": "cc71a2fc60b75807579761a6fc20fcecc06c4fe885ad0ba9d1c756b41766894c"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 907,
+      "sha256": "8a3f2f3dce0ab2740d7c66f0965ac2c11c621341368eb2c9196dab63eb084a58"
+    },
+    {
+      "path": "NHAN_VAT_MOI.csv",
+      "bytes": 1264,
+      "sha256": "5b2c1a0360c9920e8e00d614b750dd7a622f0bd496ee355caafafa8b5e68ac71"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 142,
+      "sha256": "7b93a9b347976cf9d08dadaef1868aeae993dcd6a1f1b58c17e7d19e1284b8a7"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 148,
+      "sha256": "6d5252569de70d0985796637fdf12549b9f2e72cb3fe8a59f52224eb19658af5"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 120,
+      "sha256": "a11a598c8febd27809ee93fa6bf0f43ddbcebe97dc816b8a908b373613bf2409"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 24878,
+      "sha256": "a79cb9c146b6b81a3827a578ff1f435eb4cd26c692872f4cfff49558c703e7f9"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 10793,
+      "sha256": "fae253e98074c7b8d2a0c0fe7fe772cd884382307e0486e14ec929ded42e3ec5"
+    },
+    {
+      "path": "TY_LE_NEN.md",
+      "bytes": 14937,
+      "sha256": "c27a107632a32ab1f888ea487edc3754e2bc1b65f5bff9a603d1820bdc988ec5"
+    }
+  ],
+  "notes": "53/114=46.5%, hoan vi p=0.695, khong vuot nen."
+}

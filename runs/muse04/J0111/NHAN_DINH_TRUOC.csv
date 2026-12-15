@@ -1,0 +1,24 @@
+ten,Q1_dinh40,Q2_tho70,Q3_hon_nhan_ben,Q4_quyen_luc,Q5_bien_co,ket_qua_Q1_Q5
+Mahatma Gandhi,0,0,1,0,0,0 1 1 1 1
+Jawaharlal Nehru,0,1,0,0,0,0 1 1 1 1
+Indira Gandhi,0,1,0,0,0,0 0 1 1 1
+Rabindranath Tagore,0,1,0,0,0,1 1 1 0 0
+Swami Vivekananda,0,1,0,1,0,1 0 0 0 0
+Albert Einstein,1,1,0,1,1,1 1 0 0 1
+Steve Jobs,0,0,1,0,0,1 0 1 0 0
+Marilyn Monroe,1,1,0,1,1,1 0 0 0 0
+John Lennon,0,0,0,0,0,1 0 0 0 1
+Ho Chi Minh,1,1,1,1,0,0 1 0 1 1
+Napoleon Bonaparte,1,1,1,1,0,1 0 0 1 1
+Abraham Lincoln,0,1,0,1,0,0 0 1 1 1
+Marie Curie,1,0,0,1,1,1 0 1 0 0
+Muhammad Ali,0,1,1,0,0,1 1 0 0 1
+Margaret Thatcher,0,1,0,0,1,0 1 1 1 1
+Nikola Tesla,0,1,0,0,0,1 1 0 0 0
+Charlie Chaplin,0,1,0,0,0,1 1 1 0 1
+Pablo Picasso,0,1,0,0,1,1 1 0 0 0
+Frida Kahlo,1,0,0,1,0,0 0 0 0 1
+Barack Obama,0,1,0,0,1,0 NA 1 1 0
+Walt Disney,0,1,1,0,0,1 0 1 0 0
+Bruce Lee,0,0,0,1,1,1 0 1 0 0
+"Diana, Princess of Wales",0,0,1,0,0,1 0 0 1 1
