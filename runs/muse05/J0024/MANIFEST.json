@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0024",
+  "alias": "muse05",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:26:41Z",
+  "finished_at": "2026-12-15T08:38:52Z",
+  "inputs": [
+    {
+      "name": "段氏理象学 Đoàn thị Lý Tượng học",
+      "source": "thebrainago/muse-inbox books/manh-phai-doan-thi-ly-tuong-hoc @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "a403f020ce4f8552d0851d9417ae7bfc448e3b8b9b419481d12e71ec3b84a3a1",
+      "pages": "1-120"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 22698,
+      "sha256": "46375a568f5644f1999f865f068b863d1ba3a03fd7e4802642ddce0debb8fb3d"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 139,
+      "sha256": "abb5cf06db21c086fd743d9603d11c59d2f057bb501316ee2379f3c215d7b383"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 396,
+      "sha256": "05ddee4dab5cfd5e8c45a80c3972d1d3b33a7d7ace04e18aa6bf50411047d4f5"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 657,
+      "sha256": "56f5278e6500a5547809c77b5b50ba91e0f5fa43fae9a6d5f4ccaabddd29cd78"
+    },
+    {
+      "path": "notes/01_tien_ngon_muc_luc.md",
+      "bytes": 25464,
+      "sha256": "59ba4398a61b77e80b7683a8a885633daa3b62c29599b7ee510d45af1107275a"
+    },
+    {
+      "path": "notes/02_ch1_ch2_am_duong_ngu_hanh_thap_can.md",
+      "bytes": 38725,
+      "sha256": "d7668e77a3a26768da40de3d813178e8267f346b6b404ae50b585e57cd476636"
+    },
+    {
+      "path": "notes/03_ch3_thap_nhi_dia_chi.md",
+      "bytes": 66674,
+      "sha256": "f23162bd0b4ec2cef276b39b73efe838142f19880fbccafa58d5110c5b8165a0"
+    },
+    {
+      "path": "notes/04_ch4_tu_tru.md",
+      "bytes": 65119,
+      "sha256": "58ff685bc7e9ed2ad5c73f110d27d0512ae91364cbf7722fa0690a2f1e0fdba5"
+    },
+    {
+      "path": "notes/05_ch5_manh_phai.md",
+      "bytes": 33250,
+      "sha256": "3695ddc9ad482e942ec236875671c383d22b12f50a5e18d1648b1521208e823f"
+    },
+    {
+      "path": "notes/06_ch6_phuong_phap_dau.md",
+      "bytes": 32719,
+      "sha256": "0d6c01c43c25b10df490df5d601db6689ab40b2db63c77c74568e368b56b4143"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 11646,
+      "sha256": "972a00fcd26e61e70c1257e44dd675f34d91c750b9dbf517c5d9133f3c5a4715"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 8761,
+      "sha256": "b002a62c9ba93e7a48631e9ea2602ac381ae4ef235ae8d606fc6bc9a6d8a2fc8"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 18208,
+      "sha256": "4a40c28c5db52110244a2a3cf02c4974c6a111dbf5edce2c00f19aa518a97495"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 74066,
+      "sha256": "1551f8af560ac89a9ecf821715c8d8a59e567f1e9250daf1d583e77835b9940a"
+    }
+  ],
+  "notes": "120 trang scan OCR eng+chi_tra, QT1-QT180 Stage A/B, muse05 job goc muse07."
+}
