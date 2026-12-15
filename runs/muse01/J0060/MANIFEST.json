@@ -1,0 +1,65 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0060",
+  "alias": "muse01",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T08:07:31Z",
+  "finished_at": "2026-12-15T08:19:38Z",
+  "inputs": [
+    {
+      "name": "Khung + J0013/J0015/J0017/J0018/J0061",
+      "source": "muse-inbox khung @ bec5e31; muse runs",
+      "sha256": "",
+      "pages": "12 rashi 27 nakshatra"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 7831,
+      "sha256": "5d2dcdf08d7df56f5307d2af38a79026461c94298a2d25557a21612bc29f9c2e"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 8548,
+      "sha256": "9546c495a516ec61a0080504bd22d21306595120e96c0285774d8fb4fe989260"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 402,
+      "sha256": "dc7e0a3230e66ebdc831022a5261306402652ff1da38fa3415876b62399640c9"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 151,
+      "sha256": "4aab977639a666f4c3640e7f17eab561512e276ea3f50b007c9fe6b4e5920863"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 333,
+      "sha256": "f1e45f6c85798e92e167a252bad8666bcee4d6267292cbca95fb085b24f6da90"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 273,
+      "sha256": "1d0a1433a72b0ea74eb7b450d33d8eba9d70c2826f183138391ba6a61589fbbd"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 2318,
+      "sha256": "6037ebc327cde5d3bc01004f0c6827c27f023340299e937510321bf7ef6dc0e1"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 48470,
+      "sha256": "bdeafdd7f4b3cb6b339682d9b7b99a2562011a6794da07ddf965806e286a4477"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 604,
+      "sha256": "c0d9b58550f762fa36be20f7eee7035cf968c7889a85adf873d9d70b5990ffb8"
+    }
+  ],
+  "notes": "Thuc chien rashi nakshatra, thieu ca that ghi ro."
+}
