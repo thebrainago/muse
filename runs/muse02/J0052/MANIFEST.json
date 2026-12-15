@@ -1,0 +1,86 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0052",
+ "alias": "muse02",
+ "job_type": "thuc-chien-tuong-phap",
+ "status": "done",
+ "started_at": "2026-12-15T07:21:49Z",
+ "finished_at": "2026-12-15T08:47:33Z",
+ "inputs": [
+  {
+   "name": "Khung Tuong phap TUA_PHAP_KHUNG.md",
+   "source": "thebrainago/muse-inbox khung/TUA_PHAP_KHUNG.md @ d69e7d281f06618fbd2aa6804b19dcf0632a273c"
+  },
+  {
+   "name": "J0005 Manh Phai Menh Ly Nang Cao Tong Hop (notes+synthesis)",
+   "source": "thebrainago/muse runs/muse02/J0005"
+  },
+  {
+   "name": "J0007 Manh Phai trung cao cap giang nghia (notes+synthesis)",
+   "source": "thebrainago/muse runs/muse04/J0007"
+  },
+  {
+   "name": "J0006 Manh Phai Luc Than Cao Cap (synthesis)",
+   "source": "thebrainago/muse runs/muse03/J0006"
+  },
+  {
+   "name": "J0008 Manh Phai Bac Kinh 2022 (notes+synthesis)",
+   "source": "thebrainago/muse runs/muse05/J0008"
+  },
+  {
+   "name": "J0028 Than Ky Chi Mon phan 2/4 (notes+synthesis)",
+   "source": "thebrainago/muse runs/muse02/J0028"
+  },
+  {
+   "name": "J0013 Phaladeepika (synthesis)",
+   "source": "thebrainago/muse runs/muse02/J0013"
+  },
+  {
+   "name": "J0019 BPHS Santhanam Vol.2 phan 1/5 (synthesis)",
+   "source": "thebrainago/muse runs/muse02/J0019"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "CA.md",
+   "bytes": 41955,
+   "sha256": "789d27883440627a1c49ff1e38deb7c4481546ae8eb25a78940dd92637eee9a6"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1599,
+   "sha256": "4b1393b880f56f24a140b22ad442243d9de483c286d64bd1561b1072f5e80b4e"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1549,
+   "sha256": "bd73f21b679d42c5b1786a9bfef57675ee6ef4eecab853d45b781667aca07200"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2739,
+   "sha256": "e153a315acf5999e171306a7b55e07cb9e9599b387e8b67397bf8348e16f77ca"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 2688,
+   "sha256": "e9cb9544f1831113129f3bb2400204dcb2f30d035f2e013515c1781b2c120456"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 29439,
+   "sha256": "b60ab5edaf4cca283c0d0732a52f087f745da4129b2eb239953d37223cb91693"
+  },
+  {
+   "path": "TUONG.md",
+   "bytes": 176221,
+   "sha256": "a16e1949902b9777fda2aeb64b3b2bbf9ea5cfa869f312a3ecf245b8927ac988"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 7834,
+   "sha256": "110cadec824255ff434b81d5957b63dea4d13d63d2ff84b161f2e844ddbcc512"
+  }
+ ],
+ "notes": "Thuc chien Tuong phap 12 dia chi theo khung TUA_PHAP_KHUNG: CA 36 ca (24 Manh Phai, 8 Ky Mon, 4 Vedic), TUONG 12 chi du 6 buoc, THUC_CHIEN quy trinh 10 buoc + bang tra 12 chi + 3 gia dinh, TU_KIEM 32 tieu chi; bien tuong tach sach noi/suy luan; khong kem PDF/toan van tho/khoa"
+}
