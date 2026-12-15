@@ -1,0 +1,80 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0082",
+  "alias": "muse01",
+  "job_type": "nghiem-ly-ca-that-ky-mon",
+  "status": "done",
+  "started_at": "2026-12-15T16:18:45Z",
+  "finished_at": "2026-12-15T16:21:09Z",
+  "inputs": [
+    {
+      "name": "22 historical events",
+      "source": "Wikipedia URLs in SU_KIEN.csv",
+      "sha256": "",
+      "pages": "1815-1990"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 2783,
+      "sha256": "016f8643b6330205bf6e46fb037e201b5230651779c68af1f60137961e480c4c"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 26271,
+      "sha256": "8cfeaece0226610b53caa3cb6848480ad83e332d13498e545a6c12a9505fe27c"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 1291,
+      "sha256": "e30577e732dd7290576cc32c0082ca2de400cbc3fc690ecd387d3191482a7823"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 148,
+      "sha256": "7800a3f8f66cdf1b63b23ecae67614d4f7dc20add57908c556b6d8adff77febe"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 418,
+      "sha256": "312c1fc782c77a6a65a3fd4b3b51a18076398244c932a7cc0ab46675e60fb8c3"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 122,
+      "sha256": "9fccd1d3390460967805364b4580ac9a4f1cf89328f547250e5d9efcb68d7ebd"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 189,
+      "sha256": "c680ab0b68ec65e8c6ca33475e33ff569ac4b0b31a5c6fff45fc32e34ac76c56"
+    },
+    {
+      "path": "SU_KIEN.csv",
+      "bytes": 3978,
+      "sha256": "876b7e38d17978a48b96ab6410e422cfef79a141e7d241db210fb674a9649462"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 288,
+      "sha256": "cd090bd35c8a940fe27e2b0c86bc9d741de22e8b89203c1c0c83d6932c489b62"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 743,
+      "sha256": "26665eda59d0b8e5c6bcac60359cf1b24768367436a3abefabeb31b156a98bad"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 449,
+      "sha256": "51141310b2b2f3015ff399a56c0cefef506ea2cb22d9258de921b402c04aa0b2"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 357,
+      "sha256": "75abdf528e53c3b3d538ff16987206a5dcbf3c08160b2adc9d3d505db0950619"
+    }
+  ],
+  "notes": "Retrospective mechanical scoring 11/16, not clearly above base."
+}

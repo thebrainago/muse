@@ -1,0 +1,23 @@
+ma_ca,su_kien,ngay,gio_dia_phuong,noi_mui_gio,co_gio,ket_qua_that,nguon_url
+E01,Waterloo,1815-06-18,11,Bỉ,co,Pháp (Napoleon) thua/không thành vs Liên quân,https://en.wikipedia.org/wiki/Battle_of_Waterloo
+E02,Gettysburg mở màn,1863-07-01,"12:00 (giờ Ngọ, không rõ giờ)",Mỹ,khong,Liên minh miền Nam thua/không thành vs Liên bang miền Bắc,https://en.wikipedia.org/wiki/Battle_of_Gettysburg
+E03,Trân Châu Cảng,1941-12-07,7,Hawaii,co,Nhật thắng/thành vs Mỹ,https://en.wikipedia.org/wiki/Attack_on_Pearl_Harbor
+E04,Midway,1942-06-04,"12:00 (giờ Ngọ, không rõ giờ)",Thái Bình Dương,khong,Nhật thua/không thành vs Mỹ,https://en.wikipedia.org/wiki/Battle_of_Midway
+E05,Normandie đổ bộ,1944-06-06,6,Pháp,co,Đồng minh thắng/thành vs Đức,https://en.wikipedia.org/wiki/Normandy_landings
+E06,Điện Biên Phủ mở màn,1954-03-13,17,Việt Nam,co,Việt Minh thắng/thành vs Pháp,https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu
+E07,Điện Biên Phủ kết thúc,1954-05-07,"12:00 (giờ Ngọ, không rõ giờ)",Việt Nam,khong,Việt Minh thắng/thành vs Pháp,https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu
+E08,Đảo chính Sài Gòn 1963,1963-11-01,"12:00 (giờ Ngọ, không rõ giờ)",Sài Gòn,khong,Phe đảo chính thắng/thành vs Ngô Đình Diệm,https://en.wikipedia.org/wiki/1963_South_Vietnamese_coup
+E09,Tết Mậu Thân mở màn,1968-01-31,"12:00 (giờ Ngọ, không rõ giờ)",Việt Nam,khong,Mặt trận/QGP thua/không thành vs Mỹ-VNCH,https://en.wikipedia.org/wiki/Tet_Offensive
+E10,Hiệp định Paris ký,1973-01-27,"12:00 (giờ Ngọ, không rõ giờ)",Paris,khong,Đàm phán thành thắng/thành vs —,https://en.wikipedia.org/wiki/Paris_Peace_Accords
+E11,Chiến dịch Hồ Chí Minh mở màn,1975-04-26,"12:00 (giờ Ngọ, không rõ giờ)",Việt Nam,khong,QĐNDVN thắng/thành vs VNCH,https://en.wikipedia.org/wiki/Ho_Chi_Minh_campaign
+E12,Cách mạng Tháng Tám Hà Nội,1945-08-19,"12:00 (giờ Ngọ, không rõ giờ)",Hà Nội,khong,Việt Minh thắng/thành vs Chính quyền Trần Trọng Kim,https://en.wikipedia.org/wiki/August_Revolution
+E13,Hiệp định Genève,1954-07-21,"12:00 (giờ Ngọ, không rõ giờ)",Genève,khong,Đàm phán thành thắng/thành vs —,https://en.wikipedia.org/wiki/1954_Geneva_Conference
+E14,Đức xâm lược Ba Lan,1939-09-01,4,Ba Lan,co,Đức thắng/thành vs Ba Lan,https://en.wikipedia.org/wiki/Invasion_of_Poland
+E15,Đức xâm lược Liên Xô Barbarossa,1941-06-22,3,Đông Âu,co,Đức thua/không thành vs Liên Xô,https://en.wikipedia.org/wiki/Operation_Barbarossa
+E16,Stalingrad phản công Uranus,1942-11-19,"12:00 (giờ Ngọ, không rõ giờ)",Liên Xô,khong,Hồng quân thắng/thành vs Đức,https://en.wikipedia.org/wiki/Operation_Uranus
+E17,Inchon đổ bộ,1950-09-15,"12:00 (giờ Ngọ, không rõ giờ)",Triều Tiên,khong,Liên Hợp Quốc/Mỹ thắng/thành vs Bắc Triều Tiên,https://en.wikipedia.org/wiki/Battle_of_Incheon
+E18,Chiến tranh Falklands Argentina chiếm đảo,1982-04-02,"12:00 (giờ Ngọ, không rõ giờ)",Falklands,khong,Argentina thua/không thành vs Anh,https://en.wikipedia.org/wiki/Falklands_War
+E19,Iraq xâm lược Kuwait,1990-08-02,"12:00 (giờ Ngọ, không rõ giờ)",Kuwait,khong,Iraq thắng/thành vs Kuwait,https://en.wikipedia.org/wiki/Invasion_of_Kuwait
+E20,Đảo chính Chile 1973,1973-09-11,"12:00 (giờ Ngọ, không rõ giờ)",Chile,khong,Quân đội Pinochet thắng/thành vs Allende,https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat
+E21,Trận Somme mở màn,1916-07-01,7,Pháp,co,Anh-Pháp thua/không thành vs Đức,https://en.wikipedia.org/wiki/Battle_of_the_Somme
+E22,Trận Leyte Gulf,1944-10-23,"12:00 (giờ Ngọ, không rõ giờ)",Philippines,khong,Nhật thua/không thành vs Mỹ,https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf
