@@ -1,0 +1,97 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0107",
+ "alias": "muse02",
+ "job_type": "nghiem-ly-ca-that-manh-phai",
+ "status": "done",
+ "started_at": "2026-12-15T18:40:16Z",
+ "finished_at": "2026-12-15T18:57:38Z",
+ "inputs": [
+  {
+   "name": "24 nhan vat da mat: ngay/gio sinh cong khai + tieu su co URL (NHAN_VAT.csv, CHAM_DIEM.md)",
+   "source": "Britannica, Wikipedia kem nguon dan, FDR Library, Nixon Library, Anne Frank House, bao tang/thu vien chuyen mon; Astro-Databank/Rodden chi phan tang gio sinh",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "Khung quy tac: 16 quy tac de bai J0107 + QUY_TRINH_LUAN J0009",
+   "source": "muse-inbox jobs/J0107_muse02.md @ 3eb93be; thebrainago/muse runs/muse02/J0009",
+   "sha256": "",
+   "pages": "n/a"
+  },
+  {
+   "name": "Bo ca nen Manh Phai: J0005-J0008 J0024-J0026 J0009 J0084 J0085",
+   "source": "thebrainago/muse runs/ @ 324b4c2",
+   "sha256": "",
+   "pages": "n/a"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 8868,
+   "sha256": "f58f6a8b365280c5e9cba3c39388a73af58a2354df2db5377e0ceb02d718e757"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 127221,
+   "sha256": "7ad57238d706d4a622ce4638dd5fe07b0bfed5b5a9ccc710ed6dd556778335fb"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 41958,
+   "sha256": "b861411b62368932c021d5996bd75ef1c2bc790ef1bd6c2a3c275d9daaa8918a"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1345,
+   "sha256": "3ac8ad54c2aee59133b74fdec8db43f2ecf6319f482ded01f741cd1e7a9a70ad"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 4081,
+   "sha256": "d053182b0eb879dfbde824bc83464a8357048d863caa9f03b23984f17756b6c0"
+  },
+  {
+   "path": "NHAN_DINH_TRUOC.csv",
+   "bytes": 5059,
+   "sha256": "db23db94d75255e46df60185cff0d707a083f96f755360021bb0547b60a44d15"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 6630,
+   "sha256": "494db539974fcadb66b12531b9dd61f996ce8f0f54159d8326034b1489944f3c"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2378,
+   "sha256": "1e68a4f23a553eeda59430c4b5788e08fafaf643e148eabfd7e3986c02267712"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1789,
+   "sha256": "92efe262c0d6c8765d5793f09ad46c385e94368f76304fc0607a45137cc504dc"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 3388,
+   "sha256": "971808789bba6c2986e763978a80ab13645cd565a23cb400cac32afdc994f633"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 7653,
+   "sha256": "69e8fa8eb3b19d4c5d61642b2350c05e1ccd3de1ef051023acaea92a02d6cf1e"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 2682,
+   "sha256": "3d7f2ad07e6e098ad6c2948fa74b01824cb004e9f2d2ec325ba4ff65661a06d2"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 5427,
+   "sha256": "d636b2616c6987ba958d052fcd26a06ce97be5b134f467052989e90fa5ea0b4e"
+  }
+ ],
+ "notes": "Nghiem ly co ty le nen: 24 nhan vat (12 nu, 16 gio chac), 192 nhan dinh nhi phan dang ky truoc (sha256 NHAN_DINH_TRUOC.csv db23db94d75255e46df60185cff0d707a083f96f755360021bb0547b60a44d15), trung 103/191=53.9%, nen gop 72.3%, hoan vi 1000 lan seed 20261216 p=0.44; ket luan KHONG VUOT NEN; khong kem PDF/anh trang/toan van tho/khoa"
+}
