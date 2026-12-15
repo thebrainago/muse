@@ -1,0 +1,65 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0061",
+  "alias": "muse01",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T07:43:55Z",
+  "finished_at": "2026-12-15T07:54:29Z",
+  "inputs": [
+    {
+      "name": "Khung Tuong phap + J0015/J0018/J0013",
+      "source": "thebrainago/muse-inbox khung @ bec5e31; thebrainago/muse runs J0015 J0018 J0013",
+      "sha256": "",
+      "pages": "12 bhava 6 yoga"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 3243,
+      "sha256": "4723cfb4857d844b4ebd91b3c1b2bb56dbecd991469ca05295b40557ff08b75b"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 8286,
+      "sha256": "6a67d7991dd56f4a89fede694faba24b3e50fed727eede66c99fbdba2bc341a6"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 599,
+      "sha256": "520532d9c81312a9fe32be7b5c526c4c1032689e02976f82dfe3d02e2e45333a"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 284,
+      "sha256": "865b402a3c87c063e91269108ba4e39ca724d314d97207b156b6e860deb30982"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 713,
+      "sha256": "63e3dcc2bd8fc7e6855859ea12b10e9b567a041e12ef0612446b644601392a12"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 548,
+      "sha256": "f611a1b13ab8a08d2c8fad399a46b8faef7efdcc8e9e83f7a23290d754dbf7f4"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 4861,
+      "sha256": "2371b2a8e944b69e9908f2de8a9f4598cd345dbe1fa9bca39d94a30b291bd07a"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 31583,
+      "sha256": "3e807115855cc48031cadf65e4d785d1f8e5dfe7756c4e49a02be7e4cd2c1006"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 1105,
+      "sha256": "40bd89543b8e82228e3f8c6c8b67fa64459436d6760a3259b7346cf1d76a6c33"
+    }
+  ],
+  "notes": "Thuc chien Vedic 12 bhava 6 yoga, bang bien the, ghi ro thieu ca that."
+}
