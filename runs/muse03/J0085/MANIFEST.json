@@ -1,0 +1,78 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0085",
+  "alias": "muse03",
+  "job_type": "nghiem-ly-ca-that",
+  "status": "done",
+  "started_at": "2026-12-15T16:24:30Z",
+  "finished_at": "2026-12-15T16:27:05Z",
+  "inputs": [
+    {
+      "name": "Wikipedia biographies",
+      "source": "URLs in NHAN_VAT.csv"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 12692,
+      "sha256": "8480c5a49fb7a82d119965807e762ed59ac8a78f7c64d6a4c13eaa3c5474ce3d"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 45095,
+      "sha256": "a1e5b7742e781bf001d0262bddde020b174021350555d98e663ac7b3006d9732"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 6102,
+      "sha256": "20bb84fea2b30358487ae22892c59a4f5b2acb406ea83b626b2a4d4dbd701c03"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 188,
+      "sha256": "5e3cc5a1618fbf4e9e087f042cb6b431fd46230bb0589334572c9d693645a507"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 14113,
+      "sha256": "fdd2420afaab5cd3b249fa6c7c1b272ff62c6bc1615c4f47c893495ead6632b5"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 3052,
+      "sha256": "85760fb353217d9cf89bd4886cd02b6f22fc4f729398c137461f4d2f11de20ec"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 45,
+      "sha256": "77cb5c65fadd260315e62273420ea5b10819779f178687464e8c077ed69304f6"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 139,
+      "sha256": "58993ce0fec5803a4122b33039b9248b6a9ac9577d7195a1134a16afe7b8cd3d"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 158,
+      "sha256": "b965d5db40815d15e97946869d37354d441ac8ec8483136b317a5818a597575e"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 20758,
+      "sha256": "6909a452323b3ad88cabd4e42a4f95c7824d3fb228d07aced0f130f16d1fd90e"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 199,
+      "sha256": "0850ed764565e92f3f2be7cb00b5d395db3edd2e1281ec8f65db602a95d6c0bb"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 5840,
+      "sha256": "fdcd5d43d4e1b410be47738333d5b77935600aac378657cfa3031304ed3c9e65"
+    }
+  ],
+  "notes": "17 cases, retrospective disclosed."
+}
