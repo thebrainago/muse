@@ -1,0 +1,62 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0062",
+  "alias": "muse03",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T07:53:18Z",
+  "finished_at": "2026-12-15T07:56:15Z",
+  "inputs": [
+    {
+      "name": "khung/TUA_PHAP_KHUNG.md",
+      "source": "thebrainago/muse-inbox @ d69e7d2"
+    },
+    {
+      "name": "runs J0005/J0007/J0008/J0013/J0015/J0018/J0020/J0029/J0055",
+      "source": "thebrainago/muse"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "CA.md",
+      "bytes": 24017,
+      "sha256": "2df380782cbbabf9009a3fb8f332b2159368bf52a48e42376133954c0fc72779"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 422,
+      "sha256": "bd6a4882427dfc00f9d5a0ea329b0e457b93cbe85e0101d1c1a01ec13bb74aa9"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 345,
+      "sha256": "75020feb2f0601a8d81a6650c0108037218777e2288f1f56a2e5f9616291d61a"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 754,
+      "sha256": "0fff8fbb7fc9b0814a4e8538972a5b3c917ded3ca70367bbd8f2238781fcd15d"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 529,
+      "sha256": "64f1953f776e6f7b8c23339a1c3638b7c7a504bc7d92851cea42fb158843181b"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 29356,
+      "sha256": "a4922530177e08da24751dbabb1d84d5b4df2c9a840b37a72286c95580d5476a"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 85509,
+      "sha256": "87d34d20d162149415ce5c5fbd2a69d9e6ca2f8793b83727d32284e56c04f18b"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 656,
+      "sha256": "5f0fa615789f09e0803af3796e8ac6f4a498941dd5022c28c802af16281326eb"
+    }
+  ],
+  "notes": "Career/money across Manh Phai, Ky Mon, Vedic; 24 items, variant tables, practical procedure."
+}
