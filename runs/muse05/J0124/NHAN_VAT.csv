@@ -1,0 +1,25 @@
+ma,nhan_vat,gioi,tuoi_mat,so_dai_van_cham,nguon_url
+P01,Ada Lovelace,nu,36,4,https://en.wikipedia.org/wiki/Ada_Lovelace
+P02,Florence Nightingale,nu,90,9,https://en.wikipedia.org/wiki/Florence_Nightingale
+P03,Emily Dickinson,nu,55,6,https://en.wikipedia.org/wiki/Emily_Dickinson
+P04,Louisa May Alcott,nu,55,6,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P05,Clara Barton,nu,90,9,https://en.wikipedia.org/wiki/Clara_Barton
+P06,Mary Cassatt,nu,81,8,https://en.wikipedia.org/wiki/Mary_Cassatt
+P07,Lise Meitner,nu,89,9,https://en.wikipedia.org/wiki/Lise_Meitner
+P08,Emmy Noether,nu,53,5,https://en.wikipedia.org/wiki/Emmy_Noether
+P09,Rosalind Franklin,nu,37,4,https://en.wikipedia.org/wiki/Rosalind_Franklin
+P10,Georgia O'Keeffe,nu,98,9,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P11,Simone de Beauvoir,nu,78,8,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P12,Hannah Arendt,nu,69,7,https://en.wikipedia.org/wiki/Hannah_Arendt
+P13,Sylvia Plath,nu,30,3,https://en.wikipedia.org/wiki/Sylvia_Plath
+P14,Elizabeth Bishop,nu,68,7,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P15,Alan Turing,nam,41,4,https://en.wikipedia.org/wiki/Alan_Turing
+P16,Kurt Gödel,nam,71,7,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P17,John von Neumann,nam,53,5,https://en.wikipedia.org/wiki/John_von_Neumann
+P18,Ludwig Wittgenstein,nam,62,6,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P19,Franz Kafka,nam,40,4,https://en.wikipedia.org/wiki/Franz_Kafka
+P20,Vincent van Gogh,nam,37,4,https://en.wikipedia.org/wiki/Vincent_van_Gogh
+P21,Edvard Munch,nam,80,8,https://en.wikipedia.org/wiki/Edvard_Munch
+P22,Nikola Tesla,nam,86,9,https://en.wikipedia.org/wiki/Nikola_Tesla
+P23,Gregor Mendel,nam,61,6,https://en.wikipedia.org/wiki/Gregor_Mendel
+P24,Charles Babbage,nam,79,8,https://en.wikipedia.org/wiki/Charles_Babbage

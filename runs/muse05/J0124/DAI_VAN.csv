@@ -1,0 +1,156 @@
+ma,nhan_vat,tuoi_dai_van,can_chi_van,chi_so_dang_the,du_doan,nhan_that,trung,nguon_url
+P01,Ada Lovelace,5-14,己丑,4.67,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Ada_Lovelace
+P01,Ada Lovelace,15-24,庚寅,0.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Ada_Lovelace
+P01,Ada Lovelace,25-34,辛卯,0.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Ada_Lovelace
+P01,Ada Lovelace,35-44,壬辰,-0.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Ada_Lovelace
+P02,Florence Nightingale,5-14,庚辰,-3.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,15-24,己卯,1.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,25-34,戊寅,1.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,35-44,丁丑,-0.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,45-54,丙子,0.67,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,55-64,乙亥,0.67,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,65-74,甲戌,1.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,75-84,癸酉,-3.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Florence_Nightingale
+P02,Florence Nightingale,85-94,壬申,-3.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Florence_Nightingale
+P03,Emily Dickinson,5-14,丁亥,-2.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Emily_Dickinson
+P03,Emily Dickinson,15-24,丙戌,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Emily_Dickinson
+P03,Emily Dickinson,25-34,乙酉,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Emily_Dickinson
+P03,Emily Dickinson,35-44,甲申,1.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Emily_Dickinson
+P03,Emily Dickinson,45-54,癸未,0.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Emily_Dickinson
+P03,Emily Dickinson,55-64,壬午,0.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Emily_Dickinson
+P04,Louisa May Alcott,5-14,庚戌,3.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P04,Louisa May Alcott,15-24,己酉,3.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P04,Louisa May Alcott,25-34,戊申,4.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P04,Louisa May Alcott,35-44,丁未,-2.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P04,Louisa May Alcott,45-54,丙午,-1.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P04,Louisa May Alcott,55-64,乙巳,-1.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Louisa_May_Alcott
+P05,Clara Barton,5-14,辛丑,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,15-24,壬寅,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,25-34,癸卯,-2.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,35-44,甲辰,-2.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,45-54,乙巳,1.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,55-64,丙午,4.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,65-74,丁未,4.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,75-84,戊申,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Clara_Barton
+P05,Clara Barton,85-94,己酉,3.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Clara_Barton
+P06,Mary Cassatt,5-14,戊辰,-3.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,15-24,丁卯,-3.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,25-34,丙寅,-5.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,35-44,乙丑,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,45-54,甲子,0.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,55-64,癸亥,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,65-74,壬戌,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Mary_Cassatt
+P06,Mary Cassatt,75-84,辛酉,2.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Mary_Cassatt
+P07,Lise Meitner,5-14,壬戌,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,15-24,辛酉,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,25-34,庚申,0.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,35-44,己未,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,45-54,戊午,4.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,55-64,丁巳,3.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,65-74,丙辰,1.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,75-84,乙卯,-3.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Lise_Meitner
+P07,Lise Meitner,85-94,甲寅,0.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Lise_Meitner
+P08,Emmy Noether,5-14,壬寅,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Emmy_Noether
+P08,Emmy Noether,15-24,辛丑,4.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Emmy_Noether
+P08,Emmy Noether,25-34,庚子,2.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Emmy_Noether
+P08,Emmy Noether,35-44,己亥,1.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Emmy_Noether
+P08,Emmy Noether,45-54,戊戌,4.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Emmy_Noether
+P09,Rosalind Franklin,5-14,壬午,1.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Rosalind_Franklin
+P09,Rosalind Franklin,15-24,辛巳,-3.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Rosalind_Franklin
+P09,Rosalind Franklin,25-34,庚辰,-1.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Rosalind_Franklin
+P09,Rosalind Franklin,35-44,己卯,-1.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Rosalind_Franklin
+P10,Georgia O'Keeffe,5-14,壬子,4.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,15-24,癸丑,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,25-34,甲寅,3.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,35-44,乙卯,4.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,45-54,丙辰,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,55-64,丁巳,-1.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,65-74,戊午,-2.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,75-84,己未,-1.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P10,Georgia O'Keeffe,85-94,庚申,-2.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Georgia_O'Keeffe
+P11,Simone de Beauvoir,5-14,甲寅,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,15-24,乙卯,0.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,25-34,丙辰,-1.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,35-44,丁巳,-3.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,45-54,戊午,-3.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,55-64,己未,-4.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,65-74,庚申,3.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P11,Simone de Beauvoir,75-84,辛酉,3.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+P12,Hannah Arendt,5-14,丁酉,-1.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Hannah_Arendt
+P12,Hannah Arendt,15-24,丙申,0.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Hannah_Arendt
+P12,Hannah Arendt,25-34,乙未,-2.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Hannah_Arendt
+P12,Hannah Arendt,35-44,甲午,-1.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Hannah_Arendt
+P12,Hannah Arendt,45-54,癸巳,1.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Hannah_Arendt
+P12,Hannah Arendt,55-64,壬辰,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Hannah_Arendt
+P12,Hannah Arendt,65-74,辛卯,2.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Hannah_Arendt
+P13,Sylvia Plath,5-14,己酉,5.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Sylvia_Plath
+P13,Sylvia Plath,15-24,戊申,6.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Sylvia_Plath
+P13,Sylvia Plath,25-34,丁未,-1.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Sylvia_Plath
+P14,Elizabeth Bishop,5-14,辛卯,-2.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P14,Elizabeth Bishop,15-24,壬辰,-2.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P14,Elizabeth Bishop,25-34,癸巳,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P14,Elizabeth Bishop,35-44,甲午,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P14,Elizabeth Bishop,45-54,乙未,-1.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P14,Elizabeth Bishop,55-64,丙申,1.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P14,Elizabeth Bishop,65-74,丁酉,2.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Elizabeth_Bishop
+P15,Alan Turing,5-14,丁未,-1.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Alan_Turing
+P15,Alan Turing,15-24,戊申,4.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Alan_Turing
+P15,Alan Turing,25-34,己酉,3.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Alan_Turing
+P15,Alan Turing,35-44,庚戌,3.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Alan_Turing
+P16,Kurt Gödel,5-14,癸巳,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P16,Kurt Gödel,15-24,甲午,-3.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P16,Kurt Gödel,25-34,乙未,-3.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P16,Kurt Gödel,35-44,丙申,-3.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P16,Kurt Gödel,45-54,丁酉,-1.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P16,Kurt Gödel,55-64,戊戌,-5.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P16,Kurt Gödel,65-74,己亥,-1.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Kurt_G%C3%B6del
+P17,John von Neumann,5-14,癸亥,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/John_von_Neumann
+P17,John von Neumann,15-24,壬戌,0.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/John_von_Neumann
+P17,John von Neumann,25-34,辛酉,2.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/John_von_Neumann
+P17,John von Neumann,35-44,庚申,2.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/John_von_Neumann
+P17,John von Neumann,45-54,己未,0.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/John_von_Neumann
+P18,Ludwig Wittgenstein,5-14,丁卯,-1.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P18,Ludwig Wittgenstein,15-24,丙寅,-4.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P18,Ludwig Wittgenstein,25-34,乙丑,1.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P18,Ludwig Wittgenstein,35-44,甲子,1.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P18,Ludwig Wittgenstein,45-54,癸亥,3.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P18,Ludwig Wittgenstein,55-64,壬戌,0.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Ludwig_Wittgenstein
+P19,Franz Kafka,5-14,丁巳,6.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Franz_Kafka
+P19,Franz Kafka,15-24,丙辰,2.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Franz_Kafka
+P19,Franz Kafka,25-34,乙卯,-1.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Franz_Kafka
+P19,Franz Kafka,35-44,甲寅,-0.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Franz_Kafka
+P20,Vincent van Gogh,5-14,甲寅,2.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Vincent_van_Gogh
+P20,Vincent van Gogh,15-24,癸丑,-4.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Vincent_van_Gogh
+P20,Vincent van Gogh,25-34,壬子,-3.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Vincent_van_Gogh
+P20,Vincent van Gogh,35-44,辛亥,-2.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Vincent_van_Gogh
+P21,Edvard Munch,5-14,癸亥,4.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,15-24,壬戌,1.33,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,25-34,辛酉,-1.67,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,35-44,庚申,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,45-54,己未,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,55-64,戊午,-2.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,65-74,丁巳,-0.67,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Edvard_Munch
+P21,Edvard Munch,75-84,丙辰,2.33,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Edvard_Munch
+P22,Nikola Tesla,5-14,丙申,-0.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,15-24,丁酉,-0.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,25-34,戊戌,-3.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,35-44,己亥,0.67,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,45-54,庚子,-1.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,55-64,辛丑,-3.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,65-74,壬寅,2.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,75-84,癸卯,3.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Nikola_Tesla
+P22,Nikola Tesla,85-94,甲辰,3.67,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Nikola_Tesla
+P23,Gregor Mendel,5-14,戊申,-2.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Gregor_Mendel
+P23,Gregor Mendel,15-24,己酉,-3.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Gregor_Mendel
+P23,Gregor Mendel,25-34,庚戌,-4.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Gregor_Mendel
+P23,Gregor Mendel,35-44,辛亥,-1.33,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Gregor_Mendel
+P23,Gregor Mendel,45-54,壬子,2.67,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Gregor_Mendel
+P23,Gregor Mendel,55-64,癸丑,-0.33,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Gregor_Mendel
+P24,Charles Babbage,5-14,己亥,1.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,15-24,戊戌,-2.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,25-34,丁酉,0.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,35-44,丙申,-1.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,45-54,乙未,-1.0,nghịch,nghịch,trúng,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,55-64,甲午,-2.0,nghịch,thuận,trượt,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,65-74,癸巳,2.0,thuận,thuận,trúng,https://en.wikipedia.org/wiki/Charles_Babbage
+P24,Charles Babbage,75-84,壬辰,3.0,thuận,nghịch,trượt,https://en.wikipedia.org/wiki/Charles_Babbage

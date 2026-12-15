@@ -1,0 +1,95 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0124",
+ "alias": "muse05",
+ "job_type": "dang-the-dai-van-manh-phai",
+ "status": "done",
+ "started_at": "2026-12-15T20:44:17Z",
+ "finished_at": "2026-12-15T20:49:03Z",
+ "inputs": [
+  {
+   "source": "runs/muse05/J0123 sample and SU_KIEN.csv"
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0124_muse05.md @ f2a473f163a4e4d68a692ddd683b3c1c005b9013"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 5239,
+   "sha256": "665d86cba0b84168532fad8d34a4f669afe44a5c9f3c2ef6935454029aa90a6f"
+  },
+  {
+   "path": "DAI_VAN.csv",
+   "bytes": 16877,
+   "sha256": "ec5b50cd4c62e63e16288b9f8158368c0be56a433b2071ba357b7b041006cf84"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 2527,
+   "sha256": "71f2179eb6d069c82c3bd5a7e80fced4f8d23865e3ed3f456b13aa49228d7c22"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1029,
+   "sha256": "07eb17aab383411635351f80df75b4f113e4b516c19aeba1ddae908bb0f011fa"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 1920,
+   "sha256": "256a083419c54e09ef6b5770160e559fe948f8c9a937fafc2669372c260b3e9b"
+  },
+  {
+   "path": "KIEM_DINH.md",
+   "bytes": 1075,
+   "sha256": "c7d7c3b4b1b3183fd590673bfe5dacf357b58261aceab14c4a2887f0572569ef"
+  },
+  {
+   "path": "NHAN_DINH_TRUOC.csv",
+   "bytes": 10108,
+   "sha256": "fcaa3e30bcb6121b2a233cd669026828939e6256ed2b5f706ad0d626ba0d3b14"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 1827,
+   "sha256": "4db082bb27109ced062d37a37e9005c362d3ebfe0ac6e29c5a81bcb760fb4f94"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 586,
+   "sha256": "c50dda21b5b01e65ef610699948d23f573c3c7df39571e048901be7186c85f42"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 764,
+   "sha256": "7cf9a85b9202c59e15cf3ea20f8c800fa2fea01b58f886e1e93a306cf3a321fc"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 707,
+   "sha256": "6bda4824a02e569bb74d17636bcc034985ecf996e94b315140762f06d17a6444"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 3272,
+   "sha256": "44bd653d5cdd8dcca91e1b0f1f943ba2afd669e9f321488e07eee48ce9a909e1"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 1049,
+   "sha256": "443e639026d7ec26bfac40913aae875f18035b063084432f8a658c7a020c9f3a"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 585,
+   "sha256": "7c6e1b488e864d05def12b3b8fc083c24f881ae91bd8a92fd9bd34e3a5079e96"
+  },
+  {
+   "path": "script_dang_the.py",
+   "bytes": 2839,
+   "sha256": "53158962e4404359ee80dbbefcde1bce3e47a9caafbe1009a3e305dd3f45785a"
+  }
+ ],
+ "notes": "155 dai van, trung 54.2% duoi nen 61.9%, hoan vi p=0.274, khong vuot nen; dang ky 41378cd nhan dinh 42e34f1."
+}
