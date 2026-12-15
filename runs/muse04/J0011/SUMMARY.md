@@ -1,0 +1,26 @@
+# SUMMARY — J0011
+
+- Trạng thái: hoàn thành Stage A và Stage B trên toàn bộ 248 trang PDF của 《奇门遁甲秘笈大全》 (Kỳ Môn Độn Giáp Bí Cấp Đại Toàn), 30 quyển.
+- Cách lấy chữ: lớp chữ có sẵn bằng pdftotext, tách theo trang PDF; trang 1, 245, 246 là bìa/dấu số hóa/bìa sau đã xem ảnh trực tiếp, không cần OCR. SHA-256 khớp INFO.md.
+- Stage A: 31 file notes (giới thiệu/tựa + quyển 1-30), mỗi file đủ 5 mục; mục 3 liệt kê đủ ca/mẫu/cục theo trang, không chọn lọc tiêu biểu.
+- Tổng mẫu liệt kê: 2.673 mẫu ở notes 00-25, cộng đủ 72 cục Hoàng Thạch Công quyển 29 và các mẫu quyển 26-28, 30, tức hơn 2.745 mẫu.
+- Quy tắc tái sử dụng: QT1-QT403 liên tục, mỗi quy tắc kèm điều kiện áp dụng và trang PDF; danh sách đầy đủ trong INDEX.md.
+- Nội dung nền: âm/dương độn theo tiết khí, cửu cung, tam kỳ lục nghi, bát môn, cửu tinh, bát thần, trực phù/trực sử, chủ-khách.
+- Lập cục: tam nguyên, siêu thần tiếp khí trí nhuận, địa bàn/thiên bàn, phi can, định cục theo ngày giờ; sách là hợp tuyển nhiều lớp chứ không phải một thuật toán duy nhất.
+- Cách cục: tam kỳ đắc sử, ngũ giả, tam trá, cửu độn, môn bách và các cách hung như phục ngâm, phản ngâm, thiên võng, kỳ mộ.
+- Ứng nghiệm: thập can khắc ứng, môn gia môn tĩnh/động ứng, cửu tinh trị thời theo giờ, tam kỳ đáo cung; đây là mẫu sách nêu, không có ca người thật kiểm chứng độc lập.
+- Chiêm đoán theo chủ đề: quân sự, quan lộc, khoa cử, từ tụng, tài thương, hôn nhân, sinh sản, bệnh tật, hành nhân, xuất hành, đạo tặc, mưa nắng, gia trạch, mai táng, điền miêu, thân mệnh, mỗi chủ đề gán dụng thần riêng.
+- Lớp phụ trợ: Lục Nhâm thiên môn địa hộ, hoàng hắc đạo, tam đức, cô hư, 28 tú và phân dã, chiếm phong, vân khí, phù Lục Đinh Lục Giáp, bộ đẩu, hô thần.
+- Quyển 29 liệt kê đủ 72 cục Hoàng Thạch Công số 1-72 liên tục: Ất kỳ 1-24, Bính kỳ 25-48, Đinh kỳ 49-72, kèm độn, ngày giờ, kỳ/thần/tinh/môn, tên cục, kết luận và trang.
+- Stage B TONG_HOP dựng trình tự áp dụng 10 bước từ xác định câu hỏi/dụng thần tới kiểm tra cách cục và ứng nghiệm.
+- Stage B VI_DU_THUC_TE chọn 90 ca có đủ dữ kiện: 72 cục quyển 29 và 18 ví dụ lập cục khác, ghi rõ tổng mẫu và số chọn.
+- DOI_CHIEU có 24 hàng đối chiếu với J0003 (Joey Yap luận mệnh Can Mệnh/Cửa Mệnh), J0005/J0007 (Manh Phái Bát Tự) và 28 Constellations trong inbox.
+- Đối chiếu chính: sách này chiêm sự việc bằng nhiều dụng thần theo chủ đề, khác J0003 rút gọn luận mệnh thành hai khóa can ngày và cửa mệnh.
+- 28 tú trong sách gắn phân dã, độ số và chiếm gió/quân sự; 28 Constellations hiện đại gắn tính cách, tài lộc và Rating cát hung cố định hơn.
+- Hai sách Kỳ Môn khác trong inbox (奇门旨归, 神奇之门) là bản scan không lớp chữ, không OCR toàn bộ trong job này; DOI_CHIEU ghi rõ giới hạn, không bịa trang.
+- MAU_THUAN ghi 27 điểm: 18 nội văn và 9 giữa các sách, kèm trang hai phía, chưa kết luận khi chưa đủ căn cứ.
+- Mâu thuẫn đáng kể: quy thuộc tác giả Gia Cát/Lưu Cơ, cửu thần liệt kê 11 thần, thiên độn hai nghĩa, kỳ mộ Ất lâm Càn/Khôn, cục 32 cửu thiên trùng nghi thiếu thiên trụ.
+- Hạn chế: lớp chữ nhiều ký tự bộ thủ tách nét, câu khuyết và bảng mất bố cục; chỗ nghi sai ghi ở mục 5 từng notes, không đoán.
+- Hạn chế: nhiều mẫu ứng nghiệm và kết luận quân sự/y học là khẳng định của sách cổ, chưa kiểm chứng độc lập trong job này.
+- Việc bổ sung kèm theo: rà đủ ca còn thiếu của J0007 toàn sách Manh Phái, nộp riêng tại runs/muse04/J0007/BO_SUNG_CA.md (504 ca, 321 ca thiếu đã chi tiết).
+- Không nộp PDF, ảnh trang, toàn văn thô hay khóa; chỉ nộp ghi chú và tổng hợp tự viết.

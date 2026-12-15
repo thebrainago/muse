@@ -1,0 +1,215 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0011",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T05:32:52Z",
+  "finished_at": "2026-12-15T05:41:31Z",
+  "inputs": [
+    {
+      "name": "奇门遁甲秘笈大全 (Ky Mon Don Giap Bi Cap Dai Toan)",
+      "source": "thebrainago/muse-inbox books/ky-mon-bi-kip-dai-toan @ b753b7ba0a0d2b04142eecef210cff7e21d29013",
+      "sha256": "6a8b35b039d361ae2ddff374b2e40c9a00904c5bd49786a1f5ed98740e25a101",
+      "pages": "248"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 69914,
+      "sha256": "5498e0e32bddbf4465a80fd601e23760c36558f188c040da7625fe641706b2c9"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 2413,
+      "sha256": "dca039a9473bb1478c6bb2cc2a74cb7916e6a76d039c3f31bf37884981d33cc5"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 4411,
+      "sha256": "9e6d89c4dc7338b69e105729f9c0ae440729d7a2221f0ab77b9240cf85f15621"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 3114,
+      "sha256": "08b8458faad79f1b933b2d18bc16511853f314baf7eed38d19b23a55de39b2f8"
+    },
+    {
+      "path": "notes/00_gioi_thieu_va_tua.md",
+      "bytes": 15560,
+      "sha256": "c9212ed5ae2f40227b3b0e7189c328586746ee12ea0e45cb36df3edaba9684d4"
+    },
+    {
+      "path": "notes/01_quyen_01.md",
+      "bytes": 26472,
+      "sha256": "be3c6edf5c24924d7361f55bf01cacd75b9d86f8010c3a4a8fdb17ed9d48daeb"
+    },
+    {
+      "path": "notes/02_quyen_02.md",
+      "bytes": 25881,
+      "sha256": "0aa58659176399f5e0238308e98e5a864a90afb5fa250d899d168e48e31924c1"
+    },
+    {
+      "path": "notes/03_quyen_03.md",
+      "bytes": 18957,
+      "sha256": "3d145356e1bcefae55d598f162a96955bd1319e35c8a03e75791eba981d6e3b8"
+    },
+    {
+      "path": "notes/04_quyen_04.md",
+      "bytes": 23029,
+      "sha256": "0d0686ae6339868cfac1cfaf0c7f394e32eb7917eff50765a887dfc701515b26"
+    },
+    {
+      "path": "notes/05_quyen_05.md",
+      "bytes": 25265,
+      "sha256": "2efb28d83251f9734e24456c04eb6bca5d8c019579ee814ca55ba0ea3be4d49b"
+    },
+    {
+      "path": "notes/06_quyen_06.md",
+      "bytes": 20154,
+      "sha256": "4b63f58704cd64bfaceadfa4b57f7918d034a736dae1df813b7a133be012569a"
+    },
+    {
+      "path": "notes/07_quyen_07.md",
+      "bytes": 19095,
+      "sha256": "93e219fe981316c92362f29d790c3b904cb69aac4b06e37aa104f84d15ec9ff6"
+    },
+    {
+      "path": "notes/08_quyen_08.md",
+      "bytes": 20626,
+      "sha256": "b491105ff17d3c1fc8cab6e920b081ba4ceba6890ee9d62f2e5842d789404b8e"
+    },
+    {
+      "path": "notes/09_quyen_09.md",
+      "bytes": 22759,
+      "sha256": "1e2c587c2a3fd61e23ae022d480769e00f150c93b0f4700570465a56de695f56"
+    },
+    {
+      "path": "notes/10_quyen_10.md",
+      "bytes": 19721,
+      "sha256": "a7be8f4ecb9784f86ea0c56c63918cfa76e7722dd8734887e515d6abb74245fe"
+    },
+    {
+      "path": "notes/11_quyen_11.md",
+      "bytes": 24469,
+      "sha256": "9a8fc54f10b545cac87c19a8fca49380d8c2c6bb1cddbc7b09f40e051a4f3b89"
+    },
+    {
+      "path": "notes/12_quyen_12.md",
+      "bytes": 27388,
+      "sha256": "893376a9c407ecd12b1566592edfb06bd0bc5cc4f80fe3fe1e136580d64b8d4e"
+    },
+    {
+      "path": "notes/13_quyen_13.md",
+      "bytes": 28723,
+      "sha256": "9d9c18ff8d996e3383a09c795fc498871306f77e40c5458952605f832b636294"
+    },
+    {
+      "path": "notes/14_quyen_14.md",
+      "bytes": 25111,
+      "sha256": "103e082aecf6c2e92e85080a5a2d222424aff21c5ff53ac66074feee5b85deb0"
+    },
+    {
+      "path": "notes/15_quyen_15.md",
+      "bytes": 21072,
+      "sha256": "95b13de87961e3db7826efe67dc493b3bcb9711ed17eb9571ac4e59d28795881"
+    },
+    {
+      "path": "notes/16_quyen_16.md",
+      "bytes": 18363,
+      "sha256": "32ba98a0c7252a0efa20ee92c57d6363e8b37ff8b8aaa0653c20e79301df3991"
+    },
+    {
+      "path": "notes/17_quyen_17.md",
+      "bytes": 18795,
+      "sha256": "3c4575a494d625277ebfb8555ebe33a15e15309f2fe99061bc3bdcaf839268da"
+    },
+    {
+      "path": "notes/18_quyen_18.md",
+      "bytes": 18678,
+      "sha256": "d4fe958342281189e09f63b444a15c352c47c0dfeff55512c920191e519b6263"
+    },
+    {
+      "path": "notes/19_quyen_19.md",
+      "bytes": 20503,
+      "sha256": "5adef5248bd5d8bd22a91109715f6f2a8b8c10380f9459e48a4c268b4392aaf2"
+    },
+    {
+      "path": "notes/20_quyen_20.md",
+      "bytes": 23911,
+      "sha256": "151d2efbfed08f1ef318d6aa1a3188fee3dfe24778f954c3972ec7671ac089f7"
+    },
+    {
+      "path": "notes/21_quyen_21.md",
+      "bytes": 18929,
+      "sha256": "07d4c3bb72d95e104dde2e0ce894054192aaf4caa62c074099a233b3d9113b12"
+    },
+    {
+      "path": "notes/22_quyen_22.md",
+      "bytes": 20425,
+      "sha256": "cb1ce1eaadac1de8f3cefb7714d0d323ceacc12f6b6f21acd23fc813f3740830"
+    },
+    {
+      "path": "notes/23_quyen_23.md",
+      "bytes": 17193,
+      "sha256": "0d914456944ff860882e45e1a38dbc84fef961fcaad98b6e3ce74f7b5411b65c"
+    },
+    {
+      "path": "notes/24_quyen_24.md",
+      "bytes": 18835,
+      "sha256": "55a8ede46da89eb3e59b8416dcfc63b2e94c3ebdd0deeee0c8438aceb63879aa"
+    },
+    {
+      "path": "notes/25_quyen_25.md",
+      "bytes": 19980,
+      "sha256": "33832e802b16f177eab8da93e8911036a21d2ec1f36be83e08a18bdc47916c9e"
+    },
+    {
+      "path": "notes/26_quyen_26.md",
+      "bytes": 20603,
+      "sha256": "a5a3c752ef181904c073263be4eb6ea2ab9b45175eb44dad390e43ea57f877ca"
+    },
+    {
+      "path": "notes/27_quyen_27.md",
+      "bytes": 26758,
+      "sha256": "61ed6dfc24799302ebd01853fff65cc1f8f45db9f5ca98661b6d88043e5c561b"
+    },
+    {
+      "path": "notes/28_quyen_28.md",
+      "bytes": 12568,
+      "sha256": "7859d410c8a103edc01426838f23dca0c260fe3b882584720598710a2b1c54f3"
+    },
+    {
+      "path": "notes/29_quyen_29.md",
+      "bytes": 30914,
+      "sha256": "d442b03889efbeaa58a121ca5f30f09c3786621a14bfdca4ba50385f663baf57"
+    },
+    {
+      "path": "notes/30_quyen_30_va_cuoi_sach.md",
+      "bytes": 15191,
+      "sha256": "25b2b076395131d05be3cfe479a6d8ed3ed22cc2cb5d4a10172e9c9d3865f5b4"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 33308,
+      "sha256": "88058f0a8dce169c50e62b505b0af0a138ce4e92f27a8f66172b29018e1fc4dd"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 21593,
+      "sha256": "1f29e8e772babb461889dfbeed6f23ff12827e919d092649efa7febb00caed03"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 45356,
+      "sha256": "094a58adfb256731b666d4ce202263d9940c1f72539e1e87c00fbbe74651b589"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 65770,
+      "sha256": "9c3cb736cc37b19fd10908cc44e694aa6709657732404e0e8904157f35103068"
+    }
+  ],
+  "notes": "248 trang, lop chu pdftotext, trang 1/245/246 xem anh truc tiep khong OCR; Stage A 31 file notes QT1-QT403, Stage B tong hop/doi chieu/mau thuan/vi du (90 ca chon tu hon 2745 mau, gom du 72 cuc quyen 29); khong kem PDF/anh trang/toan van tho. Kem viec bo sung J0007 rieng tai runs/muse04/J0007/BO_SUNG_CA.md."
+}
