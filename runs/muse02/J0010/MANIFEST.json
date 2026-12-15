@@ -1,0 +1,87 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0010",
+  "alias": "muse02",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T05:30:40Z",
+  "finished_at": "2026-12-15T05:45:32Z",
+  "inputs": [
+    {
+      "name": "Qi Men Dun Jia: 28 Constellations (Joey Yap, First Edition 2015)",
+      "source": "thebrainago/muse-inbox books/ky-mon-28-constellations @ b753b7ba0a0d2b04142eecef210cff7e21d29013",
+      "sha256": "5a80a1388b7be3987ffc4d636ad0f3268f0ab730ab068d6ba558685581d46a57",
+      "pages": "254"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 44439,
+      "sha256": "ff627742f4fcfc9524573fc4bc065edc5545097c582b838721ba05a876e741b2"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 2886,
+      "sha256": "020e1c29371d2b3f063f5e0c05fb8a8b1508cc7672e1d19f8c16f921b49620e2"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 3618,
+      "sha256": "40b5691a2d3987892ab5fad75e471006d0fd537d9b9358016c964abcb2d43a1f"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 5483,
+      "sha256": "48649039aea62566cc575762bf48903d37060f4b8a5bd5041cdc5ef4320eaa28"
+    },
+    {
+      "path": "notes/01_nen_tang_va_cach_tra.md",
+      "bytes": 48466,
+      "sha256": "6eda31495007de2f9eb1fcb551e2faf28925c21a2d904ea6a92e14cf57edfcd2"
+    },
+    {
+      "path": "notes/02_thanh_long_phuong_dong.md",
+      "bytes": 79405,
+      "sha256": "a5f64aebc1b481b925b7962824575621644b4d16bec6fc45e0028ce4c2d2d421"
+    },
+    {
+      "path": "notes/03_chu_tuoc_phuong_nam.md",
+      "bytes": 81242,
+      "sha256": "8c97ce9c7e36fac2fc8ba1397c1a4e8fc63710010592b9b8e04fae13fe2c8f63"
+    },
+    {
+      "path": "notes/04_bach_ho_phuong_tay.md",
+      "bytes": 64400,
+      "sha256": "c2d02a4891e1dd84ddc6f7fdcd8ea83c1b43b606191225e8dcecb1af949eab4e"
+    },
+    {
+      "path": "notes/05_huyen_vu_phuong_bac.md",
+      "bytes": 76931,
+      "sha256": "ad66fa64ec56716e35910d9d5b06a1f60b5eeb817df8537535679c963d4368c8"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 44348,
+      "sha256": "c892a50539b018b500db68e9142f8cd2e0bbca4d10b9e2f26912872fc258a3d6"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 40397,
+      "sha256": "254e250c5c727135b00bf487c1f372a86aff43f4ab12e7727ec847eebb7be143"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 40942,
+      "sha256": "5b842a476e00fe106dddf1c829e755359c3f2238b8bfef87ba065c4a7a486ed1"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 26275,
+      "sha256": "5b7cb3e32141483ff56d80227788da0559e4c6620b99e6a3a2b3ccda7d1e7f4f"
+    }
+  ],
+  "notes": "254 trang PDF, dung lop chu text (6 trang ngan da render 300dpi va OCR eng+chi_tra cho ket qua rong); Stage A 5 file QT1-QT264, Stage B 4 file tong hop/doi chieu/mau thuan/vi du.",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}
