@@ -1,0 +1,106 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0136",
+ "alias": "muse05",
+ "job_type": "tien-cuu-vedic",
+ "status": "done",
+ "started_at": "2026-12-15T21:44:35Z",
+ "finished_at": "2026-12-15T21:48:17Z",
+ "inputs": [
+  {
+   "source": "Wikipedia biography pages (URL in NHAN_VAT.csv)",
+   "people": 30
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0136_muse05.md @ 2d1d5c9dbe8c051e2d9837c0da6d5b1e17ce5718"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 2841,
+   "sha256": "086a6d11b09d612ad6ff8df46d7efa08e0744f8215a169d9d34e8d6856ef3123"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 6658,
+   "sha256": "ec81550d7cd49a1ca79ab064629344740a3ab62975439f6cb1fe48c3bf0634f6"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 1696,
+   "sha256": "06897ec1702073318dbd8920979eb6def40391f3c464ada0e2c39e2005e5139b"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 2076,
+   "sha256": "f3928f676d2e88e9883a17d47d1e01f7fb0e5d86538c0369f20361b1f9f723b5"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 553,
+   "sha256": "0f650849268c8c8e60a3df2c417531d24fcdc17b780ea8dd851982d8b89656cd"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 1286,
+   "sha256": "660231834ac88de69b837d363a901d3d969991d730b43c7df65eb9da82a47b34"
+  },
+  {
+   "path": "NHAN_DINH_TRUOC.csv",
+   "bytes": 1933,
+   "sha256": "12030e893e7cc50ead8e7a8884be63250605c8e5bdae1905c67d34eb9f9fb1c9"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 3869,
+   "sha256": "64cab37d503294212c24a166eeae7007c48282ece7887b33ee9cb3ad7d445f11"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 433,
+   "sha256": "d58b3ad243a2345ecf16caa387d44d7b799eaa95a11731bbe0e4c6bc363e1543"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 559,
+   "sha256": "1206801ea27bea7fbc46b5753aad542289caad6bc0dccd37c2ac249882b126de"
+  },
+  {
+   "path": "SU_KIEN.csv",
+   "bytes": 2665,
+   "sha256": "5dc2bf5a1843f74b18272cb303b43a2cc1ab301f1b425bb9dd245a02c375af3d"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 348,
+   "sha256": "d16316ccbbdb75aecc19711fc9ac84bd130a79b7ceb2615c2af7a63e67068378"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 1836,
+   "sha256": "d5d4dbae7d65aebe50cfe95191dafd39eedd8254c4f662361e403918ecf92656"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 686,
+   "sha256": "190dab1a6505be1c2a7cf42fd18219fdd009919dfc103e6e1aca3a22f054467d"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 424,
+   "sha256": "e2b3699a03d62af9e57eeaa8ebaefd69567a26672fc23ad5e4828c383f040a0b"
+  },
+  {
+   "path": "code/grade.py",
+   "bytes": 3904,
+   "sha256": "91c454c7c936ac4e512a3ce1d94a6474a19d97c8c9bd9b7d84325c366234199a"
+  },
+  {
+   "path": "code/predict.py",
+   "bytes": 4120,
+   "sha256": "5d34d815cbfa1a72640061070194479e53f9e92809bcdf1b3a35444e562bbf99"
+  }
+ ],
+ "notes": "30 nguoi, gop 50.8% duoi nen 75%, hoan vi p=0.898, khong vuot nen; dang ky dcb89ca nhan dinh 71eed42."
+}
