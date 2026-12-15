@@ -1,0 +1,4 @@
+# WUBEIZHI J0110
+武備志 Mao Nguyen Nghi 1621, 240 quyển; 占度載 96 quyển cuối chứa Kỳ Môn. Set archive.org tìm được 02092301–02092363.cn chỉ quyển 43–105, không gồm phần 占度載 quyển ~145–240, nên không đọc được đoạn Độn Giáp trong 武備志 ở lượt này. Đây là khoảng trống nguồn, không phải bằng chứng vắng mặt. Không suy phép cung mệnh từ 武備志.
+Đối chiếu cổ thư lấy được: Nguyên Linh Kinh nhiều chỗ dùng niên mệnh = can năm sinh đặt trên bàn hiện tại: bệnh xem bản mệnh niên can lạc cung (dòng raw 848), tố tụng xem niên mệnh với nhật can (870, 888), hành nhân lấy niên mệnh người đi (926), về quê xem thiên bàn niên mệnh lạc cung trong/ngoài (942), bộ đạo luận niên mệnh (1013). Độn Giáp Diễn Nghĩa q3–4 bản raw không thấy 年命/本命.
+Xử Giáp: Nguyên Linh không nói rõ ngày/năm Giáp nghi tuần nào trong các đoạn trên; chưa chắc. Thiên bàn: đoạn 942 nói rõ thiên bàn niên mệnh; địa bàn dùng định ngày về. Trung cung: không nói.

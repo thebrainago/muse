@@ -1,0 +1,83 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0110",
+  "alias": "muse03",
+  "job_type": "khao-chung-cung-menh-ky-mon",
+  "status": "done",
+  "started_at": "2026-12-15T18:44:13Z",
+  "finished_at": "2026-12-15T19:02:02Z",
+  "inputs": [
+    {
+      "name": "Wubeizhi archive.org + Wikisource + YouTube metadata",
+      "source": "URLs in NGUON.csv"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BANG_CHUNG.md",
+      "bytes": 696,
+      "sha256": "f5e3a460341df17649b23bd5ba6ee78ad6bfc289f7f7cda780150b62b63555ee"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 165,
+      "sha256": "2c41b6fd3a658a262af22fd512b8eb6804b108426c29b10c12210245cee2aa1d"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 435,
+      "sha256": "ec2c4e95b67b409f107d25bf6c2611bc633d54268965d799dbb8d00f81a1235b"
+    },
+    {
+      "path": "MAU_THUAN.md",
+      "bytes": 559,
+      "sha256": "c27c813ad51eaa553b131b0a2e9b02b488a42b89374ed05928bc0f2d6920b7e6"
+    },
+    {
+      "path": "NGUON.csv",
+      "bytes": 1792,
+      "sha256": "89d4b9dfe08d4dc47eeb3aa6bdd3cc9be1e99e98f6848d25b1225310081d4d68"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 85,
+      "sha256": "5e8864f3a5aeac3a97d1b0e3286d0a95588174792eb8a4290540207e8da063bf"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 166,
+      "sha256": "d5c003a3ba8371394cdf74a20f1d4289fac01d036fdeb8aec43c4d8418c279e5"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 173,
+      "sha256": "cdaca4129f908772dfe0139ad2f3248cee12736c3eb92c808719683372133d1f"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 763,
+      "sha256": "f28702731ab9b59afa4f4eebafae23e21ed708e1a8399fe376249fda2b1d6d13"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 260,
+      "sha256": "2f266449a197d18e1011512fde5e254a214e5ba0afd97712b32a5eba48bc65a8"
+    },
+    {
+      "path": "VI_DU_LAP_BAN_MENH.md",
+      "bytes": 352,
+      "sha256": "4dbda87c5807ad87aa972e31c2e7a1be5d4e8b955451cf7055ee84bab26a8b45"
+    },
+    {
+      "path": "WUBEIZHI.md",
+      "bytes": 1174,
+      "sha256": "e2ae0d04f37179061e1e0666a624aa0590bd06f3b11f68e5559be1cc4bca24b5"
+    },
+    {
+      "path": "YOUTUBE.md",
+      "bytes": 607,
+      "sha256": "9514f47ee01326a40dd3756d92b65b8e69cb8a7fb2b124f24ad3f8fc05fe237b"
+    }
+  ],
+  "notes": "Partial: Wubeizhi Dunjia section and YouTube subtitles not accessed, disclosed."
+}
