@@ -1,0 +1,75 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0033",
+  "alias": "muse05",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:39:00Z",
+  "finished_at": "2026-12-15T08:47:38Z",
+  "inputs": [
+    {
+      "name": "奇门旨归 Kỳ Môn Chỉ Quy",
+      "source": "thebrainago/muse-inbox books/ky-mon-chi-quy @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "49fcd4708f72b87d5f93789acf6e3c1659afa7c1f2b740f433220250a14796cb",
+      "pages": "241-273"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 11174,
+      "sha256": "43612820f341ebd3dbe48a9816151bffe87b7aa00e8882ffcd8932826837c815"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 191,
+      "sha256": "5a39926ce1b577d1243b52627fad6a4511f7f89f06d9c38177c1867e353d1533"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 341,
+      "sha256": "4704cdbbbc5e953af7046ae444023649d41972305fa081d3bdad97714cd2d77e"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 716,
+      "sha256": "330d52bab578b078299100f4fa77ec79f2b4ed2dff9e89b0f88019697a8485d6"
+    },
+    {
+      "path": "notes/01_mon_gia_mon.md",
+      "bytes": 11569,
+      "sha256": "39db92b4ce5a9248fa2f3cfdf18899586eb3a41b05f4fb2e0f00050860bf82ad"
+    },
+    {
+      "path": "notes/02_ca_quan_su.md",
+      "bytes": 13503,
+      "sha256": "70fa32f90a2709a1d0de3d954e48e5a4f438ad61f7181409fa1c10e1bd94f928"
+    },
+    {
+      "path": "notes/03_ca_dan_su_ket_sach.md",
+      "bytes": 14241,
+      "sha256": "3d272c8514af99fd20022add8d06e3ba71fa232b9c740d7934922d27637c3d05"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 6446,
+      "sha256": "92a7f896085822d445dab584e4782b9b5f8b9f2269ff19e52c372f4e51a539e5"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 4345,
+      "sha256": "3a30fc0f028e3ef1e2d3f99801e847f99c928a33aa48c5e88050250b90a3c6ac"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 6641,
+      "sha256": "d1d1c33fbeb03efe92f0c59c4ea8aae0e705e3bf25f2aa5de5b5940601e3560f"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 22059,
+      "sha256": "979b9f413c9dc77d39974cecbfe7caf18dfad52c4c060cd5b719af7bbe1cc24c"
+    }
+  ],
+  "notes": "33 trang scan co OCR eng+chi_tra, QT1-QT90, muse05 job goc muse07."
+}
