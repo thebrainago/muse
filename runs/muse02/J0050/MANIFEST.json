@@ -1,0 +1,105 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0050",
+ "alias": "muse02",
+ "job_type": "book",
+ "status": "done",
+ "started_at": "2026-12-15T17:09:11Z",
+ "finished_at": "2026-12-15T17:29:21Z",
+ "inputs": [
+  {
+   "name": "Brihat Jataka, trans. B. Suryanarain Rao (1919)",
+   "source": "thebrainago/muse-inbox books/chiem-tinh-brihat-jataka-suryanarain-rao @ 442fa19cf31bd2099619b15ec114e5eb713450ee",
+   "sha256": "b761f8e5889740dbf86903a2094c70f38b6295087cdf8dd1aabd9abaaaeb5a56",
+   "pages": "121-240"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 34895,
+   "sha256": "87977669b4844fff11d719fbf7224e48fb4d9a26efc7b09c3df179b6866342cd"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 153955,
+   "sha256": "d34a139ca5b02614e7fdba545e24b416db04608a0493d74778daaabad031a3bf"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1647,
+   "sha256": "88b0690848e1e7e3bfc176e0543e62f293b173aa79778573d7320844249044c4"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2097,
+   "sha256": "a5821361d0fdf324e05ad0e6008fc093038c36017b64e6f1cbe2042bf92ac52b"
+  },
+  {
+   "path": "THONG_TIN_SACH.md",
+   "bytes": 2259,
+   "sha256": "c2b9f1a34c35f6710281e90237a74756b7186bf7ea3ff5de2dc4290ea42c4f75"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 47496,
+   "sha256": "513154248bb4333ae51111d81dcc7e412cfc6d5f696e0f60e83d39d9ddec7b6e"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 11160,
+   "sha256": "87ff9dd2ca1a1cef9d67be5d920730b1892ffacca0caf38d771c99b5d4bec0d0"
+  },
+  {
+   "path": "notes/01_dasa_ashtakavarga.md",
+   "bytes": 40157,
+   "sha256": "db29ce4f45225035ad51363f309447166c08f31090bb92dd2b0282723965fcf2"
+  },
+  {
+   "path": "notes/02_ashtakavarga_ayurdaya.md",
+   "bytes": 82115,
+   "sha256": "af703b84b07735d8b67b07d2da66a8a712a3d920c82bb06eb451f6e863ec0c25"
+  },
+  {
+   "path": "notes/03_nabhasa_chandrayoga.md",
+   "bytes": 36263,
+   "sha256": "4f09653f4146e9e52aeae3d2e752fdb1802312bfecee6b4329c813cc3a906a1c"
+  },
+  {
+   "path": "notes/04_graha_rasi.md",
+   "bytes": 63797,
+   "sha256": "5b309cfc0d19a415fef6e4a03bea74a90946bfc56c0eb4ab3d1523a426317906"
+  },
+  {
+   "path": "notes/05_bhava.md",
+   "bytes": 46941,
+   "sha256": "d704ed79ca069dd86ec87fc38c635a61b0870a6d1751d8f02e95baecb35ed041"
+  },
+  {
+   "path": "notes/06_anishta_niryana.md",
+   "bytes": 41514,
+   "sha256": "41f0ce2cfa9db4ffd964ed0b06f7a7e754189f62052f86437530bb003039c157"
+  },
+  {
+   "path": "synthesis/DOI_CHIEU.md",
+   "bytes": 56871,
+   "sha256": "1f6fce39f5ab529a1495f77933e6b4dd0766e19ddeadd7a01767a77ba8cb7cbc"
+  },
+  {
+   "path": "synthesis/MAU_THUAN.md",
+   "bytes": 48721,
+   "sha256": "33f6b52fc03b9804b698793d7aeda0e793366668e0d574e56d0886d27a315fcc"
+  },
+  {
+   "path": "synthesis/TONG_HOP.md",
+   "bytes": 71690,
+   "sha256": "299291fe52dc545a03763f44ffd6ab0535c4bf2485882f9eda7d33a6e3b23ccb"
+  },
+  {
+   "path": "synthesis/VI_DU_THUC_TE.md",
+   "bytes": 40183,
+   "sha256": "516e32fd1166e8f792d6dd900ff9e6c3d417da66361b3b043c135f19b8e5015b"
+  }
+ ],
+ "notes": "PDF 121-240/274 (phan 2/3); scan OCR lai 300dpi Otsu tesseract eng + doi chieu anh trang; Stage A 6 file QT1-QT962, Stage B TONG_HOP/VI_DU (175 muc)/DOI_CHIEU (69 dong, 68 Rao-Iyer)/MAU_THUAN (MT1-MT65); thuc chien 4 cau hinh; khong kem PDF/anh trang/toan van tho/khoa"
+}
