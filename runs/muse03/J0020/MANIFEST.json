@@ -1,0 +1,105 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0020",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T07:26:00Z",
+  "finished_at": "2026-12-15T07:45:59Z",
+  "inputs": [
+    {
+      "name": "Brihat Parashar Hora Shastram — R. Santhanam, Vol. 2",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol2 @ d69e7d2",
+      "sha256": "a58075b74372b0dda9ab91c301abe1158b0d490d0762301f7e949d9568187ad7",
+      "pages": "112-222"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 27155,
+      "sha256": "5c3e8458c18b6d6fecbb23377349398327b2e05511140c801a7d1ee03f801f2e"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1546,
+      "sha256": "92f9cec59aa172ca2f4cd4bea717708f692e2007ada3a57a25d5cc014d274519"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1275,
+      "sha256": "0d9f9c3c41bd308f451d6cdf97db36e0ef1a43173608f1d6ee8693e9380a7ccf"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 1617,
+      "sha256": "df9290bb7e754d941bdcbe78a1b4a556f1d2255b7737bcfc3e6d81804dd2c91e"
+    },
+    {
+      "path": "notes/01_ch49_duoi_va_ch50_chara_dasa.md",
+      "bytes": 14272,
+      "sha256": "99c27f3617881c4c0bfc988ce09bfee831b339e633851ea1b5b1c0694ca5e14a"
+    },
+    {
+      "path": "notes/02_ch51_tinh_antardasa.md",
+      "bytes": 10925,
+      "sha256": "56f8014e806dc52576450f79c49fc7c9c74445db25f5f686b7d729bea6252d37"
+    },
+    {
+      "path": "notes/03_ch52_antardasa_mat_troi.md",
+      "bytes": 12943,
+      "sha256": "3ff9095bb3e4107e12a862e6ca74091a832ec014b3ea90cb2c88aace2653e37e"
+    },
+    {
+      "path": "notes/04_ch53_antardasa_mat_trang.md",
+      "bytes": 11798,
+      "sha256": "d4506b8f84656404f51d935c81c2b50b91b7833f1e5ceb03b41a18c9127ee4f3"
+    },
+    {
+      "path": "notes/05_ch54_antardasa_hoa_tinh.md",
+      "bytes": 13803,
+      "sha256": "822a3e73149ea32b909e9edb935f49476eab8258b288883924108c434cf9f978"
+    },
+    {
+      "path": "notes/06_ch55_antardasa_rahu.md",
+      "bytes": 14471,
+      "sha256": "adaa4eb75f2a7d9c4bd738dabb6040393ebe0c2856947ddf317c49fb4c5cb4a8"
+    },
+    {
+      "path": "notes/07_ch56_antardasa_moc_tinh.md",
+      "bytes": 12947,
+      "sha256": "e1592ca0fedf0579a23dcfc0f6261d7f004f716340ac162c722de54166c69aa1"
+    },
+    {
+      "path": "notes/08_ch57_antardasa_tho_tinh.md",
+      "bytes": 14058,
+      "sha256": "4c9e1cf99e2d5922087f6b615171a2f328a5971c67aa5a2ddcc756fc17e14884"
+    },
+    {
+      "path": "notes/09_ch58_antardasa_thuy_tinh_phan_dau.md",
+      "bytes": 13670,
+      "sha256": "a56701439c07bdfbdfcee6de6d7195b19a2080eba63883e8b530be5b60ca3485"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 12925,
+      "sha256": "ad91c3b03581cd1e16513c4464a58d4bf765c8c1a750529a3699c208977bd7a5"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 10443,
+      "sha256": "1a7a23cb29bcf7ae663128fb06cb91e21509acaa0c6468cca5fe9426ecc854e2"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 19591,
+      "sha256": "9d633246b1e9427d86a294c9aeaee4b182aedaecec02d515e4191e407e5fd0c5"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 23873,
+      "sha256": "2db8cdc63a307d0aa872d83a37fce408e1329defbbc051f336506add8c490c5b"
+    }
+  ],
+  "notes": "Stage A QT1-QT102 + Stage B. Text layer (old OCR) used with page-image checks for Ch51 tables; tesseract unavailable (install approval timed out), disclosed in NOTES.md."
+}

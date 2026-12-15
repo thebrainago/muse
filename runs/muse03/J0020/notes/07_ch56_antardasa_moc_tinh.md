@@ -1,0 +1,51 @@
+# Ch56 — Antardasa trong dasa Mộc Tinh (Jupiter) — trang PDF 189–201 (trang in ~678–690)
+
+## 1. Khái niệm khung đọc
+
+Chương 56 xét chín tiểu vận (antardasa) nằm trong đại vận Vimshottari của Mộc Tinh, theo thứ tự Mộc Tinh, Thổ Tinh, Thủy Tinh, Kế Đô, Kim Tinh, Mặt Trời, Mặt Trăng, Hỏa Tinh, La Hầu. Mỗi tiểu vận được phán chủ yếu bằng tình trạng của sao chủ tiểu vận trong lá số gốc: vượng địa (exaltation), cung nhà (own sign), kendra (cung góc 1, 4, 7, 10) hay trikona (cung tam hợp 1, 5, 9) tính từ Cung Mọc (Ascendant) thường cho kết quả tốt; hãm địa (debilitation), navamsa hãm, hoặc rơi vào cung 6, 8, 12 thường cho kết quả xấu. Bên cạnh trục tính từ Cung Mọc, nhiều mục còn xét vị trí của sao tiểu vận tính từ sao chủ đại vận (Mộc Tinh): kendra, trikona, cung 2, 5, 9, 11 từ Mộc Tinh là tốt; cung 6, 8, 12 từ Mộc Tinh là xấu. Hai trục này có thể cho hai kết luận khác nhau trong cùng một tiểu vận, và sách liệt kê cả hai mà không cho quy tắc ưu tiên rõ ràng.
+
+Một mẫu lặp lại ở cuối hầu hết các mục là điều kiện maraka: nếu sao chủ tiểu vận là chủ cung 2 hoặc cung 7 (hai cung maraka) thì sách dự báo đau yếu thân thể, thậm chí nguy cơ chết sớm, kèm một biện pháp hóa giải (remedy) riêng cho từng sao, thường là tụng kinh/thần chú hoặc bố thí. Các kết quả tốt thường xoay quanh của cải, địa vị, ân huệ của vua/chính quyền, vợ con yên ấm, xe cộ, nhà cửa; kết quả xấu xoay quanh mất của, bệnh, tranh cãi với thân quyến, xa xứ, nguy hiểm từ vua, trộm, rắn, lửa. Đây là hệ luận của sách, ghi lại theo kiểu sách cho rằng, không phải kết luận đã kiểm chứng.
+
+## 2. Cách áp dụng
+
+Trước hết xác định lá số đang ở đại vận Mộc Tinh và tiểu vận nào trong chín tiểu vận. Sau đó xét sao chủ tiểu vận theo bốn lớp: (a) phẩm chất cung: vượng địa, cung nhà, moolatrikona, navamsa vượng/nhà, hay hãm địa, cung thù, bị cháy (combust); (b) vị trí từ Cung Mọc: kendra, trikona, cung 2, 3, 11 là thuận, cung 6, 8, 12 là nghịch; (c) vị trí từ Mộc Tinh theo cùng thang; (d) hội chiếu: được cát tinh hội/chiếu hay bị hung tinh hội/chiếu, và có liên hệ với chủ Cung Mọc hay chủ kendra không. Cuối cùng kiểm tra điều kiện maraka (chủ cung 2 hoặc 7, riêng La Hầu/Kế Đô là ở cung 2 hoặc 7) và ghi biện pháp hóa giải tương ứng. Một số mục phân biệt đầu, giữa, cuối tiểu vận, ví dụ tiểu vận Thủy Tinh được cát tinh chiếu thì đầu tốt cuối xấu, tiểu vận Hỏa Tinh xấu nhất ở đầu rồi giảm dần; khi áp dụng cần ghi rõ giai đoạn thay vì phán một màu cho cả tiểu vận.
+
+## 3. Bảng tóm tắt từng antardasa
+
+| Tiểu vận | Tốt khi | Xấu khi | Maraka / hóa giải | Trang PDF |
+|---|---|---|---|---|
+| Mộc Tinh | Vượng địa, cung nhà, kendra/trikona từ Cung Mọc: quyền uy, giàu sang, nhà mới, ân huệ vua, vợ con hạnh phúc | Hãm địa, navamsa hãm, cung 6/8/12: gần người hèn, khổ, bị gièm pha, mất của, xa vợ con | Chủ cung 7 (hoặc 2): đau thân; tụng Rudra Japa, Shiva Sahasranam | 189–190 |
+| Thổ Tinh | Vượng địa, cung nhà, kendra/trikona có lực: địa vị, của cải, xe, con và bạn tốt, đi phía Tây gặp vua; kendra/trikona/11/2 từ Mộc Tinh: được đất, nhà, con, của qua kẻ thù | Cung 6/8/12 từ Cung Mọc, bị cháy, cung thù: mất của, sốt, vợ con bị thương, mất việc; 6/8/12 từ Mộc Tinh hoặc hội hung tinh: mất của, cản trở nghề | Chủ cung 2/7: sợ chết sớm; tụng Vishnu Sahasranam, bố thí bò đen/trâu cái | 190–192 |
+| Thủy Tinh | Vượng địa, cung nhà, kendra/trikona, hội chủ đại vận: của cải, địa vị, xe, áo, gia súc; kendra/5/9 từ Mộc Tinh: của ở quê nhà, cha mẹ vui | Bị Hỏa Tinh chiếu: thêm thù, mất hưởng thụ, lỗ buôn bán, sốt, kiết lỵ; 6/8/12 từ Mộc Tinh hội hung tinh không cát chiếu: mất của, xa xứ, trộm, mắt kém; hội hung tinh ở 6/8/12 từ Cung Mọc: khổ vô cớ, giận, mất gia súc | Chủ cung 2/7: có thể chết sớm; tụng Vishnu Sahasranam. Hội hung tinh nhưng được cát tinh chiếu: đầu tiểu vận tốt, cuối mất của, khổ thân | 192–193 |
+| Kế Đô | Chỉ mức trung bình ngay cả khi được cát tinh hội/chiếu: hưởng thụ vừa, của vừa, ăn uống đạm bạc/của người cho, của do đường không chính đáng; cung 5/9/4/10 từ Mộc Tinh: xe kiệu, ân huệ vua, buôn bán có lời, của từ vua Yavana | Cung 6/8/12 từ Mộc Tinh hoặc hội hung tinh: mất của vì vua giận, tù ngục, bệnh, yếu sức, bất hòa cha anh, khổ tâm | Chủ cung 2/7 (hoặc ở cung 2/7): khổ thân; Mrityunjaya Japa | 194–195 |
+| Kim Tinh | Kendra/trikona/11 từ Cung Mọc hoặc cung nhà, được cát tinh chiếu: xe, của nhờ vua, thu nhập lớn từ đi phía Đông, gia đình yên, cha mẹ vui, xây hồ, bố thí; kendra/trikona/2 từ Mộc Tinh: của, vợ vui, thêm con, nhạc, giao du học giả | Cung 6/8/12 từ chủ đại vận hoặc Cung Mọc, hãm địa: cãi vã, thân quyến bất hòa, vợ con khổ; hội Thổ Tinh và/hoặc La Hầu: cãi vã, nguy từ vua, bất hòa vợ, tranh chấp cha vợ và anh em, mất của | Chủ cung 2/7: mất của, sợ chết sớm, bất hòa vợ; bố thí bò/trâu cái màu nâu vàng | 195–196 |
+| Mặt Trời | Vượng địa, cung nhà, kendra/trikona/3/11/2 từ Cung Mọc, có lực: của cải, danh dự, xe áo trang sức, sinh con, vua quý, việc thành | Cung 6/8/12 từ Cung Mọc hoặc từ Mộc Tinh: rối loạn thần kinh, sốt, lười việc thiện, sa vào tội lỗi, chống đối mọi người, xa thân quyến | Chủ cung 2/7: khổ thân; tụng Aditya Hridaya | 196–197 |
+| Mặt Trăng | Kendra/trikona/11 từ Cung Mọc, vượng địa/cung nhà, tròn và mạnh, ở cung tốt từ Mộc Tinh: vua kính, giàu sang, vợ con hạnh phúc, ăn ngon, thêm con cháu, hướng thiện | Yếu, hội hung tinh, cung 6/8/12 từ Cung Mọc hoặc Mộc Tinh: mất của và thân quyến, lang bạt xứ người, nguy từ vua và trộm, tranh chấp đồng thừa kế, xa cậu, mẹ khổ | Chủ cung 2/7: khổ thân; tụng Durga Saptashati | 197–198 |
+| Hỏa Tinh | Vượng địa, cung nhà, navamsa vượng/nhà: lễ cưới hỏi, được đất làng, mạnh mẽ dũng cảm, việc thành; kendra/trikona/11/2 hội/chiếu cát tinh: của cải ngũ cốc, vua vui, vợ con hạnh phúc | Cung 8/12 từ Mộc Tinh, hoặc hãm địa hội/chiếu hung tinh: mất của và nhà, mắt kém; xấu nhất đầu tiểu vận, sau giảm | Chủ cung 2/7: khổ thân, khổ tâm; bố thí một con bò đực | 199–200 |
+| La Hầu | Vượng địa, cung nhà, moolatrikona, kendra/trikona từ Cung Mọc, được chủ kendra chiếu hoặc cát tinh hội/chiếu: hướng yoga, của cải ngũ cốc năm tháng đầu, làm chủ làng/nước, gặp vua ngoại quốc, đi xa, tắm nơi thánh | Hội hung tinh ở cung 8/12 từ Mộc Tinh: trộm, rắn, vua, thương tích, nhà cửa rối, bất hòa anh em đồng thừa kế, ác mộng, bệnh | Ở cung 2/7 từ Cung Mọc: khổ thân; Mrityunjaya Japa, bố thí dê | 200–201 |
+
+## 4. Bảng quy tắc
+
+| QT | Quy tắc | Điều kiện | Trang PDF |
+|---|---|---|---|
+| QT71 | Phán tiểu vận trong đại vận Mộc Tinh bằng phẩm chất và vị trí của sao chủ tiểu vận, xét song song trục Cung Mọc và trục tính từ Mộc Tinh | Kendra/trikona/vượng địa/cung nhà thuận; cung 6/8/12 và hãm địa nghịch | 189–201 |
+| QT72 | Tiểu vận Mộc Tinh trong đại vận Mộc Tinh cho quyền uy, giàu sang, nhà mới khi Mộc Tinh mạnh; khổ, mất của, xa vợ con khi Mộc Tinh yếu | Mạnh: vượng địa, cung nhà, kendra/trikona từ Cung Mọc. Yếu: hãm địa, navamsa hãm, cung 6/8/12 | 189–190 |
+| QT73 | Tiểu vận Thổ Tinh tốt khi Thổ Tinh mạnh hoặc ở vị trí tốt từ Mộc Tinh, kể cả được của qua kẻ thù; xấu khi ở cung xấu, bị cháy, cung thù | Tốt: vượng địa/cung nhà/kendra/trikona có lực, hoặc kendra/trikona/11/2 từ Mộc Tinh. Xấu: 6/8/12 từ Cung Mọc hay Mộc Tinh, combust, cung thù, hội hung tinh | 190–191 |
+| QT74 | Tiểu vận Thủy Tinh tốt khi Thủy Tinh mạnh/hội chủ đại vận; bị Hỏa Tinh chiếu là dấu xấu riêng; cát chiếu cứu đầu tiểu vận nhưng cuối vẫn xấu | Tốt: vượng địa/cung nhà/kendra/trikona, kendra/5/9 từ Mộc Tinh. Xấu: Hỏa Tinh chiếu; 6/8/12 từ Mộc Tinh hội hung tinh không cát chiếu | 192–193 |
+| QT75 | Tiểu vận Kế Đô trần kết quả chỉ ở mức trung bình dù được cát tinh hỗ trợ; vị trí tốt từ Mộc Tinh mới nâng lên rõ rệt | Trung bình: cát tinh hội/chiếu. Tốt: cung 5/9/4/10 từ Mộc Tinh. Xấu: 6/8/12 từ Mộc Tinh, hội hung tinh | 194 |
+| QT76 | Tiểu vận Kim Tinh tốt khi ở kendra/trikona/11 hoặc vị trí tốt từ Mộc Tinh; hội Thổ Tinh/La Hầu là dấu xấu riêng về hôn nhân và của cải | Tốt: kendra/trikona/11 từ Cung Mọc, cung nhà, cát chiếu; kendra/trikona/2 từ Mộc Tinh. Xấu: 6/8/12, hãm địa, hội Thổ Tinh/La Hầu | 195–196 |
+| QT77 | Tiểu vận Mặt Trời tốt khi Mặt Trời mạnh ở cung thuận; xấu khi ở cung 6/8/12 theo cả hai trục | Tốt: vượng địa/cung nhà/kendra/trikona/3/11/2 từ Cung Mọc, có lực. Xấu: 6/8/12 từ Cung Mọc hoặc Mộc Tinh | 197 |
+| QT78 | Tiểu vận Mặt Trăng cần Mặt Trăng tròn, mạnh, ở cung tốt; Mặt Trăng yếu là điều kiện xấu độc lập | Tốt: kendra/trikona/11, vượng địa/cung nhà, tròn mạnh. Xấu: yếu, hội hung tinh, 6/8/12 từ Cung Mọc/Mộc Tinh | 198 |
+| QT79 | Tiểu vận Hỏa Tinh tốt khi Hỏa Tinh vượng/nhà/navamsa tốt hoặc ở cung thuận được cát tinh hỗ trợ; xấu dồn ở đầu tiểu vận rồi giảm | Tốt: vượng địa/cung nhà/navamsa vượng-nhà; kendra/trikona/11/2 cát hội/chiếu. Xấu: 8/12 từ Mộc Tinh, hãm địa hung hội/chiếu | 199 |
+| QT80 | Tiểu vận La Hầu tốt khi La Hầu ở cung vượng/nhà/moolatrikona/kendra/trikona hoặc được chủ kendra/cát tinh hỗ trợ, của cải nhấn ở năm tháng đầu | Xấu: hội hung tinh ở cung 8/12 từ Mộc Tinh | 200–201 |
+| QT81 | Sao chủ tiểu vận là chủ cung 2 hoặc 7 thì dự báo khổ thân/nguy chết sớm, kèm hóa giải riêng từng sao | La Hầu/Kế Đô xét ở cung 2/7 thay cho chủ cung; hóa giải xem cột maraka ở mục 3 | 190–201 |
+| QT82 | Một số tiểu vận đổi màu theo giai đoạn đầu/giữa/cuối nên phải phán theo đoạn, không phán một màu | Thủy Tinh đầu tốt cuối xấu khi cát chiếu; Hỏa Tinh đầu xấu nhất rồi giảm; La Hầu của cải năm tháng đầu | 193, 199, 200 |
+
+## 5. Chưa chắc
+
+- Lớp chữ là OCR cũ nhiều lỗi: số kệ và vài từ bị đọc sai, ví dụ mục Mộc Tinh mở đầu ghi khoảng kệ 1–3 nhưng OCR hiện dạng lạ, mục Thổ Tinh khoảng kệ đầu cũng mờ; nội dung tiếng Anh chính đọc được nên bảng trên dựa vào phần đó.
+- Trang PDF 191 đầu trang OCR hiện số trang in 690 trong khi mạch trang in quanh đó là 679–681; nhiều khả năng là 680 bị đọc sai, ghi chưa chắc và dùng trang PDF làm chuẩn.
+- Mục Kim Tinh: điều kiện xấu ghi cung 6/8/12 tính từ chủ đại vận hoặc Cung Mọc, chữ nối trong OCR mờ nên chưa chắc là hoặc hay và.
+- Mục Kế Đô: điều kiện maraka ghi chủ cung 2/7 kèm chú thích trong ngoặc là ở cung 2/7; chưa chắc ngoặc là của dịch giả hay một phần kệ.
+- Sách không cho quy tắc khi trục Cung Mọc tốt nhưng trục từ Mộc Tinh xấu hoặc ngược lại; chưa chắc cách cân hai trục.
+- Các biện pháp hóa giải là niềm tin tôn giáo của sách, ghi lại để tra cứu, không kiểm chứng hiệu quả.

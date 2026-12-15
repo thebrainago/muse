@@ -1,0 +1,128 @@
+# INDEX — J0020 (muse03)
+
+Sách: *Brihat Parashar Hora Shastram* — R. Santhanam, Vol. 2, phần 2/5, trang PDF 112–222 (trang in ~601–711). Stage A QT1–QT102, Stage B tổng hợp. Mọi số trang là trang PDF.
+
+## Stage A — notes/
+- [01_ch49_duoi_va_ch50_chara_dasa.md](notes/01_ch49_duoi_va_ch50_chara_dasa.md) — đuôi Ch49 + Ch50 Chara dasa, PDF112–128, QT1–QT14
+- [02_ch51_tinh_antardasa.md](notes/02_ch51_tinh_antardasa.md) — Ch51 tính antardasa, PDF129–137, QT15–QT22
+- [03_ch52_antardasa_mat_troi.md](notes/03_ch52_antardasa_mat_troi.md) — Ch52 dasa Mặt Trời, PDF138–149, QT23–QT34
+- [04_ch53_antardasa_mat_trang.md](notes/04_ch53_antardasa_mat_trang.md) — Ch53 dasa Mặt Trăng, PDF150–161, QT35–QT46
+- [05_ch54_antardasa_hoa_tinh.md](notes/05_ch54_antardasa_hoa_tinh.md) — Ch54 dasa Hỏa Tinh, PDF162–174, QT47–QT58
+- [06_ch55_antardasa_rahu.md](notes/06_ch55_antardasa_rahu.md) — Ch55 dasa Rahu, PDF175–188, QT59–QT70
+- [07_ch56_antardasa_moc_tinh.md](notes/07_ch56_antardasa_moc_tinh.md) — Ch56 dasa Mộc Tinh, PDF189–201, QT71–QT82
+- [08_ch57_antardasa_tho_tinh.md](notes/08_ch57_antardasa_tho_tinh.md) — Ch57 dasa Thổ Tinh, PDF202–215, QT83–QT94
+- [09_ch58_antardasa_thuy_tinh_phan_dau.md](notes/09_ch58_antardasa_thuy_tinh_phan_dau.md) — Ch58 phần đầu dasa Thủy Tinh, PDF216–222, QT95–QT102
+
+## Stage B — synthesis/
+- [TONG_HOP.md](synthesis/TONG_HOP.md)
+- [DOI_CHIEU.md](synthesis/DOI_CHIEU.md)
+- [MAU_THUAN.md](synthesis/MAU_THUAN.md)
+- [VI_DU_THUC_TE.md](synthesis/VI_DU_THUC_TE.md)
+
+## File chung
+- THONG_TIN_SACH.md, SUMMARY.md, NOTES.md, MANIFEST.json
+
+## Danh sách QT1–QT102
+
+- QT1 (01, trang PDF 112–113): Hiệu quả Kalachakra Dasa tra theo cặp rasi gốc – Navamsa Amsa đang chạy; lập trên pada của Janma Nakshatra, luận được cả đời
+- QT2 (01, trang PDF 113): Dasa hung thì làm remedial measures (tụng mantra, lễ vật…); hiệu quả Raja yoga đã nói ở Vol.1 áp dụng khéo vào Kalachakra
+- QT3 (01, trang PDF 114): Hiệu quả Dasa rasi tỉ lệ sức mạnh chủ rasi: mạnh trọn, trung bình vừa, yếu ít; đồng thời xét chủ là benefic/malefic
+- QT4 (01, trang PDF 115): Malefic ở 8/5/9 từ rasi Dasa: khổ; malefic ở 3/6: thắng địch, hạnh phúc; benefic ở 3/6: thua; benefic hoặc malefic ở 11: chinh phục, hạnh phúc
+- QT5 (01, trang PDF 115): Chủ và người chiếm cùng benefic: tốt; cùng malefic: xấu; chủ benefic bị malefic chiếm hoặc chủ malefic được benefic chiếm: đầu tốt cuối xấu; chủ benefic, cả hai loại cùng chiếm: đầu xấu cuối tốt; rasi được benefic chiếm hoặc thuộc benefic: tốt
+- QT6 (01, trang PDF 116): Tốt cả lúc sinh lẫn lúc Dasa chạy: tốt trọn; xấu lúc chạy: hỗn hợp; xấu cả hai: chỉ xấu
+- QT7 (01, trang PDF 116): Benefic chiếm rasi và benefic ở rasi liền trước: tốt; malefic chiếm: xấu; benefic ở 5/9: tốt, malefic ở 5/9: ngược lại
+- QT8 (01, trang PDF 116–117): Badhaka của rasi động là rasi thứ 11 (Aries→Aquarius, Cancer→Taurus, Libra→Leo, Capricorn→Scorpio); malefic ở Badhaka hoặc nhà của chủ rasi: sầu khổ lớn, tù, bệnh
+- QT9 (01, trang PDF 117): Rasi được chủ của nó hoặc hành tinh vượng chiếm: Dasa tốt; rasi trống: xấu. Rahu ở Badhaka/12/6/8 từ rasi: nguy hiểm, tù khi đi đường, chính quyền bất mãn, địch hại trong Dasa và Antardasa; Antardasa rasi bị Sun/Mars/Rahu/Saturn chiếm: mất của vì vua/chính quyền; 5/9 từ rasi Antardasa có hành tinh suy/malefic: khả năng chết
+- QT10 (01, trang PDF 117–118): Hành tinh vượng ở trikona từ rasi Antardasa: hưởng thụ, làm trưởng thôn/thị, sinh con, lợi tài, phúc đến, làm tướng, tiến bộ; chủ Dasa ở cung benefic được Jupiter chiếu: lợi tài, an lành, sinh con. Hành tinh ở rasi thù (Sun: Taurus/Libra/Capricorn/Aquarius/Gemini): Dasa nghịch cảnh
+- QT11 (01, trang PDF 118–119): Dasa tốt khi hành tinh là Rajyogakaraka, kẹp giữa hai benefic (benefic ở 2 và 12), hoặc có benefic ở 2/3/4 từ nó; malefic kẹp giữa benefic cũng thành tốt. Liên hệ bạn benefic lúc đầu và cuối Dasa: tốt trọn; trong Dasa xấu, Antardasa benefic thành tốt; benefic ở 5/9: tốt. Bắt đầu Dasa ở rasi benefic: rất tốt kể cả Dasa xấu; bắt đầu gặp rasi malefic hoặc chủ suy: mất phúc
+- QT12 (01, trang PDF 119–120): Rasi bị hành tinh suy chiếm, hoặc hành tinh suy ở 5/9, hoặc chủ suy/liên hệ hành tinh suy: mất phúc, của, nông sản, bệnh. Rahu/Ketu ở bốn rasi thuộc về chúng (từ Aquarius/Scorpio): tốt. Hành tinh vốn tốt mà ở maraka, hoặc rasi kết thúc Dasa bị Venus/Moon chiếu: chính quyền bất mãn, mất của. Cuối Dasa Rahu: mất hết, tù, chết, lưu đày, khổ lớn; chắc chắn hơn nếu malefic ở 5/9 từ Rahu
+- QT13 (01, trang PDF 122–124): Argala cát không cản chiếu rasi (Ascendant là điều kiện phụ) hoặc benefic chiếu: Dasa tốt; không Argala cát/Vipreet Argala: không tốt. Chủ benefic hoặc hành tinh vượng được chủ chiếu chiếm rasi: lợi tài; hành tinh ấy ở 12 từ rasi: mất của. Malefic ở 5/9: hủy điều tốt, khổ con/cha, tâm khổ. Rasi bị chủ nhà 8, chủ nhà 12, Sun, Mars hoặc Saturn chiếm: xấu. Rahu/Ketu ở trikona: khổ con, lưu đày, xáo trộn liên tục; malefic/suy/cháy ở 6/8: nguy địch/vua/bệnh; ở nhà 4: hủy nhà đất ruộng (Mars mất nhà vì sơ suất, Saturn đau tim/nguy chính quyền, Rahu độc/trộm/mất khắp). Rahu ở 10: hành hương; benefic ở 10/11/9: lợi thu nhập, lễ nghi, của, danh, thành công; benefic/vượng ở 5/7/9: sinh con, hạnh phúc vợ, chính quyền công nhận. Dasa rasi bị chủ 5/11/10/4/9/Ascendant chiếm: nhà ấy tăng trưởng, mức theo sức nhà và hành tinh. Jupiter/Venus/chủ trikona chiếm: an lành, giàu sang, sùng đạo; nhà 4 có hành tinh vượng/chủ trikona: thêm xe cộ/gia súc, Moon cho ngũ cốc/bơ sữa, Moon tròn cho kho báu/châu ngọc, Venus cho nhạc; Jupiter ở nhà 4: xe kiệu; yoga chủ Ascendant + chủ 9 + chủ 10/hành tinh vượng/benefic: thành công, giàu sang, được vương quyền/vị trí cao
+- QT14 (01, trang PDF 125–128): Hiệu quả Dasa rasi/hành tinh phụ thuộc 18 trạng thái: cực vượng, vượng, kẹp hai bên, Moolatrikona, cung nhà, Adhimitra, Tatkalik Mitra, trung tính, cung thù, Adhisatru, cực suy, varga suy/thù, varga nhà, kendra, trikona, bại trận hành tinh, cháy sâu (danh sách lớp chữ thiếu/hỏng một mục, xem Chưa chắc). Cực vượng đủ Shadbala: vương quyền, hưởng thụ, thêm tài sản trọn Dasa; vượng: giàu sang, có thể bệnh; cực suy gọi Rikta: bệnh, mất của, nguy chết; giữa cực vượng và cực suy gọi Avarohini (đi xuống); vượng/cung bạn gọi Madhya: tốt vừa; giữa cực suy và cực vượng gọi Rohini (đi lên); giữa Navamsa suy và thù gọi Adhama: nguy hiểm, khổ. Chủ 9 và Jupiter liên hệ yoga/kendra/nhà liên quan làm Dasa hành tinh khác cát, tăng phúc; hành tinh có yoga phúc lúc sinh cho tốt khi hết nghịch hành, đi thuận. Mức trọn/vừa/ít theo kendra/Panaphara/Apoklima. Shirshodaya ứng đầu, Ubhayodaya giữa, Prishthodaya cuối Dasa; Antardasa bạn tự nhiên/tạm thời cát, kẻ thù hung. Antardasa 12 rasi bắt đầu từ rasi chứa chủ Dasa; rasi được chủ/bạn chiếm: tốt như vương quyền; rasi là 6/8/12 hoặc bị malefic/suy/cung thù chiếm: mất của, tranh chấp, nguy bệnh. Ashtakavarga nhiều điểm cát: Antardasa tốt, nhiều điểm hung: ngược lại. Lấy rasi khởi Dasa làm Ascendant giả đếm nhà; được/mất Dhatu theo rasi/hành tinh. Antardasa hành tinh xét cát/hung, quan hệ chiếu benefic/malefic, vị trí 6/8/12. Antardasa và Pratyantar của rasi phán theo cùng chương này
+- QT15 (02, trang PDF 129): Antardasa = (năm Dasa hành tinh Antardasa × năm Dasa hành tinh chủ kỳ) / tổng năm Dasa của hệ; Vimsottari tổng 120
+- QT16 (02, trang PDF 129–130): Rút gọn: tích hai số năm Dasa, phần chục là tháng, chữ số cuối ×3 là ngày. Pratyantar = (độ dài Antardasa × năm Dasa hành tinh Pratyantar) / tổng năm, quy đổi tháng/ngày
+- QT17 (02, trang PDF 130–132): Antardasa đầu của chủ Dasa, tám hành tinh còn lại theo thứ tự Dasa; Pratyantar cùng nguyên tắc. Bảng tra Vimsottari PDF 130–132 cho Y.M.D. từng Antardasa của chín Dasa, tổng khớp số năm Dasa (trừ lỗi in ghi ở Chưa chắc); bảng Pratyantar để sau
+- QT18 (02, trang PDF 133): Charadi/Kendradi Dasa hành tinh: Antardasa = năm Dasa/9; thứ tự chủ Dasa trước, rồi hành tinh kendra, Panaphara, Apoklima, trong nhóm theo sức mạnh
+- QT19 (02, trang PDF 133): Antardasa rasi = 1/12 năm Dasa rasi, Pratyantar tương tự. Bắt đầu từ rasi Dasa hoặc rasi thứ 7 từ nó, mạnh hơn thì chọn; rasi Dasa lẻ đi thuận, chẵn đi nghịch
+- QT20 (02, trang PDF 134–135): Rasi động: 12 Antardasa thuận/nghịch liên tiếp. Cố định: bắt đầu tại Paka, nhảy mỗi lần sáu rasi. Kép: Paka, kendra của Paka, kendra của rasi 5, kendra của rasi 9. Thuận/nghịch theo Paka lẻ/chẵn. Paka = Dasa asraya = Dwara; Bhoga = Bahya, lượt đầu trùng Paka, Dasaprada chẵn thì Bhoga cách Paka đúng khoảng Dasaprada→Paka; dùng cho Chara/Sthira/Trikona. Paka/Bhoga gặp malefic: đau thân khổ tâm; gặp benefic: hưởng thụ
+- QT21 (02, trang PDF 136): Kalachakra Antardasa = (năm Dasa rasi chủ kỳ × năm Dasa rasi Antardasa) / 100; bảng tra ở Chương 64
+- QT22 (02, trang PDF 136–137): Pinda/Amsa/Nisarga: pachaka và phần — chủ Dasa 1, hội chủ 1/2, trikona từ chủ 1/3, nhà 4/8 từ chủ 1/4, nhà 7 từ chủ 1/7; xét từ các nhà gồm Ascendant, mỗi nhà lấy hành tinh mạnh nhất, nhà khác không pachaka. Quy đồng mẫu, chia Dasa theo tỉ lệ tử số; Pratyantar tương tự. Dịch giả ghi đây là nghĩa thực không dịch sát chữ, đối chiếu Saravali và Brihat Jataka
+- QT23 (03, trang PDF 138–149): Luận antardasa trong dasa Mặt Trời theo đồng thời vị trí từ Lagna, vị trí từ chủ dasa và phẩm vị hành tinh; hai trục không thay nhau
+- QT24 (03, trang PDF 138): Antardasa Mặt Trời tốt khi vượng/nhà mình/11/kendra/trikona, xấu khi hãm/cung xấu, còn lại trung bình
+- QT25 (03, trang PDF 139–140): Antardasa Mặt Trăng tốt theo kendra/trikona/vượng; xấu khi waning, hội malefic, ở 6/8/12 hoặc 6/8/12 từ Mặt Trời/yếu
+- QT26 (03, trang PDF 141): Antardasa Hỏa tốt khi vượng/nhà mình/kendra/trikona; xấu khi 8/12 từ chủ dasa, hội malefic, hãm/yếu
+- QT27 (03, trang PDF 142, 144): Antardasa Rahu ở kendra/trikona vẫn xấu 2 tháng đầu rồi mới tốt nếu hội benefic; upachaya/yogakaraka/vị trí tốt từ chủ dasa cho kết quả thuận; yếu hoặc 8/12 từ chủ dasa cho kết quả xấu
+- QT28 (03, trang PDF 144–145): Antardasa Mộc tốt khi kendra/trikona/vượng/nhà mình, chủ 9/10 hoặc tốt từ chủ dasa; xấu khi 6/8 từ chủ dasa hoặc hội malefic
+- QT29 (03, trang PDF 145, 143): Antardasa Thổ tốt khi kendra/trikona từ Lagna, vượng/nhà mình/bạn cung; xấu khi 8/12 từ chủ dasa, hội malefic hoặc hãm (đầu/cuối xấu, giữa tốt)
+- QT30 (03, trang PDF 146–147): Antardasa Thủy tốt khi kendra/trikona, hội chủ 9, ở 9/5/10 hoặc cung tốt từ chủ dasa; xấu khi 6/8/12 từ chủ dasa, với lưu ý Thủy không ở 6/8 từ Mặt Trời được
+- QT31 (03, trang PDF 147–148): Antardasa Ketu mặc định nhiều kết quả xấu; chỉ thuận rõ khi ở 3/6/10/11 từ Lagna; 8/12 từ chủ dasa tăng xấu
+- QT32 (03, trang PDF 149): Antardasa Kim tốt khi kendra/trikona/vượng/nhà mình/varga/bạn cung; xấu khi 6/8/12 từ chủ dasa, chia đầu trung bình–giữa tốt–cuối xấu
+- QT33 (03, trang PDF 138–149): Hành tinh antardasa là chủ maraka 2/7 (hoặc ở/hội chủ 2/7 với Rahu/Ketu) thì gắn nguy cơ chết sớm/đau bệnh, và mỗi mục kèm remedy riêng
+- QT34 (03, trang PDF 142–149): Nhiều antardasa đổi sắc theo đầu/giữa/cuối (Rahu sau 2 tháng, Thổ, Thủy, Ketu, Kim), không đọc một màu cho cả tiểu vận
+- QT35 (04, trang PDF 150–161): Luận antardasa trong dasa Mặt Trăng theo đồng thời vị trí từ Lagna, vị trí từ Mặt Trăng và phẩm vị; hai trục không thay nhau
+- QT36 (04, trang PDF 150–151): Antardasa Mặt Trăng tốt khi vượng/nhà mình/kendra/trikona/hội chủ 9-10; xấu khi hãm, hội malefic, 6/8/12
+- QT37 (04, trang PDF 151–152): Antardasa Hỏa tốt khi kendra/trikona/vượng/nhà mình; xấu khi 6/8/12 từ Lagna hoặc malefic ở 6/8/12 từ chủ dasa
+- QT38 (04, trang PDF 152–153): Antardasa Rahu tốt khi upachaya/yogakaraka/benefic chiếu hoặc kendra/trikona/3/11 từ chủ dasa; kendra/trikona từ Lagna lại đầu tốt sau xấu; yếu và 8/12 từ chủ dasa xấu
+- QT39 (04, trang PDF 153–155): Antardasa Mộc tốt khi kendra/trikona/nhà mình/vượng hoặc 3/11 từ chủ dasa; xấu khi 6/8/12, combust, hãm, hội malefic, yếu ở 6/8/12 từ Mặt Trăng
+- QT40 (04, trang PDF 155–156): Antardasa Thổ tốt khi kendra/trikona/nhà mình/navamsa/vượng/benefic/11 mạnh, hoặc kendra/trikona từ chủ dasa; xấu khi 6/8/12/2 hoặc hãm
+- QT41 (04, trang PDF 156–157): Antardasa Thủy tốt khi kendra/trikona/nhà mình/navamsa/vượng/mạnh hoặc kendra/trikona/11/2 từ chủ dasa; xấu khi 6/8/12 từ chủ dasa hoặc hãm
+- QT42 (04, trang PDF 157–158): Antardasa Ketu tốt khi kendra/trikona/3 từ Lagna hoặc kendra/9/5/11 từ chủ dasa kèm mạnh, nhưng đầu/cuối có hao; xấu khi 8/12 từ chủ dasa hoặc malefic
+- QT43 (04, trang PDF 158–160): Antardasa Kim tốt theo kendra/trikona/11/4/9, vượng/nhà mình, hội chủ dasa/9/11, kendra/trikona từ chủ dasa, cả cung 2 vượng/nhà mình; xấu khi hãm/combust/malefic hoặc 6/8/12 từ chủ dasa
+- QT44 (04, trang PDF 160–161): Antardasa Mặt Trời tốt khi vượng/nhà mình/kendra/5/9/11/2/3, cuối dễ sốt; xấu khi 8/12 từ chủ dasa
+- QT45 (04, trang PDF 150–161): Chủ maraka 2/7, ở 2/7 (Rahu/Ketu/Thổ), hội chủ 8/12 (Mặt Trăng) gắn đau bệnh/chết sớm, mỗi mục remedy riêng; Hỏa không nêu riêng trong đoạn đọc được
+- QT46 (04, trang PDF 152–161): Điều kiện phụ làm đổi sắc: upachaya/yogakaraka cho Rahu, hội chủ 9/10/11, hội chủ dasa, combust, và chia đầu/cuối antardasa
+- QT47 (05, trang PDF 162–174): Đọc antardasa theo hai trục: vị trí/phẩm chất so với Ascendant và vị trí tương đối so với chủ dasa Mars; hai trục trái chiều thì ghi cả hai, sách không cho trọng số
+- QT48 (05, trang PDF 163–174): Lớp maraka cộng thêm, không thay thế kết quả tốt/xấu của hai trục; kèm remedy riêng từng hành tinh
+- QT49 (05, trang PDF 162–163): Antardasa Mars tốt khi kendra/5/9/11/3/2 hoặc hội chủ Ascendant, mạnh hơn khi thăng/nhà/Navamsa nhà; xấu khi nhà 8/12 hoặc bị malefic hội/chiếu
+- QT50 (05, trang PDF 163–164): Antardasa Rahu tốt khi moolatrikona/thăng ở kendra/11/5/9 hội benefic; xấu ở 8/12 hoặc hội malefic; ở nhà 2 mất của, nhà 7 nguy chết sớm
+- QT51 (05, trang PDF 164–165): Antardasa Jupiter tốt theo cả hai trục (9/5/kendra/11/2 từ Ascendant; kendra/trikona/11 từ Mars); xấu khi hãm/yếu/hội malefic ở nhà xấu
+- QT52 (05, trang PDF 166–167): Ngoại lệ Saturn: kendra/11/5 tính từ Mars đảo nghĩa thành xấu dù vị trí tương đối thường tốt; dịch giả nhấn mạnh điểm này
+- QT53 (05, trang PDF 168–169): Antardasa Mercury tốt ở kendra/trikona từ Ascendant hoặc từ Mars; hội chính Mars lại xấu; hãm/combust/6/8/12 xấu
+- QT54 (05, trang PDF 170): Ketu thành yogakaraka khi hội hành tinh yogakaraka; khi đó và có sức thì antardasa Ketu cho kết quả tốt mạnh
+- QT55 (05, trang PDF 171–172): Antardasa Venus tốt khi kendra/thăng/nhà hoặc chủ Ascendant/5/9, và khi ở 5/9/11/2 từ Mars; xấu ở 6/8/12 từ Mars hoặc hội malefic
+- QT56 (05, trang PDF 172–173): Antardasa Sun tốt khi thăng/nhà hoặc kendra/trikona/11 cùng chủ 10/11; xấu ở 6/8/12 từ Mars hoặc hội malefic
+- QT57 (05, trang PDF 174): Antardasa Moon điều tiết bởi pha trăng: waxing trọn kết quả tốt, waning giảm mức; hãm/thù/6/8/12 đảo sang xấu nặng
+- QT58 (05, trang PDF 166, 170, 172): Một số antardasa có pha thời gian nội kỳ: Ketu ít đầu–nhiều sau, Venus cuối kỳ lễ nhạc, Saturn trổ thứ Bảy trong tháng của Saturn
+- QT59 (06, trang PDF 175): Antardasa Rahu định theo cung cụ thể Cancer/Scorpio/Virgo/Sagittarius kèm nhà 3/6/10/11; nhà 6 ở đây thuộc phía tốt, khác mẫu chung
+- QT60 (06, trang PDF 176–178): Antardasa Jupiter tốt khi thăng/nhà/Navamsa tốt ở kendra/trikona từ Ascendant hoặc kendra/trikona/11/2/3 từ Rahu có sức; xấu khi hãm/combust/6/8/12/cung thù/hội malefic
+- QT61 (06, trang PDF 178–179, 181): Antardasa Saturn và Ketu có kết quả lẫn tốt–xấu ngay trong một mục điều kiện; ghi cả hai, không tự triệt tiêu
+- QT62 (06, trang PDF 180): Antardasa Mercury trổ kết quả tốt rõ vào thứ Tư trong tháng của Mercury khi Mercury thăng/kendra/5 có sức
+- QT63 (06, trang PDF 181): Ketu liên hệ/hội chủ Ascendant cho Ishta Siddhi và của cải chắc chắn; hội chủ nhà 8 đảo sang đau thân, căng thẳng
+- QT64 (06, trang PDF 182–184): Antardasa Venus tốt theo ba lớp điều kiện (kendra/trikona/11 có sức; thăng/nhà/Navamsa tốt; kendra/trikona/11/10 từ Rahu), xấu ở 6/8/12, hãm/thù hoặc hội Saturn/Mars/Rahu
+- QT65 (06, trang PDF 184–185): Antardasa Sun tốt khi thăng/nhà/kendra/trikona/11 từ Ascendant, hội/bị chủ Ascendant/9/10 chiếu, hoặc kendra/trikona/3/11 từ Rahu; xấu khi hãm hoặc 6/8/12 từ Rahu
+- QT66 (06, trang PDF 186): Antardasa Moon tốt khi thăng/nhà/kendra/trikona/11/cung bạn có benefic chiếu và khi ở 5/9/kendra/11 từ Rahu; yếu ở 6/8/12 từ Rahu thì xấu
+- QT67 (06, trang PDF 187–188): Antardasa Mars tốt khi kendra/5/9 từ Ascendant được benefic chiếu hoặc thăng/nhà, và kendra/5/9/3/11 từ Rahu; xấu ở 6/8/12 từ Rahu bị malefic chiếu
+- QT68 (06, trang PDF 176–188): Lớp maraka chủ 2/7 cộng đau thân/bệnh nguy/nguy cơ chết sớm lên mọi antardasa; Rahu còn tính cả vị trí ở nhà 2/7
+- QT69 (06, trang PDF 176–188): Remedy đi theo hành tinh antardasa: Rahu thờ Rahu+bố thí vật Rahu, Jupiter tượng Shiva vàng, Saturn bò đen/trâu cái, Mercury Vishnu Sahasranama, Ketu dê, Venus Durga–Lakshmi, Sun thờ Sun, Moon bò trắng/trâu cái, Mars bò cái/bò đực
+- QT70 (06, trang PDF 177, 179): Ghi chú dịch giả là lớp riêng phải tách khỏi kệ: nghi lỗi bản gốc ở Jupiter, khó hiểu ở Saturn; không dùng ghi chú để sửa kệ thành khẳng định
+- QT71 (07, trang PDF 189–201): Phán tiểu vận trong đại vận Mộc Tinh bằng phẩm chất và vị trí của sao chủ tiểu vận, xét song song trục Cung Mọc và trục tính từ Mộc Tinh
+- QT72 (07, trang PDF 189–190): Tiểu vận Mộc Tinh trong đại vận Mộc Tinh cho quyền uy, giàu sang, nhà mới khi Mộc Tinh mạnh; khổ, mất của, xa vợ con khi Mộc Tinh yếu
+- QT73 (07, trang PDF 190–191): Tiểu vận Thổ Tinh tốt khi Thổ Tinh mạnh hoặc ở vị trí tốt từ Mộc Tinh, kể cả được của qua kẻ thù; xấu khi ở cung xấu, bị cháy, cung thù
+- QT74 (07, trang PDF 192–193): Tiểu vận Thủy Tinh tốt khi Thủy Tinh mạnh/hội chủ đại vận; bị Hỏa Tinh chiếu là dấu xấu riêng; cát chiếu cứu đầu tiểu vận nhưng cuối vẫn xấu
+- QT75 (07, trang PDF 194): Tiểu vận Kế Đô trần kết quả chỉ ở mức trung bình dù được cát tinh hỗ trợ; vị trí tốt từ Mộc Tinh mới nâng lên rõ rệt
+- QT76 (07, trang PDF 195–196): Tiểu vận Kim Tinh tốt khi ở kendra/trikona/11 hoặc vị trí tốt từ Mộc Tinh; hội Thổ Tinh/La Hầu là dấu xấu riêng về hôn nhân và của cải
+- QT77 (07, trang PDF 197): Tiểu vận Mặt Trời tốt khi Mặt Trời mạnh ở cung thuận; xấu khi ở cung 6/8/12 theo cả hai trục
+- QT78 (07, trang PDF 198): Tiểu vận Mặt Trăng cần Mặt Trăng tròn, mạnh, ở cung tốt; Mặt Trăng yếu là điều kiện xấu độc lập
+- QT79 (07, trang PDF 199): Tiểu vận Hỏa Tinh tốt khi Hỏa Tinh vượng/nhà/navamsa tốt hoặc ở cung thuận được cát tinh hỗ trợ; xấu dồn ở đầu tiểu vận rồi giảm
+- QT80 (07, trang PDF 200–201): Tiểu vận La Hầu tốt khi La Hầu ở cung vượng/nhà/moolatrikona/kendra/trikona hoặc được chủ kendra/cát tinh hỗ trợ, của cải nhấn ở năm tháng đầu
+- QT81 (07, trang PDF 190–201): Sao chủ tiểu vận là chủ cung 2 hoặc 7 thì dự báo khổ thân/nguy chết sớm, kèm hóa giải riêng từng sao
+- QT82 (07, trang PDF 193, 199, 200): Một số tiểu vận đổi màu theo giai đoạn đầu/giữa/cuối nên phải phán theo đoạn, không phán một màu
+- QT83 (08, trang PDF 202–215): Phán tiểu vận trong đại vận Thổ Tinh bằng phẩm chất/vị trí sao chủ tiểu vận theo trục Cung Mọc và trục từ Thổ Tinh, cộng hội chiếu cát hung
+- QT84 (08, trang PDF 202–203): Tiểu vận Thổ Tinh tốt khi Thổ Tinh mạnh hoặc yogakaraka; xấu khi ở cung 8/12/hãm hội hung, nhưng xấu dồn đầu và giữa, cuối lại tốt
+- QT85 (08, trang PDF 203–204): Tiểu vận Thủy Tinh tốt khi ở kendra/trikona; kệ nói vị trí xấu vẫn tốt đầu kỳ rồi xấu giữa/cuối, dịch giả ghi chú khó tin nhưng không chất vấn Parasara
+- QT86 (08, trang PDF 205): Tiểu vận Kế Đô mặc định xấu ngay cả khi Kế Đô đẹp; chỉ liên hệ chủ Cung Mọc hoặc vị trí tốt từ Thổ Tinh mới cứu
+- QT87 (08, trang PDF 206–207): Tiểu vận Kim Tinh tốt khi ở kendra/trikona/11 cát hỗ trợ hoặc vị trí tốt từ Thổ Tinh; còn xét lưu niên Mộc/Thổ Tinh
+- QT88 (08, trang PDF 208): Tiểu vận Mặt Trời tốt khi Mặt Trời vượng/nhà/hội chủ 9/kendra/trikona cát hỗ trợ; xấu khi cung 8/12 theo hai trục
+- QT89 (08, trang PDF 209–210): Tiểu vận Mặt Trăng cần Mặt Trăng tròn mạnh ở cung tốt; Mặt Trăng khuyết/yếu/hung hại thì xấu, dù kệ nói đầu kỳ vẫn ít tốt, dịch giả dè dặt
+- QT90 (08, trang PDF 211): Tiểu vận Hỏa Tinh tốt ngay từ đầu khi Hỏa Tinh vượng/nhà/hội chủ Cung Mọc/Thổ Tinh; xấu khi hãm/cháy/cung 8/12 hung hỗ trợ
+- QT91 (08, trang PDF 212–213): Tiểu vận La Hầu tốt đầu/giữa kỳ khi La Hầu mạnh, hội chủ Cung Mọc/yogakaraka, kendra/11; sáu cung Bạch Dương, Xử Nữ, Cự Giải, Kim Ngưu, Song Ngư, Nhân Mã là dấu tốt kèm điều kiện đặt tốt không bị hại theo chú thích dịch giả
+- QT92 (08, trang PDF 213–214): Tiểu vận Mộc Tinh tốt khi Mộc Tinh ở kendra/trikona/nhà/vượng/hội chủ Cung Mọc hoặc vị trí tốt từ Thổ Tinh; xấu khi hãm/hung hội/cung 6/8/12
+- QT93 (08, trang PDF 203–215): Sao chủ tiểu vận là chủ cung 2/7 thì khổ thân/nguy chết sớm, kèm hóa giải riêng; Kế Đô ở cung 2/7, La Hầu hội chủ 2/7, Hỏa Tinh thêm chủ cung 8
+- QT94 (08, trang PDF 203–204, 206, 209, 212): Phán theo giai đoạn và lớp ghi chú: nhiều mục đổi màu đầu/giữa/cuối, Kim Tinh thêm lưu niên, và ghi chú dịch giả có thể ngược lời kệ
+- QT95 (09, trang PDF 216): Antardasa Thủy tinh trong đại vận Thủy tinh cho kết quả tốt về học vấn, danh tiếng, tài và gia đình
+- QT96 (09, trang PDF 216–217): Antardasa Thủy tinh xấu khi Thủy tinh suy hoặc rơi cung xấu/hợp hung tinh; nếu là chủ cung 2/7 thì thêm tai ương gia đình và bệnh, remedy tụng Vishnu Sahasranama
+- QT97 (09, trang PDF 217–218): Antardasa Kế Đô tốt khi Kế Đô được cát tinh/chủ mệnh/yogakaraka nâng đỡ hoặc ở vị trí tốt từ Thủy tinh; xấu khi hợp hung tinh ở cung 8/12 từ Thủy tinh; maraka chủ cung 2/7 khổ thân, remedy bố thí dê
+- QT98 (09, trang PDF 218–219): Antardasa Kim tinh tốt khi Kim tinh ở kendra, cung 5, 9, 11 từ mệnh hoặc từ Thủy tinh; xấu khi yếu ở 6/8/12 từ chủ đại vận; maraka chủ cung 2/7 sợ chết sớm, remedy tụng thần chú Durga
+- QT99 (09, trang PDF 219–220): Antardasa Mặt Trời tốt khi Mặt Trời mạnh ở cung chủ/vượng, kendra, trikona, cung 2/11, navamsa tốt, thêm đất nếu Hỏa tinh chiếu và ăn mặc tốt nếu chủ mệnh chiếu; xấu khi ở 6/8/12, yếu, hợp Thổ/Hỏa/La Hầu; maraka chủ cung 2/7 remedy thờ Mặt Trời
+- QT100 (09, trang PDF 220–221): Antardasa Mặt Trăng rất tốt khi Mặt Trăng ở kendra/trikona, vượng/chủ được Mộc tinh hợp/chiếu, hoặc là yogakaraka; tốt đầu kỳ khi ở kendra, trikona, cung 3/11 từ Thủy tinh; xấu khi suy/cung địch hoặc yếu ở 6/8/12 từ Thủy tinh; maraka chủ cung 2/7 remedy tụng thần chú Durga và bố thí y phục
+- QT101 (09, trang PDF 222): Phần đầu antardasa Hỏa tinh: tốt khi Hỏa tinh vượng/chủ, kendra/trikona từ mệnh hoặc hợp chủ mệnh; xấu khi hợp/chiếu hung tinh ở cung 8/12 từ mệnh; kệ 41–42 về kết quả tốt nữa bị cắt giữa chừng
+- QT102 (09, trang PDF 217–221): Mẫu maraka/remedy chung của chương: sao tiểu vận là chủ cung 2 hoặc 7 từ cung mệnh thì sách báo khổ thân, sợ chết sớm hoặc tai ương người nhà, và remedy phải lấy đúng của antardasa đó
