@@ -1,0 +1,105 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0040",
+ "alias": "muse02",
+ "job_type": "book",
+ "status": "done",
+ "started_at": "2026-12-15T16:41:15Z",
+ "finished_at": "2026-12-15T16:54:42Z",
+ "inputs": [
+  {
+   "name": "Jataka Parijata Vol.1, trans. V. Subrahmanya Sastri (1932)",
+   "source": "thebrainago/muse-inbox books/chiem-tinh-jataka-parijata-vss-vol1 @ 442fa19cf31bd2099619b15ec114e5eb713450ee",
+   "sha256": "4e918350d562e5e404313e2bdc295bc72a5cb9243c9d2cb070501b65906c8a62",
+   "pages": "361-480"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 31089,
+   "sha256": "8ae7314ca9702323d76d41f1e931ba27fc8c3a3bd58903bbaec87bc04ef6c779"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 64076,
+   "sha256": "3f808e27186ce57007dd9790bcb5fb5522927dbc9a3220bce9b3713f080efb52"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1395,
+   "sha256": "96c716dc5d04822840b996249101b3f03ebe7f6a26e7321f396ba82b3903980e"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2461,
+   "sha256": "7b2cab6eae4264eb50f873faf894403b9233beeb14fead6fc6d0cb1650746a4f"
+  },
+  {
+   "path": "THONG_TIN_SACH.md",
+   "bytes": 2041,
+   "sha256": "12a8d5b570fc4722bad42e3b4e61c579fd856250565bd4f123bccc824ae9777a"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 49699,
+   "sha256": "b289d4f91ef5282d06599da8c58d9a0a94ca4a77107dcddd1900634205b3fafb"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 10856,
+   "sha256": "11e1cab9b09d5ba925eabd0f3946d838f51049b312a4e51a689600e6a6816ae5"
+  },
+  {
+   "path": "notes/01_adh6_bhava_yoga_1.md",
+   "bytes": 29937,
+   "sha256": "7db514648f517e55b70016938b53b1355b8236486072c75c633f05c35075e5e0"
+  },
+  {
+   "path": "notes/02_adh6_cuoi_adh7_mo_dau.md",
+   "bytes": 35847,
+   "sha256": "50621a82111118aaf65de3ebd12ed8111dbbbde1bb89b43f3182ed695ce87e9a"
+  },
+  {
+   "path": "notes/03_adh7_rajayoga_1.md",
+   "bytes": 25079,
+   "sha256": "621ba05fa792405dafd5214211437130d737327a6290c568fce6686754a4627a"
+  },
+  {
+   "path": "notes/04_adh7_rajayoga_2.md",
+   "bytes": 26211,
+   "sha256": "d72a2110daa2246e672ab2216306e62fd35da2498176dc7c8edddc16954ca972"
+  },
+  {
+   "path": "notes/05_adh7_rajayoga_3.md",
+   "bytes": 40934,
+   "sha256": "1f085f78c61dae5fbf75a7a5f242d553c09716eeea43d882f7d26552a7c32fe5"
+  },
+  {
+   "path": "notes/06_adh7_rajayoga_4.md",
+   "bytes": 35472,
+   "sha256": "2aaddb4e2fbdbda350e8cf9d2687d2852d40b3f6d29412e6be3ee48d0497af8a"
+  },
+  {
+   "path": "synthesis/DOI_CHIEU.md",
+   "bytes": 23024,
+   "sha256": "82d03a8f6fb3d30cc58e62c6e496d8cb22bc4082b1ec6dc9625e51e17029ebc6"
+  },
+  {
+   "path": "synthesis/MAU_THUAN.md",
+   "bytes": 30669,
+   "sha256": "bc81e6e67094a7b6ca4426afe4b24fe64523c83ada9da30ff1f5380100b77698"
+  },
+  {
+   "path": "synthesis/TONG_HOP.md",
+   "bytes": 75872,
+   "sha256": "823d4af9084006c14cb7f76721d6982f272f292aff360d8a98ebeeef9e1893ec"
+  },
+  {
+   "path": "synthesis/VI_DU_THUC_TE.md",
+   "bytes": 43000,
+   "sha256": "ab132e9ff2f2a9dd7b9f0bc0d9bdaa89be9ef7dcdc3fbd4d3d1bf97a6b006581"
+  }
+ ],
+ "notes": "PDF 361-480/662 (phan 4/6); lop chu OCR tieng Anh + doi chieu anh trang 170dpi; Stage A 6 file QT1-QT390, Stage B TONG_HOP/VI_DU (233 muc)/DOI_CHIEU (65 dong)/MAU_THUAN (MT1-MT60); thuc chien 4 cau hinh (mot so nhanh khong du ca that, ghi ro); khong kem PDF/anh trang/toan van tho/khoa"
+}
