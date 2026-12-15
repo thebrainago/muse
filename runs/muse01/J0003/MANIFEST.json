@@ -1,0 +1,76 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0003",
+  "alias": "muse01",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-14T16:38:59Z",
+  "finished_at": "2026-12-15T01:43:40Z",
+  "inputs": [
+    {
+      "name": "Qi Men Dun Jia Destiny Analysis (Joey Yap, 2013), 60 trang dau",
+      "source": "PDF do chu viec cap thay ban tai Scribd",
+      "sha256": "52fd26c5f50e32d763d333101d4a6dc9fdfd2435d590450903450d15b07cfe33"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 1787,
+      "sha256": "d7cf3a0b45ae53e182c4c9b9194b5d2737deef5d58dee9ef709a88c93224bd29"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 8837,
+      "sha256": "977006c70ee2275602acf12245ea683e3b8aac444509560cefab758d39b19a35"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 2119,
+      "sha256": "2ca95d2c9aa6c2d9781bb5e01d354a29aa3c788e64e41a9fca1a45143e571273"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 3046,
+      "sha256": "59e7cc73dac86435e8a7b450c4454b4d56702953d1d3bedcb4aa1e4a507021c6"
+    },
+    {
+      "path": "notes/01_loi_tua_va_cau_truc_sach.md",
+      "bytes": 2841,
+      "sha256": "faf073796de0eb42f82dd156c4173e5c10c18739292b5a0149952d495af2b999"
+    },
+    {
+      "path": "notes/02_gioi_thieu_ky_mon.md",
+      "bytes": 4417,
+      "sha256": "42504a9168a85f0898075baf86049aecac5d208b0363bb10884b1be3d09347be"
+    },
+    {
+      "path": "notes/03_menh_can_cua_menh_va_phuong_phap_rut_gon.md",
+      "bytes": 5206,
+      "sha256": "b7b761c199500b323facefb228480c95d52e584647dbb16863b04c8b36bdd07b"
+    },
+    {
+      "path": "notes/04_phuong_phap_lap_ban_day_du.md",
+      "bytes": 4412,
+      "sha256": "0b38811fdbe299e04082d67c258eb9e3fa37fcab38fbbac686d98241ba95c0ae"
+    },
+    {
+      "path": "notes/05_bang_tra_cua_menh.md",
+      "bytes": 3825,
+      "sha256": "f89d66cad09bf3971745fe0936cc147428026b8b0411600b7882eaa170d804cc"
+    },
+    {
+      "path": "notes/06_giap_moc_duong_va_tam_cua.md",
+      "bytes": 4264,
+      "sha256": "f64ba609b77246b7e21e27b9e3f398ec0c64ddc380c74c2438ae2ba470156e9c"
+    },
+    {
+      "path": "notes/07_giap_huu_sinh_thuong_chi_tiet.md",
+      "bytes": 6035,
+      "sha256": "7a9dfe81d6ab5226c70825d8b58b6784a297bf886c9fc7c60b966bfb12082764"
+    }
+  ],
+  "notes": "OCR lai 300dpi eng+chi_tra psm4, xem anh tung trang: 25 trang sach, 35 trang do tin thap; 7 file ghi chu QT1-QT25; khong kem PDF goc/anh trang/OCR tho",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}
