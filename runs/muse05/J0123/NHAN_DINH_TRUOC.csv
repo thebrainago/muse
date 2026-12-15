@@ -1,0 +1,25 @@
+ma,nhan_vat,gioi,ngay_sinh,ba_tru,H1_cuoi,H2_tan_vo,L1_cha_mat,L2_me_mat,co_dinh_cuoi_truoc_30,co_dinh_tung_ly_hon
+P01,Ada Lovelace,nu,1815-12-10,乙亥 戊子 辛卯,tuổi 19-26,tuổi 42-49,tuổi 0-14,tuổi 12-26,không,không
+P02,Florence Nightingale,nu,1820-05-12,庚辰 辛巳 丙戌,tuổi 19-26,tuổi 32-39,tuổi 0-14,tuổi 24-38,không,không
+P03,Emily Dickinson,nu,1830-12-10,庚寅 戊子 庚戌,tuổi 33-40,tuổi 46-53,tuổi 23-37,tuổi 0-14,có,không
+P04,Louisa May Alcott,nu,1832-11-29,壬辰 辛亥 庚戌,tuổi 31-38,tuổi 44-51,tuổi 11-25,tuổi 6-20,có,không
+P05,Clara Barton,nu,1821-12-25,辛巳 庚子 戊寅,tuổi 50-57,tuổi 23-30,tuổi 11-25,tuổi 0-14,có,không
+P06,Mary Cassatt,nu,1844-05-22,甲辰 己巳 壬寅,tuổi 51-58,tuổi 24-31,tuổi 11-25,tuổi 36-50,có,không
+P07,Lise Meitner,nu,1878-11-07,戊寅 癸亥 己丑,tuổi 42-49,tuổi 37-44,tuổi 23-37,tuổi 8-22,không,không
+P08,Emmy Noether,nu,1882-03-23,壬午 癸卯 辛酉,tuổi 30-37,tuổi 65-72,tuổi 11-25,tuổi 0-14,không,không
+P09,Rosalind Franklin,nu,1920-07-25,庚申 癸未 甲申,tuổi 17-24,tuổi 50-57,tuổi 47-61,tuổi 22-36,có,không
+P10,Georgia O'Keeffe,nu,1887-11-15,丁亥 辛亥 甲申,tuổi 50-57,tuổi 23-30,tuổi 11-25,tuổi 35-49,có,không
+P11,Simone de Beauvoir,nu,1908-01-09,丁未 癸丑 癸亥,tuổi 26-33,tuổi 41-48,tuổi 0-14,tuổi 52-66,không,không
+P12,Hannah Arendt,nu,1906-10-14,丙午 戊戌 辛卯,tuổi 36-43,không biến cố hôn nhân lớn,tuổi 47-61,tuổi 51-65,có,không
+P13,Sylvia Plath,nu,1932-10-27,壬申 庚戌 辛酉,tuổi 40-47,tuổi 16-23,tuổi 11-25,tuổi 25-39,không,không
+P14,Elizabeth Bishop,nu,1911-02-08,辛亥 庚寅 己酉,tuổi 49-56,tuổi 24-31,tuổi 11-25,tuổi 14-28,không,không
+P15,Alan Turing,nam,1912-06-23,壬子 丙午 庚午,tuổi 39-46,tuổi 44-51,tuổi 11-25,tuổi 5-19,không,không
+P16,Kurt Gödel,nam,1906-04-28,丙午 壬辰 壬寅,tuổi 37-44,tuổi 22-29,tuổi 0-14,tuổi 33-47,có,không
+P17,John von Neumann,nam,1903-12-28,癸卯 甲子 庚寅,tuổi 28-35,tuổi 16-23,tuổi 11-25,tuổi 44-58,có,không
+P18,Ludwig Wittgenstein,nam,1889-04-26,己丑 戊辰 壬申,tuổi 24-31,không biến cố hôn nhân lớn,tuổi 47-61,tuổi 50-64,không,không
+P19,Franz Kafka,nam,1883-07-03,癸未 戊午 戊申,tuổi 66-73,tuổi 51-58,tuổi 0-14,tuổi 22-36,có,không
+P20,Vincent van Gogh,nam,1853-03-30,癸丑 乙卯 丙申,tuổi 24-31,không biến cố hôn nhân lớn,tuổi 47-61,tuổi 1-15,có,không
+P21,Edvard Munch,nam,1863-12-12,癸亥 甲子 乙巳,tuổi 41-48,không biến cố hôn nhân lớn,tuổi 35-49,tuổi 48-62,có,không
+P22,Nikola Tesla,nam,1856-07-10,丙辰 乙未 甲午,tuổi 59-66,tuổi 64-71,tuổi 11-25,tuổi 26-40,có,không
+P23,Gregor Mendel,nam,1822-07-20,壬午 丁未 乙巳,tuổi 22-29,tuổi 49-56,tuổi 35-49,tuổi 0-14,có,không
+P24,Charles Babbage,nam,1791-12-26,辛亥 庚子 壬寅,tuổi 32-39,tuổi 17-24,tuổi 35-49,tuổi 48-62,có,không
