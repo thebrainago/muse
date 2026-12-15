@@ -1,0 +1,80 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0105",
+  "alias": "muse01",
+  "job_type": "co-thu-ky-mon-cung-menh",
+  "status": "done",
+  "started_at": "2026-12-15T18:39:44Z",
+  "finished_at": "2026-12-15T18:40:23Z",
+  "inputs": [
+    {
+      "name": "Wikisource Qimen classics",
+      "source": "zh.wikisource.org",
+      "sha256": "",
+      "pages": "5 books"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BANG_CHUNG.md",
+      "bytes": 772,
+      "sha256": "1249f94ecc5cbf80e815869486ebae309aa41637126be513b9083739cad860f2"
+    },
+    {
+      "path": "BAT_DONG.md",
+      "bytes": 704,
+      "sha256": "e9db7b2bd6389648caaa9bae3257cf2dfb71648ece55d6e794a06b2b6ef8a396"
+    },
+    {
+      "path": "CA_MAU_CO.md",
+      "bytes": 289,
+      "sha256": "d0e061636d5ef35bb66ebdc611bbfab533aa3db83ef16a4cdd9665d5c1d35365"
+    },
+    {
+      "path": "DOAN_BANG_CHUNG.md",
+      "bytes": 2255,
+      "sha256": "a046382f4f6819424241696e4a3d09810d46409a73c8ac1476ced0ffb96ca75d"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 160,
+      "sha256": "48090e463646f14899eee38ee4367c8c84b40eb813e54f3ccf88a1cb0be8ef5a"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 505,
+      "sha256": "96b915c028bf325c38d2120f10df2c24e894ccfc7964166dd54528f4ca741ff2"
+    },
+    {
+      "path": "NGUON.csv",
+      "bytes": 800,
+      "sha256": "07984e98a6c620fe1dd6d200683ed097a8f6c6515b074a9c0f3f77437fbc32c1"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 89,
+      "sha256": "b35ea3041282890150c318635c53bd89f55bb9e9ba43448e8920d17fdc96db90"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 146,
+      "sha256": "91abec7a50d381c8fdc5cc0e0f013522d69bdbcfa2db2845e174a86be1b07c69"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 134,
+      "sha256": "6e6d6b916df050da2bbeb03dff97fdf11f58bcc0a9483122d5e97beae409c78c"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 761,
+      "sha256": "3347a8f45a6c9966715ccd8b96aa294308444b8d2b1027c1f7e86fe80c464783"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 365,
+      "sha256": "83ca3c7df32081affaf5274beb0d4e2b5380781c7e42287c1a2b1e7219ae6b05"
+    }
+  ],
+  "notes": "Evidence favors year-stem A in classics."
+}
