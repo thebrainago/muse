@@ -1,0 +1,90 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0028",
+ "alias": "muse02",
+ "job_type": "book",
+ "status": "done",
+ "started_at": "2026-12-15T07:21:49Z",
+ "finished_at": "2026-12-15T08:39:29Z",
+ "inputs": [
+  {
+   "name": "Than Ky Chi Mon - Ky Mon Don Giap nhap mon giao trinh (Truong Chi Xuan)",
+   "source": "thebrainago/muse-inbox books/ky-mon-than-ky-chi-mon @ d69e7d281f06618fbd2aa6804b19dcf0632a273c",
+   "sha256": "507852339d4205bee3ab7f9b009888e77c551bfb1ff0c627d0a07a7b01c4a96f",
+   "pages": "121-240"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "INDEX.md",
+   "bytes": 182516,
+   "sha256": "b4fc389cc86b864be3aed14c9b60ab60bfc70a6b013611cb82c65ce3777ded2c"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1949,
+   "sha256": "aa3f5817664eebf469243e3d34d572ba394682c06e57ab709d207bc75ee10b18"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2437,
+   "sha256": "54a1c826cc3f58e622c5fd1bb714b7663b24f1631d683251e0cd92c56c2f417a"
+  },
+  {
+   "path": "THONG_TIN_SACH.md",
+   "bytes": 3947,
+   "sha256": "527c479e30ab5230ce2205942610fe25d89a9ed83eb7357df79d08e512e9a9ff"
+  },
+  {
+   "path": "notes/01_bat_quai_dia_chi.md",
+   "bytes": 86425,
+   "sha256": "e32430255057f3106cd97f48ed0d7a634ce2e4ab06bab9282b3b63289264c665"
+  },
+  {
+   "path": "notes/02_cuu_tinh_bat_than.md",
+   "bytes": 44495,
+   "sha256": "39359ed1f0482970eac8dbee97e96e321542ae8dc6e4c4f0584bc6c37b7fa76b"
+  },
+  {
+   "path": "notes/03_khac_ung_cach_cuc.md",
+   "bytes": 95167,
+   "sha256": "d08ed43ba3428e3228e8e9499ef51ed4317292705f3ff5681d1fc6093c95afa8"
+  },
+  {
+   "path": "notes/04_doan_cuc_ung_ky.md",
+   "bytes": 80068,
+   "sha256": "92c34bb6e0d43ddc61c9a4b077688f7c26889339d49d45db4fd432e1daa10e25"
+  },
+  {
+   "path": "notes/05_benh_hon_nhan.md",
+   "bytes": 92934,
+   "sha256": "ee63ecdccc9954162c18d6ad0e7da322258e993d7bb91de0eced315d11b5897e"
+  },
+  {
+   "path": "notes/06_thai_san_thi_cu_cong_viec.md",
+   "bytes": 96492,
+   "sha256": "18a4097c4ad436945686e4c72bb8b7f4c062da404b52032062dc9d4fd26db2c3"
+  },
+  {
+   "path": "synthesis/DOI_CHIEU.md",
+   "bytes": 62128,
+   "sha256": "01f7838622437ff66a3ac068d2415e6f37dc15f76cdd076bcf6555f7b4106a1c"
+  },
+  {
+   "path": "synthesis/MAU_THUAN.md",
+   "bytes": 33687,
+   "sha256": "62b5e48323abd9641a7b861da65bf691134926bec107a9e8a3ee80c48d4e5bef"
+  },
+  {
+   "path": "synthesis/TONG_HOP.md",
+   "bytes": 52131,
+   "sha256": "21497c53acc63b463cba89c690b6043fe20a0bba0e3cf76a3530229c76303264"
+  },
+  {
+   "path": "synthesis/VI_DU_THUC_TE.md",
+   "bytes": 60293,
+   "sha256": "a075330a4d4b9630b942fc2df484bf69060ad330e1866ab247e0988aab40ff5a"
+  }
+ ],
+ "notes": "PDF 121-240/460 (phan 2/4); sach scan khong lop chu, OCR 120 trang tesseract eng+chi_tra psm4 tren anh 300dpi nhi phan hoa Otsu, noi dung doc tu anh trang; Stage A 6 file QT1-QT754, Stage B TONG_HOP/VI_DU_THUC_TE (28 ca)/DOI_CHIEU (60 dong)/MAU_THUAN (MT1-MT60); khong kem PDF/anh trang/toan van tho/khoa"
+}
