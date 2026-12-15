@@ -1,0 +1,95 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0021",
+  "alias": "muse05",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T07:30:44Z",
+  "finished_at": "2026-12-15T08:00:14Z",
+  "inputs": [
+    {
+      "name": "Brihat Parashar Hora Shastram — R. Santhanam, Vol. 2",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol2 @ d69e7d281f06618fbd2aa6804b19dcf0632a273c",
+      "sha256": "a58075b74372b0dda9ab91c301abe1158b0d490d0762301f7e949d9568187ad7",
+      "pages": "223-333"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 34979,
+      "sha256": "6f28ad55b38e2af9c533146d74881bd3706c5ea087af234db1ad8638ad3007c9"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1700,
+      "sha256": "2d7162d535464d8c46fecfb2c5625a727551f486b1c51578ef5cd3bd695c1864"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1607,
+      "sha256": "0dc2fc269ac64f5df4c0dd9418fad6e7b66fa93945ee86cd17655b6c42f4ce89"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 2279,
+      "sha256": "46afcf7c6cdec1092eb625ff4f6e30c8b66b8501b3b760304c5998e06dd1d644"
+    },
+    {
+      "path": "notes/01_ch58_duoi_antardasa_thuy_tinh.md",
+      "bytes": 13165,
+      "sha256": "396d5b157a5b5aff61f9e624b28e6ea12f5b5e161e6b11cbe58e4841e1e9c4a1"
+    },
+    {
+      "path": "notes/02_ch59_antardasa_ketu.md",
+      "bytes": 22867,
+      "sha256": "d0191719b5847cc30e8396f334fad32fcb0e212c6de1346e0aa9a9b89e28105e"
+    },
+    {
+      "path": "notes/03_ch60_antardasa_kim_tinh.md",
+      "bytes": 19478,
+      "sha256": "01e83367343b389aca486c0dc58b2d66e290f757fab5f36dd71e550ef63fc35a"
+    },
+    {
+      "path": "notes/04_ch61_pratyantar.md",
+      "bytes": 25598,
+      "sha256": "382d41ba34e57426a1f69fb8259e91b4375a4a7076a6b0c83deea0880055206b"
+    },
+    {
+      "path": "notes/05_ch62_sookshma.md",
+      "bytes": 26682,
+      "sha256": "50d5713e0bcb8120a3fd3cacab42b50ab6c8d6db3738ed928961240adef9f812"
+    },
+    {
+      "path": "notes/06_ch63_prana.md",
+      "bytes": 24643,
+      "sha256": "95372a2549da3d3fbe2b6105e5c31088cc1a660ff68474e3ef15005fab410feb"
+    },
+    {
+      "path": "notes/07_ch64_kalachakra_antardasa.md",
+      "bytes": 28847,
+      "sha256": "b72a78ecace2e84b57c58b320276130b4243c3480ab0e12082395064f4458381"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 36751,
+      "sha256": "609de665cdad70e86b2559e5e3d5cd90dc758d1583be96af0c4c7a26ec4bc32e"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 15328,
+      "sha256": "79d31b87f2cbd6c1cf24dbd105c34093caabe50ab48b1bec62273cd8be89e312"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 21461,
+      "sha256": "e5fdb10595026ec62ea0b842b21f75100a54e4c658944d47bfcb5a7a673aa9f4"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 77013,
+      "sha256": "d6a22032dd2416c5c52f76c4f83db2d204d19bea02917e97214c9a29ed2c7e9b"
+    }
+  ],
+  "notes": "111 trang PDF223-333, OCR lai eng+chi_tra psm4, Stage A 7 notes QT1-QT165 va Stage B day du."
+}
