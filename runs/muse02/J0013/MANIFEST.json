@@ -1,0 +1,200 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0013",
+  "alias": "muse02",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T05:52:52Z",
+  "finished_at": "2026-12-15T06:08:04Z",
+  "inputs": [
+    {
+      "name": "Phaladeepika (Mantreswara, dich V. Subrahmanya Sastri)",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-phaladeepika @ 4b3f89bfc2d2305a44a8ab688e7bb83222a0e9fa",
+      "sha256": "6fef063d4e860b5f32caf8cd9ac86f8dfc5571f3fb035dcd1bba2180821ce249",
+      "pages": "1-265"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 96042,
+      "sha256": "ca3059baefa2b7cb812dbcd6014806c5895fa50ad4ec36c8831f42e5c5438b50"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 2397,
+      "sha256": "7ff78d29b60bcdc246122eca3a9141d5e4d67578cd151bcd625833250e2a96e0"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 4477,
+      "sha256": "43ced8d39c7057a267f1438238743ffbd8afefd71aa41bfe659988d9eef36c9b"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 4694,
+      "sha256": "9dd95553063abd227b288abba168395efabc8d404fb01527df9e85d05a848fe6"
+    },
+    {
+      "path": "notes/01_adhyaya01_dinh_nghia.md",
+      "bytes": 21782,
+      "sha256": "757da38dbdeaa95aa9027cacb57601329e85d78fdbb0d1f0eb1d163618e4ed4a"
+    },
+    {
+      "path": "notes/02_adhyaya02_cac_hanh_tinh.md",
+      "bytes": 37005,
+      "sha256": "05a4c2dd780de734f7fece83a113295b1608e818de47efdde1c761c175a69106"
+    },
+    {
+      "path": "notes/03_adhyaya03_phan_chia_hoang_dao.md",
+      "bytes": 16511,
+      "sha256": "a62692e6f8bb0a7ad85af645653ebfa3f7fcedb3f7e67b323c6d59521378f71f"
+    },
+    {
+      "path": "notes/04_adhyaya04_shadbala.md",
+      "bytes": 16403,
+      "sha256": "2ec2b4df5b350d3cffb14efe54ce8ca06b3020e31708f34ba4e1a835a0e01974"
+    },
+    {
+      "path": "notes/05_adhyaya05_nghe_nghiep_sinh_ke.md",
+      "bytes": 10104,
+      "sha256": "40503dba6516247285ff80dac8b2feee402a432b10b0586c06411e889b751938"
+    },
+    {
+      "path": "notes/06_adhyaya06_yogas.md",
+      "bytes": 36537,
+      "sha256": "b21bab889029aa094432bf4f8c3fe06b32fd79b599862cc138df42a0422dd7e2"
+    },
+    {
+      "path": "notes/07_adhyaya07_maha_rajayogas.md",
+      "bytes": 24811,
+      "sha256": "368a0e915bcc7b2f192b02bf30fac68dd0a9baeec000c68ed5c57748fbaafbc0"
+    },
+    {
+      "path": "notes/08_adhyaya08_hanh_tinh_trong_12_bhava.md",
+      "bytes": 25111,
+      "sha256": "21f7d2985df964961cf8966a630d5671efb8b517e43d5b579e551c77e75cfef5"
+    },
+    {
+      "path": "notes/09_adhyaya09_lagna_theo_cung.md",
+      "bytes": 12951,
+      "sha256": "bfed137e83474ed2d1ecbb9a49465c848cea195aa2f0a74eeb0467006a664c61"
+    },
+    {
+      "path": "notes/10_adhyaya10_kalatrabhava_nha7.md",
+      "bytes": 18218,
+      "sha256": "4b396588952ed50a426067ae33b60565def461ac91e606f2420e7a37bea20441"
+    },
+    {
+      "path": "notes/11_adhyaya11_la_so_phu_nu.md",
+      "bytes": 20700,
+      "sha256": "b3ad007deb0409883a62f8e9ab15ec44b61347afc243493af65d6b8a1ab611e0"
+    },
+    {
+      "path": "notes/12_adhyaya12_con_cai.md",
+      "bytes": 15192,
+      "sha256": "ed5a70f14441e3763d4d5248cc402294e33c2015b1a3c895c8e2f9b437ba75ec"
+    },
+    {
+      "path": "notes/13_adhyaya13_tuoi_tho.md",
+      "bytes": 16365,
+      "sha256": "87a112c24f1454dff054f33f37191e57e481847fbf2b229ba5c059c6a571d3b9"
+    },
+    {
+      "path": "notes/14_adhyaya14_benh_chet_va_sinh_tu.md",
+      "bytes": 17710,
+      "sha256": "f23bc47a908037b1c355094f140304b11259716790f338d014e0007a7bd0d1ed"
+    },
+    {
+      "path": "notes/15_adhyaya15_nghien_cuu_bhava.md",
+      "bytes": 17545,
+      "sha256": "aeed41419f10de491f6201c887db30bec42bc950a08c12faef94eb4dc6749169"
+    },
+    {
+      "path": "notes/16_adhyaya16_hieu_ung_12_bhava.md",
+      "bytes": 22038,
+      "sha256": "36e137986d86d13c512bbd61eb2278f0de5180f559021e4b79c81ab59e7fe208"
+    },
+    {
+      "path": "notes/17_adhyaya17_ra_khoi_the_gian.md",
+      "bytes": 18909,
+      "sha256": "e1bfc8b5cd99a81a5a3fab6a5e4a7df5bfd0f0d36a9b384c7a28a2c0925dd1aa"
+    },
+    {
+      "path": "notes/18_adhyaya18_hai_hanh_tinh_hoi_tu.md",
+      "bytes": 19848,
+      "sha256": "413d0ccf4b6e42f38fedfada8f543691cb33c10efeb04ec09ff19f90f3237bfe"
+    },
+    {
+      "path": "notes/19_adhyaya19_dasha_va_hieu_ung.md",
+      "bytes": 19654,
+      "sha256": "0c7a48050a3bd1687a341facce2cac6d548ac49825af5e2930e663e543b5be37"
+    },
+    {
+      "path": "notes/20_adhyaya20_dasha_chu_bhava_bhukti.md",
+      "bytes": 23363,
+      "sha256": "fce05c848ff82b3eacfe9d2802f4def4a3184ccc4320a491c1ebc807d70ae498"
+    },
+    {
+      "path": "notes/21_adhyaya21_phan_nho_dasha.md",
+      "bytes": 25423,
+      "sha256": "c317d84bc069fc0f0c9e649cacf6e6f137d7fa3a1c17a6db70ffb038a33a0651"
+    },
+    {
+      "path": "notes/22_adhyaya22_kalachakra_dasha.md",
+      "bytes": 19257,
+      "sha256": "b68cc5a62af18a296d0938413fa13de33a9fb4bb3436c89a5ac998431eea94e2"
+    },
+    {
+      "path": "notes/23_adhyaya23_ashtakavarga.md",
+      "bytes": 17844,
+      "sha256": "1a371d047b4ed097393fcf2da02c21db554ace97268711bda6dabc0a7837258d"
+    },
+    {
+      "path": "notes/24_adhyaya24_ashtakavarga_horasara.md",
+      "bytes": 17156,
+      "sha256": "1fd31e00c474022410a95234a6f82276edcfe1a2aac9d04944c73d6810492f0f"
+    },
+    {
+      "path": "notes/25_adhyaya25_upagrahas.md",
+      "bytes": 14994,
+      "sha256": "60a7bee2ab9750b88013ad19381fd009a1bb3383ace5d63af06d700c37ed7749"
+    },
+    {
+      "path": "notes/26_adhyaya26_hanh_tinh_qua_cung.md",
+      "bytes": 26849,
+      "sha256": "702324d6bafe67b9a236d1e93446893c5a0c359744f11dc23215e6bca5456cb7"
+    },
+    {
+      "path": "notes/27_adhyaya27_yoga_xuat_the.md",
+      "bytes": 11936,
+      "sha256": "bf8f56f89b3e4324af94b9d19fa84897e71b51d3b58bee8ecee3e468b1132dce"
+    },
+    {
+      "path": "notes/28_adhyaya28_ket_luan.md",
+      "bytes": 5475,
+      "sha256": "68f15f9554504464d9037307362c1f8fd37d93b3995fba4020fdc0d8351bd853"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 66829,
+      "sha256": "d0d7d77eaae0b707117bb3f7762f79bf927334727acf803dcb95dff489fad94e"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 39783,
+      "sha256": "e6e1d9855992a28430f1780e4b7b0de26f762dcf791239927a56a35b4bbcabf4"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 83827,
+      "sha256": "55e19bac651201b59de3ba0255c2fe6ebd355254c73c986abf3419c7c5077520"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 63408,
+      "sha256": "0dc7f43ab8ccbef1a09133f1938d53e38efd2853b9d9a7d9306853e315cc08c8"
+    }
+  ],
+  "notes": "265 trang PDF, dung lop chu text (PDF1 va PDF265 xem anh truc tiep, khong OCR); Stage A 28 file QT1-QT587, Stage B TONG_HOP/VI_DU_THUC_TE (VD1-VD54)/DOI_CHIEU (DC1-DC62)/MAU_THUAN (MT1-MT65); khong kem PDF/anh trang/toan van tho/khoa"
+}
