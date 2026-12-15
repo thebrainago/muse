@@ -1,0 +1,130 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0031",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T07:28:14Z",
+  "finished_at": "2026-12-15T08:20:26Z",
+  "inputs": [
+    {
+      "name": "奇门旨归 (Ky Mon Chi Quy)",
+      "source": "thebrainago/muse-inbox books/ky-mon-chi-quy @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "49fcd4708f72b87d5f93789acf6e3c1659afa7c1f2b740f433220250a14796cb",
+      "pages": "1-120"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 29287,
+      "sha256": "c9e1a835d146b1d49dcde2045050a0c1598a94d0f35ffa84b5b824aa2afe5cf4"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 4111,
+      "sha256": "6544ff3a2260f446b400313ee2b1d47e392c18c5b447750a1a86f80eace08df3"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1022,
+      "sha256": "8a428ff34a0535a0a7317b41bfba2226e8e7acbc1bca921b094730be18cdd993"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1512,
+      "sha256": "1988b3e57e78b77ae2701e503fd9e432dba507ceee53ce501331e9bfbee69c0a"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 1781,
+      "sha256": "d2c17326f3b238982ab23a560d49f9a0d67007da73596135a705b6f7210f1d9a"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 26553,
+      "sha256": "27f3065d9fedd2ce4c502f6d2235d2cb0c7aa40cf00af4fbec1cba3ae00af3a3"
+    },
+    {
+      "path": "notes/01_bia_muc_luc_tien_ngon.md",
+      "bytes": 16018,
+      "sha256": "ca0440c0d8d61e95ca11d65087e7df241b7683a5a2e9f14ee27b55f3325d4fe3"
+    },
+    {
+      "path": "notes/02_quyen1_nen_tang.md",
+      "bytes": 36399,
+      "sha256": "fffd4a2ffacff4de29c172bc54a1e5787afbfd408214e2e2dfac7252bd738b5e"
+    },
+    {
+      "path": "notes/03_quyen2_chu_khach_quyen3_cat_cach.md",
+      "bytes": 42324,
+      "sha256": "3b2346db07d9f0fa44c83f29e6efb25590238de972b56108fcc674ef36369e35"
+    },
+    {
+      "path": "notes/04_quyen3_cat_quyen4_hung_quyen5_thap_can.md",
+      "bytes": 36828,
+      "sha256": "a1c044b658b12ef86e921eb0e8f4d6fcb5072a937173d316672ad8af9405a8a8"
+    },
+    {
+      "path": "notes/05_pdf45-54_bat-mon_quyen6-7_binh-quan-xuat-hanh.md",
+      "bytes": 43599,
+      "sha256": "8754770ed1ef740a25787b5c5ba1ce21e1013ccf5be120c8bb50e343a8a01701"
+    },
+    {
+      "path": "notes/06_pdf55-64_quyen8-10_cau-tai_thi-cu-benh_that-vat-kien-tung.md",
+      "bytes": 43884,
+      "sha256": "6194a446bedd405e4db77c366d74dfc133f5a2cf1a58242185ae760319c4c68c"
+    },
+    {
+      "path": "notes/07_pdf65_74_quan-su-den-bat-trom.md",
+      "bytes": 34603,
+      "sha256": "55b077d28e5ad63bf5e0d353b164f2076a6f6315b02fddaf272171fd10b164ed"
+    },
+    {
+      "path": "notes/08_pdf75_84_ung-binh-va-bang-duong-don-1-2.md",
+      "bytes": 14960,
+      "sha256": "a4ac70276100fc94e9f5fab65a0475b21e19c06644365ba7ec41a5bbae310ee9"
+    },
+    {
+      "path": "notes/09_pdf85_94_duong-nhi-tam-cuc.md",
+      "bytes": 15094,
+      "sha256": "2183b4ee50bc55e94caf1ee161eda3c0026ff076f96e03ba2f056dfaa2e11708"
+    },
+    {
+      "path": "notes/10_pdf95_104_duong-tu-ngu-cuc.md",
+      "bytes": 14846,
+      "sha256": "75168a3c30d12e99be4440ab7fba34739aa21bfe0f9911f28029e06f62f83414"
+    },
+    {
+      "path": "notes/11_pdf105_112_duong5duoi_duong6_duong7dau.md",
+      "bytes": 21791,
+      "sha256": "c43df222c7dff768828552ece9d5824b3a43f3078dc2ae0b885afdd4fc9d1b99"
+    },
+    {
+      "path": "notes/12_pdf113_120_duong7_duong8dau.md",
+      "bytes": 20862,
+      "sha256": "c32d82b71d9880d5389e3ca1853d5bfe9decb940e0364bc4bb6ce254b8c32694"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 25634,
+      "sha256": "a973e78d2f68bb0a466bd1db099b2389bf953d62afd5ac5986d5c69a56c4be6d"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 20740,
+      "sha256": "ce7e9ffb97d4d479ac917ed88fc32be6b642e522b8441d7ee085bbb03f74ae55"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 41276,
+      "sha256": "f660ab4c7beb9d740b76ac651768334765e3eced17c32869373610492dcf645b"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 33691,
+      "sha256": "8dc79d5d45afa4fbcd4eb1cc8790359011c674f4a0c6bc2e1f5c6105c03c1d37"
+    }
+  ],
+  "notes": "PDF1-120 phan1/3, Stage A 12 notes QT1-QT409, Stage B + thuc chien; scan doc anh truc tiep + RapidOCR (tesseract khong cai duoc do proxy apt, ghi ro)."
+}
