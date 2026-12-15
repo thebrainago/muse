@@ -1,0 +1,86 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0113",
+ "alias": "muse05",
+ "job_type": "nghiem-ly-ca-that-manh-phai",
+ "status": "done",
+ "started_at": "2026-12-15T18:42:03Z",
+ "finished_at": "2026-12-15T18:44:09Z",
+ "inputs": [
+  {
+   "source": "Wikipedia biography pages (URL in NHAN_VAT.csv)",
+   "people": 24
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0113_muse05.md @ 3eb93be558de223f4e9eef3386b146e8691eff38"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 8525,
+   "sha256": "516bcbe36bc7a04fe75cacc3e401fc2c19ce43bf97bc4f0222cc5ab6824b3316"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 19278,
+   "sha256": "b259a9fdac455842cb111ec18cd0d3ee0ac35522ec6547b7b23819793e67fcb4"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 1406,
+   "sha256": "d6ebb2ee58f3aee1c28efb871a06c5a29340e3137e8f6415f998b3ac5a6c3c8e"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1058,
+   "sha256": "8cf06ac828b08fb214f1463a0d01e0b4a80cc0d801139d8f7dbe294401bdac5d"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 4455,
+   "sha256": "726662c4ad378eb409f4b863434de21788c0eb688522e49a55bb5c13706847ae"
+  },
+  {
+   "path": "NHAN_DINH_TRUOC.csv",
+   "bytes": 13112,
+   "sha256": "b788f43132bccab58fe7aa74e8f5f35a82b6ab226793e96ba773d58f3672fb31"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 2957,
+   "sha256": "fad3ce998c9f3535198312188cce3af9c97ec8de4183d3cbc7bffecf42309e82"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 774,
+   "sha256": "4d5a243f536a4dd1667fb702c6fe5b8d936baaa06fc30af66b4d2afc703926d4"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 859,
+   "sha256": "2b1588c6a8ac02d61752d7f1d6efa095446ea7e3144ec8ee374a4ea143e31b22"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 1004,
+   "sha256": "99d132741fd811dd543047f156d39f3356f0618d46ffc5190389af1d53d7c50a"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 6490,
+   "sha256": "56b5276e41563a35bcb6a0be28bda5f400ed284da120eabd344adf21a91694b4"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 1696,
+   "sha256": "04638453fe6e60bac765159f590fe1aee96fd000292bc6b227e519fcefbc6c0c"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 1655,
+   "sha256": "43455502f3fba0a022460722403a4e1f6d0c98d4f78c8a3753fb0407ad77b4c2"
+  }
+ ],
+ "notes": "24 nguoi 14 nu 14 sinh sau 1940, 96 nhan dinh, trung 53.1% duoi nen 61.5%, hoan vi 1000 seed 20261216, khong vuot nen."
+}

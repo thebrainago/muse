@@ -1,0 +1,97 @@
+ma,nhan_vat,cau_hoi,nhan_dinh,co_che
+N01,"Diana, Princess of Wales",Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1; cung ngày lục hợp năm/tháng +1; cung ngày xung/hại năm/tháng -1
+N01,"Diana, Princess of Wales",Q2 có ít nhất một lần ly hôn,có,Q2 điểm 2: cung ngày xung/hại 1 trụ +1; tỷ kiếp đảng thế đông +1
+N01,"Diana, Princess of Wales",Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N01,"Diana, Princess of Wales",Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 4: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N02,Whitney Houston,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 2: tinh phối ngẫu thấu can năm/tháng +1; tinh phối ngẫu tàng cung ngày +1
+N02,Whitney Houston,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 0: không dấu
+N02,Whitney Houston,Q3 mất trước 60 tuổi,không,Q3 điểm 1: quan sát đảng thế nặng +1
+N02,Whitney Houston,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 4: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N03,Amy Winehouse,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1; tinh phối ngẫu tàng cung ngày +1; cung ngày xung/hại năm/tháng -1
+N03,Amy Winehouse,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 2: cung ngày xung/hại 1 trụ +1; tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N03,Amy Winehouse,Q3 mất trước 60 tuổi,không,Q3 điểm 1: quan sát đảng thế nặng +1
+N03,Amy Winehouse,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 4: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N04,Selena Quintanilla,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu tàng cung ngày +1
+N04,Selena Quintanilla,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 0: không dấu
+N04,Selena Quintanilla,Q3 mất trước 60 tuổi,không,Q3 điểm 1: nhật chủ không căn +1
+N04,Selena Quintanilla,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 1: quan ấn tương sinh +1
+N05,Carrie Fisher,Q1 cưới lần đầu trước 30 tuổi,không,Q1 điểm 0: tinh phối ngẫu thấu can năm/tháng +1; cung ngày xung/hại năm/tháng -1
+N05,Carrie Fisher,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 3: cung ngày xung/hại 1 trụ +1; tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1; tỷ kiếp đảng thế đông +1
+N05,Carrie Fisher,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N05,Carrie Fisher,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 4: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N06,Aretha Franklin,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1; tinh phối ngẫu tàng cung ngày +1; cung ngày xung/hại năm/tháng -1
+N06,Aretha Franklin,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 2: cung ngày xung/hại 1 trụ +1; tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N06,Aretha Franklin,Q3 mất trước 60 tuổi,không,Q3 điểm 1: quan sát đảng thế nặng +1
+N06,Aretha Franklin,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; nhật chủ có căn +1
+N07,Janis Joplin,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1; tinh phối ngẫu tàng cung ngày +1; cung ngày xung/hại năm/tháng -1
+N07,Janis Joplin,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 2: cung ngày xung/hại 1 trụ +1; tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N07,Janis Joplin,Q3 mất trước 60 tuổi,có,Q3 điểm 2: quan sát đảng thế nặng +1; không ấn hộ thân +1
+N07,Janis Joplin,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan tinh thấu tân vị năm/tháng +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N08,Karen Carpenter,Q1 cưới lần đầu trước 30 tuổi,không,Q1 điểm 0: tinh phối ngẫu tàng cung ngày +1; cung ngày xung/hại năm/tháng -1
+N08,Karen Carpenter,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 3: cung ngày xung/hại 2 trụ +2; tỷ kiếp đảng thế đông +1
+N08,Karen Carpenter,Q3 mất trước 60 tuổi,không,Q3 điểm 1: ngày xung tháng +1
+N08,Karen Carpenter,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; nhật chủ có căn +1
+N09,Benazir Bhutto,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1
+N09,Benazir Bhutto,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N09,Benazir Bhutto,Q3 mất trước 60 tuổi,có,Q3 điểm 2: nhật chủ không căn +1; quan sát đảng thế nặng +1
+N09,Benazir Bhutto,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; quan tàng năm/tháng +1
+N10,Frida Kahlo,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu tàng cung ngày +1
+N10,Frida Kahlo,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tỷ kiếp đảng thế đông +1
+N10,Frida Kahlo,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N10,Frida Kahlo,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; nhật chủ có căn +1
+N11,Virginia Woolf,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 2: tinh phối ngẫu thấu can năm/tháng +1; cung ngày lục hợp năm/tháng +1
+N11,Virginia Woolf,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N11,Virginia Woolf,Q3 mất trước 60 tuổi,có,Q3 điểm 2: nhật chủ không căn +1; quan sát đảng thế nặng +1
+N11,Virginia Woolf,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; quan tàng năm/tháng +1
+N12,Amelia Earhart,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu tàng cung ngày +1
+N12,Amelia Earhart,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 0: không dấu
+N12,Amelia Earhart,Q3 mất trước 60 tuổi,không,Q3 điểm 1: nhật chủ không căn +1
+N12,Amelia Earhart,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; quan tàng năm/tháng +1
+N13,Golda Meir,Q1 cưới lần đầu trước 30 tuổi,không,Q1 điểm 0: 
+N13,Golda Meir,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tỷ kiếp đảng thế đông +1
+N13,Golda Meir,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N13,Golda Meir,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N14,Corazon Aquino,Q1 cưới lần đầu trước 30 tuổi,không,Q1 điểm -1: không tinh phối ngẫu -1
+N14,Corazon Aquino,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tỷ kiếp đảng thế đông +1
+N14,Corazon Aquino,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N14,Corazon Aquino,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 1: nhật chủ có căn +1
+N15,Michael Jackson,Q1 cưới lần đầu trước 30 tuổi,không,Q1 điểm -1: cung ngày xung/hại năm/tháng -1
+N15,Michael Jackson,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 2: cung ngày xung/hại 1 trụ +1; tỷ kiếp đảng thế đông +1
+N15,Michael Jackson,Q3 mất trước 60 tuổi,không,Q3 điểm 1: ngày xung tháng +1
+N15,Michael Jackson,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; nhật chủ có căn +1
+N16,Prince,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 2: tinh phối ngẫu thấu can năm/tháng +1; cung ngày lục hợp năm/tháng +1
+N16,Prince,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N16,Prince,Q3 mất trước 60 tuổi,không,Q3 điểm 1: không ấn hộ thân +1
+N16,Prince,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: nhật chủ có căn +1; quan tàng năm/tháng +1
+N17,David Bowie,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1
+N17,David Bowie,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tỷ kiếp đảng thế đông +1
+N17,David Bowie,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N17,David Bowie,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N18,Freddie Mercury,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 2: tinh phối ngẫu thấu can năm/tháng +1; tinh phối ngẫu tàng cung ngày +1
+N18,Freddie Mercury,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N18,Freddie Mercury,Q3 mất trước 60 tuổi,không,Q3 điểm 1: quan sát đảng thế nặng +1
+N18,Freddie Mercury,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N19,Bob Marley,Q1 cưới lần đầu trước 30 tuổi,không,Q1 điểm 0: 
+N19,Bob Marley,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tỷ kiếp đảng thế đông +1
+N19,Bob Marley,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N19,Bob Marley,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N20,Elvis Presley,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu tàng cung ngày +1
+N20,Elvis Presley,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1
+N20,Elvis Presley,Q3 mất trước 60 tuổi,có,Q3 điểm 2: nhật chủ không căn +1; quan sát đảng thế nặng +1
+N20,Elvis Presley,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; quan tàng năm/tháng +1
+N21,John F. Kennedy,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 2: tinh phối ngẫu thấu can năm/tháng +1; tinh phối ngẫu tàng cung ngày +1
+N21,John F. Kennedy,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 1: tỷ kiếp đảng thế đông +1
+N21,John F. Kennedy,Q3 mất trước 60 tuổi,không,Q3 điểm 1: quan sát đảng thế nặng +1
+N21,John F. Kennedy,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 4: quan tinh thấu tân vị năm/tháng +1; quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
+N22,Richard Nixon,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu tàng cung ngày +1
+N22,Richard Nixon,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 0: không dấu
+N22,Richard Nixon,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N22,Richard Nixon,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; nhật chủ có căn +1
+N23,Mikhail Gorbachev,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu thấu can năm/tháng +1
+N23,Mikhail Gorbachev,Q2 có ít nhất một lần ly hôn,có,Q2 điểm 2: tinh phối ngẫu hỗn tạp (cả chính lẫn thiên) +1; tỷ kiếp đảng thế đông +1
+N23,Mikhail Gorbachev,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N23,Mikhail Gorbachev,Q4 giữ chức lãnh đạo nhà nước/chính phủ,không,Q4 điểm 2: quan ấn tương sinh +1; nhật chủ có căn +1
+N24,Fidel Castro,Q1 cưới lần đầu trước 30 tuổi,có,Q1 điểm 1: tinh phối ngẫu tàng cung ngày +1
+N24,Fidel Castro,Q2 có ít nhất một lần ly hôn,không,Q2 điểm 0: không dấu
+N24,Fidel Castro,Q3 mất trước 60 tuổi,không,Q3 điểm 0: không dấu
+N24,Fidel Castro,Q4 giữ chức lãnh đạo nhà nước/chính phủ,có,Q4 điểm 3: quan ấn tương sinh +1; nhật chủ có căn +1; quan tàng năm/tháng +1
