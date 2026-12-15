@@ -1,0 +1,80 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0009",
+ "alias": "muse02",
+ "job_type": "tong-hop-lien-sach",
+ "status": "done",
+ "started_at": "2026-12-15T17:29:43Z",
+ "finished_at": "2026-12-15T18:00:25Z",
+ "inputs": [
+  {
+   "name": "12 ket qua Manh Phai da nop: J0004 J0005 J0006 J0007 J0008 J0024 J0025 J0026 J0052 J0054 J0055 J0056",
+   "source": "thebrainago/muse runs/ @ c986f994b1ff65cfe7657ab5bf1bac75c5d5d6e8",
+   "sha256": "",
+   "pages": "n/a"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 55998,
+   "sha256": "becda251df797ffcc399eeec13448b69a622045c8ac1df9a03c692a7337c3f70"
+  },
+  {
+   "path": "BO_CA.md",
+   "bytes": 918653,
+   "sha256": "18f52ce49eb4bc4e2465abb940575c01665082e9eb86655445e9888f82bdec7f"
+  },
+  {
+   "path": "DOI_CHIEU_QUY_TAC.md",
+   "bytes": 75600,
+   "sha256": "9f47d09df26c426c5ac410f9796807861909400f656a659580002287b0bf2f27"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 2347,
+   "sha256": "acb81d64e95e6aeea1ec15b1224c4e4d81ecbe334be9f64ff1b58eba00f5f4db"
+  },
+  {
+   "path": "MAU_THUAN.md",
+   "bytes": 64420,
+   "sha256": "4e3c4742c0ce765823b82396a100b465b2769daa905ae9534a3f2a94d4ba3fda"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1402,
+   "sha256": "ddda3fb929056682376b15144c56ddd281e78855755b73366cb35ba96ce0ea49"
+  },
+  {
+   "path": "QUY_TRINH_LUAN.md",
+   "bytes": 31460,
+   "sha256": "f4737d871a1cbfd0f39935b942d36f889b8952d8710b73fdc02e87a883a08dd4"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2377,
+   "sha256": "81f3a8621c72fadb3f15781826f05f266cfd2ab30be5a777db980e2602e899ea"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 2337,
+   "sha256": "c004689fbd36f345a47c20b7da50e150d7ddf1d13f256b82b6c5bac9414c7e27"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 40066,
+   "sha256": "3299108cf82daaba6e9dedab94076fc8935352e1361aacbc9babfe65e110fa51"
+  },
+  {
+   "path": "TONG_HOP_LIEN_SACH.md",
+   "bytes": 89761,
+   "sha256": "9cc3a3f20dde222bff0486fd9f69d1af3e14365aa11f4d901e8da9a0027eafd5"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 10693,
+   "sha256": "ae49a3642c347552eeca62b61914b61f5ae5d92a50ee377a2561533ea7e04a94"
+  }
+ ],
+ "notes": "Tong hop sau lien sach: TONG_HOP_LIEN_SACH, DOI_CHIEU_QUY_TAC 80 dong, MAU_THUAN MT1-MT70, BO_CA 887 ca duy nhat khu trung tu 1606 muc, BANG_BIEN_THE 10 cau hinh, QUY_TRINH_LUAN 18 buoc, THUC_CHIEN, TU_KIEM; khong kem PDF/toan van tho/khoa"
+}
