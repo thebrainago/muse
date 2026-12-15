@@ -1,0 +1,71 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0063",
+  "alias": "muse05",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T08:12:15Z",
+  "finished_at": "2026-12-15T08:15:07Z",
+  "inputs": [
+    {
+      "name": "khung Tuong phap + Thuc chien chuan",
+      "source": "thebrainago/muse-inbox @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "",
+      "pages": ""
+    },
+    {
+      "name": "runs Manh/Ky Mon/Vedic cases",
+      "source": "thebrainago/muse runs J0005 J0007 J0008 J0056 J0011 J0010 J0030 J0013 J0015 J0018 J0020 J0021",
+      "sha256": "",
+      "pages": "27 ca/mau"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 4736,
+      "sha256": "3c4451fe1a7cbcc9ee1a2d37e39f68ce5bef814ca1d975c4b1a0068fe9f70637"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 11795,
+      "sha256": "591f637e40932391743d58e078d7396d2be16874598f96fa954a36c56435314e"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 931,
+      "sha256": "addb515a14baee8323a30cefa0da5c10e9ba2a5d337e7c0fe198cdf7138c5493"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 331,
+      "sha256": "a96b587b4bafba1f2bd08f6d672cb6458646126b74c2ecfce2067961fb56b537"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 982,
+      "sha256": "aa35b2d016fae8bda9aadc9e4c5b4cfa11cbb5fa63ff86889df9bf5e343eca12"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 392,
+      "sha256": "b453c8ea470f939bc8c7abfa3d421b1022309c3922f10c92db7bfb3f4419f8d6"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 12902,
+      "sha256": "0fdd7c362c62fd13c0680384079bb9fe848ee59ad6bea7aeeea34fd692e4d1e0"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 17546,
+      "sha256": "d42728e1b6d6af8db4226c60af8f5a90fad6b68d6c15a6ac1cca956c292bf88d"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 850,
+      "sha256": "860f5f15e5e45fa770f32ad9f9ae1d3c0897117c1641c9df72a17171ee31494e"
+    }
+  ],
+  "notes": "Lien mon quan he/hon nhan/nguoi-may, 6 cau hinh, 27 ca/mau, gioi han ca that K1/V1/V2 ghi ro."
+}
