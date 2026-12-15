@@ -1,0 +1,82 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0086",
+  "alias": "muse04",
+  "job_type": "nghiem-ly-ca-that-vedic",
+  "status": "done",
+  "started_at": "2026-12-15T16:22:15Z",
+  "finished_at": "2026-12-15T16:51:58Z",
+  "inputs": [
+    {
+      "name": "15 nhan vat cong chung, URL trong CA.md/NHAN_VAT.csv",
+      "source": "nguon cong khai"
+    },
+    {
+      "name": "kho ly thuyet Vedic runs + J0068",
+      "source": "thebrainago/muse"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 29351,
+      "sha256": "87d6184bc045ed378d4e09304a514dd8568992318f711c03d17c8d6d57f6ee8e"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 79964,
+      "sha256": "f2cbc8137244169b82f6aa3eb7f267dcdc8ae71c9dab304529733280e03d080d"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 15439,
+      "sha256": "5ff14d47b595535c0bc0e9f52fa6df1b5c3396ab3673589c4c04cf247233941f"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 375,
+      "sha256": "e6419a69afb61058c91c2e1b886c0fb9e6da6ee9fdc34b8b3d351271a1b2b095"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 7409,
+      "sha256": "07e0794272b3d6b19bca7428a3742aa8eb2e273084a4c001eadf90831c820ab7"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 2363,
+      "sha256": "b02b8ce7433e9a7926c79c73d7872bb4474bac4c4524c238776d0055f6f6449e"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 260,
+      "sha256": "611d25bea173cc54eb8d341ae7595922299648b7e5e5d4ccb7c08c2b30abbd51"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 378,
+      "sha256": "c9e7bbaae2780bc6b06b65e3c5a4cf3f81735920c7bfd89bedab9cdb7566294b"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 318,
+      "sha256": "51f6587c6e1057715706d2d6e3bc1e4aac11216e2fc0f53bc55330a522fabbd7"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 15523,
+      "sha256": "5fa0a6cc56b26a1488b9bd7d797bd9949f241d755c1ebb864aba10e647634551"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 1251,
+      "sha256": "4e5318a15b3d45deab79069421e1208c3aa61f300081be1aa4b6fc3d5c0f0dba"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 10972,
+      "sha256": "c9b6fbbb78a34d50b37f749ad6e88da4aa4bb6c806a97ada168ba1566d6964cd"
+    }
+  ],
+  "notes": "Nghiem ly hoi to 15 ca, 75 nhan dinh, 10 cau hinh bien the; khong du bao mu."
+}
