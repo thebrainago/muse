@@ -1,0 +1,81 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0083",
+ "alias": "muse05",
+ "job_type": "nghiem-ly-ca-that-ky-mon",
+ "status": "done",
+ "started_at": "2026-12-15T16:23:35Z",
+ "finished_at": "2026-12-15T16:33:30Z",
+ "inputs": [
+  {
+   "source": "Wikipedia event pages (URL in SU_KIEN.csv)",
+   "events": 28
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0083_muse05.md @ 442fa19cf31bd2099619b15ec114e5eb713450ee"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 10301,
+   "sha256": "9c43635a31061959411c0d465a68160e299d1e5d3919160dadd6e637064f4ded"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 46448,
+   "sha256": "99e42f4cf2ef4dd03681c3a80d3a0c86fa4f93fda688acb3672f8d90a82d66ce"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 2216,
+   "sha256": "f4469ff8c160e69103f7bace1a10d62c1c6ec516780a2b7430f8459f2c437420"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1310,
+   "sha256": "3a70603c22c5fb56fe17ce47d5c00fac197a5265bc35e42985f10aedc9ce023e"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 6440,
+   "sha256": "b582720b5c753bf6d178c51d4d0a17176a06ff9d5472db2bbd17efc34be5ba43"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 444,
+   "sha256": "cd662b13ab2f06692b65bf4ba241154428bce8b3b7a49a6e2e6adf5dd970ee0d"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 822,
+   "sha256": "873f0324ea1f87ea3bf17f5e4b48876ecee54336507fd33e38bf64292e55568e"
+  },
+  {
+   "path": "SU_KIEN.csv",
+   "bytes": 5149,
+   "sha256": "859e11ca36fe10e18e8a0e2df677f713293142ab821e10d4e8f83a9650e42aa5"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 1734,
+   "sha256": "6236f4fa6bda86c7b62a5b0e1e880077752545e53e154c48b6d32972318797c3"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 7568,
+   "sha256": "c4b778034feff7a0b1816b10117f916b901066fd9f0cc41f62375092d4b7002b"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 1873,
+   "sha256": "563fa876ae2ca560fed0f5e03b702dc1661e0ab96dce53d85cf1d6a093919cc7"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 1677,
+   "sha256": "d7d4a48a2acfede8b33be7178011df2e7f79a8c91344ef74318f3fedecf52754"
+  }
+ ],
+ "notes": "28 ca, rubric co hoc sach bo phap, trung 11/28=39.3% duoi nen 75%, khong vuot nen."
+}

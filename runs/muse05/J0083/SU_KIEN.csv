@@ -1,0 +1,29 @@
+ma_ca,su_kien,ngay,gio_dia_phuong,noi_mui_gio,co_gio,ket_qua_that,nguon_url
+E01,Động đất San Francisco,1906-04-18,05:12,"San Francisco, PST (UTC-8)",co,"Mw7.9, khoảng 3.000 người chết, cháy lớn",https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake
+E02,Sự kiện Tunguska,1908-06-30,07:14,"Siberia, KRAT",co,"Nổ trên không, rừng đổ diện rộng, không ghi nhận người chết",https://en.wikipedia.org/wiki/Tunguska_event
+E03,Titanic chìm,1912-04-15,02:20,"Bắc Đại Tây Dương, giờ tàu",co,Khoảng 1.500 người chết,https://en.wikipedia.org/wiki/Sinking_of_the_Titanic
+E04,Vụ nổ Halifax,1917-12-06,09:04,"Halifax, AST (UTC-4)",co,Khoảng 1.782 người chết,https://en.wikipedia.org/wiki/Halifax_Explosion
+E05,Động đất Kantō,1923-09-01,11:58,"Tokyo/Yokohama, JST",co,Khoảng 105.000 người chết,https://en.wikipedia.org/wiki/1923_Great_Kant%C5%8D_earthquake
+E06,Bom nguyên tử Hiroshima,1945-08-06,08:15,"Hiroshima, JST",co,Hàng chục nghìn người chết ngay và sau đó,https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki
+E07,Thảm họa Texas City,1947-04-16,09:12,"Texas City, CST",co,581 người chết,https://en.wikipedia.org/wiki/Texas_City_disaster
+E08,Vỡ đập Vajont (sạt lở gây sóng),1963-10-09,22:39,"Vajont, Ý, CET",co,Khoảng 1.917 người chết,https://en.wikipedia.org/wiki/Vajont_Dam
+E09,Động đất Đường Sơn,1976-07-28,03:42,"Đường Sơn, CST Trung Quốc",co,Khoảng 242.000 người chết (số chính thức),https://en.wikipedia.org/wiki/1976_Tangshan_earthquake
+E10,Tai nạn Tenerife,1977-03-27,17:06,"Tenerife, giờ địa phương",co,583 người chết,https://en.wikipedia.org/wiki/Tenerife_airport_disaster
+E11,Sự cố Three Mile Island,1979-03-28,04:00,"Pennsylvania, EST",co,"Nóng chảy một phần lò, không người chết trực tiếp",https://en.wikipedia.org/wiki/Three_Mile_Island_accident
+E12,Phun trào Mount St. Helens,1980-05-18,08:32,"Washington, PDT",co,57 người chết,https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens
+E13,Thảm họa Bhopal,1984-12-03,00:05,"Bhopal, IST (giờ báo động, rò rỉ bắt đầu đêm 2/12)",co,Hàng nghìn người chết do khí độc,https://en.wikipedia.org/wiki/Bhopal_disaster
+E14,Thảm họa Chernobyl,1986-04-26,01:23,"Pripyat, MSK",co,"Nổ lò 4; chết trực tiếp hàng chục người (<100), nhiễm xạ diện rộng",https://en.wikipedia.org/wiki/Chernobyl_disaster
+E15,Thứ Hai đen tối,1987-10-19,09:30,"New York, EDT (mở cửa thị trường)",co,"Dow Jones giảm 22,6% trong ngày, không thiệt hại nhân mạng",https://en.wikipedia.org/wiki/Black_Monday_(1987)
+E16,Tàu con thoi Challenger,1986-01-28,11:39,"Florida, EST",co,7 phi hành gia thiệt mạng,https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster
+E17,Động đất Kobe (Hanshin),1995-01-17,05:46,"Kobe, JST",co,6.434 người chết,https://en.wikipedia.org/wiki/Great_Hanshin_earthquake
+E18,Động đất/sóng thần Ấn Độ Dương,2004-12-26,07:58,"Aceh, WIB (UTC+7)",co,Khoảng 227.000 người chết,https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami
+E19,Bão Katrina đổ bộ Louisiana,2005-08-29,06:10,"Louisiana, CDT",co,"1.392 người chết, New Orleans ngập",https://en.wikipedia.org/wiki/Hurricane_Katrina
+E20,Động đất Tứ Xuyên,2008-05-12,14:28,"Tứ Xuyên, CST Trung Quốc",co,Khoảng 87.000 người chết/mất tích,https://en.wikipedia.org/wiki/2008_Sichuan_earthquake
+E21,Lehman Brothers phá sản,2008-09-15,01:45,"New York, EDT (nộp đơn phá sản)",co,"Phá sản lớn nhất lịch sử Mỹ lúc đó, không thiệt hại nhân mạng",https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers
+E22,Động đất Haiti,2010-01-12,16:53,"Haiti, giờ địa phương",co,Hàng trăm nghìn người chết theo ước tính chính phủ Haiti,https://en.wikipedia.org/wiki/2010_Haiti_earthquake
+E23,Động đất/sóng thần Tōhoku,2011-03-11,14:46,"Tōhoku, JST",co,"Khoảng 19.759 người chết/mất tích, sự cố Fukushima",https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami
+E24,Động đất Nepal,2015-04-25,11:56,"Nepal, NPT",co,Khoảng 8.970 người chết,https://en.wikipedia.org/wiki/2015_Nepal_earthquake
+E25,Vụ nổ Beirut,2020-08-04,18:08,"Beirut, EEST",co,218 người chết,https://en.wikipedia.org/wiki/2020_Beirut_explosion
+E26,Động đất Thổ Nhĩ Kỳ–Syria,2023-02-06,04:17,"Gaziantep, TRT",co,Khoảng 59.000 người chết,https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquakes
+E27,Bão Yagi đổ bộ Quảng Ninh,2024-09-07,13:00,"Quảng Ninh, ICT (giờ đổ bộ khoảng)",co,"Bão mạnh, thiệt hại lớn miền Bắc, hàng trăm người chết do bão/lũ/sạt lở",https://en.wikipedia.org/wiki/Typhoon_Yagi
+E28,MH370 mất liên lạc,2014-03-08,01:21,"Malaysia, MYT (liên lạc cuối)",co,"239 người trên máy bay, mất tích",https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370
