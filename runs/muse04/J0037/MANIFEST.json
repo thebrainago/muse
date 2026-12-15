@@ -1,0 +1,95 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0037",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T10:04:53Z",
+  "finished_at": "2026-12-15T10:33:56Z",
+  "inputs": [
+    {
+      "name": "Jataka Parijata, Vaidyanatha Dikshita, dich V. Subrahmanya Sastri 1932, vol I",
+      "source": "muse-inbox books/chiem-tinh-jataka-parijata-vss-vol1/ @ 951e54ee49f99b9a5b19a461a8969b4b1a580c1e",
+      "sha256": "4e918350d562e5e404313e2bdc295bc72a5cb9243c9d2cb070501b65906c8a62",
+      "pages": "PDF 1-120"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 22792,
+      "sha256": "545a9f8a54b6ba38cb779004c2434ccbe5009b14ee7d660f5ba2169ae28409ed"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 510,
+      "sha256": "da0cfe33c68e664532b4316959391a7186e589b6a01f3fe4896500e5b6d9d0d8"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 177,
+      "sha256": "4b5e8a853033369157752977581540638c59279bc9c922d4e2d736dfc64e33d6"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 409,
+      "sha256": "51e482e7e6eb7bc5bccf72a6276e84a8be578878dd001c52662983a6aafa6041"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 623,
+      "sha256": "60cb22c8afce6de9c6de9f5ecfaaec96675a7263b12df8dee02ca48efbfe44db"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 25323,
+      "sha256": "6c52e169fb7f5dcaf5b8de743252bf993480b45b091805787f85f4e08b0267d1"
+    },
+    {
+      "path": "notes/01_preface_contents.md",
+      "bytes": 17481,
+      "sha256": "9f0623a56a07c71e164582697b27eac6e85e9d59362e85df1fb5f6c54b533dbc"
+    },
+    {
+      "path": "notes/02_adh1_rasi.md",
+      "bytes": 23480,
+      "sha256": "7212f21a454b52c43b07e95e378754210349f34b086fb1bb8da9a9b9b5a36b95"
+    },
+    {
+      "path": "notes/03_adh1_varga_bhava.md",
+      "bytes": 29181,
+      "sha256": "e14b13de432ea54a1d968b34951f4e793a56861d69474222a697f9c970600a55"
+    },
+    {
+      "path": "notes/04_adh2_graha_dau.md",
+      "bytes": 23396,
+      "sha256": "f8a6fa1e8387f428be21edb14502e7903edb8186080fea63d9082e4625d90a56"
+    },
+    {
+      "path": "notes/05_adh2_graha_tiep.md",
+      "bytes": 29021,
+      "sha256": "611bff3303380dffd5593acd66b4c11e0bdd3536e138de7700ec68c5f8e83dcd"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 28480,
+      "sha256": "4ae5d83d5c12ce916c078aee89b5317639c9b012d581dbd38a57d2dcb3607906"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 20346,
+      "sha256": "c29791b53be68bbe69810a2b6ecbb6c2bc95625105d2ae5d7f0dfab4d6faf196"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 24372,
+      "sha256": "a7b0bb7ad0319518d7e512d14f106e65834176d3dc36e9074a5bc203aede6a23"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 15317,
+      "sha256": "0f81d569ef01c242307404c3073966e74b0d8deef71337a3718f511fe80f192b"
+    }
+  ],
+  "notes": "JP vol1 phan1/6 PDF1-120 QT1-214, Stage A+B+thuc chien."
+}
