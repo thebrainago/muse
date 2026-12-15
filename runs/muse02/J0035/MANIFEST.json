@@ -1,0 +1,105 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0035",
+ "alias": "muse02",
+ "job_type": "book",
+ "status": "done",
+ "started_at": "2026-12-15T16:19:52Z",
+ "finished_at": "2026-12-15T16:40:57Z",
+ "inputs": [
+  {
+   "name": "The Brihat Jataka of Varaha Mihira, trans. N. Chidambaram Iyer (1885)",
+   "source": "thebrainago/muse-inbox books/chiem-tinh-brihat-jataka-chidambaram-iyer @ 442fa19cf31bd2099619b15ec114e5eb713450ee",
+   "sha256": "e2563ce74025df7fc92360f4399cc2f93040a2b88af590b60043c2aebd875971",
+   "pages": "121-240"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 23130,
+   "sha256": "9ed236fd146e05e9c3ed85370a186ddf2157b36bc0965d35d6892933970ba91c"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 142450,
+   "sha256": "78290550454584821be1ba3ab461bdcfb10a4fa0ce95d91b50b9bca0c01bb508"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1744,
+   "sha256": "dd978f69ecdf671b51d14dc02a52f55fa47587f01c9c7474dd356077ed3037b1"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2326,
+   "sha256": "cda5a6c6fe293fbbdfb01442e44d7f3c54b682b046a78943f08d5d79f6d17004"
+  },
+  {
+   "path": "THONG_TIN_SACH.md",
+   "bytes": 2436,
+   "sha256": "af19c5ffd673a8dcdf1f91bfbc8b2fe563969ae5e090f22d8412acc406405b06"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 43280,
+   "sha256": "a8654073577eea3a49b9371adbead86a6c5161fdc60b9e94d135d8e696778cb7"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 7587,
+   "sha256": "801f1a8e9ee0d5de173cad20468e5260aaf05326ff070da9d1190593e02b6d35"
+  },
+  {
+   "path": "notes/01_dasa_ashtakavarga.md",
+   "bytes": 42805,
+   "sha256": "a2db5e75a75bc8158acdb863d67513358f8680591dbe6116763e21d6d6698af3"
+  },
+  {
+   "path": "notes/02_ayurdaya_rajayoga.md",
+   "bytes": 48669,
+   "sha256": "71b749060a02c1ed53bda28301ad26753dc0f05fc42aa6cf8777536944bf2efe"
+  },
+  {
+   "path": "notes/03_nabhasa_chandrayoga.md",
+   "bytes": 24622,
+   "sha256": "f5d75578ad986307b8b492384c15b82991362f8c06a2b6426284725414fca767"
+  },
+  {
+   "path": "notes/04_dvigraha_pravrajya_nakshatra.md",
+   "bytes": 55245,
+   "sha256": "cf5fddb7af5f7785b53d4ea74e874889b5cb51525131e31d1551e58844a28353"
+  },
+  {
+   "path": "notes/05_graha_rasi_lagna.md",
+   "bytes": 65663,
+   "sha256": "845c7604305450992414ee21d0baa6922bf0f9fdc2f39e0edd9fb020d35e91f2"
+  },
+  {
+   "path": "notes/06_bhava_asraya_anishta.md",
+   "bytes": 42867,
+   "sha256": "3011029f93e9cb6e4b440cb64fa1a4f12efb4a840ce7dc90e7352eddb3ac9c05"
+  },
+  {
+   "path": "synthesis/DOI_CHIEU.md",
+   "bytes": 59869,
+   "sha256": "360088fc952c3b17b6a65409e71d089e75490cf97b97e197921a5f1f03c62afb"
+  },
+  {
+   "path": "synthesis/MAU_THUAN.md",
+   "bytes": 44883,
+   "sha256": "62c036597e96508ac9d368550882d7826cc6cad139012a6a452f568b8b3447c2"
+  },
+  {
+   "path": "synthesis/TONG_HOP.md",
+   "bytes": 49832,
+   "sha256": "79125c25627ca0e2d3685dd960faeee4cf2dfe1a5e5fec36d81af304871a2fa4"
+  },
+  {
+   "path": "synthesis/VI_DU_THUC_TE.md",
+   "bytes": 38871,
+   "sha256": "e32faed3045a7e717f4e62f96aefab2a27e64efa3b31673de38f3ac2529f8781"
+  }
+ ],
+ "notes": "PDF 121-240/292 (phan 2/3); lop chu OCR cu + doi chieu anh trang 170dpi; Stage A 6 file QT1-QT883, Stage B TONG_HOP/VI_DU (386 muc)/DOI_CHIEU (65 dong)/MAU_THUAN (MT1-MT63); thuc chien 4 cau hinh (2 cau hinh khong du ca that, ghi ro); khong kem PDF/anh trang/toan van tho/khoa"
+}
