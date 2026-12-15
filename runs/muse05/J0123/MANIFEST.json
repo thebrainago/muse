@@ -1,0 +1,96 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0123",
+ "alias": "muse05",
+ "job_type": "tien-cuu-ung-ky-hon-nhan-luc-than",
+ "status": "done",
+ "started_at": "2026-12-15T20:44:17Z",
+ "finished_at": "2026-12-15T20:47:05Z",
+ "inputs": [
+  {
+   "source": "Wikipedia biography pages (URL in NHAN_VAT.csv)",
+   "people": 24
+  },
+  {
+   "source": "thebrainago/muse-inbox jobs/J0123_muse05.md @ f2a473f163a4e4d68a692ddd683b3c1c005b9013"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 7851,
+   "sha256": "edbdb3e3f5db02d6d55de7ef701a202f789aa0caed3e6daa800d9bbe3d4e9781"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 9907,
+   "sha256": "94cb32a53630153673860d1d1fa3f68f480c505be69bf8aa1617c2f6f8745e46"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 1194,
+   "sha256": "e4f2ef6a35cf21ec390f8174d0c36591fb55a15b5a340f3e35f52bebafe75459"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 3296,
+   "sha256": "48505d96ddef97bac6d39f7eeae0981cb163b511ecc0e2ace224045e1ad56260"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1249,
+   "sha256": "234814064b10d832e523567baeba8688a760ba94ef328486fa1d48e18ac8ae60"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 4471,
+   "sha256": "bc8c14a4a1e3f09f414164ef8e06e59adb8cff3532909cd0dd4702151b13a213"
+  },
+  {
+   "path": "NHAN_DINH_TRUOC.csv",
+   "bytes": 3068,
+   "sha256": "ce888f0ff834478d4cab36b40b7efd7c03459723d2e6464c3a772f136bb88d46"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 2980,
+   "sha256": "adc4aba9f0bf148fffa4ea00bab1c4930f79cb222563895d61aa2df12c0f0605"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 777,
+   "sha256": "3170163172183a4f74f9e7793587dccda39712a091d307ab8f0713cd52990136"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1331,
+   "sha256": "95fdac1df51f4a95743205fc292a8b8cb3532ceedfba8d63e500b6fe067ff263"
+  },
+  {
+   "path": "SU_KIEN.csv",
+   "bytes": 4852,
+   "sha256": "5e8043a2b68ba7bd7f441c3f714075d6731a97cccb78f6b27005754e5f65fe3c"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 1026,
+   "sha256": "256ae50ad6fdb60296879debbb14957007e151397d7452c671f00555cee3c546"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 5580,
+   "sha256": "1bafbde25299a7ca2fb476c964255853d05f3f470abdd1996538584bfe351f68"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 1750,
+   "sha256": "096cf19894971592ff16877fb91351c628f27ffcd8865bdc734d6507c432beb4"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 1035,
+   "sha256": "40048cfc1455f0c9d55ac3ed5aefc1054c99f685e328cfeef7ff9454b49d9ac7"
+  }
+ ],
+ "notes": "24 nguoi 14 nu, dang ky truoc 61a8e98, nhan dinh f8cce15, trung 14.9% duoi nen cheo 15.9%, hoan vi p=0.656, khong vuot nen."
+}
