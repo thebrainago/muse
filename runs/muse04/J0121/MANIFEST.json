@@ -1,0 +1,93 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0121",
+  "alias": "muse04",
+  "job_type": "tien-cuu-ung-ky-vedic",
+  "status": "done",
+  "started_at": "2026-12-15T20:43:40Z",
+  "finished_at": "2026-12-15T20:47:34Z",
+  "inputs": [
+    {
+      "name": "24 nguoi it noi tieng",
+      "source": "nguon cong khai"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 18221,
+      "sha256": "c9b4805994246048a43c2f08136824d5e785f7f6475658fc116517ab7e8d5bc6"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 70965,
+      "sha256": "aa2a7a9627e8dee80ef782de88a1692ffae93fa9dc1f19c60ec99bf6e08a3760"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 11636,
+      "sha256": "e97db5ed9c01761ad9a9634b7be0391917023e6225d3ea0495acc31bc85650e1"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 2975,
+      "sha256": "d39133fd942b852a31fe417b1f7f4521e4744417073de0ed2e3a04a01654cd91"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 174,
+      "sha256": "952311f93c3ec2a0356f0753fd7917f684c37a93dc45966cb474cb8f01118dad"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 8061,
+      "sha256": "49a67a782c240d94389be558cfd8b462231699b0319fe92839cd9930d897b072"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 2161,
+      "sha256": "76f75d895893cbd0c11b8e9a3e654f44fec6ed867da41cc49debabfe55b60e33"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 4033,
+      "sha256": "2a508c9e49bdb26642675e2e2a7f20760bdb6a9b2ea11a7a72ddfbcea0c0f072"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 285,
+      "sha256": "aea53df6b2f5849085f956e7b558b1ffec4f22f0cd483b499261d793127e2048"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 157,
+      "sha256": "69892962a886791657b876889f641452d59ae3e18d4a0bfa4ca81e97407dddab"
+    },
+    {
+      "path": "SU_KIEN.csv",
+      "bytes": 1139,
+      "sha256": "85be058f278e8a4c8ac6ce1eda4ce8bbdfceb292d5c0a34e70d8e1403d97aba7"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 201,
+      "sha256": "99d3d1199cd3d75622afdd17545fbe1c7f44f209327310efffef89fb3955caac"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 15307,
+      "sha256": "e56bae23b340e12b355d441566add819a6c35d9c9e78cd2c194e02cae1c0c9b8"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 2129,
+      "sha256": "bf679d9909800ab3b90847a5cc6516d4f9ef363d258d041ac1b915238bb65438"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 10097,
+      "sha256": "ae5fe88f2fc49fe02ec5cebb38f0eaa844b5d0671dbd6b39fc0f6642d1d7caf5"
+    }
+  ],
+  "notes": "Ung ky 12/89=13.5% nen cheo 16.7% p0.897 khong vuot nen. Dang ky 76b5ee7, nhan dinh 4381fd4."
+}

@@ -1,0 +1,776 @@
+# CA1 — J0121 12 nữ
+
+Quy ước: V1 cưới, V2 biến cố, V3 đỉnh nghề, V4 mất; F1 thọ trên 70, F2 hôn nhân bền. Giờ sinh lấy charts.json, nhiều giờ nguồn thứ cấp chưa kiểm giấy gốc nên ghi chưa chắc. Không sửa nhận định.
+
+## Ada Lovelace
+- Dữ kiện: sinh 1815-12-10 08:00 tại London; giờ sinh chưa chắc nguồn gốc. Nguồn: https://simple.wikipedia.org/wiki/Ada_Lovelace
+- Lagna Vrishchika 25.9; Chandra Meena 11.8; nakshatra Uttara Bhadrapada.
+- Nhà graha: Surya nhà 1, Chandra nhà 5, Mangala nhà 5, Budha nhà 1, Guru nhà 12, Shukra nhà 12, Shani nhà 3, Rahu nhà 8, Ketu nhà 2.
+- Dasha đầu: Shani 0-6.9, Budha 6.9-23.9, Ketu 23.9-30.9, Shukra 30.9-50.9, Surya 50.9-56.9 tuổi.
+- Cửa sổ V1 cưới 30.9-35.9 (Shukra); thực tế cưới William King 1835 tuổi 19, tuổi mã hóa 19.
+- Chấm V1: 0.
+- Cửa sổ V2 biến cố 20-25 (Budha); thực tế biến cố sức khỏe/nghiện thuốc phiện, mã hóa 32, tuổi 32.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 50.9-55.9 (Surya); thực tế Notes Analytical Engine 1843 tuổi 27-28, mã hóa đỉnh 36 theo scored, tuổi mã hóa 36.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 50-60 (Shukra); thực tế mất 1852 tuổi 36, tuổi 36.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 0, thực tế 0; chấm 1.
+- F2 hôn nhân bền dự đoán 0, thực tế 1; chấm 0.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Vrishchika 26.2, Chandra Meena 11.8, Mangala Meena 29.1, Budha Vrishchika 8.9, Guru Tula 10.9, Shukra Tula 10.1, Shani Makara 17.3, Rahu Mithuna 3.7, Ketu Dhanu 3.7.
+- Dasha tiếp: Chandra 56.9-66.9, Mangala 66.9-73.9, Rahu 73.9-91.9, Guru 91.9-107.9 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 1/6.
+
+## Florence Nightingale
+- Dữ kiện: sinh 1820-05-12 14:00 tại Florence; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Florence_Nightingale
+- Lagna Simha 29.4; Chandra Vrishabha 2.5; nakshatra Krittika.
+- Nhà graha: Surya nhà 10, Chandra nhà 10, Mangala nhà 12, Budha nhà 9, Guru nhà 7, Shukra nhà 11, Shani nhà 8, Rahu nhà 8, Ketu nhà 2.
+- Dasha đầu: Surya 0-3.4, Chandra 3.4-13.4, Mangala 13.4-20.4, Rahu 20.4-38.4, Guru 38.4-54.4 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế không cưới, tuổi mã hóa None.
+- Chấm V1: NA.
+- Cửa sổ V2 biến cố 20-25 (Mangala); thực tế suy nhược sau Crimea, mã hóa 35, tuổi 35.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 38.4-43.4 (Guru); thực tế Crimea 1854-56 tuổi 34, tuổi mã hóa 34.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 50-60 (Guru); thực tế mất 1910 tuổi 90, tuổi 90.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 0, thực tế 1; chấm 0.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Vrishabha 0.3, Chandra Vrishabha 2.5, Mangala Karka 19.2, Budha Mesha 4.5, Guru Kumbha 26.4, Shukra Mithuna 15.4, Shani Meena 18.0, Rahu Meena 8.1, Ketu Kanya 8.1.
+- Dasha tiếp: Shani 54.4-73.4, Budha 73.4-90.4, Ketu 90.4-97.4, Shukra 97.4-117.4 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 1/5.
+
+## Helen Keller
+- Dữ kiện: sinh 1880-06-27 04:02 tại Tuscumbia; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Helen_Keller
+- Lagna Mithuna 2.9; Chandra Kumbha 19.5; nakshatra Shatabhisha.
+- Nhà graha: Surya nhà 1, Chandra nhà 9, Mangala nhà 2, Budha nhà 2, Guru nhà 10, Shukra nhà 1, Shani nhà 11, Rahu nhà 7, Ketu nhà 1.
+- Dasha đầu: Rahu 0-0.7, Guru 0.7-16.7, Shani 16.7-35.7, Budha 35.7-52.7, Ketu 52.7-59.7 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế không cưới, tuổi mã hóa None.
+- Chấm V1: NA.
+- Cửa sổ V2 biến cố 20-25 (Shani); thực tế mất Anne Sullivan 1936 tuổi 56, tuổi 56.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 25-30 (mac dinh); thực tế The Story of My Life 1903 tuổi 23, tuổi mã hóa 23.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 85.7-95.7 (Chandra); thực tế mất 1968 tuổi 87-88, tuổi 88.
+- Chấm V4: 1.
+- F1 thọ trên 70 dự đoán 0, thực tế 1; chấm 0.
+- F2 hôn nhân bền dự đoán 1, thực tế 0; chấm 0.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Mithuna 13.9, Chandra Kumbha 19.5, Mangala Karka 23.3, Budha Karka 7.4, Guru Meena 24.6, Shukra Mithuna 9.3, Shani Mesha 5.2, Rahu Dhanu 14.3, Ketu Mithuna 14.3.
+- Dasha tiếp: Shukra 59.7-79.7, Surya 79.7-85.7, Chandra 85.7-95.7, Mangala 95.7-102.7 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 1/5.
+
+## Amelia Earhart
+- Dữ kiện: sinh 1897-07-24 23:30 tại Atchison; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Amelia_Earhart
+- Lagna Mesha 17.9; Chandra Vrishabha 19.6; nakshatra Rohini.
+- Nhà graha: Surya nhà 4, Chandra nhà 2, Mangala nhà 5, Budha nhà 4, Guru nhà 5, Shukra nhà 2, Shani nhà 8, Rahu nhà 10, Ketu nhà 4.
+- Dasha đầu: Chandra 0-2.8, Mangala 2.8-9.8, Rahu 9.8-27.8, Guru 27.8-43.8, Shani 43.8-62.8 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế cưới George Putnam 1931 tuổi 33, tuổi mã hóa 33.
+- Chấm V1: 0.
+- Cửa sổ V2 biến cố 27.8-32.8 (Guru); thực tế mất tích 1937 tuổi 39, tuổi 39.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 27.8-32.8 (Guru); thực tế bay Atlantic solo 1932 tuổi 34-35, mã hóa đỉnh 30, tuổi mã hóa 30.
+- Chấm V3: 1.
+- Cửa sổ V4 mất 86.8-96.8 (Shukra); thực tế mất tích 1937 tuổi 39, tuổi 39.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 1, thực tế 0; chấm 0.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Karka 10.1, Chandra Vrishabha 19.6, Mangala Simha 17.7, Budha Karka 20.2, Guru Simha 17.9, Shukra Vrishabha 25.3, Shani Vrishchika 1.7, Rahu Makara 13.8, Ketu Karka 13.8.
+- Dasha tiếp: Budha 62.8-79.8, Ketu 79.8-86.8, Shukra 86.8-106.8, Surya 106.8-112.8 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 2/6.
+
+## Virginia Woolf
+- Dữ kiện: sinh 1882-01-25 12:15 tại London; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Virginia_Woolf
+- Lagna Vrishabha 18.3; Chandra Mesha 3.1; nakshatra Ashwini.
+- Nhà graha: Surya nhà 9, Chandra nhà 12, Mangala nhà 2, Budha nhà 9, Guru nhà 12, Shukra nhà 9, Shani nhà 12, Rahu nhà 7, Ketu nhà 1.
+- Dasha đầu: Ketu 0-5.4, Shukra 5.4-25.4, Surya 25.4-31.4, Chandra 31.4-41.4, Mangala 41.4-48.4 tuổi.
+- Cửa sổ V1 cưới 18-23 (Shukra); thực tế cưới Leonard Woolf 1912 tuổi 30, tuổi mã hóa 30.
+- Chấm V1: 0.
+- Cửa sổ V2 biến cố 20-25 (Shukra); thực tế suy sụp tinh thần, mã hóa 31, tuổi 31.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 25.4-30.4 (Surya); thực tế Mrs Dalloway 1925 tuổi 43, tuổi mã hóa 43.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 66.4-76.4 (Guru); thực tế mất 1941 tuổi 59, tuổi 59.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 0, thực tế 0; chấm 1.
+- F2 hôn nhân bền dự đoán 1, thực tế 1; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Makara 13.3, Chandra Mesha 3.1, Mangala Mithuna 5.2, Budha Makara 25.8, Guru Mesha 24.4, Shukra Makara 6.9, Shani Mesha 13.7, Rahu Vrishchika 13.8, Ketu Vrishabha 13.8.
+- Dasha tiếp: Rahu 48.4-66.4, Guru 66.4-82.4, Shani 82.4-101.4, Budha 101.4-118.4 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 2/6.
+
+## Agatha Christie
+- Dữ kiện: sinh 1890-09-15 04:00 tại Torquay; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Agatha_Christie
+- Lagna Simha 9.6; Chandra Kanya 9.3; nakshatra Uttara Phalguni.
+- Nhà graha: Surya nhà 1, Chandra nhà 2, Mangala nhà 5, Budha nhà 2, Guru nhà 6, Shukra nhà 3, Shani nhà 1, Rahu nhà 10, Ketu nhà 4.
+- Dasha đầu: Surya 0-0.3, Chandra 0.3-10.3, Mangala 10.3-17.3, Rahu 17.3-35.3, Guru 35.3-51.3 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế cưới Archie Christie 1914 tuổi 24, tuổi mã hóa 24.
+- Chấm V1: 0.
+- Cửa sổ V2 biến cố 35.3-40.3 (Guru); thực tế mất tích 1926 tuổi 36, tuổi 36.
+- Chấm V2: 1.
+- Cửa sổ V3 đỉnh 35.3-40.3 (Guru); thực tế Poirot 1920 tuổi 30, tuổi mã hóa 30.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 50-60 (Guru); thực tế mất 1976 tuổi 85, tuổi 85.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 1, thực tế 1; chấm 1.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Simha 29.9, Chandra Kanya 9.3, Mangala Dhanu 2.4, Budha Kanya 22.9, Guru Makara 10.3, Shukra Tula 16.1, Shani Simha 16.9, Rahu Vrishabha 26.6, Ketu Vrishchika 26.6.
+- Dasha tiếp: Shani 51.3-70.3, Budha 70.3-87.3, Ketu 87.3-94.3, Shukra 94.3-114.3 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 3/6.
+
+## Simone de Beauvoir
+- Dữ kiện: sinh 1908-01-09 04:00 tại Paris; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Simone_de_Beauvoir
+- Lagna Vrishchika 3.5; Chandra Meena 7.1; nakshatra Uttara Bhadrapada.
+- Nhà graha: Surya nhà 2, Chandra nhà 5, Mangala nhà 5, Budha nhà 2, Guru nhà 9, Shukra nhà 3, Shani nhà 4, Rahu nhà 8, Ketu nhà 2.
+- Dasha đầu: Shani 0-13.6, Budha 13.6-30.6, Ketu 30.6-37.6, Shukra 37.6-57.6, Surya 57.6-63.6 tuổi.
+- Cửa sổ V1 cưới 37.6-42.6 (Shukra); thực tế không cưới chính thức, tuổi mã hóa None.
+- Chấm V1: NA.
+- Cửa sổ V2 biến cố 20-25 (Budha); thực tế chia tay Algren/khủng hoảng, mã hóa 32, tuổi 32.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 57.6-62.6 (Surya); thực tế The Second Sex 1949 tuổi 41, tuổi mã hóa 41.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 50-60 (Shukra); thực tế mất 1986 tuổi 78, tuổi 78.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 1, thực tế 1; chấm 1.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Dhanu 24.9, Chandra Meena 7.1, Mangala Meena 6.0, Budha Dhanu 21.7, Guru Karka 18.7, Shukra Makara 23.3, Shani Kumbha 29.9, Rahu Mithuna 21.5, Ketu Dhanu 21.5.
+- Dasha tiếp: Chandra 63.6-73.6, Mangala 73.6-80.6, Rahu 80.6-98.6, Guru 98.6-114.6 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 2/5.
+
+## Hannah Arendt
+- Dữ kiện: sinh 1906-10-14 21:15 tại Hanover; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Hannah_Arendt
+- Lagna Mithuna 16.3; Chandra Simha 17.0; nakshatra Purva Phalguni.
+- Nhà graha: Surya nhà 4, Chandra nhà 3, Mangala nhà 3, Budha nhà 5, Guru nhà 1, Shukra nhà 6, Shani nhà 9, Rahu nhà 2, Ketu nhà 8.
+- Dasha đầu: Shukra 0-14.4, Surya 14.4-20.4, Chandra 20.4-30.4, Mangala 30.4-37.4, Rahu 37.4-55.4 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế cưới Günther Stern 1929 tuổi 22, tuổi mã hóa 22.
+- Chấm V1: 1.
+- Cửa sổ V2 biến cố 30.4-35.4 (Mangala); thực tế lưu vong 1933 tuổi 26, tuổi 26.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 55.4-60.4 (Guru); thực tế Origins of Totalitarianism 1951 tuổi 44, tuổi mã hóa 44.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 55.4-65.4 (Guru); thực tế mất 1975 tuổi 69, tuổi 69.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 1, thực tế 0; chấm 0.
+- F2 hôn nhân bền dự đoán 0, thực tế 1; chấm 0.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Kanya 28.0, Chandra Simha 17.0, Mangala Simha 27.8, Budha Tula 11.9, Guru Mithuna 18.1, Shukra Vrishchika 11.6, Shani Kumbha 16.5, Rahu Karka 15.4, Ketu Makara 15.4.
+- Dasha tiếp: Guru 55.4-71.4, Shani 71.4-90.4, Budha 90.4-107.4, Ketu 107.4-114.4 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 1/6.
+
+## Ella Fitzgerald
+- Dữ kiện: sinh 1917-04-25 07:00 tại Newport News; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Ella_Fitzgerald
+- Lagna Vrishabha 12.7; Chandra Mithuna 0.4; nakshatra Mrigashira.
+- Nhà graha: Surya nhà 12, Chandra nhà 2, Mangala nhà 12, Budha nhà 1, Guru nhà 12, Shukra nhà 12, Shani nhà 3, Rahu nhà 8, Ketu nhà 2.
+- Dasha đầu: Mangala 0-3.3, Rahu 3.3-21.3, Guru 21.3-37.3, Shani 37.3-56.3, Budha 56.3-73.3 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế cưới Benny Kornegay 1941 tuổi 24, tuổi mã hóa 24.
+- Chấm V1: 0.
+- Cửa sổ V2 biến cố 21.3-26.3 (Guru); thực tế hôn nhân hủy/ly hôn, mã hóa biến cố 25, tuổi 25.
+- Chấm V2: 1.
+- Cửa sổ V3 đỉnh 25-30 (Guru); thực tế thắng Amateur Night 1934 tuổi 17-21, mã hóa đỉnh 21, tuổi mã hóa 21.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 56.3-66.3 (Budha); thực tế mất 1996 tuổi 79, tuổi 79.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 0, thực tế 1; chấm 0.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Mesha 12.0, Chandra Mithuna 0.4, Mangala Mesha 0.2, Budha Vrishabha 2.2, Guru Mesha 22.2, Shukra Mesha 11.8, Shani Karka 1.8, Rahu Dhanu 21.6, Ketu Mithuna 21.6.
+- Dasha tiếp: Ketu 73.3-80.3, Shukra 80.3-100.3, Surya 100.3-106.3, Chandra 106.3-116.3 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 2/6.
+
+## Billie Holiday
+- Dữ kiện: sinh 1915-04-07 02:30 tại Philadelphia; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Billie_Holiday
+- Lagna Makara 9.4; Chandra Dhanu 29.7; nakshatra Uttara Ashadha.
+- Nhà graha: Surya nhà 3, Chandra nhà 12, Mangala nhà 2, Budha nhà 3, Guru nhà 2, Shukra nhà 2, Shani nhà 6, Rahu nhà 2, Ketu nhà 8.
+- Dasha đầu: Surya 0-4.6, Chandra 4.6-14.6, Mangala 14.6-21.6, Rahu 21.6-39.6, Guru 39.6-55.6 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế cưới Jimmy Monroe 1941 tuổi 26, tuổi mã hóa 26.
+- Chấm V1: 0.
+- Cửa sổ V2 biến cố 20-25 (Mangala); thực tế bắt giữ ma túy 1947 tuổi 32, tuổi 32.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 39.6-44.6 (Guru); thực tế Strange Fruit 1939 tuổi 24, tuổi mã hóa 24.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 55.6-65.6 (Shani); thực tế mất 1959 tuổi 44, tuổi 44.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 0, thực tế 0; chấm 1.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Meena 23.7, Chandra Dhanu 29.7, Mangala Kumbha 29.9, Budha Meena 1.7, Guru Kumbha 22.1, Shukra Kumbha 14.0, Shani Mithuna 4.1, Rahu Kumbha 1.3, Ketu Simha 1.3.
+- Dasha tiếp: Shani 55.6-74.6, Budha 74.6-91.6, Ketu 91.6-98.6, Shukra 98.6-118.6 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 2/6.
+
+## Janis Joplin
+- Dữ kiện: sinh 1943-01-19 09:45 tại Port Arthur; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Janis_Joplin
+- Lagna Kumbha 23.2; Chandra Mithuna 16.2; nakshatra Ardra.
+- Nhà graha: Surya nhà 12, Chandra nhà 5, Mangala nhà 11, Budha nhà 12, Guru nhà 5, Shukra nhà 12, Shani nhà 4, Rahu nhà 7, Ketu nhà 1.
+- Dasha đầu: Rahu 0-5.1, Guru 5.1-21.1, Shani 21.1-40.1, Budha 40.1-57.1, Ketu 57.1-64.1 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế không cưới, tuổi mã hóa None.
+- Chấm V1: NA.
+- Cửa sổ V2 biến cố 21.1-26.1 (Shani); thực tế quá liều 1970 tuổi 27, tuổi 27.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 25-30 (mac dinh); thực tế Monterey 1967 tuổi 24, tuổi mã hóa 24.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 50-60 (Budha); thực tế mất 1970 tuổi 27, tuổi 27.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 1, thực tế 0; chấm 0.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Makara 5.6, Chandra Mithuna 16.2, Mangala Dhanu 1.8, Budha Makara 16.4, Guru Mithuna 26.0, Shukra Makara 21.0, Shani Vrishabha 12.8, Rahu Simha 3.5, Ketu Kumbha 3.5.
+- Dasha tiếp: Shukra 64.1-84.1, Surya 84.1-90.1, Chandra 90.1-100.1, Mangala 100.1-107.1 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 1/5.
+
+## Sylvia Plath
+- Dữ kiện: sinh 1932-10-27 14:10 tại Boston; giờ sinh chưa chắc nguồn gốc. Nguồn: https://en.wikipedia.org/wiki/Sylvia_Plath
+- Lagna Kumbha 6.4; Chandra Kanya 15.6; nakshatra Hasta.
+- Nhà graha: Surya nhà 9, Chandra nhà 8, Mangala nhà 6, Budha nhà 9, Guru nhà 7, Shukra nhà 8, Shani nhà 12, Rahu nhà 1, Ketu nhà 7.
+- Dasha đầu: Chandra 0-5.8, Mangala 5.8-12.8, Rahu 12.8-30.8, Guru 30.8-46.8, Shani 46.8-65.8 tuổi.
+- Cửa sổ V1 cưới 18-23 (mac dinh); thực tế cưới Ted Hughes 1956 tuổi 23, tuổi mã hóa 23.
+- Chấm V1: 1.
+- Cửa sổ V2 biến cố 46.8-51.8 (Shani); thực tế trầm cảm/tự tử 1963, mã hóa biến cố 20 (1953), tuổi 20.
+- Chấm V2: 0.
+- Cửa sổ V3 đỉnh 30.8-35.8 (Guru); thực tế The Bell Jar/Ariel 1963 tuổi 27-30, mã hóa đỉnh 27, tuổi mã hóa 27.
+- Chấm V3: 0.
+- Cửa sổ V4 mất 65.8-75.8 (Budha); thực tế mất 1963 tuổi 30, tuổi 30.
+- Chấm V4: 0.
+- F1 thọ trên 70 dự đoán 0, thực tế 0; chấm 1.
+- F2 hôn nhân bền dự đoán 0, thực tế 0; chấm 1.
+- Đảng thế đọc kèm: chủ vận cửa sổ đối chiếu nhà graha ở trên; không đổi cửa sổ sau đối chiếu.
+- Vị trí graha: Surya Tula 11.2, Chandra Kanya 15.6, Mangala Karka 28.3, Budha Tula 28.5, Guru Simha 23.1, Shukra Kanya 0.7, Shani Makara 5.7, Rahu Kumbha 21.4, Ketu Simha 21.4.
+- Dasha tiếp: Budha 65.8-82.8, Ketu 82.8-89.8, Shukra 89.8-109.8, Surya 109.8-115.8 tuổi.
+- Kiểm giờ: nguồn công khai thứ cấp, chưa đối chiếu giấy khai sinh gốc; lagna nhạy nếu giờ lệch.
+- Kiểm cưới: tuổi cưới mã hóa trong scored.json giữ nguyên, không cưới ghi NA cho V1.
+- Kiểm biến cố: mốc biến cố là mã hóa đăng ký trước, có thể tranh cãi chọn mốc.
+- Kiểm đỉnh: mốc đỉnh nghề là mã hóa, tác phẩm/đỉnh danh có thể chọn khác.
+- Kiểm mất: tuổi mất theo tiểu sử công khai.
+- Tượng pháp: đọc chủ nhà 7 cho cưới, chủ 6/8/12 cho biến cố, chủ 10 cho đỉnh, chủ 2/7/8 cho mất.
+- Đảng thế: graha vận cửa sổ mạnh/yếu theo nhà ở trên, không suy thêm sau kết quả.
+- Ý tứ: cửa sổ là 5 năm (V4 10 năm), trúng chỉ khi tuổi thực nằm trong khoảng đóng.
+- Phản ý tứ: ca trượt giữ nguyên, không mở rộng cửa sổ.
+- Độ tin cậy: hạ trọng số nếu giờ sinh chỉ là giờ tròn.
+- Nguồn đối chiếu: URL ở dòng dữ kiện.
+- Kết luận ca: xem tổng ca dưới đây.
+- Tổng ca: 3/6.
+
+## Tổng 12 nữ
+- V1: 2/8.
+- V2: 2/12.
+- V3: 1/12.
+- V4: 1/12.
+- F1: 6/12.
+- F2: 9/12.
+- Tổng ứng kỳ V1-V4: 6/44; tổng cả F: 21/68.
+# CA2 — J0121: 12 nam
+
+Nhận định V1-V4/F1-F2 đăng ký trước trong DANG_KY_TRUOC.md và NHAN_DINH_TRUOC.csv; chấm theo scored.json/SU_KIEN.csv, không sửa sau đối chiếu. Giờ sinh nguồn công khai thứ cấp, chưa kiểm giấy tờ gốc. Đảng thế/Tượng pháp chỉ đọc hậu nghiệm, không đổi điểm.
+
+## NV13 Alan Turing
+
+- Sinh 1912-06-23 02:15 tại London; nguồn https://en.wikipedia.org/wiki/Alan_Turing
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Vrishabha 13.1; Chandra Kanya 23.9; nakshatra Chitra.
+- Graha: Surya Mithuna 8.6 nhà 2, Chandra Kanya 23.9 nhà 5, Mangala Karka 22.7 nhà 3, Budha Mithuna 15.4 nhà 2, Guru Vrishchika 15.3 nhà 7, Shukra Mithuna 5.0 nhà 2, Shani Vrishabha 5.8 nhà 1, Rahu Meena 25.3 nhà 11, Ketu Kanya 25.3 nhà 5.
+- Mahadasha theo tuổi: Mangala 0-6.7, Rahu 6.7-24.7, Guru 24.7-40.7, Shani 40.7-59.7, Budha 59.7-76.7, Ketu 76.7-83.7, Shukra 83.7-103.7, Surya 103.7-109.7.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (mac dinh); tuổi thật không cưới; không áp dụng.
+- V2 biến cố bất lợi: cửa sổ 24.7-29.7 (Guru); tuổi mã hóa 39; trượt.
+- V3 đỉnh nghề: cửa sổ 25-30 (Guru); tuổi mã hóa 24; trượt.
+- V4 tuổi mất: cửa sổ 59.7-69.7 (Budha); tuổi mất 41; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 0; trượt.
+- F2 hôn nhân bền: dự đoán 0, thật 0; trúng.
+- Đối chiếu tiểu sử: không cưới; biến cố bức hại/phiên tòa 1952 tuổi 39; đỉnh nghề mã hóa/máy tính tuổi 24; mất 41.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 1/5 mục áp dụng.
+- Nhà 7 có: Guru; Shukra nhà 2 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: trống; Surya nhà 2, Guru nhà 7 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 1, Mangala nhà 3 — lớp biến cố/thọ.
+- Rahu nhà 11, Ketu nhà 5; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV14 Charles Darwin
+
+- Sinh 1809-02-12 03:00 tại Shrewsbury; nguồn https://en.wikipedia.org/wiki/Charles_Darwin
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Vrishchika 15.8; Chandra Makara 0.3; nakshatra Uttara Ashadha.
+- Graha: Surya Kumbha 1.9 nhà 4, Chandra Makara 0.3 nhà 3, Mangala Tula 4.2 nhà 12, Budha Kumbha 18.5 nhà 4, Guru Meena 0.8 nhà 5, Shukra Meena 15.8 nhà 5, Shani Vrishchika 11.9 nhà 1, Rahu Tula 15.8 nhà 12, Ketu Mesha 15.8 nhà 6.
+- Mahadasha theo tuổi: Surya 0-4.4, Chandra 4.4-14.4, Mangala 14.4-21.4, Rahu 21.4-39.4, Guru 39.4-55.4, Shani 55.4-74.4, Budha 74.4-91.4, Ketu 91.4-98.4.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (mac dinh); tuổi thật 29; trượt.
+- V2 biến cố bất lợi: cửa sổ 20-25 (Mangala); tuổi mã hóa 42; trượt.
+- V3 đỉnh nghề: cửa sổ 39.4-44.4 (Guru); tuổi mã hóa 50; trượt.
+- V4 tuổi mất: cửa sổ 50-60 (Guru); tuổi mất 73; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 1; trúng.
+- F2 hôn nhân bền: dự đoán 1, thật 1; trúng.
+- Đối chiếu tiểu sử: cưới Emma 1839 tuổi 29; biến cố sức khỏe/mất con gái trong thập niên 40; đỉnh nghề Origin 1859 tuổi 50; mất 73.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 2/6 mục áp dụng.
+- Nhà 7 có: trống; Shukra nhà 5 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: trống; Surya nhà 4, Guru nhà 5 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 1, Mangala nhà 12 — lớp biến cố/thọ.
+- Rahu nhà 12, Ketu nhà 6; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV15 Sigmund Freud
+
+- Sinh 1856-05-06 18:30 tại Freiberg; nguồn https://en.wikipedia.org/wiki/Sigmund_Freud
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Tula 16.9; Chandra Vrishabha 22.7; nakshatra Rohini.
+- Graha: Surya Mesha 24.5 nhà 7, Chandra Vrishabha 22.7 nhà 8, Mangala Kanya 11.5 nhà 12, Budha Vrishabha 5.9 nhà 8, Guru Meena 7.7 nhà 6, Shukra Mesha 4.3 nhà 7, Shani Mithuna 5.7 nhà 9, Rahu Mesha 1.6 nhà 7, Ketu Tula 1.6 nhà 1.
+- Mahadasha theo tuổi: Chandra 0-0.4, Mangala 0.4-7.4, Rahu 7.4-25.4, Guru 25.4-41.4, Shani 41.4-60.4, Budha 60.4-77.4, Ketu 77.4-84.4, Shukra 84.4-104.4.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (mac dinh); tuổi thật 30; trượt.
+- V2 biến cố bất lợi: cửa sổ 25.4-30.4 (Guru); tuổi mã hóa 67; trượt.
+- V3 đỉnh nghề: cửa sổ 25.4-30.4 (Guru); tuổi mã hóa 44; trượt.
+- V4 tuổi mất: cửa sổ 84.4-94.4 (Shukra); tuổi mất 83; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 1; trúng.
+- F2 hôn nhân bền: dự đoán 1, thật 1; trúng.
+- Đối chiếu tiểu sử: cưới Martha 1886 tuổi 30; biến cố lưu vong 1938 tuổi 67 theo mã hóa SU_KIEN; đỉnh nghề quanh Interpretation of Dreams tuổi 44; mất 83.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 2/6 mục áp dụng.
+- Nhà 7 có: Surya, Shukra, Rahu; Shukra nhà 7 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: trống; Surya nhà 7, Guru nhà 6 — lớp nghề.
+- Nhà 8 có: Chandra, Budha; Shani nhà 9, Mangala nhà 12 — lớp biến cố/thọ.
+- Rahu nhà 7, Ketu nhà 1; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV16 Carl Jung
+
+- Sinh 1875-07-26 19:32 tại Kesswil; nguồn https://en.wikipedia.org/wiki/Carl_Jung
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Makara 12.0; Chandra Mesha 23.5; nakshatra Bharani.
+- Graha: Surya Karka 11.2 nhà 7, Chandra Mesha 23.5 nhà 4, Mangala Vrishchika 29.3 nhà 11, Budha Mithuna 21.7 nhà 6, Guru Tula 1.7 nhà 10, Shukra Mithuna 25.4 nhà 6, Shani Kumbha 2.1 nhà 2, Rahu Meena 19.6 nhà 3, Ketu Kanya 19.6 nhà 9.
+- Mahadasha theo tuổi: Shukra 0-4.8, Surya 4.8-10.8, Chandra 10.8-20.8, Mangala 20.8-27.8, Rahu 27.8-45.8, Guru 45.8-61.8, Shani 61.8-80.8, Budha 80.8-97.8.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (Chandra); tuổi thật 27; trượt.
+- V2 biến cố bất lợi: cửa sổ 20.8-25.8 (Mangala); tuổi mã hóa 38; trượt.
+- V3 đỉnh nghề: cửa sổ 45.8-50.8 (Guru); tuổi mã hóa 46; trúng.
+- V4 tuổi mất: cửa sổ 61.8-71.8 (Shani); tuổi mất 85; trượt.
+- F1 thọ trên 70: dự đoán 0, thật 1; trượt.
+- F2 hôn nhân bền: dự đoán 0, thật 1; trượt.
+- Đối chiếu tiểu sử: cưới Emma 1903 tuổi 27; khủng hoảng sau chia tay Freud tuổi 38; đỉnh nghề Psychological Types tuổi 46; mất 85.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 1/6 mục áp dụng.
+- Nhà 7 có: Surya; Shukra nhà 6 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: Guru; Surya nhà 7, Guru nhà 10 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 2, Mangala nhà 11 — lớp biến cố/thọ.
+- Rahu nhà 3, Ketu nhà 9; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV17 Vincent van Gogh
+
+- Sinh 1853-03-30 11:00 tại Zundert; nguồn https://en.wikipedia.org/wiki/Vincent_van_Gogh
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Mithuna 28.9; Chandra Vrishchika 28.9; nakshatra Jyeshtha.
+- Graha: Surya Meena 17.8 nhà 10, Chandra Vrishchika 28.9 nhà 6, Mangala Meena 4.3 nhà 10, Budha Mesha 3.8 nhà 11, Guru Dhanu 2.5 nhà 7, Shukra Meena 6.3 nhà 10, Shani Mesha 24.2 nhà 11, Rahu Mithuna 1.7 nhà 1, Ketu Dhanu 1.7 nhà 7.
+- Mahadasha theo tuổi: Budha 0-1.4, Ketu 1.4-8.4, Shukra 8.4-28.4, Surya 28.4-34.4, Chandra 34.4-44.4, Mangala 44.4-51.4, Rahu 51.4-69.4, Guru 69.4-85.4.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (Shukra); tuổi thật không cưới; không áp dụng.
+- V2 biến cố bất lợi: cửa sổ 20-25 (Shukra); tuổi mã hóa 35; trượt.
+- V3 đỉnh nghề: cửa sổ 28.4-33.4 (Surya); tuổi mã hóa 36; trượt.
+- V4 tuổi mất: cửa sổ 69.4-79.4 (Guru); tuổi mất 37; trượt.
+- F1 thọ trên 70: dự đoán 0, thật 0; trúng.
+- F2 hôn nhân bền: dự đoán 1, thật 0; trượt.
+- Đối chiếu tiểu sử: không cưới; khủng hoảng bệnh tuổi 35; đỉnh sáng tác cuối đời tuổi 36; mất 37.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 1/5 mục áp dụng.
+- Nhà 7 có: Guru, Ketu; Shukra nhà 10 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: Surya, Mangala, Shukra; Surya nhà 10, Guru nhà 7 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 11, Mangala nhà 10 — lớp biến cố/thọ.
+- Rahu nhà 1, Ketu nhà 7; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV18 Oscar Wilde
+
+- Sinh 1854-10-16 03:00 tại Dublin; nguồn https://en.wikipedia.org/wiki/Oscar_Wilde
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Simha 24.0; Chandra Karka 23.2; nakshatra Ashlesha.
+- Graha: Surya Tula 0.6 nhà 3, Chandra Karka 23.2 nhà 12, Mangala Vrishchika 12.0 nhà 4, Budha Tula 21.5 nhà 3, Guru Dhanu 27.5 nhà 5, Shukra Kanya 16.1 nhà 2, Shani Vrishabha 23.8 nhà 10, Rahu Vrishabha 1.7 nhà 10, Ketu Vrishchika 1.7 nhà 4.
+- Mahadasha theo tuổi: Budha 0-8.6, Ketu 8.6-15.6, Shukra 15.6-35.6, Surya 35.6-41.6, Chandra 41.6-51.6, Mangala 51.6-58.6, Rahu 58.6-76.6, Guru 76.6-92.6.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (Shukra); tuổi thật 30; trượt.
+- V2 biến cố bất lợi: cửa sổ 41.6-46.6 (Chandra); tuổi mã hóa 40; trượt.
+- V3 đỉnh nghề: cửa sổ 25-30 (Shukra); tuổi mã hóa 40; trượt.
+- V4 tuổi mất: cửa sổ 76.6-86.6 (Guru); tuổi mất 46; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 0; trượt.
+- F2 hôn nhân bền: dự đoán 0, thật 1; trượt.
+- Đối chiếu tiểu sử: cưới Constance 1884 tuổi 30; phiên tòa/tù 1895 tuổi 40; đỉnh nghề tuổi 40; mất 46.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 0/6 mục áp dụng.
+- Nhà 7 có: trống; Shukra nhà 2 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: Shani, Rahu; Surya nhà 3, Guru nhà 5 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 10, Mangala nhà 4 — lớp biến cố/thọ.
+- Rahu nhà 10, Ketu nhà 4; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV19 Franz Kafka
+
+- Sinh 1883-07-03 07:00 tại Prague; nguồn https://en.wikipedia.org/wiki/Franz_Kafka
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Karka 22.0; Chandra Mithuna 0.8; nakshatra Mrigashira.
+- Graha: Surya Mithuna 18.7 nhà 12, Chandra Mithuna 0.8 nhà 12, Mangala Vrishabha 2.6 nhà 11, Budha Vrishabha 27.3 nhà 11, Guru Mithuna 20.4 nhà 12, Shukra Vrishabha 27.3 nhà 11, Shani Vrishabha 12.7 nhà 11, Rahu Tula 16.0 nhà 4, Ketu Mesha 16.0 nhà 10.
+- Mahadasha theo tuổi: Mangala 0-3.1, Rahu 3.1-21.1, Guru 21.1-37.1, Shani 37.1-56.1, Budha 56.1-73.1, Ketu 73.1-80.1, Shukra 80.1-100.1, Surya 100.1-106.1.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 37.1-42.1 (Shani); tuổi thật không cưới; không áp dụng.
+- V2 biến cố bất lợi: cửa sổ 21.1-26.1 (Guru); tuổi mã hóa 34; trượt.
+- V3 đỉnh nghề: cửa sổ 25-30 (Guru); tuổi mã hóa 32; trượt.
+- V4 tuổi mất: cửa sổ 50-60 (Shani); tuổi mất 40; trượt.
+- F1 thọ trên 70: dự đoán 0, thật 0; trúng.
+- F2 hôn nhân bền: dự đoán 0, thật 0; trúng.
+- Đối chiếu tiểu sử: không cưới; chẩn đoán lao 1917 tuổi 34; đỉnh sáng tác ghi tuổi 32; mất 40.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 2/5 mục áp dụng.
+- Nhà 7 có: trống; Shukra nhà 11 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: Ketu; Surya nhà 12, Guru nhà 12 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 11, Mangala nhà 11 — lớp biến cố/thọ.
+- Rahu nhà 4, Ketu nhà 10; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV20 James Joyce
+
+- Sinh 1882-02-02 06:00 tại Dublin; nguồn https://en.wikipedia.org/wiki/James_Joyce
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Dhanu 14.2; Chandra Karka 10.4; nakshatra Pushya.
+- Graha: Surya Makara 21.1 nhà 2, Chandra Karka 10.4 nhà 8, Mangala Mithuna 4.7 nhà 7, Budha Kumbha 8.3 nhà 3, Guru Mesha 24.9 nhà 5, Shukra Makara 16.6 nhà 2, Shani Mesha 14.0 nhà 5, Rahu Vrishchika 13.4 nhà 12, Ketu Vrishabha 13.4 nhà 6.
+- Mahadasha theo tuổi: Shani 0-8.9, Budha 8.9-25.9, Ketu 25.9-32.9, Shukra 32.9-52.9, Surya 52.9-58.9, Chandra 58.9-68.9, Mangala 68.9-75.9, Rahu 75.9-93.9.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (Budha); tuổi thật 49; trượt.
+- V2 biến cố bất lợi: cửa sổ 32.9-37.9 (Shukra); tuổi mã hóa 38; trượt.
+- V3 đỉnh nghề: cửa sổ 25-30 (Budha); tuổi mã hóa 40; trượt.
+- V4 tuổi mất: cửa sổ 58.9-68.9 (Chandra); tuổi mất 58; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 0; trượt.
+- F2 hôn nhân bền: dự đoán 0, thật 1; trượt.
+- Đối chiếu tiểu sử: cưới Nora chính thức 1931 tuổi 49 (sống chung từ 1904); biến cố mắt/lưu vong tuổi 38; Ulysses tuổi 40; mất 58.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 0/6 mục áp dụng.
+- Nhà 7 có: Mangala; Shukra nhà 2 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: trống; Surya nhà 2, Guru nhà 5 — lớp nghề.
+- Nhà 8 có: Chandra; Shani nhà 5, Mangala nhà 7 — lớp biến cố/thọ.
+- Rahu nhà 12, Ketu nhà 6; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV21 Ernest Hemingway
+
+- Sinh 1899-07-21 08:00 tại Oak Park; nguồn https://en.wikipedia.org/wiki/Ernest_Hemingway
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Simha 15.1; Chandra Dhanu 17.5; nakshatra Purva Ashadha.
+- Graha: Surya Karka 6.1 nhà 12, Chandra Dhanu 17.5 nhà 5, Mangala Simha 28.1 nhà 1, Budha Simha 3.0 nhà 1, Guru Tula 8.7 nhà 3, Shukra Mithuna 20.7 nhà 11, Shani Vrishchika 25.4 nhà 4, Rahu Dhanu 5.4 nhà 5, Ketu Mithuna 5.4 nhà 11.
+- Mahadasha theo tuổi: Shukra 0-13.8, Surya 13.8-19.8, Chandra 19.8-29.8, Mangala 29.8-36.8, Rahu 36.8-54.8, Guru 54.8-70.8, Shani 70.8-89.8, Budha 89.8-106.8.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (mac dinh); tuổi thật 22; trúng.
+- V2 biến cố bất lợi: cửa sổ 20-25 (Chandra); tuổi mã hóa 54; trượt.
+- V3 đỉnh nghề: cửa sổ 54.8-59.8 (Guru); tuổi mã hóa 53; trượt.
+- V4 tuổi mất: cửa sổ 54.8-64.8 (Guru); tuổi mất 61; trúng.
+- F1 thọ trên 70: dự đoán 1, thật 0; trượt.
+- F2 hôn nhân bền: dự đoán 0, thật 0; trúng.
+- Đối chiếu tiểu sử: cưới lần đầu 1921 tuổi 22; biến cố sức khỏe/tai nạn tuổi 54; Nobel tuổi 53 theo mã hóa đỉnh; mất 61.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 3/6 mục áp dụng.
+- Nhà 7 có: trống; Shukra nhà 11 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: trống; Surya nhà 12, Guru nhà 3 — lớp nghề.
+- Nhà 8 có: trống; Shani nhà 4, Mangala nhà 1 — lớp biến cố/thọ.
+- Rahu nhà 5, Ketu nhà 11; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV22 F. Scott Fitzgerald
+
+- Sinh 1896-09-24 15:30 tại Saint Paul; nguồn https://en.wikipedia.org/wiki/F._Scott_Fitzgerald
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Makara 7.5; Chandra Mesha 12.0; nakshatra Ashwini.
+- Graha: Surya Kanya 9.9 nhà 9, Chandra Mesha 12.0 nhà 4, Mangala Vrishabha 28.2 nhà 5, Budha Tula 2.4 nhà 10, Guru Simha 6.9 nhà 8, Shukra Tula 0.8 nhà 10, Shani Tula 23.8 nhà 10, Rahu Makara 29.9 nhà 1, Ketu Karka 29.9 nhà 7.
+- Mahadasha theo tuổi: Ketu 0-0.7, Shukra 0.7-20.7, Surya 20.7-26.7, Chandra 26.7-36.7, Mangala 36.7-43.7, Rahu 43.7-61.7, Guru 61.7-77.7, Shani 77.7-96.7.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (Shukra); tuổi thật 23; trúng.
+- V2 biến cố bất lợi: cửa sổ 20.7-25.7 (Surya); tuổi mã hóa 33; trượt.
+- V3 đỉnh nghề: cửa sổ 25-30 (Surya); tuổi mã hóa 28; trúng.
+- V4 tuổi mất: cửa sổ 77.7-87.7 (Shani); tuổi mất 44; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 0; trượt.
+- F2 hôn nhân bền: dự đoán 1, thật 0; trượt.
+- Đối chiếu tiểu sử: cưới Zelda 1920 tuổi 23; khủng hoảng rượu/tài chính tuổi 33; Gatsby tuổi 28; mất 44.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 2/6 mục áp dụng.
+- Nhà 7 có: Ketu; Shukra nhà 10 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: Budha, Shukra, Shani; Surya nhà 9, Guru nhà 8 — lớp nghề.
+- Nhà 8 có: Guru; Shani nhà 10, Mangala nhà 5 — lớp biến cố/thọ.
+- Rahu nhà 1, Ketu nhà 7; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV23 Louis Armstrong
+
+- Sinh 1901-08-04 22:00 tại New Orleans; nguồn https://en.wikipedia.org/wiki/Louis_Armstrong
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Meena 26.1; Chandra Meena 20.9; nakshatra Revati.
+- Graha: Surya Karka 19.5 nhà 5, Chandra Meena 20.9 nhà 1, Mangala Kanya 20.7 nhà 7, Budha Karka 0.5 nhà 5, Guru Dhanu 11.8 nhà 10, Shukra Simha 15.3 nhà 6, Shani Dhanu 18.5 nhà 10, Rahu Tula 25.9 nhà 8, Ketu Mesha 25.9 nhà 2.
+- Mahadasha theo tuổi: Budha 0-11.6, Ketu 11.6-18.6, Shukra 18.6-38.6, Surya 38.6-44.6, Chandra 44.6-54.6, Mangala 54.6-61.6, Rahu 61.6-79.6, Guru 79.6-95.6.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18.6-23.6 (Shukra); tuổi thật 16; trượt.
+- V2 biến cố bất lợi: cửa sổ 20-25 (Shukra); tuổi mã hóa 30; trượt.
+- V3 đỉnh nghề: cửa sổ 38.6-43.6 (Surya); tuổi mã hóa 26; trượt.
+- V4 tuổi mất: cửa sổ 54.6-64.6 (Mangala); tuổi mất 69; trượt.
+- F1 thọ trên 70: dự đoán 1, thật 0; trượt.
+- F2 hôn nhân bền: dự đoán 0, thật 0; trúng.
+- Đối chiếu tiểu sử: cưới lần đầu tuổi 16 theo SU_KIEN; biến cố nghề/tài chính tuổi 30; đỉnh nghề tuổi 26; mất 69.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 1/6 mục áp dụng.
+- Nhà 7 có: Mangala; Shukra nhà 6 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: Guru, Shani; Surya nhà 5, Guru nhà 10 — lớp nghề.
+- Nhà 8 có: Rahu; Shani nhà 10, Mangala nhà 7 — lớp biến cố/thọ.
+- Rahu nhà 8, Ketu nhà 2; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## NV24 Duke Ellington
+
+- Sinh 1899-04-29 20:30 tại Washington DC; nguồn https://en.wikipedia.org/wiki/Duke_Ellington
+- Độ tin cậy giờ: giờ công khai thứ cấp, chưa kiểm giấy tờ gốc; giữ nguyên giờ đã đăng ký.
+- Lagna Vrishchika 6.1; Chandra Dhanu 11.8; nakshatra Mula.
+- Graha: Surya Mesha 17.0 nhà 6, Chandra Dhanu 11.8 nhà 2, Mangala Karka 13.6 nhà 9, Budha Meena 24.0 nhà 5, Guru Tula 12.3 nhà 12, Shukra Meena 11.2 nhà 5, Shani Dhanu 0.6 nhà 2, Rahu Dhanu 9.7 nhà 2, Ketu Mithuna 9.7 nhà 8.
+- Mahadasha theo tuổi: Ketu 0-0.8, Shukra 0.8-20.8, Surya 20.8-26.8, Chandra 26.8-36.8, Mangala 36.8-43.8, Rahu 43.8-61.8, Guru 61.8-77.8, Shani 77.8-96.8.
+- Đảng thế đọc nhanh: xét chủ nhà liên quan, karaka, kendra/trikona/dusthana và dasha; không dùng để sửa cửa sổ cơ học.
+- V1 cưới lần đầu: cửa sổ 18-23 (Shukra); tuổi thật 19; trúng.
+- V2 biến cố bất lợi: cửa sổ 20-25 (Shukra); tuổi mã hóa 36; trượt.
+- V3 đỉnh nghề: cửa sổ 25-30 (Surya); tuổi mã hóa 43; trượt.
+- V4 tuổi mất: cửa sổ 61.8-71.8 (Guru); tuổi mất 75; trượt.
+- F1 thọ trên 70: dự đoán 0, thật 1; trượt.
+- F2 hôn nhân bền: dự đoán 1, thật 1; trúng.
+- Đối chiếu tiểu sử: cưới Edna 1918 tuổi 19; biến cố nghề tuổi 36; đỉnh nghề tuổi 43; mất 75.
+- Kiểm nguồn: ngày sinh/mất và mốc chính khớp trang nguồn trên; giờ sinh không có trong trang tiểu sử phổ thông nên vẫn là điểm yếu.
+- Biến thể/bối cảnh: cùng dasha có thể ứng khác theo đảng thế, nghề, thời đại, sức khỏe và lựa chọn cá nhân; ghi hậu nghiệm.
+- Giới hạn mã hóa: tuổi sự kiện là một mốc chọn trước trong SU_KIEN.csv, không phải mọi biến cố/đỉnh nghề của đời người.
+- Điểm ca: 2/6 mục áp dụng.
+- Nhà 7 có: trống; Shukra nhà 5 — lớp hôn nhân của đảng thế.
+- Nhà 10 có: trống; Surya nhà 6, Guru nhà 12 — lớp nghề.
+- Nhà 8 có: Ketu; Shani nhà 2, Mangala nhà 9 — lớp biến cố/thọ.
+- Rahu nhà 2, Ketu nhà 8; trục này chỉ ghi tượng, không thêm điểm ngoài rubric.
+- Thực chiến rút ra: khi luận người sống phải đóng băng cửa sổ trước, ghi tuổi sự kiện độc lập, rồi mới chấm.
+- Nếu giờ sinh lệch làm Lagna đổi cung, chủ nhà 7/10 và cửa sổ có thể đổi; ca này không chạy lại sau khi biết kết quả.
+- So nền: cửa sổ 5-10 năm tự nó đã có xác suất trúng đáng kể, một lần trúng không tách khỏi nền.
+- Ca trượt giữ nguyên làm bằng chứng âm; không đổi định nghĩa sự kiện để cứu điểm.
+- Tượng pháp hậu nghiệm chỉ giúp đặt câu hỏi biến thể cho mẫu sau, không nâng tỷ lệ của mẫu này.
+- Nguồn giờ yếu là giới hạn chung; tách tầng độ tin cậy ở phần tổng hợp, không loại ca sau chấm.
+- Không kết luận nhân quả từ một ca; điểm chỉ vào tổng mẫu và phép hoán vị.
+
+## Tổng 12 nam
+
+- V1 3/9, V2 0/12, V3 2/12, V4 1/12, F1 4/12, F2 7/12.
+- Tổng mục trúng 17/69. Ứng kỳ V1-V4: 6/45. Câu cố định F1-F2: 11/24.
