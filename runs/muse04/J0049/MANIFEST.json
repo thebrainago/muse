@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0049",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T16:22:15Z",
+  "finished_at": "2026-12-15T16:45:31Z",
+  "inputs": [
+    {
+      "name": "Brihat Jataka, dich B. Suryanarain Rao 1919",
+      "source": "muse-inbox books/chiem-tinh-brihat-jataka-suryanarain-rao/ @ 442fa19cf31bd2099619b15ec114e5eb713450ee",
+      "sha256": "b761f8e5889740dbf86903a2094c70f38b6295087cdf8dd1aabd9abaaaeb5a56",
+      "pages": "PDF 1-120"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 22647,
+      "sha256": "f46a6a4be4131216246b780379f76a1e9a053042e9640d0fe67f81ab23056d26"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 498,
+      "sha256": "966bfdb3c542dbd1eaa8ac01093ba2121275ce502b3efaaf03e97afbede36fd4"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 78,
+      "sha256": "6c01d97653e2e3fe308d32fa11c28a977a52ad4f03f35d55cac3da27dbcf3bcd"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 150,
+      "sha256": "160efb1c3db6b23db7cbb5ccdaa90ac81810fdda42162c0ed007b2c52a8b5a19"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 510,
+      "sha256": "82b689f0875124175597fa37e3c5b206199e7db2929e16dd5bddca2a7f1b28ae"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 20122,
+      "sha256": "6d6c37eab8c4a303b952dcb3f899b4dad26885ee841f9f7a6f7e6d53682b3aec"
+    },
+    {
+      "path": "notes/01_front_chdau.md",
+      "bytes": 15532,
+      "sha256": "e5f07aaa17336dffb3cf65b6b9d49c4f6af6b38d029ff52b3c65af475d1c91d1"
+    },
+    {
+      "path": "notes/02_pdf31_60.md",
+      "bytes": 15296,
+      "sha256": "cab0b4ad1f5fd7885928e2534a88a6ad0540767e8e887a3a47aefac631ebb65d"
+    },
+    {
+      "path": "notes/03_pdf61_90.md",
+      "bytes": 26425,
+      "sha256": "806427059388c81ca55d99020e5bae53333b2a51b232bd5ff9aacc0cfedc8563"
+    },
+    {
+      "path": "notes/04_pdf91_120.md",
+      "bytes": 22391,
+      "sha256": "45f75e827c3e907e7c8b1335269c6abfb95d89fb0788b23d72a8e5473c070e3f"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 20185,
+      "sha256": "aa969671da73d1a802b3cca108bd455e619d4efa6cad912031942be7b1371015"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 13402,
+      "sha256": "085aab08335a0fc3a1880157f2e8747eced409f13439717d47783ff7faf08ecd"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 14703,
+      "sha256": "0586836b761ce7041fb1ae27d504e2dd22ede72ec24b066b699787bd0dbdf86f"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 12644,
+      "sha256": "8b17dfdba0f4737d1b97be304a85458e1b4c62ebbedaad85d23f1be251cb8f73"
+    }
+  ],
+  "notes": "BJ Rao phan1/3 PDF1-120 QT1-216."
+}
