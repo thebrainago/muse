@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0036",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T09:03:29Z",
+  "finished_at": "2026-12-15T09:05:12Z",
+  "inputs": [
+    {
+      "name": "Brihat Jataka Iyer",
+      "source": "muse-inbox books/chiem-tinh-brihat-jataka-chidambaram-iyer @ 15d8347",
+      "sha256": "e2563ce74025df7fc92360f4399cc2f93040a2b88af590b60043c2aebd875971",
+      "pages": "241-292"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 6508,
+      "sha256": "965e37184b6557f1cdaf9a65d4aa0fd7e5bc4d96c7de10867940cd60a94ae2d5"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 6410,
+      "sha256": "0b5d9e0f8fb7f134449f44890d9ac21239909bd838e0f47e0a7ba0049b1e9707"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 60,
+      "sha256": "5d56665c2377b025660279c6c2fceff89a857cd6ae08c30a72691c055edaf190"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 111,
+      "sha256": "f9fb022bfc6b9cf90a02707de9c2e2f1c916ecc9d914c0416efd1e25dd6fc551"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 300,
+      "sha256": "20542ff6034c1293c77f89f7df49204b3c628780be3e689d0503b50dfed14c00"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 6862,
+      "sha256": "a685d7738392c8c31409f01241954c7affdb0a5afbca84470d24530794aea470"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 77,
+      "sha256": "12a53bad98e98eadfc3653a032ba7eadcc9cf7a5ce672cdf6d5af8d05ca83cd9"
+    },
+    {
+      "path": "notes/01_ch24.md",
+      "bytes": 14938,
+      "sha256": "8ca3e8543d49b98b60374e9c632fd38cc4a8a1323b844828a83d0bd7931c2960"
+    },
+    {
+      "path": "notes/02_ch25_26.md",
+      "bytes": 12997,
+      "sha256": "5aaa39b9a1eafce49c6fd503a151cce1ef1413ac69e854b882c3ae6f655b9bbf"
+    },
+    {
+      "path": "notes/03_ch27_phu_luc.md",
+      "bytes": 14488,
+      "sha256": "adeb1c0d46904ea7acc51d58b15448cb1270eca4834e556c946642d4f97e715f"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 8244,
+      "sha256": "3522e4201f5bdc9e248e792ed58777c0bf101ca1f73bc1eaa9d29d98e03fbd34"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 6030,
+      "sha256": "b6743cc856c132482920eed408a6b13299182167ee78a7a0eb616a094f06b11b"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 17335,
+      "sha256": "341eefc540c9127c03bfcfbc9840311538e27dcd5b0e524d6063f5e4cb7bb8c2"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 4571,
+      "sha256": "ace99c2bbebd0098dab2373b69abef5e6ef992a915310c67022dfa5646bfce4a"
+    }
+  ],
+  "notes": "Stage A QT1-QT40 + Stage B."
+}
