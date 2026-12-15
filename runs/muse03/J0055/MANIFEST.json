@@ -1,0 +1,62 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0055",
+  "alias": "muse03",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T07:50:57Z",
+  "finished_at": "2026-12-15T07:53:08Z",
+  "inputs": [
+    {
+      "name": "khung/TUA_PHAP_KHUNG.md",
+      "source": "thebrainago/muse-inbox @ d69e7d2"
+    },
+    {
+      "name": "runs muse02/J0005, muse04/J0007, muse05/J0008",
+      "source": "thebrainago/muse"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "CA.md",
+      "bytes": 19759,
+      "sha256": "4ab5aed0b66dbaf3e91b6bd3a68ccee653b3d2132b7bdcef9e89abc72ea53f03"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 555,
+      "sha256": "6acb5f89ae152f54705d5e1adf3b4d2fb9fc3912771e1a6708ffebbc52320a3c"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 420,
+      "sha256": "391bbcb87ed14aec094efd9fa6a55ba1dcfb6d3fd0fe4b35027deae7c5169ef5"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 832,
+      "sha256": "8723c46576591d8dd1e57cebbd140e951ff4348b6c146f30e30a4ed8ef96bd22"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 906,
+      "sha256": "c1ec59add08970359f6c3cf48ccb7307c939de088038bdf07ea1b4a72544a431"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 31563,
+      "sha256": "0663c016c24e1702dcee7c1f49241f96f121cb0b4f845e9dd32d0cd71e04e95c"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 40423,
+      "sha256": "50410f9d0d43ab79a6b38a76f08df0883a59ec2aa78eb8e49d440d996b2b4a19"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 920,
+      "sha256": "23987216fa06db4665d2915c0a60d698cc7d065ff263acf1ad22ea8cfcddc7e0"
+    }
+  ],
+  "notes": "32 sourced career cases, 7 configurations, variant table, modern/AI translation, practical procedure."
+}
