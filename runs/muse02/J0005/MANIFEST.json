@@ -1,0 +1,112 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0005",
+  "alias": "muse02",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T04:18:21Z",
+  "finished_at": "2026-12-15T04:38:56Z",
+  "inputs": [
+    {
+      "name": "Manh Phái Mệnh Lý Nâng Cao Tổng Hợp (Đoàn Kiến Nghiệp giảng, Nguyễn Văn Đoàn biên dịch), 182 trang",
+      "source": "thebrainago/muse-inbox books/manh-phai-nang-cao-tong-hop @ eeb0be3f6096cb4d981fd8e4baa6dcfcf834a8fa",
+      "sha256": "d658bb1f4bec6564fc7358ea0383a304cbf309f479fe2a6d4dfed543f4e28a30",
+      "pages": "182"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 37714,
+      "sha256": "bf89b66bb3ceec080d5e02d5224192a643386eb1c6de3781281ab2b293913960"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 5071,
+      "sha256": "22f03649261f86918b50ed03c6786ce70faa173721303393aab2ccef4d996400"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 4056,
+      "sha256": "caa3ea229ae2a13cab76ad22edb58c7e8ae3a963b725f67e384861168f884feb"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 4008,
+      "sha256": "b902954424db1db69ba9c85542f7021802d0ccd0aade2eed3e1ec67986847cda"
+    },
+    {
+      "path": "notes/01_ung_ky.md",
+      "bytes": 22796,
+      "sha256": "b6f508cd9c3117f188ba77222ba5b50f6fb916db51c389bc4b50b4805313a39a"
+    },
+    {
+      "path": "notes/02_tuong_phap_can_chi.md",
+      "bytes": 41294,
+      "sha256": "8cfac5e99519378c07208a4e56bd8ee21d4b023ac2bc0beec1e9a2171d725ce3"
+    },
+    {
+      "path": "notes/03_tuong_than_sat_va_ung_dung.md",
+      "bytes": 24916,
+      "sha256": "f0dbba0e33c83ccd80d12e41316d44bf80444acf68776af3282454e2b3b169ed"
+    },
+    {
+      "path": "notes/04_thuong_quan.md",
+      "bytes": 18781,
+      "sha256": "895833ec3b3b741e0597fd2989bd5972bced0ae921e3acbe26a5896de96c5d16"
+    },
+    {
+      "path": "notes/05_qua_cau_rut_van.md",
+      "bytes": 16059,
+      "sha256": "3aa1c8574af0edee96252e85f7ad0374c7fbb5d727c3fe3566ee4de31a13427c"
+    },
+    {
+      "path": "notes/06_quan_chuc.md",
+      "bytes": 23779,
+      "sha256": "2554f1b665056cebafc44e683e88c20d95d709b54f93dbd909f41b2009c3a960"
+    },
+    {
+      "path": "notes/07_tai_loc.md",
+      "bytes": 36382,
+      "sha256": "17c4ebabb8fbd17f17f67431416ba5602f3cb73c35b6970cf11ba670317a61eb"
+    },
+    {
+      "path": "notes/08_lao_tu.md",
+      "bytes": 17676,
+      "sha256": "5ab96981f3ffdc414c9ba27ad3714917712f8f6822ff50bac016f50384ef9004"
+    },
+    {
+      "path": "notes/09_benh_tat.md",
+      "bytes": 24398,
+      "sha256": "223d294f199ecb90eea069b7c7c359d8370c9ed9bed55888f1f09dfd8e02f7ee"
+    },
+    {
+      "path": "notes/10_tai_nan_giao_thong.md",
+      "bytes": 16659,
+      "sha256": "3b77d62a616c69191c42bf8ec2fa924f25db0130247535119b6680efc1c1a491"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 62158,
+      "sha256": "4eb0d3c5923df877a25d4d749c66db397520fdc9cecd787a3123827ee3626219"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 34175,
+      "sha256": "8485d0b05201da3b2a5fd99182d8d293e3326831c70c4db865db53d04dceeebd"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 42561,
+      "sha256": "65cf5f3c39eaf8ab4591d835e6aaca127ade6ae3af3884fd60577ab9d844da0c"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 105052,
+      "sha256": "b19f2f29a9846645b699770eb05a1785ba92f326b2bffe43e5837fe420bc525e"
+    }
+  ],
+  "notes": "182 trang, dung lop chu text (PDF 1 bia va PDF 6 trong da xem anh, khong can OCR); Stage A 10 file QT1-QT204, 266 ca; Stage B tong hop, doi chieu, mau thuan, vi du thuc te; khong kem PDF/anh trang/toan van tho",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}

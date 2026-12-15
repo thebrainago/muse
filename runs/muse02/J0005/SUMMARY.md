@@ -1,0 +1,21 @@
+# J0005 — Tóm tắt kết quả
+
+- Trạng thái: hoàn thành Stage A và Stage B trên toàn bộ 182 trang PDF của *Manh Phái Mệnh Lý Nâng Cao Tổng Hợp* (Đoàn Kiến Nghiệp giảng, Nguyễn Văn Đoàn biên dịch).
+- Cách lấy chữ: lớp chữ text bằng pdftotext; PDF 1 là bìa và PDF 6 trống đã xem ảnh trực tiếp, không cần OCR. SHA-256 khớp INFO.md.
+- Stage A: 10 file ghi chú theo chương trong `notes/`, quy tắc tái sử dụng QT1–QT204, mỗi quy tắc và ví dụ kèm trang PDF.
+- Số ví dụ/ca đã tóm tắt trong Stage A: khoảng 266 ca (ứng kỳ 15, tượng can chi 35, Thần Sát/ứng dụng 20, Thương quan 17, Qua cầu rút ván 10, quan chức 22, tài lộc 48, lao tù 26, bệnh tật 49, tai nạn giao thông 24).
+- Nội dung chính của sách: luận Bát Tự theo nguyên cục định phú quý bần tiện, đại vận định cát hung, lưu niên chốt ứng kỳ; tượng pháp can chi và Thần Sát là công cụ đọc nghề nghiệp, tài quan, bệnh tật, lao tù và tai nạn.
+- Ba cách ứng kỳ là xuất hiện, dẫn động và can chi đối ứng; bảng tương ứng can chi ở PDF 12 là quy tắc tra cốt lõi.
+- Tượng pháp phân biệt thể (can chi), dụng (sinh khắc, thập thần, cung vị) và tượng kết luận; tượng phái sinh chỉ kết luận khi có tổ hợp nâng đỡ.
+- Thương quan được xét theo cặp ngũ hành sinh ra nó, với hỷ kỵ khác nhau theo Kim Thủy, Thổ Kim, Thủy Mộc, Mộc Hỏa, Hỏa Thổ.
+- “Qua cầu rút ván” là tổ hợp Mộc phá Thổ kho (điển hình Mão phá Tuất) làm mất chỗ dựa của tổ hợp tố công; sách không định nghĩa hình thức, ghi chú tổng hợp từ chuỗi ví dụ.
+- Quan chức đọc từ nguồn quyền lực: Thương Quan cục, Thất Sát được dùng, Tài Quan thành cục, cùng Ấn và tổ hợp Thân Dậu.
+- Tài lộc phân loại theo yếu tố đóng vai Tài (Quan Sát, Thương Thực, Tỷ Kiên/Lộc), rồi mới xét cách kiếm tiền: kinh doanh, mạo hiểm, đầu óc–kỹ thuật, lao động.
+- Lao tù, bệnh tật và tai nạn xe đều đọc bằng tượng hình tổ hợp can chi kết hợp cung vị và ứng kỳ vận năm; đây là khẳng định của sách, chưa được kiểm chứng độc lập trong job này.
+- Stage B: `TONG_HOP.md` dựng trình tự luận đoán hoàn chỉnh; `VI_DU_THUC_TE.md` liệt kê ca theo chương kèm cơ chế QT; `DOI_CHIEU.md` đối chiếu với J0003 Kỳ Môn và các sách Manh Phái khác trong inbox; `MAU_THUAN.md` ghi các điểm chưa kết luận.
+- Đối chiếu chính: sách Bắc Kinh 2022 cùng giảng viên có cấu trúc gần trùng (ứng kỳ, tượng pháp, Thương quan, Qua cầu rút ván, tài quan, lao tù, bệnh, xe) và bổ sung Thọ nguyên, Học lịch mà sách này không có chương riêng.
+- Sách trung cao cấp giảng nghĩa bổ sung khung chính cục/phản cục và loại tượng thập thần/cung vị; Lục Thân cao cấp bổ sung ứng kỳ hôn nhân và dẫn động mộ khố; Uyên Hải Tử Bình là nền cổ điển về nhật chủ/thập thần, khác trọng tâm tượng pháp Manh Phái.
+- J0003 Kỳ Môn khác hệ luận đoán (Can Mệnh/Cửa Mệnh/bàn Kỳ Môn) nhưng cùng nền can chi, ngũ hành và tượng Giáp Mộc.
+- Hạn chế: tượng phái sinh của một số chi rất rộng, sách không cho đủ tiêu chí phân biệt; nhiều ca không nêu tên, năm dương lịch hoặc kết quả kiểm chứng.
+- Chưa chắc đáng kể: đánh số chương trùng, vài can/chi in sai vị trí, ca bệnh đánh số thiếu/trùng, hai ca tai nạn trùng tứ trụ nhưng kể vận khác nhau, bình chú dịch giả đôi chỗ khác kết luận chính.
+- Không nộp PDF, ảnh trang hay toàn văn thô; chỉ nộp ghi chú và tổng hợp tự viết.
