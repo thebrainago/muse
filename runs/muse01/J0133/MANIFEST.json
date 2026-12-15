@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0133",
+  "alias": "muse01",
+  "job_type": "bai-giang-cong-khai-cung-menh",
+  "status": "partial",
+  "started_at": "2026-12-15T21:41:00Z",
+  "finished_at": "2026-12-15T21:41:37Z",
+  "inputs": [
+    {
+      "name": "10 lectures",
+      "source": "web/youtube/bilibili",
+      "sha256": "",
+      "pages": "10 sources"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BANG_CHUNG.md",
+      "bytes": 262,
+      "sha256": "f7e9fab0dff8c8f6ddedcdd2e773a0122211a032b374df13a384d1ab90687cbf"
+    },
+    {
+      "path": "DOI_CHIEU.md",
+      "bytes": 251,
+      "sha256": "6493405e3435d2ed3c90ca672327ff291cb5cfe5d658049095aca531d4c5286a"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 165,
+      "sha256": "024cbea8f751817fccc49ee850e15c63ca83b6e1f3fb4ebcf8ad617883c960e7"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 208,
+      "sha256": "9665aaee4d58c86d2e8fe1f33f2ea19472093a8eef76409b668b3a7f2ed515eb"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 151,
+      "sha256": "5683f93b2e84055e14aaeceff6f04d100133a0d0acbf1bb6335a14867731250b"
+    },
+    {
+      "path": "NGUON_THU.csv",
+      "bytes": 372,
+      "sha256": "c0726056d5f338efceed4f034afac98871571cc212fc8e60658a6e7e991c235c"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 99,
+      "sha256": "2608a9c48970a018b8211a5f9da81068bc07da3b55280e5c2fd7b82d6a86d586"
+    },
+    {
+      "path": "PHU_DE_GHI_CHU.md",
+      "bytes": 1553,
+      "sha256": "ffe64fc0b37a0e29dc9acf09486a275a6751f751c6eb3773071a65fe3ad82506"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 117,
+      "sha256": "6decff9d5245258aa58477b4dfa2b53d9e4b4a4447fdff3c92369c02982af08d"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 52,
+      "sha256": "2a723f82fdcbc5b323986701297812f28c60a5c3d9d4f922303cc043e3906751"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 481,
+      "sha256": "de384099c9463b608288345215cfbaeccbe326a8cef44c513bbd019321593035"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 157,
+      "sha256": "5bf25e98b1de8d68234d0b09a40042c034dd5bc742b7389d37ca806bb5bfb379"
+    },
+    {
+      "path": "VIDEO.csv",
+      "bytes": 991,
+      "sha256": "8cf690432a93c88619979105f77a16a5766ddd62ecaec8376a6a363eb7c43f3a"
+    }
+  ],
+  "notes": "Year2 day5 other2 unknown1; subs 0."
+}
