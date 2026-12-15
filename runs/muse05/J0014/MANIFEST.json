@@ -1,0 +1,95 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0014",
+  "alias": "muse05",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:18:12Z",
+  "finished_at": "2026-12-15T08:26:33Z",
+  "inputs": [
+    {
+      "name": "Brihat Parashar Hora Shastram Vol.1 Santhanam",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol1 @ bec5e311155cb598061e3d55eb8b5415bde8a423",
+      "sha256": "13609f1af89541e070c798b8c70c6bfd74a8b9a71a71388913bf898e9f9ddf3f",
+      "pages": "1-97"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 31053,
+      "sha256": "6f8c8f92916e7c102738b885f97b1eec867081984edf796559df0213c43345e7"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 274,
+      "sha256": "55b83bc33be964acc507a536116c02c59225358235dd809852c0499acc5232c4"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 421,
+      "sha256": "64e536b286256973bb9d5cd2e1dbdff4dc1bb4d718100532ebce6704526b78ad"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 824,
+      "sha256": "3f16719b5e37c1271b079298717e3749a816127084d03f9874e3af35ae8f8960"
+    },
+    {
+      "path": "notes/01_muc_luc_loi_tua.md",
+      "bytes": 23696,
+      "sha256": "28f850c6ce0d766f2df25766483be1f0d052f3c6697b1e1c630786fc61f54561"
+    },
+    {
+      "path": "notes/02_ch1_ch2.md",
+      "bytes": 21164,
+      "sha256": "be1f1c0600f6eea25efcca5590c307dc05a386326a9bcd9d90d1a80f9fcaa4ca"
+    },
+    {
+      "path": "notes/03_ch3_hanh_tinh.md",
+      "bytes": 42236,
+      "sha256": "dcb8cbad08e1e5977b5645ab5a3bff470e58a7187322aa145b3ac430dd6f980f"
+    },
+    {
+      "path": "notes/04_ch4_hoang_dao.md",
+      "bytes": 16559,
+      "sha256": "50b6d3a380836505e50e227397b306081760310e5946608cf1a7a82c20f9aa07"
+    },
+    {
+      "path": "notes/05_ch5_lagna_dac_biet.md",
+      "bytes": 10184,
+      "sha256": "01ee63708214f958956ac1bac043003f52c7f2c4d739d163221f2b9bad0b1246"
+    },
+    {
+      "path": "notes/06_ch6_varga.md",
+      "bytes": 17967,
+      "sha256": "06f78e80e09add4d7ff8de4d84198bafca6088bc3889d6e2921e0bb42c8b47f2"
+    },
+    {
+      "path": "notes/07_ch7_vimsopaka_dau.md",
+      "bytes": 9798,
+      "sha256": "3311d13859b1e8e263f2e573e0dd6b9baef3516cba25f8dfbd0a7faa2b405291"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 9947,
+      "sha256": "9ca7200621a09cca038b8afdb0632f166535ac08a0f5cb4176cc547505f40423"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 7385,
+      "sha256": "d1fe120031edbd40d24ff49963c0e505997160aa646fd44d813a3706edaf412d"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 19715,
+      "sha256": "11f49513eb4a7e4e50f63cbed1c42f3290f36b6c91f3150f043687daa14354c6"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 42952,
+      "sha256": "14640560b450fac7e0bc09f116e416ddc67764c47a8d1ff82e1a98d77ed11a18"
+    }
+  ],
+  "notes": "97 trang OCR eng+chi_tra, Stage A QT1-QT180 Stage B day du, muse05 thuc hien job goc muse07."
+}
