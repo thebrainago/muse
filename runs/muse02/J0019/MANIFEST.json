@@ -1,0 +1,90 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0019",
+ "alias": "muse02",
+ "job_type": "book",
+ "status": "done",
+ "started_at": "2026-12-15T07:21:49Z",
+ "finished_at": "2026-12-15T08:22:19Z",
+ "inputs": [
+  {
+   "name": "Brihat Parashar Hora Shastram Vol. 2 (Parashara, dich Santhanam/Kapoor)",
+   "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol2 @ d69e7d281f06618fbd2aa6804b19dcf0632a273c",
+   "sha256": "a58075b74372b0dda9ab91c301abe1158b0d490d0762301f7e949d9568187ad7",
+   "pages": "1-111"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "INDEX.md",
+   "bytes": 76536,
+   "sha256": "0eebf9dce3e7dba65dfda94d4f4c55f07d97769d85ec478d628a34fb9621804d"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 3145,
+   "sha256": "f76c84afda4b81e7b96b845eb8798b28fec74ef59bcfebde106f5e4726f02c8b"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2585,
+   "sha256": "8060f19aef0c6f7cc701b5748049636577cd8dab638eca36fda62cfcc1b92c8e"
+  },
+  {
+   "path": "THONG_TIN_SACH.md",
+   "bytes": 4963,
+   "sha256": "ea9cece15a8bac1293ec40d342041350a27ae4cfdfdb01faf4eb6ae8f82c9895"
+  },
+  {
+   "path": "notes/01_mo_dau_vimshottari.md",
+   "bytes": 45261,
+   "sha256": "3ebbb41f85732c4fdcc4fe29349b4ab8b580431853b7de398f11acbc68b1943c"
+  },
+  {
+   "path": "notes/02_dasa_dieu_kien.md",
+   "bytes": 47932,
+   "sha256": "9787fcd8d94c5b6f28ea0a571b0f1c702295048997e10e475becfa561e2274d5"
+  },
+  {
+   "path": "notes/03_kalachakra.md",
+   "bytes": 69200,
+   "sha256": "23e40c1f9959e3a797643bd1f959e925f511c7cc724930045f50131d53608230"
+  },
+  {
+   "path": "notes/04_dasa_rasi_khac.md",
+   "bytes": 52044,
+   "sha256": "7445c9f0e591cf168a661f4514840b7e4b73946469a2afa22894d9a88e408098"
+  },
+  {
+   "path": "notes/05_ch47_hieu_qua_dasa.md",
+   "bytes": 51002,
+   "sha256": "4f94bc1296867f828df52203de823707af8ed7509788f701d7afcbc010299d90"
+  },
+  {
+   "path": "notes/06_ch48_ch49.md",
+   "bytes": 37001,
+   "sha256": "236a3bcc45788164b662f857cb92d96368404ddd303d3219a85959133f9e2942"
+  },
+  {
+   "path": "synthesis/DOI_CHIEU.md",
+   "bytes": 70068,
+   "sha256": "d641254b62797bb7c0ab4cc90a3d2f6cb6636203ebe7659d354d2bff9d215f85"
+  },
+  {
+   "path": "synthesis/MAU_THUAN.md",
+   "bytes": 52746,
+   "sha256": "6f976c7e6be78b6189b3cdee43335a966e0ef63bdc75c441e891c5a720f624d1"
+  },
+  {
+   "path": "synthesis/TONG_HOP.md",
+   "bytes": 46031,
+   "sha256": "20293161c969357c4015c2bb4fc0e0f7d5b888b722fb36b309d5add0bc3e1065"
+  },
+  {
+   "path": "synthesis/VI_DU_THUC_TE.md",
+   "bytes": 42991,
+   "sha256": "0e0131298eb3983b35d2ea2295edd12f4f10118ee507e3bb8a770b65d94c2c65"
+  }
+ ],
+ "notes": "PDF 1-111/553 (phan 1/5); lop chu cu chi de do, OCR lai 111 trang tesseract eng+chi_tra psm4 tren anh 300dpi nhi phan hoa Otsu, bang va so lieu kiem chung tu anh trang; Stage A 6 file QT1-QT386, Stage B TONG_HOP/VI_DU_THUC_TE (VD1-VD26)/DOI_CHIEU (DC1-DC59)/MAU_THUAN (MT1-MT65); khong kem PDF/anh trang/toan van tho/khoa"
+}

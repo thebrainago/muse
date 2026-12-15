@@ -1,0 +1,13 @@
+# J0019 — Nhật ký thực hiện
+
+- 2026-12-15T07:21Z: nhận chuỗi việc J0019 → J0028 → J0052; cài khóa đọc muse02_inbox_read (quyền 600, không in khóa) và clone lại thebrainago/muse-inbox vào /work/inbox qua SSH cổng 443 tại commit d69e7d281f06618fbd2aa6804b19dcf0632a273c (máy ảo đã bị thay, /work cũ mất); đọc jobs/J0019_muse02.md bằng văn bản thuần.
+- Nội dung clone không qua kiểm tra rủi ro thực thi: tạm dừng trước khi xử lý PDF và xin xác nhận riêng; chủ việc xác nhận xử lý cả ba đề và push như đề lúc 14:43 giờ Bangkok (07:43Z), không hỏi lại.
+- Preflight: gist.github.com, gist.githubusercontent.com, github.com và ssh.github.com:443 đều tới được; clone thebrainago/muse vào /work/muse tại da5df733c1237867057895cdb45ffd8121e0326a, đặt danh tính git repo-local muse02.
+- Cài tesseract: apt-get update với mirror cogentco treo hai lần; chuyển sang nguồn chỉ azure.archive.ubuntu.com (noble, noble-updates) thì cập nhật 8 giây; cài tesseract-ocr 5.3.4 + eng + chi_tra.
+- Chép sách sang /work/raw/j0019/book.pdf; SHA-256 a58075b74372b0dda9ab91c301abe1158b0d490d0762301f7e949d9568187ad7 khớp INFO.md; pdfinfo xác nhận 553 trang; pdftotext -layout trang 1–112 chỉ để dò mục lục/tiêu đề (lớp OCR cũ lỗi).
+- OCR lại: render pdftoppm -r 300 -gray trang 1–112. OCR thẳng trên ảnh xám rất chậm ở trang mục lục đặc chữ (hơn 120 giây/trang); nhị phân hóa Otsu bằng Pillow/NumPy đưa xuống khoảng 3 giây/trang. OCR đủ 111 trang bằng tesseract -l eng+chi_tra --psm 4 (OMP_THREAD_LIMIT=1, 3 tiến trình song song; chạy đồng thời nhiều tiến trình đa luồng gây tranh chấp CPU nên giới hạn luồng). Tổng chữ OCR 150.252 byte; hoàn tất 08:10Z.
+- Stage A: chia 6 nhóm chương viết song song, mỗi file đủ 5 mục, mục 3 liệt kê mọi ví dụ/cấu hình theo trang, mã tạm Q1..Q6; bảng và số liệu đọc từ ảnh trang 200 dpi; sau đó đánh số lại bằng script thành QT1–QT386 liên tục và kiểm 0 dòng trích >, mọi quy tắc có trang PDF.
+- Stage B phần 1: TONG_HOP.md (272 dòng, phủ QT1–QT386, bảng tra 30 hệ) và VI_DU_THUC_TE.md (245 dòng, VD1–VD26 từ 116 mục Stage A, kiểm chứng lại số học từng ca tính mẫu).
+- Stage B phần 2: DOI_CHIEU.md (DC1–DC59; Khớp 17, Khác 19, Bổ sung 23) và MAU_THUAN.md (MT1–MT65, trang hai phía, chưa kết luận).
+- Đóng gói: INDEX.md (kèm danh sách QT1–QT386), THONG_TIN_SACH.md, SUMMARY.md, NOTES.md, MANIFEST.json (schema muse-manifest/1); kiểm cổng trước push bằng script (QT liên tục, Stage B không trích QT ngoài khoảng, DC/MT/VD liên tục, 0 dòng trích >, MANIFEST khớp file thật, không PDF/ảnh/chữ thô/khóa trong gói).
+- Nộp bài: chép gói vào runs/muse02/J0019/ của thebrainago/muse, git pull --rebase rồi push bằng khóa muse02_push; sau push kiểm cây thư mục remote khớp MANIFEST trước khi chuyển sang J0028.
