@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0044",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T16:22:15Z",
+  "finished_at": "2026-12-15T16:34:19Z",
+  "inputs": [
+    {
+      "name": "Jataka Parijata VSS 1933 vol II",
+      "source": "muse-inbox books/chiem-tinh-jataka-parijata-vss-vol2/ @ 442fa19cf31bd2099619b15ec114e5eb713450ee",
+      "sha256": "74a896fae34e0be26b29880721625710123d28c8de00bda148d21c3f9f845598",
+      "pages": "PDF 121-240"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 26741,
+      "sha256": "e309983130d169d993ff10d4060fc0dc07947dc768500a27f9c22ca4e08eb413"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 496,
+      "sha256": "62e68a3a5e1a0706f80496ed290f66c9a2fe82036394f0200135a529024fccad"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 78,
+      "sha256": "7afabce49be071b52bffb4d58b3edb52a1e73de145b69723662bdebb0ab2a46d"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 150,
+      "sha256": "ff6202e17cfe0a40b6782b614c12fe7c5b36504e97397bb1ce1e6258139ce2ba"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 483,
+      "sha256": "03c63fae599246945413325b923a7825d6b4e5aae593637176f4d6e123c6d83f"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 26854,
+      "sha256": "aa00e3b7a1ecc6d67f2854f9eb6e3e4f2d4ca39eefbeaa3193660ccda9b1550e"
+    },
+    {
+      "path": "notes/01_adh11_12dau.md",
+      "bytes": 23607,
+      "sha256": "4b0477bf9e0be349a2c0d2ec3577c9ff75124ca590edeb94c5c83a98637f7ce7"
+    },
+    {
+      "path": "notes/02_adh12.md",
+      "bytes": 32595,
+      "sha256": "3747102014f76555516b7734a3a6622d2e990df9c1dc82a552b47dd48cdbf3a3"
+    },
+    {
+      "path": "notes/03_adh12cuoi_13dau.md",
+      "bytes": 31893,
+      "sha256": "ff6af3c4dc1fe70a38bb5595ecd8cb6eb1cfc830fee775e1591d66dfd4ee6f24"
+    },
+    {
+      "path": "notes/04_adh13.md",
+      "bytes": 24012,
+      "sha256": "edba5fab1915f864a6f8b8d1dc56905a3769cd3f908de2fa83fef848643dfe8b"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 18935,
+      "sha256": "f5363c4e0f324a79890f437c2e4f941e10dd3d24292d8bd2ba362521ca362e31"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 11620,
+      "sha256": "d7b5122598a7cb7a0a8270987054305183950946f9eaf2ef00ee5a7cfd65ea0a"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 23712,
+      "sha256": "da5709638c78bd8d1eb5d412669823db467a14b4305eb34c9f1a59244a4fa011"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 14842,
+      "sha256": "beb309550ab02e7804eb970cc95473a18cdbed6a3a58468e33ea0b280496f56e"
+    }
+  ],
+  "notes": "JP vol2 phan2/6 PDF121-240 QT1-252."
+}
