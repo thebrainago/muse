@@ -1,0 +1,88 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0122",
+  "alias": "muse04",
+  "job_type": "nghiem-ly-doi-chung-ky-mon",
+  "status": "done",
+  "started_at": "2026-12-15T20:43:40Z",
+  "finished_at": "2026-12-15T20:50:56Z",
+  "inputs": [
+    {
+      "name": "40 su kien + 40 doi chung",
+      "source": "nguon cong khai"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 24830,
+      "sha256": "68d6afdcff6a0bba22abd9ba07ea9b939342f803966fde596ff947bf03a81470"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 81942,
+      "sha256": "2c3d55319ae120fe7d53bafbfa8ac782c30e3dc7c67ad394cf097e17d122b6b2"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 1262,
+      "sha256": "0baf253770cd6e4ba2ed1d534d585f33061c1d3b512521214df630951a406b94"
+    },
+    {
+      "path": "DIEM_TRUOC.csv",
+      "bytes": 5092,
+      "sha256": "f8101d7cec35633aee2e57f7f637ad3657958a503939d3056def482129eaa713"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 155,
+      "sha256": "a859d912faec09cdade40ecb3b708455e44df534a006ab2bcf69ceec08fa4e61"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 13173,
+      "sha256": "f9d5515592b31ebc6575e89f8bf08b3e8b832fa468695d834b38845ae3c74b56"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 210,
+      "sha256": "2b4ef6f7e380bd8fb134a4402e99602ade069090f07642b7b22977194422a11f"
+    },
+    {
+      "path": "SO_SANH_J0112.md",
+      "bytes": 8438,
+      "sha256": "28fc313a01e4a76c311e151a9a6c6e4d50d59cfb1af0d21ae3c9a3b360ec4c64"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 160,
+      "sha256": "1a61cf50eb62fdc1d2783188a1133a7693571b1bd3da26091485654ea8247d47"
+    },
+    {
+      "path": "THOI_DIEM.csv",
+      "bytes": 10762,
+      "sha256": "319c21c26efa125705ce6915295f880305a310b464d0275561f7c28e5e67aab5"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 166,
+      "sha256": "8f96dfd6259e5c9166ade7b0e150c151482578b3184c8459550f7cdd4f3c7a69"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 20925,
+      "sha256": "8d8b6018b29c593a24a5379618ec27104289eda8ad2b189e560433ffa106ae53"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 3026,
+      "sha256": "9c31bc7a6574aa31ad904228daea3f45e4252270f74be9d07a8f2d3dc5ce790c"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 11946,
+      "sha256": "409afc88777a94b1ddc4d443b72bfae05a1c5c12864b4afee9f4eadca76facb9"
+    }
+  ],
+  "notes": "Sach bo AUC0.527 p0.456; sieu than AUC0.473; khong vuot nen."
+}

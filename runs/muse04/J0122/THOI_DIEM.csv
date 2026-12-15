@@ -1,0 +1,81 @@
+ma,ma_mu,nhom,su_kien,ngay,gio,noi,nguon_url
+E01,B60,su_kien,Texas City disaster,1947-04-16,09:12,"Texas City, USA",https://en.wikipedia.org/wiki/Texas_City_disaster
+C01,B08,doi_chung,Texas City disaster doi chung,1947-06-24,09:12,"Texas City, USA",https://en.wikipedia.org/wiki/Texas_City_disaster
+E02,B75,su_kien,Halifax Explosion,1917-12-06,09:04,"Halifax, Canada",https://en.wikipedia.org/wiki/Halifax_Explosion
+C02,B23,doi_chung,Halifax Explosion doi chung,1918-08-17,09:04,"Halifax, Canada",https://en.wikipedia.org/wiki/Halifax_Explosion
+E03,B59,su_kien,Oppau explosion,1921-09-21,07:32,"Ludwigshafen, Germany",https://en.wikipedia.org/wiki/Oppau_explosion
+C03,B17,doi_chung,Oppau explosion doi chung,1922-02-02,07:32,"Ludwigshafen, Germany",https://en.wikipedia.org/wiki/Oppau_explosion
+E04,B28,su_kien,Seveso disaster,1976-07-10,12:37,"Seveso, Italy",https://en.wikipedia.org/wiki/Seveso_disaster
+C04,B40,doi_chung,Seveso disaster doi chung,1977-05-06,12:37,"Seveso, Italy",https://en.wikipedia.org/wiki/Seveso_disaster
+E05,B31,su_kien,Three Mile Island accident,1979-03-28,04:00,"Pennsylvania, USA",https://en.wikipedia.org/wiki/Three_Mile_Island_accident
+C05,B50,doi_chung,Three Mile Island accident doi chung,1980-01-06,04:00,"Pennsylvania, USA",https://en.wikipedia.org/wiki/Three_Mile_Island_accident
+E06,B57,su_kien,Kyshtym disaster,1957-09-29,16:20,"Mayak, Russia",https://en.wikipedia.org/wiki/Kyshtym_disaster
+C06,B55,doi_chung,Kyshtym disaster doi chung,1958-06-29,16:20,"Mayak, Russia",https://en.wikipedia.org/wiki/Kyshtym_disaster
+E07,B48,su_kien,Aberfan disaster,1966-10-21,09:15,"Aberfan, Wales",https://en.wikipedia.org/wiki/Aberfan_disaster
+C07,B03,doi_chung,Aberfan disaster doi chung,1967-02-09,09:15,"Aberfan, Wales",https://en.wikipedia.org/wiki/Aberfan_disaster
+E08,B53,su_kien,Vajont dam disaster,1963-10-09,22:39,"Vajont, Italy",https://en.wikipedia.org/wiki/Vajont_dam_disaster
+C08,B25,doi_chung,Vajont dam disaster doi chung,1964-03-15,22:39,"Vajont, Italy",https://en.wikipedia.org/wiki/Vajont_dam_disaster
+E09,B26,su_kien,Sampoong Department Store collapse,1995-06-29,17:57,"Seoul, South Korea",https://en.wikipedia.org/wiki/Sampoong_Department_Store_collapse
+C09,B76,doi_chung,Sampoong Department Store collapse doi chung,1995-08-29,17:57,"Seoul, South Korea",https://en.wikipedia.org/wiki/Sampoong_Department_Store_collapse
+E10,B52,su_kien,Hotel New World collapse,1986-03-15,11:25,Singapore,https://en.wikipedia.org/wiki/Hotel_New_World_collapse
+C10,B72,doi_chung,Hotel New World collapse doi chung,1986-05-09,11:25,Singapore,https://en.wikipedia.org/wiki/Hotel_New_World_collapse
+E11,B73,su_kien,Lac-Megantic rail disaster,2013-07-06,01:14,"Lac-Megantic, Canada",https://en.wikipedia.org/wiki/Lac-Megantic_rail_disaster
+C11,B79,doi_chung,Lac-Megantic rail disaster doi chung,2014-03-30,01:14,"Lac-Megantic, Canada",https://en.wikipedia.org/wiki/Lac-Megantic_rail_disaster
+E12,B69,su_kien,Graniteville train crash,2005-01-06,02:39,"Graniteville, USA",https://en.wikipedia.org/wiki/Graniteville_train_crash
+C12,B49,doi_chung,Graniteville train crash doi chung,2005-10-20,02:39,"Graniteville, USA",https://en.wikipedia.org/wiki/Graniteville_train_crash
+E13,B01,su_kien,Chatsworth train collision,2008-09-12,16:22,"Los Angeles, USA",https://en.wikipedia.org/wiki/Chatsworth_train_collision
+C13,B58,doi_chung,Chatsworth train collision doi chung,2009-03-18,16:22,"Los Angeles, USA",https://en.wikipedia.org/wiki/Chatsworth_train_collision
+E14,B24,su_kien,Santiago de Compostela derailment,2013-07-24,20:41,"Santiago, Spain",https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment
+C14,B64,doi_chung,Santiago de Compostela derailment doi chung,2014-03-21,20:41,"Santiago, Spain",https://en.wikipedia.org/wiki/Santiago_de_Compostela_derailment
+E15,B51,su_kien,Ladbroke Grove rail crash,1999-10-05,08:11,"London, UK",https://en.wikipedia.org/wiki/Ladbroke_Grove_rail_crash
+C15,B07,doi_chung,Ladbroke Grove rail crash doi chung,2000-04-12,08:11,"London, UK",https://en.wikipedia.org/wiki/Ladbroke_Grove_rail_crash
+E16,B33,su_kien,Southall rail crash,1997-09-19,13:18,"London, UK",https://en.wikipedia.org/wiki/Southall_rail_crash
+C16,B34,doi_chung,Southall rail crash doi chung,1997-11-04,13:18,"London, UK",https://en.wikipedia.org/wiki/Southall_rail_crash
+E17,B46,su_kien,Clapham Junction rail crash,1988-12-12,08:10,"London, UK",https://en.wikipedia.org/wiki/Clapham_Junction_rail_crash
+C17,B41,doi_chung,Clapham Junction rail crash doi chung,1989-08-19,08:10,"London, UK",https://en.wikipedia.org/wiki/Clapham_Junction_rail_crash
+E18,B62,su_kien,Moorgate tube crash,1975-02-28,08:46,"London, UK",https://en.wikipedia.org/wiki/Moorgate_tube_crash
+C18,B18,doi_chung,Moorgate tube crash doi chung,1975-11-08,08:46,"London, UK",https://en.wikipedia.org/wiki/Moorgate_tube_crash
+E19,B61,su_kien,Ufa train disaster,1989-06-04,01:15,"Ufa, Russia",https://en.wikipedia.org/wiki/Ufa_train_disaster
+C19,B78,doi_chung,Ufa train disaster doi chung,1989-09-12,01:15,"Ufa, Russia",https://en.wikipedia.org/wiki/Ufa_train_disaster
+E20,B38,su_kien,Bologna station bombing,1980-08-02,10:25,"Bologna, Italy",https://en.wikipedia.org/wiki/Bologna_station_bombing
+C20,B47,doi_chung,Bologna station bombing doi chung,1981-02-24,10:25,"Bologna, Italy",https://en.wikipedia.org/wiki/Bologna_station_bombing
+E21,B30,su_kien,Lockerbie bombing,1988-12-21,19:03,"Lockerbie, Scotland",https://en.wikipedia.org/wiki/Lockerbie_bombing
+C21,B37,doi_chung,Lockerbie bombing doi chung,1989-03-28,19:03,"Lockerbie, Scotland",https://en.wikipedia.org/wiki/Lockerbie_bombing
+E22,B11,su_kien,Air India Flight 182,1985-06-23,07:14,Atlantic Ocean,https://en.wikipedia.org/wiki/Air_India_Flight_182
+C22,B56,doi_chung,Air India Flight 182 doi chung,1985-10-06,07:14,Atlantic Ocean,https://en.wikipedia.org/wiki/Air_India_Flight_182
+E23,B09,su_kien,Korean Air Lines Flight 007,1983-09-01,03:26,"Sakhalin, Russia",https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007
+C23,B74,doi_chung,Korean Air Lines Flight 007 doi chung,1984-05-12,03:26,"Sakhalin, Russia",https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007
+E24,B21,su_kien,United Airlines Flight 232,1989-07-19,16:00,"Sioux City, USA",https://en.wikipedia.org/wiki/United_Airlines_Flight_232
+C24,B77,doi_chung,United Airlines Flight 232 doi chung,1990-04-23,16:00,"Sioux City, USA",https://en.wikipedia.org/wiki/United_Airlines_Flight_232
+E25,B04,su_kien,Japan Air Lines Flight 123,1985-08-12,18:56,"Gunma, Japan",https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_123
+C25,B65,doi_chung,Japan Air Lines Flight 123 doi chung,1985-12-18,18:56,"Gunma, Japan",https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_123
+E26,B29,su_kien,Turkish Airlines Flight 981,1974-03-03,12:32,"Ermenonville, France",https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_981
+C26,B20,doi_chung,Turkish Airlines Flight 981 doi chung,1974-11-01,12:32,"Ermenonville, France",https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_981
+E27,B35,su_kien,American Airlines Flight 191,1979-05-25,15:04,"Chicago, USA",https://en.wikipedia.org/wiki/American_Airlines_Flight_191
+C27,B16,doi_chung,American Airlines Flight 191 doi chung,1979-07-21,15:04,"Chicago, USA",https://en.wikipedia.org/wiki/American_Airlines_Flight_191
+E28,B71,su_kien,PSA Flight 182,1978-09-25,09:01,"San Diego, USA",https://en.wikipedia.org/wiki/PSA_Flight_182
+C28,B02,doi_chung,PSA Flight 182 doi chung,1978-12-20,09:01,"San Diego, USA",https://en.wikipedia.org/wiki/PSA_Flight_182
+E29,B70,su_kien,Air France Flight 447,2009-06-01,02:14,Atlantic Ocean,https://en.wikipedia.org/wiki/Air_France_Flight_447
+C29,B66,doi_chung,Air France Flight 447 doi chung,2009-08-23,02:14,Atlantic Ocean,https://en.wikipedia.org/wiki/Air_France_Flight_447
+E30,B32,su_kien,Germanwings Flight 9525,2015-03-24,10:41,French Alps,https://en.wikipedia.org/wiki/Germanwings_Flight_9525
+C30,B63,doi_chung,Germanwings Flight 9525 doi chung,2015-12-17,10:41,French Alps,https://en.wikipedia.org/wiki/Germanwings_Flight_9525
+E31,B67,su_kien,Ethiopian Airlines Flight 302,2019-03-10,08:44,"Bishoftu, Ethiopia",https://en.wikipedia.org/wiki/Ethiopian_Airlines_Flight_302
+C31,B27,doi_chung,Ethiopian Airlines Flight 302 doi chung,2019-08-04,08:44,"Bishoftu, Ethiopia",https://en.wikipedia.org/wiki/Ethiopian_Airlines_Flight_302
+E32,B42,su_kien,Lion Air Flight 610,2018-10-29,06:31,Java Sea,https://en.wikipedia.org/wiki/Lion_Air_Flight_610
+C32,B10,doi_chung,Lion Air Flight 610 doi chung,2019-03-18,06:31,Java Sea,https://en.wikipedia.org/wiki/Lion_Air_Flight_610
+E33,B12,su_kien,Costa Concordia disaster,2012-01-13,21:45,"Giglio, Italy",https://en.wikipedia.org/wiki/Costa_Concordia_disaster
+C33,B44,doi_chung,Costa Concordia disaster doi chung,2012-11-03,21:45,"Giglio, Italy",https://en.wikipedia.org/wiki/Costa_Concordia_disaster
+E34,B22,su_kien,Herald of Free Enterprise,1987-03-06,19:28,"Zeebrugge, Belgium",https://en.wikipedia.org/wiki/Herald_of_Free_Enterprise
+C34,B05,doi_chung,Herald of Free Enterprise doi chung,1987-10-18,19:28,"Zeebrugge, Belgium",https://en.wikipedia.org/wiki/Herald_of_Free_Enterprise
+E35,B19,su_kien,Estonia ferry disaster,1994-09-28,01:50,Baltic Sea,https://en.wikipedia.org/wiki/Estonia_ferry_disaster
+C35,B68,doi_chung,Estonia ferry disaster doi chung,1994-12-19,01:50,Baltic Sea,https://en.wikipedia.org/wiki/Estonia_ferry_disaster
+E36,B39,su_kien,Dona Paz disaster,1987-12-20,22:30,"Tablas Strait, Philippines",https://en.wikipedia.org/wiki/Dona_Paz_disaster
+C36,B36,doi_chung,Dona Paz disaster doi chung,1988-07-22,22:30,"Tablas Strait, Philippines",https://en.wikipedia.org/wiki/Dona_Paz_disaster
+E37,B13,su_kien,Kursk submarine disaster,2000-08-12,11:28,Barents Sea,https://en.wikipedia.org/wiki/Kursk_submarine_disaster
+C37,B54,doi_chung,Kursk submarine disaster doi chung,2000-10-02,11:28,Barents Sea,https://en.wikipedia.org/wiki/Kursk_submarine_disaster
+E38,B14,su_kien,West Fertilizer Company explosion,2013-04-17,19:50,"West, Texas, USA",https://en.wikipedia.org/wiki/West_Fertilizer_Company_explosion
+C38,B43,doi_chung,West Fertilizer Company explosion doi chung,2013-06-08,19:50,"West, Texas, USA",https://en.wikipedia.org/wiki/West_Fertilizer_Company_explosion
+E39,B15,su_kien,Tianjin explosions,2015-08-12,23:30,"Tianjin, China",https://en.wikipedia.org/wiki/Tianjin_explosions
+C39,B45,doi_chung,Tianjin explosions doi chung,2015-10-07,23:30,"Tianjin, China",https://en.wikipedia.org/wiki/Tianjin_explosions
+E40,B80,su_kien,Stava dam collapse,1985-07-19,12:22,"Stava, Italy",https://en.wikipedia.org/wiki/Stava_dam_collapse
+C40,B06,doi_chung,Stava dam collapse doi chung,1986-03-30,12:22,"Stava, Italy",https://en.wikipedia.org/wiki/Stava_dam_collapse
