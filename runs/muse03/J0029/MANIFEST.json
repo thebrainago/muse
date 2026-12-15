@@ -1,0 +1,100 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0029",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T07:46:08Z",
+  "finished_at": "2026-12-15T07:50:49Z",
+  "inputs": [
+    {
+      "name": "神奇之门 — 奇门遁甲入门教程 (Thần Kỳ Chi Môn)",
+      "source": "thebrainago/muse-inbox books/ky-mon-than-ky-chi-mon @ d69e7d2",
+      "sha256": "507852339d4205bee3ab7f9b009888e77c551bfb1ff0c627d0a07a7b01c4a96f",
+      "pages": "241-360"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 25350,
+      "sha256": "bd5db7ea32cc342c459f6f057b5a9558b234ebc9ce79383ebdd3edda19976784"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 912,
+      "sha256": "38eb53935d6682cba2461c5bfe68d80bebb3f50251dff5ff32d5fa3133edfebd"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 986,
+      "sha256": "7d75d626e9579f9d0db767ff58912a2e7915aec69e0a0ccec3c9600935b441ce"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 1445,
+      "sha256": "0839c6be1b5fe79fcfccb12467d24806660de425b6a07796c30c18270b7c938f"
+    },
+    {
+      "path": "notes/01_duoi_ch5_va_ch6_ly_thuyet_cau_tai.md",
+      "bytes": 18155,
+      "sha256": "54151d836f6ae6d4923dabba5b65db2ce59186a4a5198593d7ffcac7895507a5"
+    },
+    {
+      "path": "notes/02_ch6_thuc_le_cau_tai_1_13.md",
+      "bytes": 24159,
+      "sha256": "a245593c628042e53bb94d5f42b2a17d0891f7f1180749d6585f87df0ea83396"
+    },
+    {
+      "path": "notes/03_ch6_thuc_le_cau_tai_14_18.md",
+      "bytes": 12626,
+      "sha256": "13958d9a23858e965b11d985d1bc929c57650db4024f930985c07b4d4998f99c"
+    },
+    {
+      "path": "notes/04_ch7_xuat_hanh_xuat_quoc.md",
+      "bytes": 15707,
+      "sha256": "287aff091f7256900d658aec7f539caaa69b16ff3fb7ec6ccbe540efa7319432"
+    },
+    {
+      "path": "notes/05_ch8_nguoi_di_mat_tich.md",
+      "bytes": 18184,
+      "sha256": "1bead111bb031c7894c8284aadcd0ae6674962f0d4252eb99dd70e6b9b765202"
+    },
+    {
+      "path": "notes/06_ch9_tien_vat_that_lac.md",
+      "bytes": 15920,
+      "sha256": "26d36c590d18af58c7288d2b5862ea5fadd5b6ad47c87985e341057226eb1f54"
+    },
+    {
+      "path": "notes/07_ch10_an_hinh_su.md",
+      "bytes": 35699,
+      "sha256": "c0c72473333daf3e27e72a5f564c4087b7802e5a65576ea105a91863d4a4eec5"
+    },
+    {
+      "path": "notes/08_ch11_quan_ti_to_tung_phan_dau.md",
+      "bytes": 12763,
+      "sha256": "2d7a9b89b7fb2cbcedd19cc9ef8ab4dc1e4ea6accd88a20d090b391b1eeb07a8"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 18673,
+      "sha256": "002a57dd1881ec3086e1b680928e84c27f211e6b617f3696c4cab43737323302"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 16278,
+      "sha256": "a8c6f9b898a1e5d2fc4f4ceb62a9feb0f0a0d4a88c996af08a6ed53b94a5781b"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 28209,
+      "sha256": "da8ba80643ef36fddb140f00d4fcc76028555984fea1f4169e2b3232240ba233"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 23053,
+      "sha256": "a4e5bd7c9dd91bfd3db879a9dfdddd1190bc365f04eaf6e76e4215ede303c744"
+    }
+  ],
+  "notes": "Stage A QT1-QT98 + Stage B. Scan read directly from 200dpi page renders; tesseract unavailable, disclosed in NOTES.md."
+}

@@ -1,0 +1,61 @@
+# Chương 9 钱物丢失预测 — Tiền vật thất lạc (PDF 326–340, trang in 306–320)
+
+Sách: 《神奇之门 — 奇门遁甲入门教程》 (Thần Kỳ Chi Môn), Trương Chí Xuân (张志春). Phạm vi file này: phần lý thuyết lấy dụng (PDF326) và 8 thực lệ (PDF326–340). Mọi khẳng định dưới đây thuật lại theo sách ("sách cho rằng / sách kể"), chưa kiểm chứng độc lập.
+
+## 1. Khái niệm
+
+- **Cặp dụng thần gốc**: **nhật can (日干)** rơi cung là **chủ mất (失主)** — người mất vật/người hỏi; **thời can (时干)** rơi cung là **tiền vật mất**. Bốn câu hỏi chính: còn tìm được không; mất trong nhà hay bên ngoài, ở đâu; bị trộm hay tự quên/để lại; ứng kỳ khi nào tìm thấy (PDF326).
+- **Tượng chuyên biệt theo loại vật**: sách không chỉ dùng thời can mà chồng thêm tượng của vật — **Cảnh môn (景门)** chủ văn thư, hóa đơn, chứng minh thư, điện/thông tin/thiết bị, cũng chủ đường đi; **Đinh kỳ (丁奇)** chủ tài liệu, tin tức; **Giáp Tý Mậu (甲子戊)** chủ tiền tài; **Thương môn (伤门)** chủ xe. Hai đường dụng thần hội tụ cùng kết luận thì sách coi là chắc hơn (ca 7 PDF338).
+- **Trộm hay quên**: **Huyền Vũ (玄武)** là tượng trộm cắp/lừa dối, **Thiên Bồng (天蓬)** là đại đạo; nhưng Huyền Vũ lâm thời can cũng có thể chỉ là tự quên. Phân biệt bằng quan hệ khắc giữa cung Huyền Vũ/Thiên Bồng với cung thời can và tình trạng không vong của chúng (PDF326, ca 4–6, 8).
+- **Nội/ngoại bàn định nơi mất**: nhật và thời cùng nội bàn mất trong nhà hoặc gần; cùng ngoại bàn mất bên ngoài hoặc xa; nhật nội thời ngoại mất bên ngoài; thời nội nhật ngoại mất trong nhà (PDF326). **Địa bàn** thường chỉ nơi gốc/nơi ban đầu, **thiên bàn** chỉ nơi hiện tại (ca 5, 7).
+- **Động tĩnh của bàn**: **phục ngâm (伏吟)** vật bất động, chưa rời chỗ cũ; **phản ngâm (反吟)** nhanh, thành bại dễ phân, chủ tìm về (PDF326, ca 1, 2, 6–8).
+- **Ghép tượng vật chứa và số lượng**: ngũ hành cung + môn + tinh + can thiên/địa bàn ghép thành hình dung nơi chứa (két sắt sắt gỗ có cửa miệng, rương gỗ đỏ, tủ trắng, túi giấy da bò), màu sắc, số phần/số người; số cung, số môn cho số ngày/giờ ứng kỳ (ca 1, 2, 4–7).
+
+## 2. Cách lấy dụng và luận
+
+1. **Lập cục theo giờ hỏi** (hoặc giờ khách đến khi chưa biết việc, ca 3), xác định nhật can = chủ mất, thời can = vật mất; chồng thêm tượng chuyên biệt của vật (Cảnh môn/Đinh kỳ/Giáp Tý Mậu/Thương môn).
+2. **Đoán tìm được không**: nhật, thời đồng cung thì không mất, tìm được; cung thời can vượng tướng sinh cung nhật can cũng tìm về; phản ngâm chủ tìm về. Ngược lại thời can rơi không vong, mộ, tuyệt thì khó tìm về (PDF326) — nhưng phải cân vượng tù và xung như chương 8, không kết máy móc.
+3. **Định nơi mất**: tổ hợp nội/ngoại bàn của nhật–thời (mục 1); phương vị theo cung thời can/tượng vật; địa bàn là nơi gốc, thiên bàn là nơi hiện tại; ghép tượng cung–môn–tinh–can để hình dung vật chứa, màu, chất liệu.
+4. **Phân biệt trộm/quên/để lại**: thời can lâm Huyền Vũ có thể bị trộm hoặc tự quên; cung thời can bị cung Huyền Vũ hoặc Thiên Bồng khắc thì có thể bị trộm. Huyền Vũ thừa dương tinh là nam, âm tinh là nữ; vượng tướng có khí là thanh tráng niên, hưu tù vô khí là người già (PDF326). Huyền Vũ/Thiên Bồng không vong hoặc không khắc cung thời can thì sách luận không bị trộm (ca 4, 5, 6). Trong giao dịch, thời can còn có thể là đối phương, vật còn ở chỗ đối phương (ca 3).
+5. **Định ứng kỳ tìm thấy**: thường lấy ngày/giờ thời can sinh nhật can; theo **Canh cách (庚格)** — âm can tìm can trên Canh (阴干寻庚上), dương can tìm can dưới Canh (阳干寻庚下); nhập khố lấy ngày/giờ xung xuất; tuần không lấy ngày/giờ điền thực/xuất không. Số cung trực sử/tượng vật cũng quy ra số ngày, giờ (PDF326, các ca).
+6. **Nếu đã báo án**: Bạch Hổ và trực sử môn đại diện hình cảnh/người bắt trộm; xem sinh khắc của chúng với Huyền Vũ để đoán phá án được không (ca 8 PDF340).
+
+## 3. Ví dụ / ca trong sách
+
+| Ca | Dữ kiện, cục | Luận chính của sách | Kết quả sách kể | Trang PDF |
+|---|---|---|---|---|
+| 1. Tìm hóa đơn | Thiếu quyển hóa đơn chưa dùng; cục dương 1 cục, Thiên Bồng trực phù ký cung 2, Hưu môn trực sử cung 9 | Cảnh môn (văn thư) rơi Khảm 1, Cảnh gia Hưu → thất lạc, nhưng thừa Lục Hợp, Thiên Phụ, cung Cảnh sinh cung nhật/thời → tìm về; nhật Kỷ, thời Nhâm cùng Huyền Vũ ở Chấn 3 → chính người hỏi làm mất phía đông; Chấn mộc + địa bàn Canh kim + Kinh môn kim, Đoài khuyết khẩu → vật chứa sắt gỗ có cửa miệng, két sắt; phản ngâm + nội bàn → nhanh gần, khoảng 3 ngày | Hóa đơn trong két sắt văn phòng phía đông, tìm thấy ngày thứ ba đúng can trên Canh | 326–328 |
+| 2. Tung tích chứng minh thư | Chuyển nhà, bán sách báo, mất CMND trước chuyến đi; cục dương 3 cục, phục ngâm | Cung thời can Quý (Khảm 1) sinh cung nhật can Kỷ (Chấn 3) → tìm được; Cảnh môn Ly 9 phục ngâm bất động → chưa rời nhà cũ, chưa bị bán; Ly trung hư, hỏa chủ đỏ → vật chứa đỏ; Cảnh gia Cảnh văn trạng bất động; thời can Thiên Nhậm, Hưu môn, hoa cái bội cách, Cửu Thiên → trưởng bối tìm thấy; âm can tìm Canh thượng → ngày Nhâm, hoặc ngày Quý thời can vượng sinh nhật can | Mẹ tìm thấy ngày Quý Dậu trong rương gỗ đỏ dưới giường nhà cũ | 328–330 |
+| 3. Mất áo da | Khách không nói việc, ngồi vị Khôn; cục giờ đến âm 4 cục, Thiên Anh trực phù cung 2 | Đoán việc từ cung ngồi: Khôn thừa trực phù, Thiên Anh văn thư/sổ sách, Khôn chủ y vật, Nhâm+Canh biến động → mất tài/sai sổ, khách xác nhận thiếu áo da khi đối sổ; Khôn Khai môn, Ất kỳ, cung sinh môn tinh sinh cung → không mất; Khôn khắc cung Huyền Vũ → không trộm; thời can Canh là đối phương, được nhật can sinh, Hưu môn Cửu Thiên Ất Đinh kỳ → còn ở chỗ đối phương | Áo vẫn ở chỗ chủ hàng, lúc lấy hàng để lại, đã trả về | 330–331 |
+| 4. Mất máy nhắn tin | Máy BP mất buổi trưa; cục dương 4 cục, Thiên Nhậm trực phù cung 2, Sinh môn trực sử cung 1 | Thời can Bính rơi Cấn 8 không vong → đúng là mất; Thương+Bính, Bạch Hổ chủ đường, Thương mộc → mất trong buồng điện thoại ven đường; Huyền Vũ khắc cung thời can nhưng không vong, Thiên Bồng lâm Tử môn không khắc → không bị trộm, tự đánh mất; nhật can Đinh Ly 9 sinh Cấn 8, Cảnh môn (điện/thông tin) vượng sinh nhật can → tìm được; Cấn thiếu nam + Thương môn số 3 → ba thanh niên nhặt; phản ngâm + nội bàn nhanh, xuất không ngày Giáp Dần | Ngày thứ 8, Giáp Dần, tìm về, chi tiết khớp | 331–332 |
+| 5. Mất tiền | 6800 NDT cuộn trong áo len để giá tivi, một tuần sau không thấy, nghi cháu lấy; cục dương 6 cục, Thiên Trụ trực phù cung 1, Kinh môn trực sử cung 6 | Nhật Canh cung 4, thời Nhâm cung 3 tỷ hòa → tiền chưa mất; Huyền Vũ cung 2 không vong, không khắc thời can → không bị trộm; Giáp Tý Mậu (tiền) cung 8, Mậu+Canh phi cung cách → tiền bị dời chỗ, dưới lâm Canh đúng nhật can, thừa Đằng Xà → bản nhân dời rồi quên; địa bàn Mậu Càn 6 Kinh môn miệng → giá tivi ban đầu, Thiên Nhuế đồ bông len; thiên bàn Mậu Cấn nội bàn → tủ đứng cao trong nhà, thời can cung 3 mộc → đồ gỗ; trực sử cung 6 khoảng 6 ngày, dương nhật xem Canh hạ là Bính → ngày Bính Dần | Sáng Bính Dần giũ ga giường gấp trong tủ đứng, tiền rơi ra; chính chủ dời rồi quên | 332–334 |
+| 6. Mất tài liệu — **có điểm sót, sách tự phê** | Cục trưởng mất bộ tài liệu trong khách sạn; cục âm 5 cục, toàn bàn phục ngâm, Thiên Nhuế/Tử môn trực phù trực sử cung 2 | Nhật Tân, thời Tân đồng cung Khôn 2, khắc cung Thiên Bồng/Huyền Vũ → không mất, không trộm; Đinh kỳ (tài liệu) lâm thái tuế Bạch Hổ → quan trọng, rơi Cấn 8 nhập Sửu khố, Sửu là ngưu → túi giấy da bò; thời can Khôn thổ số 5, 10 → 5 phần; Mùi xung Sửu truy lần động cuối chiều 16/7; Đinh kỳ ngoại bàn → không trong khách sạn; xung thực + xung mở khố giờ Mùi → sau 13h tìm thấy. **Tự phê**: thời can Khôn chủ xe, lâm mã tinh → tài liệu trong ô tô, điểm này trước không đoán ra | 13h28 tìm thấy dưới đệm ghế ô tô, đúng 5 phần trong túi giấy da bò | 334–336 |
+| 7. Học viên Giang Tô đoán CMND vợ khách | Khách hỏi vợ đi Hải Khẩu; cục âm 8 cục, Thiên Xung/Thương môn trực phù trực sử Đoài 7, phản ngâm | Nhật Quý Đoài 7 Thương+Kinh thân nhân ưu kinh, ngũ bất ngộ thời nhưng thừa trực phù giải; Mậu Quý hợp lấy Mậu làm vợ rơi Khôn 2 hướng Hải Khẩu, Sinh môn Thiên Nhậm → đi được, phản ngâm sắp động thân, Kinh môn → vợ chồng cãi nhau; khách xác nhận mất CMND. Cảnh môn Khảm 1 Cảnh+Hưu văn thư thất lạc nhưng Ất+Bính kỳ nghi thuận toại → chưa mất; âm độn Khảm ngoại xa số một → ở quê phía bắc ngoài nghìn dặm; địa bàn Cảnh môn Ly 9 trung hư, Ất mộc, Thiên Bồng nhất bạch → tủ gỗ trắng phía nam nhà quê; phản ngâm + Ly nội bàn số ba → trong ba giờ có tin. Lời bình tác giả: Đinh kỳ đường thứ hai cũng hội tụ, trực sử cung 7 số hai → khoảng hai giờ | Chưa đầy ba giờ tìm thấy CMND trong tủ trắng sữa tây nam phòng ngủ nhà quê, gửi bưu điện ngay | 336–338 |
+| 8. Mất ô tô | Xe Lada để nhà thân hữu qua đêm thì mất; cục giờ hỏi dương 8 cục, toàn bàn phục ngâm, Thiên Nhậm trực phù cung 8, Sinh môn trực sử cung 3 | Nhật Giáp Ngọ Tân Khôn 2 phục ngâm tự hình, Cảnh môn đường, Bạch Hổ → xuất hành phá tài; thời can Mậu (xe) Cấn 8 tỷ hòa nhưng đối xung, lâm mã tinh → di thất khó về; Thương môn (xe) cung 4 khắc nhật can, Quý+Quý thiên võng tứ trương → không tìm về; Huyền Vũ Đoài 7 khắc cung Thương môn, thời can sinh Huyền Vũ → rõ bị trộm; Bạch Hổ (hình cảnh) sinh Huyền Vũ, Sinh môn bị Huyền Vũ khắc, phục ngâm → không phá được án, kẻ trộm đã đi nam ngoài 900 dặm | Xe đến nay chưa tìm về | 338–340 |
+
+## 4. Bảng quy tắc
+
+| QT | Quy tắc | Điều kiện | Trang PDF |
+|---|---|---|---|
+| QT63 | Nhật can = chủ mất, thời can = tiền vật mất; nhật thời đồng cung thì không mất, tìm được | Mọi ca tiền vật | 326 |
+| QT64 | Cung thời can vượng tướng sinh cung nhật can, hoặc phản ngâm, chủ tìm về; thời can không vong, mộ, tuyệt khó tìm về | Quan hệ cung thời–nhật | 326 |
+| QT65 | Nơi mất theo nội/ngoại bàn: cùng nội trong nhà/gần, cùng ngoại bên ngoài/xa, nhật nội thời ngoại bên ngoài, thời nội nhật ngoại trong nhà | Nhật can, thời can nội/ngoại | 326 |
+| QT66 | Thời can lâm Huyền Vũ có thể bị trộm hoặc tự quên; cung thời can bị cung Huyền Vũ/Thiên Bồng khắc có thể bị trộm | Huyền Vũ, Thiên Bồng | 326 |
+| QT67 | Nhận diện người trộm qua Huyền Vũ: thừa dương tinh nam, âm tinh nữ; vượng tướng có khí thanh tráng niên, hưu tù vô khí người già | Huyền Vũ thừa tinh | 326 |
+| QT68 | Ứng kỳ: ngày/giờ thời can sinh nhật can; Canh cách âm can tìm can trên Canh, dương can tìm can dưới Canh | Định ngày tìm thấy | 326 |
+| QT69 | Ứng kỳ theo khố/không: nhập khố lấy ngày/giờ xung xuất, tuần không lấy điền thực/xuất không | Thời can/tượng vật nhập khố, không vong | 326 |
+| QT70 | Tượng chuyên biệt chồng lên thời can: Cảnh môn văn thư/CMND/điện thông tin/đường, Đinh kỳ tài liệu/tin tức, Giáp Tý Mậu tiền, Thương môn xe | Theo loại vật mất | 327–340 |
+| QT71 | Địa bàn chỉ nơi gốc/ban đầu, thiên bàn chỉ nơi hiện tại; phi cung cách chủ vật bị dời chỗ, dưới lâm nhật can + Đằng Xà là bản nhân dời rồi quên | Vật bị dời chỗ | 333, 338 |
+| QT72 | Phục ngâm vật bất động, chưa rời chỗ cũ; phản ngâm nhanh, thành bại dễ phân, chủ tìm về | Cửu tinh/bát môn ngâm | 326, 328–329, 338–340 |
+| QT73 | Huyền Vũ/Thiên Bồng không vong hoặc không khắc cung thời can thì không bị trộm; Huyền Vũ khắc môn vật và thời can sinh Huyền Vũ thì rõ bị trộm | Phân biệt trộm/quên | 331–335, 340 |
+| QT74 | Ghép tượng cung–môn–tinh–can thiên/địa bàn để đoán vật chứa, chất liệu, màu, số lượng; số cung/số môn quy số ngày, giờ, người | Định nơi chứa, số lượng | 327–338 |
+| QT75 | Phá án: Bạch Hổ và trực sử môn là hình cảnh/người bắt trộm, sinh khắc với Huyền Vũ định phá được hay không | Đã báo án, vật bị trộm | 340 |
+| QT76 | Cung khách ngồi và tượng tinh/môn có thể đoán loại việc khi khách chưa nói; trong giao dịch thời can là đối phương, vật có thể còn ở chỗ đối phương | Khách chưa nói việc / đối sổ giao dịch | 330–331 |
+
+## 5. Chưa chắc
+
+- Ca 8 căn cứ đoán màu xe, giá xe và "phương nam ngoài 900 dặm" không trình bày trong đoạn PDF339–340; chỉ ghi kết quả sách kể.
+- Một số ô sơ đồ in nhỏ có can ký khó đọc chắc (thiên bàn thêm can ở vài cung các ca 1–4, 7); tên người, địa danh, ngày tháng theo sách kể, chưa đối chiếu lịch can chi độc lập.
+- Quy tắc số cung/số môn ra số ngày, giờ, người và ghép tượng vật chứa là kinh nghiệm của sách, hệ số không thống nhất giữa các ca.
+- Sách tự phê điểm sót ở ca 6 (không đoán ra tài liệu trong ô tô dù Khôn + mã tinh đã chỉ xe); các ca còn lại chủ yếu là ca ứng nghiệm do sách chọn kể, không có thống kê ca sai của chương này ngoài điểm sót đó.
+- Kết luận trộm/quên trong chương là hệ luận của sách, không thay thế việc trình báo và điều tra thực tế khi mất tài sản.

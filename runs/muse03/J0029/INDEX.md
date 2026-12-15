@@ -1,0 +1,123 @@
+# INDEX — J0029 (muse03)
+
+Sách: 神奇之门 — 奇门遁甲入门教程 (Thần Kỳ Chi Môn), Trương Chí Xuân, phần 3/4, trang PDF 241–360 (trang in 221–340). Stage A QT1–QT98, Stage B tổng hợp. Số trang là trang PDF.
+
+## Stage A — notes/
+- [01_duoi_ch5_va_ch6_ly_thuyet_cau_tai.md](notes/01_duoi_ch5_va_ch6_ly_thuyet_cau_tai.md) — đuôi Ch5 + Ch6 lý thuyết cầu tài, PDF241–255, QT1–QT14
+- [02_ch6_thuc_le_cau_tai_1_13.md](notes/02_ch6_thuc_le_cau_tai_1_13.md) — Ch6 thực lệ cầu tài 1–13, PDF255–280, QT15–QT26
+- [03_ch6_thuc_le_cau_tai_14_18.md](notes/03_ch6_thuc_le_cau_tai_14_18.md) — Ch6 thực lệ 14–18, PDF281–290, QT27–QT36
+- [04_ch7_xuat_hanh_xuat_quoc.md](notes/04_ch7_xuat_hanh_xuat_quoc.md) — Ch7 xuất hành/xuất quốc, PDF291–305, QT37–QT48
+- [05_ch8_nguoi_di_mat_tich.md](notes/05_ch8_nguoi_di_mat_tich.md) — Ch8 người đi mất tích, PDF306–325, QT49–QT62
+- [06_ch9_tien_vat_that_lac.md](notes/06_ch9_tien_vat_that_lac.md) — Ch9 tiền vật thất lạc, PDF326–340, QT63–QT76
+- [07_ch10_an_hinh_su.md](notes/07_ch10_an_hinh_su.md) — Ch10 án hình sự, PDF341–356, QT77–QT90
+- [08_ch11_quan_ti_to_tung_phan_dau.md](notes/08_ch11_quan_ti_to_tung_phan_dau.md) — Ch11 quan ti tố tụng phần đầu, PDF357–360, QT91–QT98
+
+## Stage B — synthesis/
+- [TONG_HOP.md](synthesis/TONG_HOP.md)
+- [DOI_CHIEU.md](synthesis/DOI_CHIEU.md)
+- [MAU_THUAN.md](synthesis/MAU_THUAN.md)
+- [VI_DU_THUC_TE.md](synthesis/VI_DU_THUC_TE.md)
+
+## File chung
+- THONG_TIN_SACH.md, SUMMARY.md, NOTES.md, MANIFEST.json
+
+## Danh sách QT1–QT98
+
+- QT1 (trang PDF 241–242): Cát cách bề mặt bị phủ quyết bởi kích hình + môn bách + nhập mộ (Khốn Long Bị Thương)
+- QT2 (trang PDF 242): Trực phù không vong = hội đồng không giúp được; niên can + Thiên Phụ xung khắc nhật can = cấp trên phê chuẩn bất lợi
+- QT3 (trang PDF 242–243): Nguyệt can + âm tinh + trực phù suy đối thủ nữ có chức vị; ứng kỳ năm sau bằng kỳ/Thái Tuế lâm nhật can và niên can bị nhật can cung khắc
+- QT4 (trang PDF 244): Chọn dụng thần theo tượng đơn vị/chức vị; môn khắc nhật can cung = chức không được, môn sinh nhật can = được
+- QT5 (trang PDF 246–247): Khai môn xung nhật can cung = điều động; tuần không + kích hình ở cung Khai = rời đơn vị cũ; nhật can trùng niên can/Thái Tuế = cát; trực phù/nguyệt can sinh nhật can = lãnh đạo/đồng sự ủng hộ
+- QT6 (trang PDF 247): Ứng kỳ điều động bằng cung nhật can đương lệnh vượng nhất + xung thực tuần không của cung Khai
+- QT7 (trang PDF 247–250): Nhiều đối tượng cùng loại: gán cung theo phương vị cư trú, xếp hạng vượng tướng hưu tù lấy nguyệt kiến làm cương, phụ nhật/thời ngũ hành và tinh/môn/thần trợ khắc cung; đoạn từ cách cục chỉ phụ
+- QT8 (trang PDF 251): Bảng dụng thần cầu tài tổng quát; thang lợi theo Sinh môn vượng/tướng/hưu tù; Giáp Tý Mậu/Sinh môn không vong, phản ngâm, mộ tuyệt thêm hung cách = không đắc tài chiêu thị phi
+- QT9 (trang PDF 251–252): Thời gian đắc tài: Mậu + Sinh cùng nội bàn gần nhanh, một nội một ngoại chậm, đều ngoại càng chậm xa; Mậu đồng cung Khai đắc tài nhanh; ứng kỳ theo địa chi cung địa bàn thời can, phục ngâm lấy đối xung Sinh môn
+- QT10 (trang PDF 252): Giao dịch: nhật sinh thời lợi bán, thời sinh nhật lợi mua, nhật khắc thời người mua không muốn, thời khắc nhật người bán không bán, Lục Hợp sinh ai hướng người đó, Lục Hợp nhập mộ/không vong có gian trá, tỉ hòa thành giao, một bên không vong không thành. Đầu tư: Sinh môn đắc kỳ/cát sinh Mậu cung = bội lợi, tỉ hòa trung lợi, Sinh khắc Mậu thêm hung = bồi vốn, Mậu sinh Sinh thêm vốn vẫn lợi, Sinh mộ tuyệt thêm hung = hao hết vốn
+- QT11 (trang PDF 252–253): Mua hàng: thời can cung vượng tướng cát môn cát cách cát thần = hàng tốt, hưu tù = kém, hưu tù hung môn hung cách Huyền Vũ = hàng giả/hỏng; thời sinh nhật cuối cùng có lợi, thời khắc nhật hoặc không vong/mộ tuyệt vô lợi, nhật sinh/khắc thời đều mua thành. Bán hàng: trực sử thừa kỳ môn cát cách sinh trực phù hoặc tỉ hòa = bán được, trực phù sinh trực sử hoặc tương khắc = bán không ra; nhật sinh thời người luyến hàng, thời sinh nhật hàng luyến người, nhật khắc thời thành giao chậm, thời khắc nhật bán nhanh; thời cung sinh Mậu/Sinh = lợi, hung thần hung cách xung khắc nhật = bồi vốn; cung 2, 8 không phản ngâm theo tỉ hòa, phản ngâm theo đối xung
+- QT12 (trang PDF 253): Bất động sản: Sinh nhà, Tử đất thừa tam kỳ cát cách = tốt, sinh trực phù lợi người mua; không cát cách sinh trực phù lợi người bán; tỉ hòa bình an; hưu tù hung thần hung cách khắc trực phù = mua rồi phá gia, trực phù sinh hai môn = vì nhà đất phá bại. Mở tiệm: Khai môn vượng tướng tam kỳ/cát tinh/cát cách/cát thần sinh nhật can = đại lợi, tỉ hòa thứ cát, Khai nhập mộ/không vong/phản ngâm = mở không thành hoặc đóng cửa, hung thần hung cách xung khắc nhật = phá hao; thời can khách hàng cát vượng sinh Khai = khách nhiều, ngược lại ít
+- QT13 (trang PDF 253–254): Hợp tác: thời thừa kỳ môn cát cách sinh nhật lợi ta, nhật sinh thời lợi đối phương, tỉ hòa công bằng, thời khắc nhật bất lợi ta, nhật khắc thời bất lợi đối phương; Sinh môn sinh ta cát khắc ta bất cát; hoặc địa bàn nhật can = ta, thiên bàn can thượng thừa = đối tác, tương khắc không thành. Vay tiền: trực phù sinh trực sử hoặc trực sử khắc trực phù = vay được, ngược lại không toại, một bên không vong không thành; theo phương hướng: địa bàn tinh sinh thiên bàn tinh = cho vay, tỉ hòa trì nghi, tương khắc không cho; can thiên bàn tinh nhập địa bàn mộ khố = chủ vật keo kiệt; phương vay không vong = người/tiền không có
+- QT14 (trang PDF 254–255): Cho vay: trực phù khắc Thiên Ất cát, Thiên Ất khắc trực phù hung, Thiên Ất sinh trực phù cát, trực phù sinh Thiên Ất hung; Sinh + Thiên Ất đồng khắc trực phù = tổn thất gần hết, đồng sinh = gốc lãi toàn hoàn, một sinh một khắc = không/trì hoàn; Thiên Ất hưu tù sinh trực phù vẫn vô lực hoàn. Đòi nợ: Thương khắc Thiên Ất = đòi thực tâm, Thiên Ất khắc Thương = tranh đấu; Thương + Thiên Ất đồng sinh trực phù = truy hồi toàn bộ, đồng khắc = không hoàn; Thương sinh trực phù khắc Thiên Ất = đòi được, ngược lại không; Thiên Ất vượng khắc Thương = có lực không hoàn, hưu tù sinh Thương = có tâm vô lực; Thiên Ất thừa Canh/Tân khắc trực phù hoặc trực phù khắc Thiên Ất thừa Đinh/Cảnh ở 4 cung = việc kinh quan; Mậu hội Khai nội bàn = hoàn nhanh; Thiên Ất thừa Thiên Bồng/Huyền Vũ khắc trực phù = cố ý không hoàn
+- QT15 (trang PDF 255–257): Ngũ Bất Ngộ Thời phủ quyết cả tam kỳ cát môn; thuê tọa địa kinh doanh xét Sinh môn nhà + Khai môn mặt bằng, hai dụng thần hung cách khắc nhật can thì thuê không thành, thuê cũng không kiếm tiền
+- QT16 (trang PDF 257–259): Khai môn Thanh Long Hợp Linh + Sinh môn vượng tỉ hòa nhật can = dự án bất động sản thành; chủ khách địa bàn nhật can là chủ, thiên bàn kỳ thượng thừa là khách, địa bàn kỳ chỉ phương vị đối tác, kỳ là văn thư nên lập hạng danh nghĩa khách; phục ngâm = sách hoạch từ lâu chưa tiến triển; ứng kỳ theo tháng đương lệnh phá tù của hung tinh và vượng suy hành cung vốn
+- QT17 (trang PDF 259–261): Sinh môn sinh Giáp Tý Mậu + tỉ hòa nhật can = hiệu ích tốt; thời can sinh nhật can dù không vong, điền thực càng hữu lực; Khai môn thụ khắc + Thái Bạch Nhập Võng/Huyền Vũ = rủi ro quản lý tham ô; niên can đồng cung nhật can = lãnh đạo ủng hộ, trực phù lâm nhật can = ngân hàng đỡ; địa bàn kỳ chỉ người ngoại thương, Kỷ+Đinh + Kinh môn/Bạch Hổ luận kiện tụng văn thư của đối tác
+- QT18 (trang PDF 261–263): Mua vị trí/mặt bằng lấy Khai môn dụng thần, bất động sản/lãi lấy Sinh môn, nhật khắc thời = chủ động cầu tài mua được; Giáp Tý Mậu cung số suy số tiền vốn, Mậu–Sinh tương sinh cát cách tài tinh vượng = hiệu quả tốt; Cảnh môn hợp đồng không vong = chưa ký, xung không thành thực = ứng kỳ ký; Sinh môn cung số chỉ tầng/vị trí
+- QT19 (trang PDF 263–264): Trực sử nhập mộ + dụng thần Khai môn cát môn khắc cung + thời can/văn thư Đinh kỳ không vong chồng nhau = dự án hợp vốn không thành; chủ khách địa bàn nhật can là chủ, thiên bàn can lâm trên là khách, Hình Cách Phản Danh + Đỗ môn/Đằng Xà = cục xấu hư trá
+- QT20 (trang PDF 264–266): Y dược lấy Thiên Tâm + Ất kỳ, Ất nhập mộ + Huyền Vũ = lừa đảo; Sinh môn không vong = không lãi; sao môn phục ngâm = đình trệ; nhật/thời đồng cung Thiên Võng Tứ Trương, nguyệt can bạn nhập mộ không vong = người chào mời mắc bẫy bạn
+- QT21 (trang PDF 266–267): Mở công ty lấy Khai môn, xe lấy Thương môn; Khai môn tuy gia Kinh nhưng cát tinh tam kỳ Thiên Độn, nhật can cung vượng khắc Khai cung, thời can sinh nhật can = thành dù Đỗ môn trở ngại; ứng kỳ theo vượng suy nguyệt lệnh hành cung dụng thần, kim tử tháng hỏa đợi kim vượng tháng thu
+- QT22 (trang PDF 267–270): Cho thuê nhật/thời can đồng cung tỷ hòa = giao dịch thành; ứng kỳ tiết khí làm vượng cung thời can/sự thể; Tử môn trực sử đo mở cửa hàng = đại hung, Khai môn khắc cả hai bên, Phục Cung/Thanh Long Nhập Thiên Lao/kích hình = người thuê lỗ kiện tụng; số tiền lấy số cung Sinh môn ngũ hành số và số cung thời can, hiệu chỉnh tình lý gần nhau
+- QT23 (trang PDF 270–272): Bán hàng phân chủ khách: chủ hàng là chủ, bên mua là khách, Canh+Bính khách đắc tài; Chân Trá cách Sinh môn + Đinh kỳ + Thái Âm luận bên mua giăng bẫy cầu tài; nhật can môn bách + Thiên Bồng vượng phá đại tài = tham lợi phá tài; ứng kỳ bị lừa khi trực phù/nhật can/Khai môn/hung tinh tuần không điền thực
+- QT24 (trang PDF 272–274): Đoán ý chưa nói bằng thời can sự thể + cung không vong + dụng thần công việc; Khai môn không vong + nhập mộ = nhà máy/cửa hàng tất phá bại, sợ nhất hai trạng thái này; Giáp Tý Mậu nhập mộ gặp Tử môn/Thiên Bồng = vốn tán, Mậu khắc Sinh môn + Sinh môn phá tài khắc cung người = cầu tài bất lợi; chủ khách thiên bàn khách động bị địa bàn chủ khắc = lợi tĩnh thủ bất lợi vọng động/từ chức
+- QT25 (trang PDF 274–277): Cảnh môn dụng thần tranh/văn vật, lục nghi thiên/địa bàn luận màu sắc; phục ngâm = cũ/lâu và nên mua vào thu liễm tiền tài; thời can sinh nhật can đo mua hàng hàng tốt xấu đều lợi; Sinh môn sinh nhật can + Huyền Vũ đầu cơ/Thiên Bồng lợi lớn = kiếm nhiều; số cung vốn/lợi nhuận suy giá mua/giá bán, thần sao đổi đơn vị nghìn/vạn
+- QT26 (trang PDF 277–280): Tiền đồ doanh nghiệp: Khai môn tuần không = nhà máy ngừng sản xuất; Giáp Tý Mậu gặp xung/không vong = thiếu vốn tài tán; thời can sản phẩm nhập mộ/kho = tồn đọng, Thiên Bồng/Đằng Xà = bán không thu vốn; Lục Hợp = đại lý, Cảnh + Đinh = quảng cáo, đối sách suy từ sinh khắc dụng thần–nhật can. Bán chịu/thoát hàng: trực phù + Giáp Tý Mậu là ta, Thiên Ất người nhận hàng, Lục Hợp môi giới, Thiên Ất thừa cát sinh trực phù hoặc tỉ hòa mới thoát được; Thiên Ất không sinh ta + Huyền Vũ + Đỗ môn + hung cách = lừa đảo ẩn nấp, Cảnh môn phiếu/văn thư Tước Đầu Giang khắc nhật can = hàng tiền một đi không về
+- QT27 (trang PDF 282): Vay vốn: trực phù là ngân hàng, trực sử là người vay; cung trực phù khắc cung trực sử thì ngân hàng không giải ngân
+- QT28 (trang PDF 282): Can giờ là sự thể; can giờ rơi cung gặp Tử môn thì việc đóng, không thành
+- QT29 (trang PDF 283): Mua bán trung gian: can ngày là mua, can giờ là bán, Lục Hợp là trung gian; cung giờ khắc cung ngày thì giao dịch không thành
+- QT30 (trang PDF 283): Thiên Bồng thủy thần lâm cung đối tác/hàng hóa thì phía đó có thủy tai, thiếu hàng
+- QT31 (trang PDF 283): Cung người cầu được cách Canh gia Mậu thì đổi địa bàn/đối tác vẫn làm được
+- QT32 (trang PDF 285–287): Tranh giải chủ–khách: thiên bàn là khách, địa bàn là chủ; thiên bàn khắc địa bàn tài và dụng thần giải thừa trực phù thì khách thắng
+- QT33 (trang PDF 285–287): Giờ dương lợi khách, giờ âm lợi chủ; phục ngâm lợi chủ bất lợi khách, phản ngâm lợi khách
+- QT34 (trang PDF 285–287): Tổ chức/đặt giải nhập mộ, hung cách (Mộ Thần Bất Minh, Địa Hình Huyền Vũ, Hỏa Bội Nhập Hình), thừa Huyền Vũ, nguyệt phá thì phá tài, dễ mất giải
+- QT35 (trang PDF 288): Đòi nợ: Thương môn là người đòi, Thiên Ất là người nợ; người đòi sinh trực phù và khắc người nợ thì có thu
+- QT36 (trang PDF 289–290): Người nợ phục ngâm là ẩn trốn, ở ngoại bàn thừa Cửu Thiên là trốn xa; người đòi bị cung người nợ khắc thì đi không
+- QT37 (trang PDF 291, 293, 296, 301): Người đi lấy cung can ngày, đích lấy cung phương vị; phương sinh/tỷ hòa cung người đi thì thuận, khắc/xung kèm hung môn hung cách thì đại hung
+- QT38 (trang PDF 291, 302): Phương đi là không vong của can giờ hoặc mộ địa của can ngày thì bất lợi; can ngày/niên mệnh hình, mộ, không vong ở cung phương đi cũng bất lợi
+- QT39 (trang PDF 291, 294, 296, 302): Đi xe: Cảnh môn là đường, Thương môn là xe
+- QT40 (trang PDF 291): Đi thuyền: Hưu môn là thủy lộ, Thương môn là thuyền
+- QT41 (trang PDF 291, 293, 303–305): Đi máy bay: Cửu Thiên là hàng tuyến, Khai môn là máy bay; hai cung sinh cung người đi thì an toàn
+- QT42 (trang PDF 292, 303): Can ngày, can giờ cùng nội bàn hành kỳ gần, cùng ngoại bàn xa, một trong một ngoài cũng xa
+- QT43 (trang PDF 292): Kỳ về hành nhân theo Canh cách: ngày âm can trên Canh, ngày dương can dưới Canh; niên/nguyệt/nhật/thời cách ứng kỳ tương ứng
+- QT44 (trang PDF 292): Thiên Bồng đại biểu hành nhân ngoài nghìn dặm, Thiên Nhuế trong nghìn dặm; can giờ lâm hai tinh thì về được, can giờ là kỳ về
+- QT45 (trang PDF 292–293, 303–304): Giờ khởi hành định trước thì lập cục theo giờ đó; can giờ khắc can ngày là Ngũ Bất Ngộ Thời, dùng việc không cát
+- QT46 (trang PDF 296): Đường về xem cung đối xung/phản ngâm của cung đi; cung về không vong, hung cách, Tử môn Bạch Hổ khắc thì đường về sự cố
+- QT47 (trang PDF 298, 303–304): An toàn đường đi và thành bại việc ở đích luận riêng: Khai môn chủ công việc phục ngâm khắc can ngày thì việc không thuận dù đường an toàn
+- QT48 (trang PDF 294, 301–302): Dụng thần nhập mộ không vong kèm hung cách (Long Đào Tẩu, Võng Cái Thiên Lao, Lục Nghi Kích Hình) và phương đi hung thì nên hủy/hoãn chuyến
+- QT49 (trang PDF 306, 311): Chọn dụng thần theo mốc lập cục và quan hệ: giờ mất tích lấy nhật can; giờ hỏi thì cha mẹ hỏi con lấy thời can, cùng lứa lấy nguyệt can, người già lấy niên can; giờ hỏi là cục chính vì giờ mất tích hay không chuẩn
+- QT50 (trang PDF 306, 324): Luôn kiêm xem niên mệnh (can năm sinh) làm dụng thần phụ; việc lớn, sống chết thì bắt buộc
+- QT51 (trang PDF 306): Hướng phân tầng: Lục Hợp = hướng bắt đầu, trực phù/trực sử = điểm dừng giữa chừng, dụng thần/niên mệnh = hướng cuối tìm thấy
+- QT52 (trang PDF 306): Người cố ý trốn xem cung Đỗ môn làm hướng ẩn náu; phản ngâm hoặc dụng thần không vong thì cung đối xung có thể là hướng thật
+- QT53 (trang PDF 306): Nội/ngoại bàn định gần xa, đảo theo độn: dương độn cung 1,8,3,4 nội gần, 9,2,7,6 ngoại xa; âm độn ngược lại
+- QT54 (trang PDF 306): An nguy cát: dụng thần vượng tướng gặp tam kỳ, cát môn/cách/thần/tinh; được cung thái tuế, nguyệt, nhật, thời can sinh thì có người giúp
+- QT55 (trang PDF 306): An nguy hung: dụng thần hưu tù vô lực gặp hung tinh/thần/môn/cách, hoặc nhập mộ, không vong, lục nghi kích hình thì không cát đến đại hung
+- QT56 (trang PDF 307): Nhật–thời đồng cung hoặc thời can sinh nhật can dễ tìm/tự về; nhật sinh thời, nhật khắc thời, thời khắc nhật khó về
+- QT57 (trang PDF 307): Nghịch lý môn: dụng thần vượng lâm Khai/Hưu/Sinh/Đỗ khó tìm, không nhớ về; hưu tù lâm Thương/Cảnh/Tử/Kinh có tin, dễ về
+- QT58 (trang PDF 307): Tượng bát thần: Cửu Địa/Thái Âm có người chứa chấp; Cửu Thiên đi xa; Huyền Vũ bị lừa/đưa đi; Đằng Xà bị kiểm tra giam giữ; Bạch Hổ hình thương; trực phù/Lục Hợp an toàn
+- QT59 (trang PDF 307): Phục ngâm người khó về, chậm; phản ngâm người tất về, nhanh
+- QT60 (trang PDF 307): Ứng kỳ theo dụng thần + trực phù: không vong thì điền không/xung thực ứng; gặp xung lấy hợp, gặp hợp lấy xung
+- QT61 (trang PDF 307): Ứng kỳ theo Canh cách: niên/nguyệt/nhật/thời cách ứng trong năm/tháng/ngày/giờ; ngày âm xem can trên Canh, ngày dương can dưới Canh (hoặc theo âm/dương tinh thời can)
+- QT62 (trang PDF 307, 312–316, 322–324): Ứng kỳ theo mã tinh động/bị xung động; trước khi kết hung phải phân biệt mộ/khố và cân vượng tù nguyệt lệnh (kể cả ngày đương lệnh trong tháng), xung phá mộ, cát tinh hưu tù không cứu, hung bị khắc thì không dậy
+- QT63 (trang PDF 326): Nhật can = chủ mất, thời can = tiền vật mất; nhật thời đồng cung thì không mất, tìm được
+- QT64 (trang PDF 326): Cung thời can vượng tướng sinh cung nhật can, hoặc phản ngâm, chủ tìm về; thời can không vong, mộ, tuyệt khó tìm về
+- QT65 (trang PDF 326): Nơi mất theo nội/ngoại bàn: cùng nội trong nhà/gần, cùng ngoại bên ngoài/xa, nhật nội thời ngoại bên ngoài, thời nội nhật ngoại trong nhà
+- QT66 (trang PDF 326): Thời can lâm Huyền Vũ có thể bị trộm hoặc tự quên; cung thời can bị cung Huyền Vũ/Thiên Bồng khắc có thể bị trộm
+- QT67 (trang PDF 326): Nhận diện người trộm qua Huyền Vũ: thừa dương tinh nam, âm tinh nữ; vượng tướng có khí thanh tráng niên, hưu tù vô khí người già
+- QT68 (trang PDF 326): Ứng kỳ: ngày/giờ thời can sinh nhật can; Canh cách âm can tìm can trên Canh, dương can tìm can dưới Canh
+- QT69 (trang PDF 326): Ứng kỳ theo khố/không: nhập khố lấy ngày/giờ xung xuất, tuần không lấy điền thực/xuất không
+- QT70 (trang PDF 327–340): Tượng chuyên biệt chồng lên thời can: Cảnh môn văn thư/CMND/điện thông tin/đường, Đinh kỳ tài liệu/tin tức, Giáp Tý Mậu tiền, Thương môn xe
+- QT71 (trang PDF 333, 338): Địa bàn chỉ nơi gốc/ban đầu, thiên bàn chỉ nơi hiện tại; phi cung cách chủ vật bị dời chỗ, dưới lâm nhật can + Đằng Xà là bản nhân dời rồi quên
+- QT72 (trang PDF 326, 328–329, 338–340): Phục ngâm vật bất động, chưa rời chỗ cũ; phản ngâm nhanh, thành bại dễ phân, chủ tìm về
+- QT73 (trang PDF 331–335, 340): Huyền Vũ/Thiên Bồng không vong hoặc không khắc cung thời can thì không bị trộm; Huyền Vũ khắc môn vật và thời can sinh Huyền Vũ thì rõ bị trộm
+- QT74 (trang PDF 327–338): Ghép tượng cung–môn–tinh–can thiên/địa bàn để đoán vật chứa, chất liệu, màu, số lượng; số cung/số môn quy số ngày, giờ, người
+- QT75 (trang PDF 340): Phá án: Bạch Hổ và trực sử môn là hình cảnh/người bắt trộm, sinh khắc với Huyền Vũ định phá được hay không
+- QT76 (trang PDF 330–331): Cung khách ngồi và tượng tinh/môn có thể đoán loại việc khi khách chưa nói; trong giao dịch thời can là đối phương, vật có thể còn ở chỗ đối phương
+- QT77 (trang PDF 341): Chọn dụng thần theo loại tội: Huyền Vũ cho trộm cắp/tội nhẹ, Thiên Bồng cho cướp/giết/tội lớn; lục nghi Tân (Giáp Ngọ Tân) phụ trợ chỉ tội nhân
+- QT78 (trang PDF 341): Đọc đặc điểm người gây án từ cung dụng thần vượng/suy kết hợp sao, môn, thần, tam kỳ lục nghi cùng lâm
+- QT79 (trang PDF 341): Suy thủ đoạn/công cụ từ tượng lâm hoặc sinh dụng thần
+- QT80 (trang PDF 341): Nội/ngoại bàn và phục ngâm/phản ngâm phân người trong/ngoài
+- QT81 (trang PDF 342): Hướng ẩn náu lấy cung Đỗ môn, kẻ trốn lấy Lục Hợp; xa gần theo nội/ngoại bàn và số cung Đỗ môn
+- QT82 (trang PDF 342): Thi thể vô danh lấy Tử môn đại diện, động cơ theo can/thần lâm Tử môn
+- QT83 (trang PDF 342): Phía phá án là Thương môn, Bạch Hổ, Canh, trực sử môn; so vượng suy và xung khắc với cung tội phạm
+- QT84 (trang PDF 342): Phục ngâm khó phá, phản ngâm phá được hoặc gây án lại thì phá; có Canh cách phá được, không cách khó phá
+- QT85 (trang PDF 342): Thời gian phá án theo loại Canh cách
+- QT86 (trang PDF 342): Thời điểm cụ thể bổ sung can trên/dưới Canh và các động tượng khác
+- QT87 (trang PDF 349–352): Trong cục phát án, can ngày đại diện người gây án, can giờ đại diện việc, đối chiếu chéo dụng thần chính
+- QT88 (trang PDF 343–353): Số cung, số ngũ hành, số môn/sao dùng suy số người, tuổi, chiều cao, số tiền, khoảng cách
+- QT89 (trang PDF 351–354): Định cục theo sách bổ pháp, tiết khí nào dùng cục tiết khí đó, được tác giả đề xướng hơn trí nhuận siêu thần
+- QT90 (trang PDF 342, 353–356): Giới hạn ứng dụng: chỉ tham khảo cho điều tra, không thay điều tra/chứng cứ, không làm căn cứ phá án
+- QT91 (trang PDF 357): Gán dụng thần tố tụng: trực phù nguyên cáo, Thiên Ất bị cáo, Khai môn pháp quan, Lục Hợp nhân chứng/chứng cứ, Cảnh môn đơn kiện, Đinh kỳ giấy triệu tập, Kinh môn luật sư
+- QT92 (trang PDF 357): Thắng thua theo vượng suy và khắc giữa cung trực phù với cung Thiên Ất
+- QT93 (trang PDF 357): Hòa giải theo tỉ hòa và hướng sinh giữa hai cung đương sự
+- QT94 (trang PDF 357): Pháp quan đọc từ cung Khai môn so với hai cung đương sự
+- QT95 (trang PDF 357): Đơn kiện thụ lý hay không đọc từ Cảnh môn và quan hệ với Khai môn
+- QT96 (trang PDF 357): Chứng cứ đủ hay không đọc từ cung Lục Hợp
+- QT97 (trang PDF 358): Nguy cơ phán hình đọc từ Giáp Ngọ Tân lâm Nhâm/Quý hay tam kỳ, kết hợp Khai môn
+- QT98 (trang PDF 358): Thân thuộc/người bị giam cầu đoán lấy can ngày/lục thân, đọc can dưới cung dụng thần
