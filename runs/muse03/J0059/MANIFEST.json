@@ -1,0 +1,67 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0059",
+  "alias": "muse03",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T08:26:10Z",
+  "finished_at": "2026-12-15T08:30:20Z",
+  "inputs": [
+    {
+      "name": "khung TUA_PHAP+THUC_CHIEN",
+      "source": "muse-inbox @ bec5e31"
+    },
+    {
+      "name": "ca J0012/J0013/J0020",
+      "source": "runs muse03/J0012,J0020 muse02/J0013"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 34820,
+      "sha256": "914d72e217073828d940fe087695fe38115fecc7bab9205fa92cd4eddc871bc7"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 46692,
+      "sha256": "5415ad6863682b5174e06e81bc9a4e71a21d8825581be13d6f144d2fdfbba2f1"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 90,
+      "sha256": "7aee90ae6ee6d139a42c2f191fd122882a91b0cfaaa5faa6d4fbe414965e0619"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 45,
+      "sha256": "a3d3b08cbc47de9dc0a88b37bb9845d58a40d9f6348950e2e1bb3a9720e8eb06"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 135,
+      "sha256": "9ad1b17acd1427f2ed004173a9f1f2f6b497177b57cb03e65ed947c9cf2731e9"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 182,
+      "sha256": "f3deca62e5e88cda2bc8c69b53b69b893104bb2fad270df96734971afeaa8b9a"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 19780,
+      "sha256": "c6eb2243d2d4c41b402b47150ad0eeeae99b743e39e6a0452f3eb1d49ea41f88"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 41322,
+      "sha256": "a876b272af33d3dcaf2f1efdfa7e05648ab16d03cf76e593ec30cc278fc22727"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 128,
+      "sha256": "c188bcf2a365753d17e46ceac4d092b7c3fbfa7dfa7cb2e827ae0fe15436802d"
+    }
+  ],
+  "notes": "Nine graha, real cases separated from model conditions."
+}
