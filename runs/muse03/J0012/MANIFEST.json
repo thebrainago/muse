@@ -1,0 +1,105 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0012",
+  "alias": "muse03",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:00:45Z",
+  "finished_at": "2026-12-15T08:03:12Z",
+  "inputs": [
+    {
+      "name": "Timing Events Through Vimshottari Dasha - K.N. Rao",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-vimshottari-dasha-kn-rao @ bec5e31",
+      "sha256": "5928562f9fd1f16e6d393be9d75c4173cf601679c7e7456423bf2a07bf9ebdc4",
+      "pages": "1-97"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 6799,
+      "sha256": "ed7682000a4361064de794f7619dbd4aad2290039eccdd276985a61bcb073056"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 9167,
+      "sha256": "8f02014b402ef8af9980d4c009c94ad06e182a60cdb387f5baa71f0768a289b6"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 199,
+      "sha256": "f35dbfbf0b7dc1a0d5f744fc043e0976a2286ba35fe09cfcf4ba342524d43585"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 464,
+      "sha256": "e6518cf7c4b34c067d3fc985b7f335f6c4affefbfcd6b8b68459b434da5fdeb0"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 562,
+      "sha256": "3311a0c668e39dd8dd42acc0b78e2ed265975ca0cd98ccd46bc2abd9968b4214"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 6862,
+      "sha256": "1e9d53d6cb505e257005a3d6206615903f10309c5186c452a28ecc6cb01b536e"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 433,
+      "sha256": "7fc505ce7465e3752f5ca2ca9b43831790f32dbdab49dd7b538660149837b084"
+    },
+    {
+      "path": "notes/01_mo_dau_va_phuong_phap_hoc.md",
+      "bytes": 7795,
+      "sha256": "be6263f6f9edb71fbfb75fbbaf9b51bf052aa15d5f45ff3843f419f4a4622013"
+    },
+    {
+      "path": "notes/02_ba_bang_tri_nho.md",
+      "bytes": 7357,
+      "sha256": "4e8dc1ca13942f38900da8f063c77487b99795691284d53a335fa71072ee3ed6"
+    },
+    {
+      "path": "notes/03_vi_du_tu_van_va_checklist.md",
+      "bytes": 13350,
+      "sha256": "bce68a03a34cb4556ac9c0474a606115bbff596ea9d8f0e624060f90f0f06e9b"
+    },
+    {
+      "path": "notes/04_nghe_nghiep_va_dinh_thoi.md",
+      "bytes": 9633,
+      "sha256": "c171d69ef4b72c717d35af76c19ae2e2f06df0f3df36413c1084bebf0b7cf59d"
+    },
+    {
+      "path": "notes/05_crfd_va_vi_du_dien_giai.md",
+      "bytes": 7300,
+      "sha256": "b070a49e34a0dbc5c93c7611b8ccd60ddb786013762a4d07b5a59dc8d935af04"
+    },
+    {
+      "path": "notes/06_ayanamsha_va_tong_ket.md",
+      "bytes": 6146,
+      "sha256": "80fa51c67f6b3a2c2f6e7dc55c1a56450f8a467873df62210fba804ea2c5558c"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 18247,
+      "sha256": "206d10bd058addd055f7acb13a40f08b56b7a971501ebdf17758988d4771a3b1"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 5711,
+      "sha256": "1677a72bd4c2fab704fd095a3a0d1a0999d81e56404cec55d5457d086aea62ea"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 20713,
+      "sha256": "be054ae1468cb5ba69ec8ead1e0c65897857da802e6a716cb62a7341baf8cd61"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 6281,
+      "sha256": "cadccf09f43cc4cd6d9258dd230f2147cb2472cc6dccf3f502770da200d9f577"
+    }
+  ],
+  "notes": "Stage A QT1-QT64 + Stage B + variant table + practical section."
+}
