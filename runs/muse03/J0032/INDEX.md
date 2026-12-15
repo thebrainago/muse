@@ -1,0 +1,135 @@
+# INDEX — J0032 (muse03)
+
+Kỳ Môn Chỉ Quy phần 2/3 PDF121–240. Stage A QT1–QT108 + Stage B + thực chiến.
+
+## Stage A
+- [01_bang_cuc_duong_am_9_8.md](notes/01_bang_cuc_duong_am_9_8.md)
+- [02_bang_cuc_am_8_5.md](notes/02_bang_cuc_am_8_5.md)
+- [03_bang_cuc_am_4_1.md](notes/03_bang_cuc_am_4_1.md)
+- [04_quyen32_huyen_co_phu.md](notes/04_quyen32_huyen_co_phu.md)
+- [05_quyen33_trung_thien.md](notes/05_quyen33_trung_thien.md)
+- [06_quyen34_ha_thien.md](notes/06_quyen34_ha_thien.md)
+- [07_quyen35_dien_quai.md](notes/07_quyen35_dien_quai.md)
+- [08_quyen36_37_quan_su.md](notes/08_quyen36_37_quan_su.md)
+- [09_bat_mon_phi_gia.md](notes/09_bat_mon_phi_gia.md)
+
+## Stage B
+- synthesis/TONG_HOP.md
+- synthesis/DOI_CHIEU.md
+- synthesis/MAU_THUAN.md
+- synthesis/VI_DU_THUC_TE.md
+
+## Thực chiến
+- BANG_BIEN_THE.md
+- THUC_CHIEN.md
+
+## QT1–QT108
+
+- QT1 (PDF 121–140): Bảng cục tra sẵn thay tự an bàn: tra cục số → cặp ngày → giờ
+- QT2 (PDF 124): Dương cửu cục dùng Đại hàn trung, Xuân phân trung, Vũ thủy thượng, Mang chủng hạ
+- QT3 (PDF 130): Âm cửu cục dùng Hạ chí thượng, Bạch lộ thượng, Hàn lộ trung, Lập đông trung
+- QT4 (PDF 136): Âm bát cục dùng Lập thu hạ, Tiểu thử thượng, Sương giáng trung, Tiểu tuyết trung
+- QT5 (PDF 125–129, 131–135): Cặp can ngày cách 5 (Giáp/Kỷ... Mậu/Quý) dùng chung trang 12 cục
+- QT6 (PDF 125–129): Năm trang × 12 giờ = 60 cục phủ vòng giờ của một cục số
+- QT7 (PDF 121–123, 125–129): Giờ khởi đầu trang dịch theo can ngày, chỉ Giáp/Kỷ bắt đầu Giáp Tý
+- QT8 (PDF 121–140): Địa bàn can/môn cố định theo cục số, thiên bàn xoay theo giờ
+- QT9 (PDF 121, 125, 137): Chữ 使 cạnh môn đánh dấu trực sử; sao cùng 符 là trực phù tinh
+- QT10 (PDF 121–140): Trung cung ghi 中 + thiên cầm, không môn riêng, ký gửi cung khác
+- QT11 (PDF 131–140): Bát thần viết tắt âm độn khác dương độn (bạch hổ/huyền vũ thay câu trần/chu tước)
+- QT12 (PDF 125, 131, 137): Cùng giờ Giáp Tý khác cục số cho trực phù/trực sử khác nhau
+- QT13 (PDF 142): Âm thất cục: Đại thử thượng, Thu phân thượng, Xử thử hạ, Đại tuyết trung
+- QT14 (PDF 148): Âm lục cục: Hạ chí hạ, Bạch lộ hạ, Hàn lộ thượng, Lập đông thượng
+- QT15 (PDF 154): Âm ngũ cục: Lập thu trung, Tiểu thử hạ, Sương giáng thượng, Tiểu tuyết thượng
+- QT16 (PDF 160): Âm tứ cục: Đại thử hạ, Thu phân hạ, Xử thử trung, Đại tuyết thượng
+- QT17 (PDF 141–159): Cặp can ngày hợp dùng chung trang 12 giờ
+- QT18 (PDF 143–159): Giờ Tý khởi can theo ngũ thử độn từ can ngày
+- QT19 (PDF 141–159): Địa bàn cố định theo cục số, bố can nghịch hành âm độn
+- QT20 (PDF 141): Địa bàn Âm bát: Khảm Bính, Càn Canh, Cấn Mậu
+- QT21 (PDF 143–147): Địa bàn Âm thất: Khảm Đinh, Càn Kỷ, Cấn Ất
+- QT22 (PDF 149–153): Địa bàn Âm lục: Khảm Quý, Càn Mậu, Cấn Bính
+- QT23 (PDF 155–159): Địa bàn Âm ngũ: Khảm Nhâm, Càn Ất, Cấn Đinh
+- QT24 (PDF 141–159): Thiên bàn xoay theo giờ, địa bàn không đổi; 使 đánh dấu trực sử
+- QT25 (PDF 166): Âm tam cục: Hạ chí trung, Bạch lộ trung, Lập đông hạ, Hàn lộ hạ
+- QT26 (PDF 172): Âm nhị cục: Lập thu thượng, Tiểu thử trung, Sương giáng hạ, Tiểu tuyết hạ
+- QT27 (PDF 178): Âm nhất cục: Xử thử thượng, Đại tuyết hạ, Đại thử trung, Thu phân trung
+- QT28 (PDF 161–183): Cục âm xếp giảm dần 4→3→2→1, ngày Giáp/Kỷ → Mậu/Quý
+- QT29 (PDF 161–183): Cặp can ngày hợp chung trang 12 cục
+- QT30 (PDF 161–183): Giờ Tý khởi can theo can ngày, 12 giờ liên tục tới Hợi
+- QT31 (PDF 161–183): Mỗi cục giờ cửu cung lập sẵn, tra thẳng không tự phi tinh/môn
+- QT32 (PDF 161–183): Môn gốc đáy ô cố định theo cung Lạc Thư
+- QT33 (PDF 181): Chữ 使 đánh dấu trực sử, vị trí đổi theo giờ
+- QT34 (PDF 161–183): Trung cung ghi 中 + thiên cầm, ký gửi, không môn riêng
+- QT35 (PDF 181–183): Địa bàn Âm nhất cố định: Khảm Mậu, Càn Nhâm, Cấn Canh
+- QT36 (PDF 181–183): Thiên bàn xoay, địa bàn không đổi trong cùng cục số
+- QT37 (PDF 194): Tra theo Trực Sử môn hội bát tướng, lấy thiên bàn không dùng địa bàn
+- QT38 (PDF 184–194): Thần là biến số chính, cửa là biến số phụ; cùng cửa đổi thần kết luận đổi
+- QT39 (PDF 184–194): Có kỳ thường lật kết luận mưa nắng và tiến thủ; không kỳ giữ hung
+- QT40 (PDF 194): Cách cục kỳ nghi hung phủ quyết thần–môn và kỳ
+- QT41 (PDF 184–185): Trực Phù hội cát môn chủ tiến nhanh, hội hung môn vẫn phải phòng phục/nội biến
+- QT42 (PDF 185–186): Đằng Xà chủ hư kinh, phục, quái dị; tiến thường thương, hợp giảng hòa/phòng thủ
+- QT43 (PDF 186–188): Thái Âm chủ âm mưu, văn sĩ, người nữ; lợi thủ, đợi kỳ, kỵ khinh tiến
+- QT44 (PDF 188–189): Lục Hợp chủ hòa hợp và người đến; hợp giảng hòa, chiêu người, kỵ tranh quyền nội bộ
+- QT45 (PDF 189–190): Bạch Hổ chủ thương tổn tranh đấu; lợi sát phạt có kỷ luật, kỵ thả tội và khinh tiến
+- QT46 (PDF 190–191): Huyền Vũ chủ ám muội, trộm, nước; lợi ẩn, dẫn đường, thủy lộ, kỵ sơn cốc và khinh tiến
+- QT47 (PDF 191–194): Cửu Địa chủ ẩn phục thủ, nước ngập, chậm; Cửu Thiên chủ cao xa xuất kích phong thưởng
+- QT48 (PDF 184–194): Truy bắt luận độc lập theo nơi ẩn, người báo tin, ngày can chi; không suy từ thắng bại quân sự
+- QT49 (PDF 195): Môn khí quyết tiến thủ nền: Sinh/Khai/Cảnh động, Hưu/Đỗ/Tử/Kinh dừng hoặc thủ
+- QT50 (PDF 195): Thiên Ất phi cung Giáp bị Canh khắc không tiến, lục nghi hợp cứu
+- QT51 (PDF 195): Huỳnh nhập bạch lợi chủ gấp tiến; bạch nhập huỳnh phòng bị không tiên xuất
+- QT52 (PDF 195, 198): Thanh Long đào tẩu bất lợi khách và chủ đại bại; Bạch Hổ xương cuồng lợi khách, mức hại tùy môn hội
+- QT53 (PDF 195, 199): Đại cách Canh Quý, hình cách Canh Kỷ, tiểu cách Canh Nhâm đều trở cách thương tàn
+- QT54 (PDF 195–196): Phi can tránh hỏa thoái thủ; phục can dời phương Bính Đinh, không ngồi yên cung Trực Phù
+- QT55 (PDF 195–196, 199): Chu Tước đầu giang Bính Nhâm không cứu dù cát môn; Đinh Quý luận chủ thắng khách bại tiên phát
+- QT56 (PDF 196): Lục nghi kích hình cực hung không cử động, tránh phương hình chọn phương cát
+- QT57 (PDF 196, 200): Tam kỳ nhập mộ bế tắc phản hung; chồng ngày giờ nhập mộ đại bại
+- QT58 (PDF 196, 199–200): Ngũ bất ngộ thời can khắc nhật can hạ phạm thượng; cách bội Canh gia Bính mọi việc đảo loạn
+- QT59 (PDF 196, 200): Dương thời thiên bàn lợi khách tiên, âm thời địa bàn lợi chủ hậu; nguy cấp dùng tam thắng
+- QT60 (PDF 200–201): Phiên biến dương tướng âm thần cộng dư khí quyết cát hung cuối; hai lớp hợp cát mới toàn cát
+- QT61 (PDF 202): Định thời nới lỏng: chính thời hoặc tùy lấy một thời, tĩnh tâm, không cầu kỳ lạ
+- QT62 (PDF 202–203): Khắc ứng can theo ngũ hành hình màu; thời can thêm loại vật cụ thể
+- QT63 (PDF 203–204): Khắc ứng cửu tinh chủ màu, bát tướng chủ loại vật, bát môn chủ hình trạng
+- QT64 (PDF 203–204): Cách cục đổi trạng vật: kích hình tàn khuyết, nhập mộ ám muội, hồi thủ tiền tiến, điệt huyệt văn thư
+- QT65 (PDF 204): Niên mệnh hai cách lấy: cung niên can chi giờ sinh, hoặc chính thời trực phù bản thân trực sử lập nghiệp
+- QT66 (PDF 204): Lục thân gán theo sinh khắc can với bản mệnh
+- QT67 (PDF 204–206): Tám môn × sáu thuộc: tính môn chủ đạo biến theo thuộc, không đọc nhãn cát hung cố định
+- QT68 (PDF 206–207): Bát tướng định tính tình mệnh; Trực Phù cát, Thái Âm cát, còn lại tùy cung thuộc đổi nghĩa
+- QT69 (PDF 206–207): Thập can bách chế luận suy vượng tương đối, không kết hung tuyệt đối khi bị khắc
+- QT70 (PDF 207): Cách hung gặp tật ách cung có thể đảo thành vô bệnh; tam độn cát gặp bản mệnh lại không cát
+- QT71 (PDF 207–208): Phối trọng quái phù sử, thế mệnh ứng thân, đại vận quỹ số mỗi hào mười năm
+- QT72 (PDF 208–210): Trạch nhật tránh hình xung tự hình, ngũ hoàng, phạm thái tuế tang môn tuế phá bạch hổ
+- QT73 (PDF 211): Chọn pháp diễn quái theo loại việc: phù sử quái cho việc tĩnh có đối tượng đối ứng, môn phương quái cho ứng tượng theo phương
+- QT74 (PDF 211): Phù sử quái lấy cung địa bàn trực phù làm nội quái, cung thiên bàn trực sử làm ngoại quái
+- QT75 (PDF 211): Môn phương quái lấy bát phương làm ngoại quái, bát môn phi lâm làm nội quái; tám quẻ chỉ dùng một
+- QT76 (PDF 211–212): Ứng kỳ định từ thế hào bị phá, không, tuyệt và hào phục được đề khởi hoặc xung khởi
+- QT77 (PDF 212): Thế là khách, ứng là chủ; sinh khắc thế ứng quyết lợi khách hay lợi chủ
+- QT78 (PDF 212): Thế hoặc ứng không vong thì phía đó không tiến; vượng suy thế ứng cho mạnh yếu hai phía
+- QT79 (PDF 212): Trận thế luận theo ngũ hành hai phía, hào khắc đối phương và nhật nguyệt trợ phía nào
+- QT80 (PDF 212–213): Khắc ứng lục thân và lục thần cho loại người, vật và tính chất việc
+- QT81 (PDF 213–214): Khắc ứng bát quái và địa chi cho nơi, vật, người; địa chi đổi nghĩa theo thừa thần
+- QT82 (PDF 214): Bát môn chủ sự: mỗi môn có việc nên và không nên; môn sợ bách chế
+- QT83 (PDF 214–215): Cửu tinh chủ sự kèm chủ khách theo tháng và cung gia
+- QT84 (PDF 215–219): Loại thần quái, tinh, thần, can, chi cho hình, sắc, vị, bệnh, tính người và việc
+- QT85 (PDF 220): Chủ khách trong cục: bản cung là chủ, tinh môn là khách; sinh khắc cung với tinh môn quyết lợi phía nào
+- QT86 (PDF 220): Phương xuất binh theo kỳ môn hội hợp, trực phù dưới hoặc Sinh môn hợp tam kỳ hai bàn
+- QT87 (PDF 220): Bối kích, cô hư, hùng thư là các cặp phương vị đối ứng để chọn hướng
+- QT88 (PDF 221): Đình đình bạch gian, du đô lỗ đô, tam thắng, ngũ bất kích, xu tam tị ngũ, thiên mã là danh mục phương vị tra cứu
+- QT89 (PDF 222): Vượng tướng hưu tù theo mùa và hành; thiên mục địa nhĩ tra theo tuần Giáp
+- QT90 (PDF 222–223): Thái tuế, nguyệt kiến, thái âm, thái tướng quân, ngũ tướng phương, thiên cương thời định phương tránh hoặc hướng
+- QT91 (PDF 224–226): An doanh phân vị theo lục giáp lục nghi và chọn đất tránh hiểm địa
+- QT92 (PDF 226–227): Hành quân chọn đất theo binh chủng và hai mươi mốt dạng địa hình Thiên
+- QT93 (PDF 223, 227): Xem gió, ác phong và hồi chỉ ác phong
+- QT94 (PDF 228–229): Tuyển tướng bằng bát trưng, giáo binh cấp số nhân, phân hợp binh lực
+- QT95 (PDF 230–231): Thiên Cương sở chỉ mười hai vị định công thủ theo ca quyết
+- QT96 (PDF 231–232): Mê lộ, tìm nước, bốc loa, mật phỏng, độ hà, kiếp lương mịch thủy
+- QT97 (PDF 232–233): Xem sứ địch hư thực, đột vi, sát tặc sở tại, trừu quân tị khấu, phục nặc tàng hình
+- QT98 (PDF 233–234): Bảng thiên nguyệt tướng, địa nguyệt tướng, thiên khí tướng, địa khí tướng và đồ thập nhị chi thần tướng
+- QT99 (PDF 235–240): Môn phi gia luận ba lớp: môn cung sinh khắc, thượng hạ kỳ nghi sinh khắc hợp, cát hung cách và phục phản ngâm
+- QT100 (PDF 235): Hưu môn Khảm thủy bản chất quảng, nhuận vật, việc chậm quanh co
+- QT101 (PDF 235–236): Hưu gia chín cung theo sinh khắc môn cung và thượng hạ can
+- QT102 (PDF 236): Tử môn Khôn thổ bản chất chung, sinh vật mà cục bất định
+- QT103 (PDF 236–237): Tử gia chín cung theo sinh khắc và phục phản ngâm
+- QT104 (PDF 237): Thương môn Chấn mộc bản chất tổn, động chấn
+- QT105 (PDF 237–238): Thương gia chín cung theo sinh khắc môn cung và thượng hạ kỳ nghi
+- QT106 (PDF 238): Đỗ môn Tốn mộc bản chất tuyệt, thu liễm ẩn phục
+- QT107 (PDF 238–239): Đỗ gia chín cung và Ngũ Hoàng trung cung
+- QT108 (PDF 239–240): Khai môn Càn kim bản chất tịch, bế lại mở; Khai gia chín cung theo sinh khắc và phục phản ngâm
