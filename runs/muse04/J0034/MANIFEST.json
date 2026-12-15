@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0034",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T16:22:15Z",
+  "finished_at": "2026-12-15T16:26:26Z",
+  "inputs": [
+    {
+      "name": "Brihat Jataka Varaha Mihira, dich N. Chidambaram Iyer 1885",
+      "source": "muse-inbox books/chiem-tinh-brihat-jataka-chidambaram-iyer/ @ 442fa19cf31bd2099619b15ec114e5eb713450ee",
+      "sha256": "e2563ce74025df7fc92360f4399cc2f93040a2b88af590b60043c2aebd875971",
+      "pages": "PDF 1-120"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 19993,
+      "sha256": "64b0ca7b787cf7608d29859b571f0c1c426d0a598864728e0a1601c4c8c62c06"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 494,
+      "sha256": "171e3020e5289fe177e57d42cb41c81038a7e8e9d80ae2a881940f6da65ca946"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 90,
+      "sha256": "080de8ae54177eced2ae0b4d8c127dd33d44ec74f0f6c5b3a4d0b83a9c9cb244"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 168,
+      "sha256": "6577384af814f225ca627d1a46d62bbc5c9030c94e9abecabd54e2da879c3404"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 513,
+      "sha256": "05a280490d9dbc04ee547ddc0836909097dc9e53fc4533f542b2b6a9d2977c07"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 19919,
+      "sha256": "074d32ec032bf99640bce6b7477d022d08b28dcf946e0800fc67e716028230ca"
+    },
+    {
+      "path": "notes/01_intro_terms.md",
+      "bytes": 27741,
+      "sha256": "0bdfc5a87f580f9b550dec37f382beee463103771ce0288d0a025e005163a400"
+    },
+    {
+      "path": "notes/02_ch1_2.md",
+      "bytes": 32629,
+      "sha256": "032796085ce20cdf6fa9cc26a8fc4f5efcfb6c17092617e5818da281a4ee38d0"
+    },
+    {
+      "path": "notes/03_ch3_5.md",
+      "bytes": 24314,
+      "sha256": "a107624c4dd8fb8e0230211ba6e75c05931c310e3409f02d6882b386b41d8291"
+    },
+    {
+      "path": "notes/04_ch6_8.md",
+      "bytes": 27095,
+      "sha256": "b313a2876b47aa462d8c4ab5e855fa0e4b3f57e75572214341f6a35722835fad"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 16667,
+      "sha256": "d87789e54bbd1a22325fab0f61222494adfa5ff82ad588d7220181f99d153696"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 10583,
+      "sha256": "762bbd160839d3c62aab46dd86b7b98a487b007ace89369d055791738380913e"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 30485,
+      "sha256": "97b0b9244300a7d720463f39d447b0dfdc80b2f1802af4d393f9b561dccba543"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 25414,
+      "sha256": "f17e0c11151cced10a85550dde8f50e9558b136139a6ae52fe7989d5a0ca95b4"
+    }
+  ],
+  "notes": "BJ Iyer phan1/3 PDF1-120 QT1-200."
+}
