@@ -1,0 +1,93 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0080",
+  "alias": "muse03",
+  "job_type": "co-thu-ky-mon",
+  "status": "done",
+  "started_at": "2026-12-15T16:21:12Z",
+  "finished_at": "2026-12-15T16:24:19Z",
+  "inputs": [
+    {
+      "name": "Don Giap Dien Nghia q3-4 + Nguyen Linh Kinh",
+      "source": "zh.wikisource.org action=raw"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 5299,
+      "sha256": "94bd8306cc58c045d5dfe9c884d507583ca9d631aa3f2d8dc7eabd477a924b2e"
+    },
+    {
+      "path": "DOI_CHIEU.md",
+      "bytes": 6793,
+      "sha256": "ccbfd5e46469bd452c053d79308cb055f2583778cd04709c2bd0595e989ea88a"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 6956,
+      "sha256": "0f7990fc4ab3b240d2959ebbba628a77001805aee09e66f1c2e74d6691932bb0"
+    },
+    {
+      "path": "MAU_THUAN.md",
+      "bytes": 4606,
+      "sha256": "bf998ac000325fd380739ce2103200b146fde2a09648f5ae895fe253156514ff"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 61,
+      "sha256": "1726f6f24e7c54821661405f3499c38e2879102ff715ed4f074ee3ae90f37064"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 85,
+      "sha256": "ebed84031bdcf4bd706cf040285f612fe178cf82111457501785e5fd3ef76ae1"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 326,
+      "sha256": "763a6a897a46c677b69a2ec37f55d2031f8611d733cc0571511570142481b3b1"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 4775,
+      "sha256": "457a69c376d15ae0d7d5ea8418ff661c18df884c9467a7d2cab51b2e5ac2d303"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 15901,
+      "sha256": "074079b87c2172772954a234989d2251c10727e8497a4c21242ad4b09e660621"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 145,
+      "sha256": "09bb0331b52b061a2c236a68963cc8c9de7acadf59cfb5f99bcaca38177b919e"
+    },
+    {
+      "path": "VI_DU_THUC_TE.md",
+      "bytes": 3435,
+      "sha256": "24a4fcb7c9d2674fa96987b570a555a16bd7a9c0ab4fe952f52375ed0228820e"
+    },
+    {
+      "path": "notes/01_don_giap_dien_nghia_q3.md",
+      "bytes": 27067,
+      "sha256": "1f518bca4e8c6b371ad442a8ca102c0a66870f416c973af283e8f59f68252c96"
+    },
+    {
+      "path": "notes/02_don_giap_dien_nghia_q4.md",
+      "bytes": 24310,
+      "sha256": "b2a4abb786ba8f8cb9fb66b4718f4d3f390d9359cf1f231ecabe090ed79ddb97"
+    },
+    {
+      "path": "notes/03_nguyen_linh_kinh_1.md",
+      "bytes": 27767,
+      "sha256": "b72b04691cdcc9a00d529a9a176bbf2f9096f8732eefa73afd6a2e4c00126ea5"
+    },
+    {
+      "path": "notes/04_nguyen_linh_kinh_2.md",
+      "bytes": 40166,
+      "sha256": "3d46771b81d0b79dea064ab7f5903017a49aa9f3ffc1dbafde84f90b6cb7927a"
+    }
+  ],
+  "notes": "Stage A QT1-QT52 + Stage B."
+}
