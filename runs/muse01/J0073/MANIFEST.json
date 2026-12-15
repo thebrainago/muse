@@ -1,0 +1,50 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0073",
+  "alias": "muse01",
+  "job_type": "nghien-cuu-trading",
+  "status": "done",
+  "started_at": "2026-12-15T10:28:16Z",
+  "finished_at": "2026-12-15T10:29:31Z",
+  "inputs": [
+    {
+      "name": "research_2026-12 cleaned logs",
+      "source": "thebrainago/muse-inbox data/research_2026-12 @ 951e54e",
+      "sha256": "",
+      "pages": "tg 01-15/12, demo 01-09/12"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_TONG_HOP.csv",
+      "bytes": 552,
+      "sha256": "fd57d927010207d17df48a2615795a7fbb53d0362da837b44b86633c15704d03"
+    },
+    {
+      "path": "KET_QUA.md",
+      "bytes": 5536,
+      "sha256": "a1325d91fe19ca457322a067a72a5fa2813944c5b97632f332e4ae63ce5a2a0c"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 513,
+      "sha256": "01a85e723cf6e39650eaa596975b92fd743e923c952eb02d24f6e1b2d7e22c1e"
+    },
+    {
+      "path": "ket_qua.json",
+      "bytes": 60030,
+      "sha256": "dd0c5e542e1d2b6d88d7ae60e6c60ed674efa46b4aa99c967199dc4b81873edf"
+    },
+    {
+      "path": "lenh_baseline.csv",
+      "bytes": 8168,
+      "sha256": "da4f7b32eea9dba82c7cb9ede955de338716d4d9859261d875c037b7f2fee6be"
+    },
+    {
+      "path": "scripts/backtest.py",
+      "bytes": 8681,
+      "sha256": "a01742214ffe2682bc19af620447a436847409b88bd59349dfea8843b47de2bc"
+    }
+  ],
+  "notes": "Backtest a-e vs baseline, simulation only."
+}

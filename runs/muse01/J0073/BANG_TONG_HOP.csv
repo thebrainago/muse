@@ -1,0 +1,11 @@
+proposal,option,n,wins,wr,pts,max_dd,delta_pts
+baseline,Tất cả (close_level),62,29,46.8,70.5,-18.4,0.0
+a,Bỏ XAU phiên MY,43,23,53.5,89.4,-12.3,18.9
+a2,Chỉ bỏ XAU MY ngược bias,52,24,46.2,73.8,-19.3,3.3
+a3,Chỉ XAU MY (tập bị bỏ),19,6,31.6,-18.9,-31.6,-89.4
+b1,Chỉ zone_star,12,5,41.7,20.4,-6.5,-50.1
+b2,Chỉ breakout,31,15,48.4,16.8,-13.9,-53.7
+b3,zone_star+dca,26,12,46.2,51.1,-14.5,-19.4
+b4,Chỉ dca,14,7,50.0,30.7,-11.3,-39.8
+b5,Chỉ engine_E,5,2,40.0,2.6,-10.6,-67.9
+b6,Bỏ engine_E,57,27,47.4,67.9,-25.5,-2.6
