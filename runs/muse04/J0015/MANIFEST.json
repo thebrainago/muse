@@ -1,0 +1,150 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0015",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T05:46:45Z",
+  "finished_at": "2026-12-15T06:04:45Z",
+  "inputs": [
+    {
+      "name": "Brihat Parashar Hora Shastram — R. Santhanam, Vol. 1",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol1 @ 4b3f89bfc2d2305a44a8ab688e7bb83222a0e9fa",
+      "sha256": "13609f1af89541e070c798b8c70c6bfd74a8b9a71a71388913bf898e9f9ddf3f",
+      "pages": "98-194"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 77623,
+      "sha256": "275a1250d9ace3905dc80b2b2d2e6207666630c9059c9ed2e81b0202e964d6db"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 2874,
+      "sha256": "81fafa775affc27958f340570a6bcdf348000fdfdfbfd8fc6e0d87e98a6786b7"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 3378,
+      "sha256": "3a3afa2b9ae02a3eca325032dc19e8b1b0fab52f895a22d6a5df7a3408a5c464"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 3968,
+      "sha256": "2134bd5005786a4f64f612f93b8adc28538e3a96568906856f10ec0a5e711e04"
+    },
+    {
+      "path": "notes/01_ch07_vimsopaka_va_nen_tang.md",
+      "bytes": 23488,
+      "sha256": "a8957e5c0785645f538ca1a4ff7a1d220c3ac827de3458ca8e9d8ff9b2c424df"
+    },
+    {
+      "path": "notes/02_ch08_chieu_cua_cung.md",
+      "bytes": 14956,
+      "sha256": "9dffa27c7cc7958b97fa0f590814fab298381816c5bb9f699eb540c6c13020f6"
+    },
+    {
+      "path": "notes/03_ch09_dieu_xau_khi_sinh.md",
+      "bytes": 22679,
+      "sha256": "4df84223a80869320d40e342ae7bd6be1b7a4e298d3de73254f9c31b39f9f13a"
+    },
+    {
+      "path": "notes/04_ch10_giai_tru.md",
+      "bytes": 14514,
+      "sha256": "7b941d8d754342fc3f40bde1937d3bfd0d8b23f24a4735d8adc394ceb0765943"
+    },
+    {
+      "path": "notes/05_ch11_luan_cac_cung.md",
+      "bytes": 18062,
+      "sha256": "f05ca2e1ef57263299eeddffa9e550ceadab99683831bac80ecc63b6ed9edde7"
+    },
+    {
+      "path": "notes/06_ch12_cung_1.md",
+      "bytes": 17442,
+      "sha256": "c3f6af29f6fe5294193a368bdb0ee2f0410e963d4e3c5e730c8c3aaa3486da82"
+    },
+    {
+      "path": "notes/07_ch13_cung_2.md",
+      "bytes": 15799,
+      "sha256": "76499556336a9350f2fae17f8b36e689685dd649489f407ba46d97fa74872c16"
+    },
+    {
+      "path": "notes/08_ch14_cung_3.md",
+      "bytes": 14934,
+      "sha256": "44d959ea5c4fa16e054d77093b462c39e20e79432972a049fab9fbdea7276b99"
+    },
+    {
+      "path": "notes/09_ch15_cung_4.md",
+      "bytes": 13858,
+      "sha256": "b160203bd2d87eea30d4422e7dcf6a0dc06504abbd40b9961b05be40ba31f212"
+    },
+    {
+      "path": "notes/10_ch16_cung_5.md",
+      "bytes": 15458,
+      "sha256": "76f8b2310575ad353e85da35c493d6b555f5d0219f371f18d748ec233c5b63db"
+    },
+    {
+      "path": "notes/11_ch17_cung_6.md",
+      "bytes": 16690,
+      "sha256": "9d76d25df78650dc92c886e84ad9a9709230235d89e9b092425716ca4c1da0dd"
+    },
+    {
+      "path": "notes/12_ch18_cung_7.md",
+      "bytes": 17015,
+      "sha256": "c314f083606e6917cf32b442ab8357801b0f1f0cd0639f58c6d05e521389f990"
+    },
+    {
+      "path": "notes/13_ch19_cung_8.md",
+      "bytes": 12072,
+      "sha256": "3f070f91814530ab4de075f112f32cce2da3c2c8b28b9c470c67f9210a994a21"
+    },
+    {
+      "path": "notes/14_ch20_cung_9.md",
+      "bytes": 12940,
+      "sha256": "167055d1b0c8b3e2a85a9ab2d28da5637ff949a4d6774ae8a23497af25b49f6d"
+    },
+    {
+      "path": "notes/15_ch21_cung_10.md",
+      "bytes": 14179,
+      "sha256": "d47ce50e984992e402cc0dd3ad6ea64db4c333043e6439fd9f7000230977d37c"
+    },
+    {
+      "path": "notes/16_ch22_cung_11.md",
+      "bytes": 10994,
+      "sha256": "b649a7505ad91937bed70175a620ee3004aee6642cf17eee995ccb5d7b778248"
+    },
+    {
+      "path": "notes/17_ch23_cung_12.md",
+      "bytes": 11600,
+      "sha256": "6f736ad4a8e67d444009d29b2fb13dfa042e7a5afa6fe6cb3eb9ece87a66b3ae"
+    },
+    {
+      "path": "notes/18_ch24_chu_cung.md",
+      "bytes": 16917,
+      "sha256": "b3748d556c37c2c654c31cdb7c6365430a3aa640caea2471e73f534567aa5940"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 30407,
+      "sha256": "3e075f5dadc1fa7687fe844dc9f75b25465675816f11ddd116f1877926cc0045"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 25857,
+      "sha256": "610457456dc4fd4361121f51de79fb7fd12d2d1042b2041d56ad169d2425de55"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 28149,
+      "sha256": "d384192533fac35db880dbd5fe635776078a244279125c62cb2ebb4eeb77c7dc"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 25950,
+      "sha256": "79bb6fb042767b14ab87e4d4b039e52e8a922f19caebdd6c63a7949ce7f71596"
+    }
+  ],
+  "notes": "97 trang PDF 98-194 (phan 2/5), OCR lai 300dpi tesseract eng psm4 (chi_tra qua cham, sach khong co chu Han), Stage A 18 notes QT1-QT584, Stage B tong hop/doi chieu/mau thuan/vi du."
+}
