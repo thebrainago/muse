@@ -1,0 +1,65 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0058",
+  "alias": "muse05",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T08:15:16Z",
+  "finished_at": "2026-12-15T08:18:04Z",
+  "inputs": [
+    {
+      "name": "khung + runs Ky Mon",
+      "source": "muse-inbox @ bec5e31; muse runs J0011 J0030 J0010 J0003 J0063",
+      "sha256": "",
+      "pages": "39 muc"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 5184,
+      "sha256": "681eb0367caa6f6578867a79160b58708e335be18af1896da4047e7b98d52c69"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 12852,
+      "sha256": "a047b2c6525fb9b2561d4e657c16bff45a764a3f6069821988f7634d33c76342"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 949,
+      "sha256": "e8d0419ed181ba603ffd345f9a2047273644ae92fb114a67c7b4ee4548ad6001"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 295,
+      "sha256": "402ff98776f9ab12c1baf8aaabdace22df95183d85b1cba016f9e83e667cf4c8"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 732,
+      "sha256": "d9d2f40b15ab4cbe60b906fb32dd15f349c0bb0663cb296ad3cf47727e85a268"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 235,
+      "sha256": "1e2db65fd5696c8d81476fd5490cf6c5db59c06e7de005ed2029042091cb360a"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 5454,
+      "sha256": "5833ce2d5053c4f91e90d7f8e509ca77b88771890e01fe8315118eaf4ac1682f"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 8251,
+      "sha256": "4b2513d61e3a670d41a47d1718293e269559f0eb1a3c7b8ef0979663d5ab4495"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 561,
+      "sha256": "6af0b2c7c25fba590bf2605bda94ad399177891289601a377fc9a2e1abda4400"
+    }
+  ],
+  "notes": "Bat than Tam ky Luc nghi cuu cung, 6 cau hinh."
+}
