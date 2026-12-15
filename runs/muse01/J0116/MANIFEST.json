@@ -1,0 +1,80 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0116",
+  "alias": "muse01",
+  "job_type": "bai-giang-cong-khai-cung-menh",
+  "status": "partial",
+  "started_at": "2026-12-15T20:42:20Z",
+  "finished_at": "2026-12-15T21:18:31Z",
+  "inputs": [
+    {
+      "name": "Y01-Y08 + web lectures",
+      "source": "youtube/web",
+      "sha256": "",
+      "pages": "0 subs 4 web"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BANG_CHUNG.md",
+      "bytes": 340,
+      "sha256": "cb9b33c820f29e2e495ad6b3d12cfee26efb67ac9013b15445558af4f8b51528"
+    },
+    {
+      "path": "DOI_CHIEU.md",
+      "bytes": 239,
+      "sha256": "ebb9d9cbd777c5b19b3fb864e1be1ee1d7be437d408c37181d8350efc0ef581e"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 151,
+      "sha256": "d0c3be66b1a2990906bf00e7e8a3940b4a97b8f6d044047cfac11f7cefc22d88"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 171,
+      "sha256": "e0fdd18755d05d9d5c3ea4bc4071728f939af298c714dbd581551976ce71c44e"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 157,
+      "sha256": "148817f22c3863d2619cb646084b69a8e1d03c0725c0a22b8f545c6443136cfe"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 116,
+      "sha256": "6695c4d08481bbefa718012810b7c90d266f6ea2bee715006b4ceb0f1fa9387d"
+    },
+    {
+      "path": "PHU_DE_GHI_CHU.md",
+      "bytes": 1441,
+      "sha256": "7596a626dda3751a57f210ddb4871c61f530f71b33c44d5273842f74b8842f6f"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 124,
+      "sha256": "ba4940535ba798f96832b03faa5abda70df64ba93c9776b70b3bdb12c4e86b5b"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 69,
+      "sha256": "4852d00364af6ec2a6bd7bde345af973e7245ebfeaaa3cbeadec3a498c4f18f0"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 560,
+      "sha256": "17f5bd9bb40c51ec5956b660d067af44bd05bc9a3aa9c99ce25a7d52d9cc2788"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 197,
+      "sha256": "9da3147fcc90ec88c1822c458652b8898e780d2a5b270348de416f0aabbc0e58"
+    },
+    {
+      "path": "VIDEO.csv",
+      "bytes": 1655,
+      "sha256": "e9108d6095d192d1fc131cbd21fba4abbf69fa8dbb144ac690060237dc79d989"
+    }
+  ],
+  "notes": "Partial: YouTube timeout."
+}
