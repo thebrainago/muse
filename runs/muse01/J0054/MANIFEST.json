@@ -1,0 +1,65 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0054",
+  "alias": "muse01",
+  "job_type": "thuc-chien-tuong-phap",
+  "status": "done",
+  "started_at": "2026-12-15T07:43:55Z",
+  "finished_at": "2026-12-15T07:52:57Z",
+  "inputs": [
+    {
+      "name": "Khung Tuong phap + J0007/J0005/J0004",
+      "source": "thebrainago/muse-inbox khung @ bec5e31; thebrainago/muse runs J0007 J0005 J0004",
+      "sha256": "",
+      "pages": "40 ca"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 8144,
+      "sha256": "fd9117559ea2a4adecb26b8a9cefdec5f72de574d3752624135e9ab7e9e740ff"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 12485,
+      "sha256": "4a0129c5c6dc365c0814b7b6fe3cba54d0c68651917de3cc08018251eb555048"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 751,
+      "sha256": "b2da4daaafe723223533cb558f295ce3743f1ab6da8dbcdc6f06c0bee16856fa"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 436,
+      "sha256": "c0f2281021a274513cc5dfca718c745e5f055864cb17b02c103f72d8f26199d3"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 907,
+      "sha256": "79c6da4dc6498c19c2008464184f09e306e5a019b1260525cf9839e82aa33878"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 812,
+      "sha256": "2386684e0482500d1eb3f55c3acad0f05a4d41e93d2571c1bb2d12bd4d8c4a79"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 6004,
+      "sha256": "96d7610a4f075f1c5db688136b8451e705c7e8076885b2a015291335508092bf"
+    },
+    {
+      "path": "TUONG.md",
+      "bytes": 35434,
+      "sha256": "01e81e716d4503690bc96595d51b20695da1127c3d9407e9b7f2ca9e1182d1ab"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 1148,
+      "sha256": "46cf35ebdf0988fe086555b1986f64b59d53d0d9e35416d8b0a5d7692a569435"
+    }
+  ],
+  "notes": "Thuc chien muoi thien can, 40 ca, bang bien the, thuc chien 8 buoc."
+}
