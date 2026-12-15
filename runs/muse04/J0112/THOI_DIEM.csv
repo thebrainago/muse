@@ -1,0 +1,41 @@
+ma,nhom,su_kien_lien_quan,ngay,gio,noi,muc_thiet_hai,nguon_url
+E01,su_kien,Bhopal gas leak,1984-12-03,00:30,"Bhopal, India",rat lon,https://en.wikipedia.org/wiki/Bhopal_gas_leak
+C01,doi_chung,Bhopal gas leak (doi chung +69 ngay),1985-02-10,00:30,"Bhopal, India",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Bhopal_gas_leak
+E02,su_kien,Chernobyl explosion,1986-04-26,01:23,"Pripyat, Ukraine",rat lon,https://en.wikipedia.org/wiki/Chernobyl_explosion
+C02,doi_chung,Chernobyl explosion (doi chung +254 ngay),1987-01-05,01:23,"Pripyat, Ukraine",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Chernobyl_explosion
+E03,su_kien,Challenger disaster,1986-01-28,11:39,"Cape Canaveral, USA",lon,https://en.wikipedia.org/wiki/Challenger_disaster
+C03,doi_chung,Challenger disaster (doi chung +134 ngay),1986-06-11,11:39,"Cape Canaveral, USA",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Challenger_disaster
+E04,su_kien,Columbia disaster,2003-02-01,09:00,"Texas, USA",lon,https://en.wikipedia.org/wiki/Columbia_disaster
+C04,doi_chung,Columbia disaster (doi chung +300 ngay),2003-11-28,09:00,"Texas, USA",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Columbia_disaster
+E05,su_kien,Titanic collision,1912-04-14,23:40,North Atlantic,rat lon,https://en.wikipedia.org/wiki/Titanic_collision
+C05,doi_chung,Titanic collision (doi chung +284 ngay),1913-01-23,23:40,North Atlantic,khong su kien ghi nhan,https://en.wikipedia.org/wiki/Titanic_collision
+E06,su_kien,Hindenburg disaster,1937-05-06,19:25,"Lakehurst, USA",lon,https://en.wikipedia.org/wiki/Hindenburg_disaster
+C06,doi_chung,Hindenburg disaster (doi chung +273 ngay),1938-02-03,19:25,"Lakehurst, USA",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Hindenburg_disaster
+E07,su_kien,Tenerife airport disaster,1977-03-27,17:06,"Tenerife, Spain",rat lon,https://en.wikipedia.org/wiki/Tenerife_airport_disaster
+C07,doi_chung,Tenerife airport disaster (doi chung +111 ngay),1977-07-16,17:06,"Tenerife, Spain",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Tenerife_airport_disaster
+E08,su_kien,Sewol sinking,2014-04-16,08:52,"Jindo, South Korea",rat lon,https://en.wikipedia.org/wiki/Sewol_sinking
+C08,doi_chung,Sewol sinking (doi chung +158 ngay),2014-09-21,08:52,"Jindo, South Korea",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Sewol_sinking
+E09,su_kien,Rana Plaza collapse,2013-04-24,08:57,"Savar, Bangladesh",rat lon,https://en.wikipedia.org/wiki/Rana_Plaza_collapse
+C09,doi_chung,Rana Plaza collapse (doi chung +61 ngay),2013-06-24,08:57,"Savar, Bangladesh",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Rana_Plaza_collapse
+E10,su_kien,Grenfell Tower fire,2017-06-14,00:54,"London, UK",lon,https://en.wikipedia.org/wiki/Grenfell_Tower_fire
+C10,doi_chung,Grenfell Tower fire (doi chung +55 ngay),2017-08-08,00:54,"London, UK",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Grenfell_Tower_fire
+E11,su_kien,Beirut explosion,2020-08-04,18:08,"Beirut, Lebanon",rat lon,https://en.wikipedia.org/wiki/Beirut_explosion
+C11,doi_chung,Beirut explosion (doi chung +267 ngay),2021-04-28,18:08,"Beirut, Lebanon",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Beirut_explosion
+E12,su_kien,Deepwater Horizon explosion,2010-04-20,21:45,Gulf of Mexico,lon,https://en.wikipedia.org/wiki/Deepwater_Horizon_explosion
+C12,doi_chung,Deepwater Horizon explosion (doi chung +287 ngay),2011-02-01,21:45,Gulf of Mexico,khong su kien ghi nhan,https://en.wikipedia.org/wiki/Deepwater_Horizon_explosion
+E13,su_kien,Piper Alpha explosion,1988-07-06,22:00,North Sea,lon,https://en.wikipedia.org/wiki/Piper_Alpha_explosion
+C13,doi_chung,Piper Alpha explosion (doi chung +187 ngay),1989-01-09,22:00,North Sea,khong su kien ghi nhan,https://en.wikipedia.org/wiki/Piper_Alpha_explosion
+E14,su_kien,King's Cross fire,1987-11-18,19:30,"London, UK",lon,https://en.wikipedia.org/wiki/King's_Cross_fire
+C14,doi_chung,King's Cross fire (doi chung +240 ngay),1988-07-15,19:30,"London, UK",khong su kien ghi nhan,https://en.wikipedia.org/wiki/King's_Cross_fire
+E15,su_kien,Bradford City fire,1985-05-11,15:40,"Bradford, UK",lon,https://en.wikipedia.org/wiki/Bradford_City_fire
+C15,doi_chung,Bradford City fire (doi chung +190 ngay),1985-11-17,15:40,"Bradford, UK",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Bradford_City_fire
+E16,su_kien,Hillsborough disaster,1989-04-15,15:06,"Sheffield, UK",lon,https://en.wikipedia.org/wiki/Hillsborough_disaster
+C16,doi_chung,Hillsborough disaster (doi chung +46 ngay),1989-05-31,15:06,"Sheffield, UK",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Hillsborough_disaster
+E17,su_kien,Eschede train disaster,1998-06-03,10:59,"Eschede, Germany",lon,https://en.wikipedia.org/wiki/Eschede_train_disaster
+C17,doi_chung,Eschede train disaster (doi chung +250 ngay),1999-02-08,10:59,"Eschede, Germany",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Eschede_train_disaster
+E18,su_kien,Kaprun fire,2000-11-11,09:02,"Kaprun, Austria",lon,https://en.wikipedia.org/wiki/Kaprun_fire
+C18,doi_chung,Kaprun fire (doi chung +253 ngay),2001-07-22,09:02,"Kaprun, Austria",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Kaprun_fire
+E19,su_kien,Daegu subway fire,2003-02-18,09:53,"Daegu, South Korea",lon,https://en.wikipedia.org/wiki/Daegu_subway_fire
+C19,doi_chung,Daegu subway fire (doi chung +100 ngay),2003-05-29,09:53,"Daegu, South Korea",khong su kien ghi nhan,https://en.wikipedia.org/wiki/Daegu_subway_fire
+E20,su_kien,MH370 disappearance,2014-03-08,01:21,South China Sea,lon,https://en.wikipedia.org/wiki/MH370_disappearance
+C20,doi_chung,MH370 disappearance (doi chung +206 ngay),2014-09-30,01:21,South China Sea,khong su kien ghi nhan,https://en.wikipedia.org/wiki/MH370_disappearance
