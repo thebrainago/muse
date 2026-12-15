@@ -5,11 +5,11 @@
   "job_type": "nghiem-ly-ca-that-ky-mon-menh",
   "status": "done",
   "started_at": "2026-12-15T20:43:26Z",
-  "finished_at": "2026-12-15T20:43:30Z",
+  "finished_at": "2026-12-15T20:44:00Z",
   "inputs": [
     {
-      "name": "dang ky truoc",
-      "source": "this file"
+      "name": "predictions",
+      "source": "NHAN_DINH_TRUOC.csv sha256 f2649106cf6eb6125d5d5a636f1c4d577fdc119bc87be55efc8d18aeb65ddf39"
     }
   ],
   "outputs": [
@@ -17,7 +17,12 @@
       "path": "DANG_KY_TRUOC.md",
       "bytes": 2401,
       "sha256": "1781de9cd094bed540f4203b82a4c97d702bde407e381ea4b11d1dc021018d5a"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 1006,
+      "sha256": "f2649106cf6eb6125d5d5a636f1c4d577fdc119bc87be55efc8d18aeb65ddf39"
     }
   ],
-  "notes": "Pre-registration commit before predictions."
+  "notes": "Predictions commit before scoring; registration 292c366c."
 }
