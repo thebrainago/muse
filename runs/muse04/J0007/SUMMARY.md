@@ -1,0 +1,23 @@
+# J0007 — Tóm tắt kết quả
+
+- Trạng thái: hoàn thành Stage A và Stage B trên toàn bộ 156 trang PDF.
+- Sách: Đoàn Kiến Nghiệp, *Manh Phái trung cao cấp mệnh lý học giảng nghĩa hợp đính bản*, chữ Hán giản thể.
+- Cách lấy chữ: lớp chữ sẵn có bằng pdftotext; không OCR vì 155/156 trang có chữ thật, PDF 1 là bìa.
+- Stage A: 14 file notes theo 14 chương, PDF 5–156, mỗi file đủ khái niệm, cách áp dụng, ví dụ, bảng quy tắc, chưa chắc.
+- Quy tắc tái sử dụng: QT1–QT135 liên tục, mỗi quy tắc kèm điều kiện và trang PDF; danh sách gom trong INDEX.md.
+- Stage B: TONG_HOP, DOI_CHIEU, MAU_THUAN, VI_DU_THUC_TE với 42 ca tiêu biểu.
+- Trục hệ thống: thế cục → công trụ ngày → chủ vị/tân vị → thể/dụng → tượng → ứng kỳ vận năm.
+- Chính cục là công cùng ý thế cục, phản cục là công trái ý; vận/năm có thể phản riêng và hồi phục.
+- Ứng kỳ: nguyên cục định nền, đại vận định giai đoạn, lưu niên định năm; xuất hiện, thấu can, xung hợp hình xuyên mộ là cơ chế kích hoạt.
+- Tượng pháp: cộng tượng can chi/cung/thập thần/thần sát, rồi hợp, hóa, mộ, chế, đái, mượn tượng để chốt nghề/vật/người.
+- Tài mệnh: lộc, thương thực, quan sát đều có thể đương tài; cách lấy tiền gồm kinh doanh, rủi ro, trí lực, thể lực, lương.
+- Quan mệnh: quan sát–ấn phải làm công với chủ vị; chế dụng, sinh hóa dụng, đái tượng phân quan hành chính, quản tài và doanh nghiệp.
+- Hôn nhân: cung ngày chính, sao phối ngẫu phụ; đa hôn/độc thân/cưới/ly đều đọc bằng cung–sao, hợp xung mộ và tỷ kiếp tranh sao.
+- Học lịch: quan sát–ấn–thực là sao học, ấn phải làm công, sát phối ấn/bị chế, vận tuổi học và giờ sinh có thể đảo kết luận.
+- Lao ngục: kiêu đoạt thực, tỷ kiếp–thương quan kháng quan, tượng ngục âm và phản cục do vận năm.
+- Đối chiếu: repo muse có J0003 Kỳ Môn khác hệ và J0005 Manh Phái nâng cao; đối chiếu thêm sách Đoàn Kiến Nghiệp 2022, bản nâng cao tiếng Việt, lục thân cao cấp và Uyên Hải Tử Bình trong muse-inbox.
+- Kết quả đối chiếu: ứng kỳ, tượng pháp, đương tài, hôn nhân khớp mạnh giữa các sách Manh Phái; Tử Bình cổ khác ở tiền đề cách cục/vượng suy.
+- Hạn chế: nhiều ca hồi tố, giờ sinh nhân vật lịch sử có ước đoán, chú thích nhiều lớp không rõ tác giả.
+- Chưa chắc lớn nhất: sách không có thang đo lực thống nhất cho chế sạch/không sạch, xung tốt/xấu, cấp tài/quan và số hôn nhân.
+- Mục lục đầu sách không khớp hoàn toàn chương cuối; ghi chú dùng trang PDF thân sách.
+- Không nộp PDF, ảnh trang, toàn văn thô hay khóa; chỉ ghi chú tự viết và manifest.

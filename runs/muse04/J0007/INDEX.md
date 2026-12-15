@@ -1,0 +1,174 @@
+# J0007 — Mục lục ghi chú
+
+Sách: 段建业 (Đoàn Kiến Nghiệp), 盲派中高级命理学讲义合订本. Phạm vi: toàn bộ 156 trang PDF; PDF 1 bìa, PDF 2–4 mục lục, PDF 5–156 thân sách 14 chương. Dùng lớp chữ sẵn có, không OCR. Quy tắc QT1–QT135 liên tục.
+
+## Stage A — Ghi chú theo chương
+
+- [01_chinh_cuc_phan_cuc.md](notes/01_chinh_cuc_phan_cuc.md) — Chương 1 chính cục/phản cục, PDF 5–16, QT1–QT10.
+- [02_ung_ky.md](notes/02_ung_ky.md) — Chương 2 ứng kỳ, PDF 17–28, QT11–QT20.
+- [03_can_chi_loai_tuong.md](notes/03_can_chi_loai_tuong.md) — Chương 3 can chi loại tượng, PDF 29–32, QT21–QT28.
+- [04_than_sat_loai_tuong.md](notes/04_than_sat_loai_tuong.md) — Chương 4 thần sát loại tượng, PDF 33–35, QT29–QT34.
+- [05_cung_vi_loai_tuong.md](notes/05_cung_vi_loai_tuong.md) — Chương 5 cung vị loại tượng, PDF 36–38, QT35–QT40.
+- [06_thap_than_loai_tuong.md](notes/06_thap_than_loai_tuong.md) — Chương 6 thập thần loại tượng, PDF 39–45, QT41–QT50.
+- [07_ung_dung_cua_tuong.md](notes/07_ung_dung_cua_tuong.md) — Chương 7 ứng dụng của tượng, PDF 46–57, QT51–QT60.
+- [08_tai_menh.md](notes/08_tai_menh.md) — Chương 8 tài mệnh, PDF 58–84, QT61–QT75.
+- [09_quan_menh.md](notes/09_quan_menh.md) — Chương 9 quan mệnh, PDF 85–99, QT76–QT88.
+- [10_hon_nhan.md](notes/10_hon_nhan.md) — Chương 10 hôn nhân, PDF 100–126, QT89–QT103.
+- [11_hoc_lich.md](notes/11_hoc_lich.md) — Chương 11 học lịch, PDF 127–130, QT104–QT110.
+- [12_lao_nguc.md](notes/12_lao_nguc.md) — Chương 12 lao ngục, PDF 131–137, QT111–QT118.
+- [13_menh_thuat_dat_van.md](notes/13_menh_thuat_dat_van.md) — Chương 13 mệnh thuật dật văn, PDF 138–144, QT119–QT125.
+- [14_trieu_vu_thuc_chien.md](notes/14_trieu_vu_thuc_chien.md) — Chương 14 Triệu Vũ thực chiến, PDF 145–156, QT126–QT135.
+
+## Stage B — Tổng hợp sâu
+
+- [TONG_HOP.md](synthesis/TONG_HOP.md) — Hệ kiến thức mạch lạc: thế/công/chủ tân/thể dụng, tượng pháp, tài quan, hôn nhân/học lịch/lao ngục, ứng kỳ.
+- [DOI_CHIEU.md](synthesis/DOI_CHIEU.md) — Đối chiếu J0003 Kỳ Môn và các sách Manh Phái/Tử Bình khác trong muse-inbox.
+- [MAU_THUAN.md](synthesis/MAU_THUAN.md) — Mâu thuẫn nội bộ, thiếu thang đo lực, khác hệ cổ điển, điểm chưa kết luận.
+- [VI_DU_THUC_TE.md](synthesis/VI_DU_THUC_TE.md) — 42 ca tiêu biểu có can chi, kết luận sách, cơ chế QT và trang PDF.
+
+## File chung
+
+- [THONG_TIN_SACH.md](THONG_TIN_SACH.md) — Thông tin sách, phạm vi, cách lấy chữ, chất lượng chữ.
+- [SUMMARY.md](SUMMARY.md) — Tóm tắt ≤60 dòng.
+- [NOTES.md](NOTES.md) — Nhật ký mốc thời gian, lỗi và cách xử lý.
+- MANIFEST.json — Manifest schema muse-manifest/1, hash mọi file nộp trừ chính nó.
+
+Không nộp PDF, ảnh trang hay toàn văn thô; chỉ ghi chú/tóm tắt tự viết. Không có trích nguyên văn dài.
+
+## Danh sách quy tắc QT1–QT135
+
+- QT1: Công trụ ngày cùng ý thế cục là chính, trái ý là phản. (01_chinh_cuc_phan_cuc.md)
+- QT2: Vô thế nhưng nhật chủ làm được công vẫn có thể chính cục. (01_chinh_cuc_phan_cuc.md)
+- QT3: Nhật can không làm công thì xét nhật chi; cùng làm công lấy nhật can làm chuẩn. (01_chinh_cuc_phan_cuc.md)
+- QT4: Hợp quan năm/tháng thiên quản người; hợp quan giờ thiên bị quản. (01_chinh_cuc_phan_cuc.md)
+- QT5: Hợp quan giờ, chi dưới quan phải dùng được; là thể/kiếp không được hỏng. (01_chinh_cuc_phan_cuc.md)
+- QT6: Liên thể thuộc thể không được phá; thuộc dụng có thể bị chế. (01_chinh_cuc_phan_cuc.md)
+- QT7: Vận ngược thế, nguyên cục không chế nổi là vận phản; qua vận hồi phục. (01_chinh_cuc_phan_cuc.md)
+- QT8: Chỉ địa chi xung hợp giao thoa mới là xung hợp phản; can hợp chi xung không tự phản. (01_chinh_cuc_phan_cuc.md)
+- QT9: Nội–ngoại/chủ–tân nhất quán đối ngoại thì xung, hợp là hai phương thức, không phản. (01_chinh_cuc_phan_cuc.md)
+- QT10: Đã chế/xuyên rõ thì sợ vận năm hợp đổi trạng thái; phản lĩnh vực nào hung lĩnh vực đó. (01_chinh_cuc_phan_cuc.md)
+- QT11: Đại hạn theo trụ: năm trước 18, tháng 18–35, ngày 35–55, giờ từ 55. (02_ung_ky.md)
+- QT12: Hạn và vận trái cát hung thì ứng kỳ hoãn qua vận; hạn hung chưa tới vận cát vẫn ứng trước. (02_ung_ky.md)
+- QT13: Bát tự luận nền, đại vận luận giai đoạn, lưu niên định năm ứng. (02_ung_ky.md)
+- QT14: Chữ, lộc hoặc nguyên thân xuất hiện ở vận/năm kích hoạt việc của chữ ấy. (02_ung_ky.md)
+- QT15: Chữ tàng trong chi thấu can vận/năm đại diện chi ấy. (02_ung_ky.md)
+- QT16: Xung hợp hình xuyên mộ đều là ứng kỳ; hợp đến, xung động, mộ thu, xuyên thương. (02_ung_ky.md)
+- QT17: Nguyên có hợp lấy xung ứng, nguyên có xung lấy hợp ứng. (02_ung_ky.md)
+- QT18: Yếu bị vượng xung là phá; vượng gặp xung là động; hợp gặp xung có thể thúc hợp ứng. (02_ung_ky.md)
+- QT19: Chữ dụng hư thấu, mất gốc, bị hợp khắc thì công mất lực; đến có gốc, lâm vượng ứng mạnh. (02_ung_ky.md)
+- QT20: Can vận: can dụng chi thể; chi vận: chi dụng can thể, ý nghĩa hợp thay đổi theo ngũ niên. (02_ung_ky.md)
+- QT21: Mỗi can được đọc qua vật/nghề, cơ thể, tính cách và hình thái cốt lõi (03_can_chi_loai_tuong.md)
+- QT22: Cùng ngũ hành nhưng khác âm dương thì quy mô, độ cứng mềm và sản phẩm tượng khác nhau (03_can_chi_loai_tuong.md)
+- QT23: Tượng địa chi là căn cứ nhận diện nghề, ngành và diễn biến chi tiết (03_can_chi_loai_tuong.md)
+- QT24: Âm dương địa chi phải xét theo hành, vị trí và tàng can (03_can_chi_loai_tuong.md)
+- QT25: Tổ hợp âm đậm có thể được sách liên hệ với nơi kín tối, huyền học, giam giữ hoặc hoạt động phi chính thức (03_can_chi_loai_tuong.md)
+- QT26: Tượng học tập, nghề kỹ thuật và phương tiện có thể suy từ nhóm hành và chi đặc thù (03_can_chi_loai_tuong.md)
+- QT27: Trụ can chi có tượng riêng, khác tổng đơn giản của can cộng chi (03_can_chi_loai_tuong.md)
+- QT28: Sinh, khắc, hợp, xung, xuyên, mộ tạo tượng mới và quyết định nghĩa nào được kích hoạt (03_can_chi_loai_tuong.md)
+- QT29: Chỉ ưu tiên năm yếu tố Lộc, Nhẫn, Mộ khố, Dịch mã, Không vong trong hệ thần sát của chương (04_than_sat_loai_tuong.md)
+- QT30: Lộc là nhật chủ mở rộng xuống địa chi, biểu thị tự thân, quyền, tài phú, thân thể và hưởng thụ (04_than_sat_loai_tuong.md)
+- QT31: Lộc phối Ấn thiên hưởng thụ; Lộc bị xung hoặc gắn tài xa thiên lao lực, di chuyển (04_than_sat_loai_tuong.md)
+- QT32: Dương nhẫn chỉ có ở can dương; được chế thì dùng chính, không chế thì dùng lệch (04_than_sat_loai_tuong.md)
+- QT33: Mộ khố chỉ có nghĩa khi kết hợp thần bị mộ và trạng thái đóng mở của khố (04_than_sat_loai_tuong.md)
+- QT34: Dịch mã chủ di chuyển, gặp hợp thì dừng; Không vong chủ hữu danh vô thực và làm giảm thực chất của cung/thần bị không (04_than_sat_loai_tuong.md)
+- QT35: Năm, tháng, nhật chi, thời lần lượt là tọa độ tổ tiên/họ ngoại, cha mẹ/anh em/đồng nghiệp, phối ngẫu/nơi ở, con cái/môn hộ (05_cung_vi_loai_tuong.md)
+- QT36: Người thân không khóa cứng vào một cung; phải xét thập thần và liên hệ với cung liên quan (05_cung_vi_loai_tuong.md)
+- QT37: Cung vị biểu thị trình tự tuổi đời và thứ tự các sự kiện lặp lại từ năm tới giờ (05_cung_vi_loai_tuong.md)
+- QT38: Năm là xa, tháng là gốc, nhật chi là nơi ở hiện tại, thời là môn hộ/xuất hành (05_cung_vi_loai_tuong.md)
+- QT39: Cơ thể và đồ vật ánh xạ theo xa gần của cung: năm tứ chi/vật người khác, tháng thân mình/tổ sản, nhật chi tạng phủ/nhà riêng, thời đầu mặt khiếu/xe và vật ra vào (05_cung_vi_loai_tuong.md)
+- QT40: Thiên can là biểu tượng bên ngoài, địa chi là nội tâm và quan hệ trong nhà (05_cung_vi_loai_tuong.md)
+- QT41: Nghĩa thập thần biến theo thần tương ứng, liên quan, vắng mặt (06_thap_than_loai_tuong.md)
+- QT42: Chính Ấn chính thống, bảo hộ; Thiên Ấn nhạy, mưu, phi chính thống (06_thap_than_loai_tuong.md)
+- QT43: Ấn quá nặng thành ỷ lại, lười hoặc lạnh, khó hưởng phúc (06_thap_than_loai_tuong.md)
+- QT44: Chính Quan ràng buộc có tình; Thất Sát áp lực mạnh cần chế hóa (06_thap_than_loai_tuong.md)
+- QT45: Sát có chế dùng chính, không chế dễ dùng lệch/bệnh/họa (06_thap_than_loai_tuong.md)
+- QT46: Chính Tài chuyên nhất, giữ của; Thiên Tài cơ hội, giao tế, đầu cơ (06_thap_than_loai_tuong.md)
+- QT47: Chính/thiên tài không tự quyết nguồn tiền (06_thap_than_loai_tuong.md)
+- QT48: Tỷ Kiên tự thân/hợp tác; Kiếp Tài tranh đoạt, có công đắc tài, vô công phá tài (06_thap_than_loai_tuong.md)
+- QT49: Thực ôn hòa, chuyên chú; Thương phóng túng, biểu diễn, phản quy ước (06_thap_than_loai_tuong.md)
+- QT50: Lục thân theo thần chỉ là nền, phải biến thông bằng Tài, cung, xuyên, mộ, vận (06_thap_than_loai_tuong.md)
+- QT51: Cộng tượng: hai lớp trở lên giao nhau thì chốt nghĩa (07_ung_dung_cua_tuong.md)
+- QT52: Cùng thập thần đổi nghĩa theo cung (07_ung_dung_cua_tuong.md)
+- QT53: Hợp tượng: một nghĩa định tính nghĩa còn lại (07_ung_dung_cua_tuong.md)
+- QT54: Hợp trong nguyên cục cho hai bên mượn tượng, định tính nhau (07_ung_dung_cua_tuong.md)
+- QT55: Hóa tượng: sinh hóa/hội hợp thành sản phẩm, ngành mới (07_ung_dung_cua_tuong.md)
+- QT56: Mộ tượng do thần bị mộ và chi mộ quyết định (07_ung_dung_cua_tuong.md)
+- QT57: Chế tượng cho biết kiểm soát đối tượng/lĩnh vực nào (07_ung_dung_cua_tuong.md)
+- QT58: Đái tượng: can thống lĩnh, định tính chi (07_ung_dung_cua_tuong.md)
+- QT59: Ruột/vỏ dưa phân biệt thực chất/bề mặt tài sản (07_ung_dung_cua_tuong.md)
+- QT60: Mượn tượng qua thông Lộc, cùng hành khác âm dương, phó cung (07_ung_dung_cua_tuong.md)
+- QT61: Lộc đương tài khi chiếm lộc, ít bị tiết hoặc không tài; ấn sinh lộc là thuận. (08_tai_menh.md)
+- QT62: Lộc hợp/chế tài, được bảo hộ, mở kho về chủ vị thì đắc tài; bị xuyên, tiết, kiếp chia thì phá. (08_tai_menh.md)
+- QT63: Không tài: thương thực đương tài. Có tài: thương thực là nguyên thần, vốn và nguồn tài. (08_tai_menh.md)
+- QT64: Thương thực chế/hợp quan ấn, nhập mộ, hồi chủ vị biểu thị quản tài, doanh nghiệp. (08_tai_menh.md)
+- QT65: Quan sát đương tài do thống nhau hoặc bị chế không sạch. (08_tai_menh.md)
+- QT66: Thống cần nhiều–một, tài sinh quan tương liên, chỉ nguyên cục, liên hệ nhật chủ. (08_tai_menh.md)
+- QT67: Quan sát khố chế còn sót đương tài; vận mở kho, hợp phần thừa là ứng kỳ. (08_tai_menh.md)
+- QT68: Tài chủ vị sinh quan tân vị rồi quan bị tân vị/vận làm hỏng là quá hà sách kiều. (08_tai_menh.md)
+- QT69: Nội thực thần, thực sinh tài thiên doanh nghiệp, ưa vận tài. (08_tai_menh.md)
+- QT70: Tài năm/giờ làm công thiên buôn bán; tài phối ấn giờ thiên mở tiệm, mặt bằng. (08_tai_menh.md)
+- QT71: Thương thực phối quan sát, quan đương tài, chế tài và nguyên thần thiên đa ngành, vốn lớn. (08_tai_menh.md)
+- QT72: Tỷ kiếp làm công chủ rủi ro tài chính, xổ số, cờ bạc. (08_tai_menh.md)
+- QT73: Thương thực chủ vị/liên chủ vị, mộc hỏa thành thế chủ trí lực. (08_tai_menh.md)
+- QT74: Tỷ kiếp, lộc hiệu suất thấp là lao động; hiệu suất cao phối thương thực, danh tiếng là thể thao, nghệ thuật. (08_tai_menh.md)
+- QT75: Hiệu suất thấp: thực kỹ năng, ấn đơn vị, quan bị quản, tài lương. (08_tai_menh.md)
+- QT76: Quan mệnh cần quan sát, ấn; quan chức vụ, ấn quyền bính, phối hợp phải làm công. (09_quan_menh.md)
+- QT77: Quan sát, ấn phải có căn; hư thấu chủ danh. (09_quan_menh.md)
+- QT78: Làm công phải có chủ vị tham gia. (09_quan_menh.md)
+- QT79: Thân Dậu pháp luật; Thân Dậu Sửu Dần công an; nhận sát chấp pháp; thương quan sát thực quyền; thực hợp ấn văn hóa. (09_quan_menh.md)
+- QT80: Thương thực–quan sát chế nhau là chế dụng thành quan. (09_quan_menh.md)
+- QT81: Quan sát–kiếp nhận chế nhau, nhận hợp sát chủ chấp pháp, quân đội. (09_quan_menh.md)
+- QT82: Tài–ấn chế nhau đắc quyền; tài khố chế ấn khố thiên quản tài. (09_quan_menh.md)
+- QT83: Ấn–thương thực phải chế một phía; thương khứ ấn đoạt quyền. (09_quan_menh.md)
+- QT84: Quan sinh ấn, ấn hóa sát sinh thân là sinh hóa dụng. (09_quan_menh.md)
+- QT85: Ấn sinh lộc chủ vị là quan lộc; khứ quan, nguyên thần nâng quyền. (09_quan_menh.md)
+- QT86: Ấn đội quan mạo liên chủ vị là quan; quá hà sách kiều xung xuyên tân vị vẫn thăng, trung thần tân vị phó chức. (09_quan_menh.md)
+- QT87: Kiếp, tài khố, lộc đội quan mạo, quan thấu lộc thành quyền tổ chức, doanh nghiệp. (09_quan_menh.md)
+- QT88: Quan đội tài mạo thiên doanh nghiệp, quản tài sản; tài đội quan mạo thiên hành chính tài chính. (09_quan_menh.md)
+- QT89: Cung ngày là chính, sao phối ngẫu là phụ; thiếu sao chính dùng sao thay thế. (10_hon_nhan.md)
+- QT90: Cung yên ổn, không phá, không hợp sao khác thì nền hôn nhân tốt. (10_hon_nhan.md)
+- QT91: Cung chế được sao thì tốt; chế không nổi thì xấu. (10_hon_nhan.md)
+- QT92: Cung kỵ bị sao phối ngẫu chế phục thì tương đối tốt. (10_hon_nhan.md)
+- QT93: Cung có ích bị phá/hợp sao khác, hoặc cung kỵ không chế, làm hôn nhân xấu. (10_hon_nhan.md)
+- QT94: Tỷ kiếp tranh sao chỉ người thứ ba, ngoại tình, quan hệ trước hoặc ly hôn. (10_hon_nhan.md)
+- QT95: Cung xuyên đúng sao là dấu hiệu đa hôn, ly hôn hoặc phối ngẫu mất. (10_hon_nhan.md)
+- QT96: Cung/sao đa hoặc tạp hiện thường chỉ đa hôn; đếm yếu tố phá/số sao để tính số lần. (10_hon_nhan.md)
+- QT97: Chính tinh đắc vị sợ hợp đi/chế phá; thiên tinh có thể bị chế. (10_hon_nhan.md)
+- QT98: Độc thân khi cung bị tỷ kiếp/lộc/ấn chiếm, cung chế sao bại, hoặc sao nhập mộ không mở. (10_hon_nhan.md)
+- QT99: Thủy trung lao nguyệt: chính tinh tọa cung, nhật trụ tự hợp, thiên tinh nhiễu. (10_hon_nhan.md)
+- QT100: Vị trí sao và bối cảnh sống quyết định sớm/muộn, hình thức ứng nghiệm. (10_hon_nhan.md)
+- QT101: Tam hợp/lục hợp đưa sao vào cung là ứng kỳ cưới. (10_hon_nhan.md)
+- QT102: Ngũ hợp thiên can của sao là ứng kỳ cưới nếu sao có căn, đủ lực. (10_hon_nhan.md)
+- QT103: Bị hợp giữ thì xung hợp, nhập mộ thì hình xung mộ để cưới; ly hôn khi cung–sao đối kháng cân bằng hoặc cung mất khả năng chế sao. (10_hon_nhan.md)
+- QT104: Quan sát, ấn, thực thần là sao học; tài, thương quan, tỷ kiếp thường phá học (11_hoc_lich.md)
+- QT105: Quan phối ấn; sát phối ấn hoặc bị chế phục mới thành học nghiệp (11_hoc_lich.md)
+- QT106: Ấn phải làm công mới là học lực thật (11_hoc_lich.md)
+- QT107: Thương quan cần ấn hoặc quan sát; tài chỉ giúp khi khắc ấn quá vượng (11_hoc_lich.md)
+- QT108: Kim thủy lý, mộc hỏa văn; chữ số, kho định ngành (11_hoc_lich.md)
+- QT109: Hư thấu, không thiếp thân, hợp sát biến sao kỵ thành danh vị (11_hoc_lich.md)
+- QT110: Vận tuổi đi học và giờ sinh đảo kết luận; vận muộn bổ văn bằng (11_hoc_lich.md)
+- QT111: Hợi, Sửu, Thìn là tượng ngục âm (12_lao_nguc.md)
+- QT112: Thủy nhiều kim chìm, kiêu đoạt thực là mất tự do (12_lao_nguc.md)
+- QT113: Tỷ kiếp, kiếp tài phối thương quan là kết bè trái phép (12_lao_nguc.md)
+- QT114: Thương thực xung đột pháp luật, ứng khi quan hiện (12_lao_nguc.md)
+- QT115: Phản cục hợp, xung, hình, xuyên đổi hướng công dễ tù (12_lao_nguc.md)
+- QT116: Âm diệt dương, lộc ấn bị tối, sát vô chế, kẹp thân, lộc kháng sát là quan tai, bạo lực (12_lao_nguc.md)
+- QT117: Thực thương nhập mộ mất tự do; tài khố dùng sai hướng là trộm, lừa, tham nhũng (12_lao_nguc.md)
+- QT118: Ra tù khi đắc lộc, hợp xung xuất, phá kho, hết vận phản (12_lao_nguc.md)
+- QT119: Đại hạn trụ khóa giai đoạn, vận năm chữ hại, mộ, tuyệt là ứng kỳ (13_menh_thuat_dat_van.md)
+- QT120: Không quan lấy tài, không tài lấy ấn làm chồng; dư khí ẩn là đào hoa (13_menh_thuat_dat_van.md)
+- QT121: Hắc đạo: kiếp thương kéo bè, thương thực kháng quan sát (13_menh_thuat_dat_van.md)
+- QT122: Đổi tượng tránh ứng thẳng; không đổi hại gốc (13_menh_thuat_dat_van.md)
+- QT123: Hư bị hợp đi hỏng công; thực bị hợp cố định thành chế (13_menh_thuat_dat_van.md)
+- QT124: Lộc mộ tuyệt, hai đầu mộ thân bất động; Sửu kho âm, hố đen (13_menh_thuat_dat_van.md)
+- QT125: Tỷ kiếp giờ tay, năm chân; dùng tỷ kiếp lấy tài quan phản cục thành trộm (13_menh_thuat_dat_van.md)
+- QT126: Can tượng chi hình biện chứng, nắm tượng (14_trieu_vu_thuc_chien.md)
+- QT127: Thể dụng biến, khí tìm hình hình tìm khí (14_trieu_vu_thuc_chien.md)
+- QT128: Hình khí luân chuyển, Thìn Tuất thiên môn địa hộ (14_trieu_vu_thuc_chien.md)
+- QT129: Giáp sợ kim căn tùy Dần Mão; Ất hỷ kim hỏa (14_trieu_vu_thuc_chien.md)
+- QT130: Bính sợ quá vượng; Đinh hỷ vượng huyền học (14_trieu_vu_thuc_chien.md)
+- QT131: Kim xét dùng hơn vượng suy, kim thủy thương hỷ quan, Tân khác Canh (14_trieu_vu_thuc_chien.md)
+- QT132: Bao vây, nửa lộc, phản tượng định quyền (14_trieu_vu_thuc_chien.md)
+- QT133: Cục xe vận đường, năm ứng hai tầng (14_trieu_vu_thuc_chien.md)
+- QT134: Đào hoa thực thương tài, củng hợp, tuổi người ba (14_trieu_vu_thuc_chien.md)
+- QT135: Cách cục tượng sự; thực, khai khố tùy nhật chủ (14_trieu_vu_thuc_chien.md)

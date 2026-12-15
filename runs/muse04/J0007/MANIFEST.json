@@ -1,0 +1,130 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0007",
+  "alias": "muse04",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T04:34:58Z",
+  "finished_at": "2026-12-15T04:40:38Z",
+  "inputs": [
+    {
+      "name": "盲派中高级命理学讲义合订本 (Đoàn Kiến Nghiệp)",
+      "source": "thebrainago/muse-inbox books/manh-phai-trung-cao-cap-giang-nghia @ eeb0be3f6096cb4d981fd8e4baa6dcfcf834a8fa",
+      "sha256": "af9fa804c97cde2232c48aceea2d650f4766d971dd341e2b7951c8c56182c974",
+      "pages": "156"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 19559,
+      "sha256": "f27b2dfcc03b9ae900c3c8641a5a7155b5da1186c4c8a1c26dd78fb5a36bef4b"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 3473,
+      "sha256": "a155e619a5a11926ff0ad90684397a98a88b659fee4b95cc10fb16106e8ca5c3"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 3131,
+      "sha256": "6cdc7b827653a433868ddd03f6051b1d9215074df2a5a1634fd304ed1ad8f92f"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 2592,
+      "sha256": "4192ef351b00bd86205435b3eff512f56807c6f2aabf05eec4253e12b7fd0d77"
+    },
+    {
+      "path": "notes/01_chinh_cuc_phan_cuc.md",
+      "bytes": 8979,
+      "sha256": "bf8ebf060a4196f3f7a4b83a21a58445d58ce548e6874aaebdc6d507cf308a79"
+    },
+    {
+      "path": "notes/02_ung_ky.md",
+      "bytes": 9694,
+      "sha256": "d7a4085a95fc1c98ba77b1385c34ea0e6aebf72837e566e31d4a7af781d30d35"
+    },
+    {
+      "path": "notes/03_can_chi_loai_tuong.md",
+      "bytes": 7974,
+      "sha256": "ed16b7232ec0eec419c1c02014e18deac60babe6d6575c5717548947c810d49d"
+    },
+    {
+      "path": "notes/04_than_sat_loai_tuong.md",
+      "bytes": 7736,
+      "sha256": "303e569a7a746040865fa03536120c53e14a07eabeef64fbf644b94e3649dc85"
+    },
+    {
+      "path": "notes/05_cung_vi_loai_tuong.md",
+      "bytes": 7538,
+      "sha256": "dea0ce87b7234f286f433564eeb7bdc2d603eea04c112b931d9acafb81d2939a"
+    },
+    {
+      "path": "notes/06_thap_than_loai_tuong.md",
+      "bytes": 8264,
+      "sha256": "419ee2c8f29a27fc26d27c0d32a04da9de2afc591ad597ce28b569e4bf33d3cd"
+    },
+    {
+      "path": "notes/07_ung_dung_cua_tuong.md",
+      "bytes": 8354,
+      "sha256": "44f414a19e9d51ec860d97e65454afcb30f8369fd5c08ce5db469a3c4f9dbb7a"
+    },
+    {
+      "path": "notes/08_tai_menh.md",
+      "bytes": 12835,
+      "sha256": "0f97ca9a2cf68a67e8cf573e2c5dc6b9df7827b024677c32b43908b1a20d7553"
+    },
+    {
+      "path": "notes/09_quan_menh.md",
+      "bytes": 11423,
+      "sha256": "806bb42fd90809182f81816d416c6080d43fffd2f65f1a50b2699a92d71a9020"
+    },
+    {
+      "path": "notes/10_hon_nhan.md",
+      "bytes": 11527,
+      "sha256": "1e0216f893208a8f831fd9651fc4e3e0f2086de044e5648e90f5995906f17016"
+    },
+    {
+      "path": "notes/11_hoc_lich.md",
+      "bytes": 8397,
+      "sha256": "bb6152fa1d29b0ac21f509b97b098d7d9902140541c33c1da095761cb2e9a6ed"
+    },
+    {
+      "path": "notes/12_lao_nguc.md",
+      "bytes": 8817,
+      "sha256": "5bb0fff09762d6ed165ee7f612f97e3331e4b9c5bfb54573a6c551eea7f1eec4"
+    },
+    {
+      "path": "notes/13_menh_thuat_dat_van.md",
+      "bytes": 8771,
+      "sha256": "e3fa3a8b213259a064d4f221078d54ecf6f97fbab5c518be1d700328926f0c2c"
+    },
+    {
+      "path": "notes/14_trieu_vu_thuc_chien.md",
+      "bytes": 9227,
+      "sha256": "7779f08e57b7ccaed574c45c79c1f640f2ea10a9113d26e1494abffba2bedfc6"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 9021,
+      "sha256": "3e0fa06b44a4041efe8859df1411b8e7b70f5720b56f4aa7078f7036e15ae62f"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 7055,
+      "sha256": "8615b9b3e9493a2b00f548235ce658b05eb155bbeff5a28b2bad54a486756b44"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 11867,
+      "sha256": "7c5470f2eeffc76d05c30f96a8ea4a211d78ebaa2a513fd80b45ad197da24cd4"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 9890,
+      "sha256": "2ce37a73f96e49e9ad437c92e9d059fc9412a26af5a94bd93b46141675622de2"
+    }
+  ],
+  "notes": "156 trang PDF, dùng lớp chữ pdftotext không OCR; Stage A 14 file notes QT1-QT135 và Stage B 4 file tổng hợp/đối chiếu/mâu thuẫn/ví dụ; không kèm PDF, ảnh trang, toàn văn thô hay khóa."
+}
