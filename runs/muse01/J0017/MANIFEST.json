@@ -1,0 +1,90 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0017",
+  "alias": "muse01",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T08:07:31Z",
+  "finished_at": "2026-12-15T08:14:28Z",
+  "inputs": [
+    {
+      "name": "BPHS Santhanam Vol.1 phan 4/5",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol1 @ bec5e31",
+      "sha256": "13609f1af89541e070c798b8c70c6bfd74a8b9a71a71388913bf898e9f9ddf3f",
+      "pages": "292-388"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 19876,
+      "sha256": "00206bbe33b8986d4034fd95bf54607212ab83bb25b3b32280b99656312bdde7"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 164,
+      "sha256": "31d47a4f2c547ea63fb339c7025a62bb93617dbbd24348a95dab41f1ac850289"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 436,
+      "sha256": "21a87bc72f88eb838d1189d7bfdbc47d983c5cf6bb02039c0231be3d97ba08e7"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 569,
+      "sha256": "5a6df03be8ae1194f4e9e5a088ec593d04b185e1f7d9bb759169e16102ab0747"
+    },
+    {
+      "path": "notes/01_ch29_30_arudha_upapada.md",
+      "bytes": 7750,
+      "sha256": "2e68532f3328050add1520fa1a1d10a6c147b3d2519483435cf9dff9a471248d"
+    },
+    {
+      "path": "notes/02_ch31_32_argala_karakamsa.md",
+      "bytes": 7163,
+      "sha256": "f07673d881a33a8fd820c1cbe7c31c6635ec02bcdf8fef8fc556e012e141606c"
+    },
+    {
+      "path": "notes/03_ch33_karakamsa_bhava.md",
+      "bytes": 6766,
+      "sha256": "880c0f40751f91f5fe861a3a73c3a50ac239392d38ce100ed226a1f2b9700308"
+    },
+    {
+      "path": "notes/04_ch34_yogakaraka.md",
+      "bytes": 15826,
+      "sha256": "a7409b3398719c461872297e27cb08f880927e9a22d6d1913a92b2d9ce264f30"
+    },
+    {
+      "path": "notes/05_ch35_36_nabhasa_raja_dac_biet.md",
+      "bytes": 18570,
+      "sha256": "5dcf8efcf23da2a8508c854cd5e4a3e463914a0b91e3accf3574759f24eba7f7"
+    },
+    {
+      "path": "notes/06_ch37_39_lunar_solar_raja_dau.md",
+      "bytes": 9822,
+      "sha256": "cf2084a2184d057e4f2346991aaca41582763f17525b681a1d0d58f7ac1909d7"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 1592,
+      "sha256": "1a53a5f4ee4bf08aa9f92df590d8e21392af7c4613be355ef86544c9fce9cacc"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 948,
+      "sha256": "2b81217c78beeeaa9d5703424bf87488913c7547d2890a71c1e7c02be90fc931"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 2365,
+      "sha256": "d7d24e94e8322cda2b3ec17995aa2039d94be379f68cf84f45844fb0bb4dca34"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 1139,
+      "sha256": "2c5d530e5c56a5b0d0c3b35d5fe2f6ffe5cf503868ba4f31393007bd3f374199"
+    }
+  ],
+  "notes": "97 trang OCR eng psm4, Stage A+B QT1-QT191, alias muse01."
+}
