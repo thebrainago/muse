@@ -1,0 +1,43 @@
+# J0117 — CHAM_DIEM
+
+Chấm theo đăng ký trước: U1 tuổi mất trong cửa sổ; U2 có biến cố lớn bất lợi (danh mục mục 4.2 của DANG_KY_TRUOC) trong cửa sổ; U3 có sự kiện hôn nhân trong cửa sổ (chưa từng cưới = trượt; không xác định được = KHONG_KIEM_DUOC, loại khỏi mẫu số); U4 tuổi đỉnh nghề trong cửa sổ; F1/F2 khớp CO/KHONG (F2 không kiểm được ở NV10, NV11).
+
+| Ca | U1 | U2 | U3 | U4 | F1 | F2 |
+|---|---|---|---|---|---|---|
+| NV01 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUNG |
+| NV02 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUOT |
+| NV03 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUNG | TRUOT |
+| NV04 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUNG | TRUOT | TRUNG |
+| NV05 | TRUNG | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUNG | TRUOT |
+| NV06 | TRUOT | TRUOT | TRUOT | TRUNG | TRUOT | TRUNG |
+| NV07 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUNG | TRUNG |
+| NV08 | TRUOT | TRUOT | TRUNG | TRUOT | TRUNG | TRUNG |
+| NV09 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUOT |
+| NV10 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | KHONG_KIEM_DUOC |
+| NV11 | TRUOT | TRUNG | KHONG_KIEM_DUOC | TRUOT | TRUOT | KHONG_KIEM_DUOC |
+| NV12 | TRUOT | TRUOT | TRUOT | TRUOT | TRUOT | TRUOT |
+| NV13 | TRUOT | TRUNG | TRUOT | TRUNG | TRUOT | TRUNG |
+| NV14 | TRUOT | TRUNG | TRUOT | TRUNG | TRUOT | TRUOT |
+| NV15 | TRUOT | TRUNG | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUNG |
+| NV16 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUNG | TRUOT | TRUNG |
+| NV17 | TRUOT | TRUNG | TRUOT | TRUOT | TRUOT | TRUOT |
+| NV18 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUOT |
+| NV19 | TRUOT | TRUNG | TRUOT | TRUOT | TRUNG | TRUNG |
+| NV20 | TRUOT | TRUOT | TRUOT | TRUOT | TRUNG | TRUOT |
+| NV21 | TRUOT | TRUNG | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUNG |
+| NV22 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUOT |
+| NV23 | TRUNG | TRUOT | TRUOT | TRUNG | TRUNG | TRUOT |
+| NV24 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUNG | TRUOT |
+| NV25 | TRUOT | TRUOT | KHONG_KIEM_DUOC | TRUOT | TRUOT | TRUOT |
+| NV26 | TRUOT | TRUNG | TRUNG | TRUNG | TRUOT | TRUOT |
+| NV27 | TRUOT | TRUNG | TRUOT | TRUOT | TRUNG | TRUOT |
+
+- U1: 2/27 = 7.4%
+- U2: 9/27 = 33.3%
+- U3: 2/11 = 18.2%
+- U4: 7/27 = 25.9%
+- F1: 9/27 = 33.3%
+- F2: 10/25 = 40.0%
+- Gộp U1–U4: 20/92 = 21.7%
+
+Chi tiết từng ca (cửa sổ, cơ chế, sự kiện quyết định) ở CA.md; sự kiện thật kèm URL ở SU_KIEN.csv. Phân tích nền và hoán vị ở TY_LE.md.

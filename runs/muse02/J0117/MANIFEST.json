@@ -1,0 +1,111 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0117",
+ "alias": "muse02",
+ "job_type": "tien-cuu-ung-ky-manh-phai",
+ "status": "done",
+ "started_at": "2026-12-15T20:42:44Z",
+ "finished_at": "2026-12-15T21:08:32Z",
+ "inputs": [
+  {
+   "name": "jobs/J0117_muse02.md (muse-inbox f2a473f)",
+   "source": "muse-inbox",
+   "sha256": "3c1184d4b24ee7a13220c6e7d684661113b48c5b966995a1620718b9b250d5a9"
+  },
+  {
+   "name": "runs/muse02/J0084 + J0108 + J0107, runs/muse05/J0113, runs/muse02/J0009 (thebrainago/muse)",
+   "source": "thebrainago/muse",
+   "sha256": ""
+  },
+  {
+   "name": "Dang ky truoc commit fea151fad538a593463409422ec5d08bf9e1f567; nhan dinh truoc commit 25c16b57f36123060829045e3c5eff56b93060dd",
+   "source": "thebrainago/muse runs/muse02/J0117",
+   "sha256": "3a6ba57340308d2f5f045567795e60ee7a4caa95c949220d868a8fc09ab7e086"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "BANG_BIEN_THE.md",
+   "bytes": 9156,
+   "sha256": "8d270ce0f29cdff4e76e2935ee6a309cabd50496cb0df1b1c457e0e3a026593e"
+  },
+  {
+   "path": "CA.md",
+   "bytes": 55339,
+   "sha256": "4ea58ca9ce007918b95206206a44ff9db464bd2c1c17435f1d60ac3e49ee175a"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 2564,
+   "sha256": "013e8e73e3566c523740e90a360f368120fda55bc0e841f625b35801513932f6"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 16041,
+   "sha256": "36873e4276ac4a7839b52e4a2adfd24ad5659649d47afbeda1efae5b2d8180a8"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 2138,
+   "sha256": "8a96dc4e1c6a1ad1ef33522355e1968b1069d7e9b09e7b032d56c1a085fc6970"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 5751,
+   "sha256": "95856caf81769245971d5469b669b6063551fc34f83ff05aa74eb614a4119643"
+  },
+  {
+   "path": "NHAN_DINH_TRUOC.csv",
+   "bytes": 61471,
+   "sha256": "3a6ba57340308d2f5f045567795e60ee7a4caa95c949220d868a8fc09ab7e086"
+  },
+  {
+   "path": "NHAN_VAT.csv",
+   "bytes": 6408,
+   "sha256": "b24d28a73f52c7290b15398efc969fc8b935f4286e2d6155c01e9b7f5c646c88"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 3092,
+   "sha256": "2625243e0ca944c044ec46b5a9c5e759f1a9610b88bf6837e453a994af1fd314"
+  },
+  {
+   "path": "SO_SANH_J0084.md",
+   "bytes": 5894,
+   "sha256": "410917b1e0452d277ba2cbac58a6a28d23f263a121924779229284cee5aef4ac"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2733,
+   "sha256": "36a5699a44b540ae74eb0edf2c1371bacc9450e30e8f861908e23628fda92c1a"
+  },
+  {
+   "path": "SU_KIEN.csv",
+   "bytes": 38295,
+   "sha256": "8a5d997b0da2295a257fca0325a51264bc3f699deb39546dc35a50e59f8ab813"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 2365,
+   "sha256": "30cfdfe8bdcd49a66603c0a0c3e90eeedc21ba69adfa53f5cd02f8e84d805380"
+  },
+  {
+   "path": "THUC_CHIEN.md",
+   "bytes": 6752,
+   "sha256": "1228ce63896b3275f48a4e66b11fd3dce00cb3510a4347c12122c7f92a37ab24"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 4299,
+   "sha256": "783b5f91d3386960ec6ecbaf21cc8e6a15758e26dfda12c7a760dfb5ae9f2467"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 6915,
+   "sha256": "3db2326b5d0370d7c2c19adf867d92782d7dc386aa2adcf77b8ef524ad70b1a3"
+  }
+ ],
+ "notes": "27 ca it noi tieng, 3 tru; gop U 20/92=21.7% so nen cheo 15.8%, hoan vi p=0.0549 -> khong vuot nen; U2 33.3% p=0.003; U1 7.4%; khong kem PDF/anh trang/toan van tho",
+ "python": "3.12.3",
+ "host": "htch-runtime"
+}
