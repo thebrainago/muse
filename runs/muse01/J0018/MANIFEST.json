@@ -1,0 +1,85 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0018",
+  "alias": "muse01",
+  "job_type": "book",
+  "status": "done",
+  "started_at": "2026-12-15T07:20:13Z",
+  "finished_at": "2026-12-15T07:29:26Z",
+  "inputs": [
+    {
+      "name": "Brihat Parashar Hora Shastram Santhanam Vol.1 phan 5/5",
+      "source": "thebrainago/muse-inbox books/chiem-tinh-bphs-santhanam-vol1 @ d69e7d2",
+      "sha256": "13609f1af89541e070c798b8c70c6bfd74a8b9a71a71388913bf898e9f9ddf3f",
+      "pages": "389-482"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "INDEX.md",
+      "bytes": 23626,
+      "sha256": "0fd2b3bcc827214eb50dcdf6543512102e9e96fa6f45970aa20a9339ff828f93"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1269,
+      "sha256": "c6b3abc935393cd7dc16c55eaebf5254bd48ad50e2343388f9bef7c8fe374f19"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1669,
+      "sha256": "bb8ac1cd5c3de5a2688038f8ccef45df77e8b3f308ff8af9c32d8d2de64e7616"
+    },
+    {
+      "path": "THONG_TIN_SACH.md",
+      "bytes": 2259,
+      "sha256": "b37874d7f5c6653f2a666ff645bdcd45b24cf1f13f59f1a531ea175aec97ce4a"
+    },
+    {
+      "path": "notes/01_ch39_raja_yoga.md",
+      "bytes": 11999,
+      "sha256": "a02fc1a1f8abdb08e26bd400f28c7887e09c63d1b6113e424de9dcec5b39e06d"
+    },
+    {
+      "path": "notes/02_ch40_41_royal_wealth.md",
+      "bytes": 13266,
+      "sha256": "1b763ccb064e8436e93805657f7e3433fd67f09c519d31938c0b196b8dac9fc4"
+    },
+    {
+      "path": "notes/03_ch42_penury_ch43_longevity_1.md",
+      "bytes": 17983,
+      "sha256": "057d0c6088d1994c71b4e390ecd28795f52e37eec6edc88064f8362bc594e296"
+    },
+    {
+      "path": "notes/04_ch43_longevity_2_ch44_maraka.md",
+      "bytes": 18023,
+      "sha256": "7e07961ea7bc6e0c862d595fbe80c6202f95436aa36c2d20b963fdf14895dd32"
+    },
+    {
+      "path": "notes/05_ch45_avastha.md",
+      "bytes": 33318,
+      "sha256": "708003b8c0362256163a77df0c44339ead92f02717b8f1c4d2c24914fb069920"
+    },
+    {
+      "path": "synthesis/DOI_CHIEU.md",
+      "bytes": 4717,
+      "sha256": "bf5f7d3248dc969c71cd2693d74b9b7e9d48edc3697422d3000e06aa8e87412f"
+    },
+    {
+      "path": "synthesis/MAU_THUAN.md",
+      "bytes": 4046,
+      "sha256": "13f9b8453848dd896ef8d92d7637149d567f64f61b9efd41f382223c3ee8752a"
+    },
+    {
+      "path": "synthesis/TONG_HOP.md",
+      "bytes": 6391,
+      "sha256": "ef4ef66799a0f8c68d8ea0448a242ef9d67d2f2e543bf9cfd142b65cc0c07b2b"
+    },
+    {
+      "path": "synthesis/VI_DU_THUC_TE.md",
+      "bytes": 2675,
+      "sha256": "63816c3a52435d9827222ce514598346c8036e5a74e2b5c203329255085502bf"
+    }
+  ],
+  "notes": "94 trang PDF 389-482, OCR lai 300dpi eng psm4 (da thu eng+chi_tra, ghi sai lech), Stage A+B QT1-QT169."
+}
