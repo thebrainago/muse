@@ -1,0 +1,67 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0139",
+  "alias": "muse05",
+  "job_type": "tong_hop_lien_job_cong_G3_cung_menh_ky_mon",
+  "status": "done",
+  "started_at": "2026-12-16T22:44:09+07:00",
+  "finished_at": "2026-12-16T22:47:18+07:00",
+  "inputs": [
+    "runs/muse01/J0079/",
+    "runs/muse03/J0080/",
+    "runs/muse05/J0081/",
+    "runs/muse01/J0105/",
+    "runs/muse01/J0106/",
+    "runs/muse03/J0110/",
+    "runs/muse05/J0114/",
+    "runs/muse01/J0115/",
+    "runs/muse01/J0116/",
+    "runs/muse03/J0119/",
+    "runs/muse03/J0120/",
+    "runs/muse01/J0133/",
+    "jobs/J0139_muse05.md (muse-inbox cb22705)"
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BANG_CHUNG.csv",
+      "bytes": 16061,
+      "sha256": "a31ef172446cc28f0c24aa38f79a14b67e9c63ef72224ccb77b857cea232310c"
+    },
+    {
+      "path": "BANG_BANG_CHUNG.md",
+      "bytes": 19373,
+      "sha256": "06ca5e3864bcc5a2e20192d8d687d8730845be3dec17de6b9a064cf3068350a2"
+    },
+    {
+      "path": "BON_CHI_TIET.md",
+      "bytes": 8707,
+      "sha256": "28bd9b84fafc4d883415e385a2147988943df67dd9ba6ecba0d578d7a5824635"
+    },
+    {
+      "path": "CA_THAT_G3.md",
+      "bytes": 5331,
+      "sha256": "781c687a6c1bc34964713c7bdaf57e44a5e3e2b27bcdc32be7538a599ca0195e"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 1043,
+      "sha256": "2e1d6bd932f29b895e32d86a8949dc465a3f25f68c4877b7fc00687ad3038b17"
+    },
+    {
+      "path": "KET_LUAN_G3.md",
+      "bytes": 5599,
+      "sha256": "e4de9651cd87c1c96353de448816b4f3dde4e37fd05abf7fdedc8ef2eae49d55"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1588,
+      "sha256": "3f27d1f17ad690772632e86233ab65214c5f84e40d9ec21b7b34028137f71c27"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 2386,
+      "sha256": "3a6d50500383292522c50487e2e6e31b06a3b1944d82737a9537f43ac158302c"
+    }
+  ],
+  "notes": "J0134 chua co trong repo khi lam (repo muse toi 6c691db) nen khong dung. Ket luan: chua chot G3; van ban nghieng phep A can nam (co thu truc tiep 22 dong, co thu can ngay 0), ca that ca hai phep duoi nen, thu hang dao. Bon chi tiet: thien ban va ky Khon co neo, Giap tuan nam va moc Lap Xuan la suy luan."
+}
