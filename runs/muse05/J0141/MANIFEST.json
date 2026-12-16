@@ -1,0 +1,67 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0141",
+  "alias": "muse05",
+  "job_type": "ra_nguon_bon_chi_tiet_can_nam_G3",
+  "status": "done",
+  "started_at": "2026-12-16T23:38:12+07:00",
+  "finished_at": "2026-12-16T23:40:56+07:00",
+  "inputs": [
+    "runs/muse05/J0139/",
+    "runs/muse03/J0120/",
+    "runs/muse01/J0115/",
+    "runs/muse05/J0114/",
+    "runs/muse01/J0105/",
+    "daizhige 易藏/术数/ 奇门法窍/奇门遁甲秘笈大全/奇门旨归/奇门遁甲元灵经",
+    "武備志 quyển 177-181 Shidianguji OCR CADAL02092259",
+    "jobs/J0141_muse05.md (muse-inbox 2e82a4d)"
+  ],
+  "outputs": [
+    {
+      "path": "BON_CHI_TIET_BO_SUNG.csv",
+      "bytes": 19697,
+      "sha256": "caee021eca615b3059dcc3f940b8e3debdacc2aac792c101f8bfb11c59043073"
+    },
+    {
+      "path": "BON_CHI_TIET_BO_SUNG.md",
+      "bytes": 21583,
+      "sha256": "cc37abaf3d72495cb80dfe8e307211159b1ef5a979a186f6d18520a37ce4bb7b"
+    },
+    {
+      "path": "GIAP_NAM.md",
+      "bytes": 3073,
+      "sha256": "2af556ea5da3bedd9738e56cc9bff0aae3e4874c0526681586dff5b53f7938ce"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 900,
+      "sha256": "4e29141d2dead70f3b2addc333b3e79167e098dc47cc9096b469306a0d027768"
+    },
+    {
+      "path": "KET_LUAN.md",
+      "bytes": 4725,
+      "sha256": "582dcb00bc54c679cfec860be1a0d48ebb7ac21f8e28453b86875748d238ba1f"
+    },
+    {
+      "path": "KY_TRUNG_CUNG.md",
+      "bytes": 4496,
+      "sha256": "ee37636fb03aa8c409328d131b9704162b6372b76c4c62907f4e1621a7dd72c0"
+    },
+    {
+      "path": "MOC_DOI_NAM.md",
+      "bytes": 2123,
+      "sha256": "5fefc9e0860b2b2e8cd4cf6798ce5c36d9d41e5ed74073ba81a4476f58ec2a7b"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1589,
+      "sha256": "5132e4e876d9630343247ccc9cf567157f0444a6365db47f196dcd8e9c899f4c"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 2094,
+      "sha256": "5b65f2a6f2baa2ecd4ac7598f93354e12659ce951a65c6592613c17f087aab09"
+    }
+  ],
+  "notes": "J0134 chua co trong repo. G3 van chua chot. Sua J0139: Bi Cap nien menh nhat can la can ngay bat tu (quyen 9 dong 1902 ban daizhige), khong con dem la co thu truc tiep can nam. Ky trung cung ba cach co van ban, khong cach nao gan menh. Giap va moc nam van suy luan."
+}
