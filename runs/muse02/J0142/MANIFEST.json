@@ -1,0 +1,66 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0142",
+  "alias": "muse02",
+  "job_type": "dang-ky-truoc-tho70-vedic",
+  "status": "done",
+  "started_at": "2026-12-16T16:41:08Z",
+  "finished_at": "2026-12-16T16:53:40Z",
+  "inputs": [
+    {
+      "name": "jobs/J0142_muse02.md",
+      "source": "thebrainago/muse-inbox",
+      "commit": "2e82a4da78f2f64d093a37274a1fd1d03439d23a"
+    },
+    {
+      "name": "J0111/J0086/J0109/J0121/J0136/J0138",
+      "source": "thebrainago/muse",
+      "commit": "0dc7cb95e4653ef4cfc7923bc73bf624b208ae03"
+    },
+    {
+      "name": "Astro-Databank candidate birth data",
+      "source": "https://www.astro.com/astro-databank/",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "DANG_KY_TRUOC_THO70.md",
+      "bytes": 11616,
+      "sha256": "1762b7324a18c478aa5bd103388879b09d41f1b014a24e8dfa43ef360973c672"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 1681,
+      "sha256": "a865a0938c6479a69ca7498020240d298b238f213a934bc8858dcac1d0b8dcbd"
+    },
+    {
+      "path": "KHUNG_MAU.csv",
+      "bytes": 16487,
+      "sha256": "6e868665b6b1e59b496cf84612d3a79239b947aab114e87e7b85486471f2b6f0"
+    },
+    {
+      "path": "KHUNG_MAU.md",
+      "bytes": 7271,
+      "sha256": "90732bae899f287246963cea75d57f169b9726ecc40c3f2db539817a5fca310b"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1522,
+      "sha256": "fd37fb966ad660b029de7e3f74ce506a962d853721411640aecd74114f3cd1da"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 4364,
+      "sha256": "4a7e072fff0baf1892867682408a38eb6796e9ca7f2de2f53e62de6034875598"
+    },
+    {
+      "path": "code/tho70.py",
+      "bytes": 5587,
+      "sha256": "49be4009edea598f9d3c2511cf680dd3baae63639792e5d0bf631d257d12ffd4"
+    }
+  ],
+  "notes": "Soạn đăng ký trước lặp lại mệnh đề thọ trên 70: quy tắc J0111 nguyên văn, code/tho70.py tái lập 23/23 dự đoán và 15/22 ca đúng của J0111, khung 134 ứng viên Astro-Databank AA/A không ghi ngày/tuổi mất, loại trừ J0086/J0109/J0111/J0121/J0136; J0099 không có trong repo đầu vào; chưa chạy mẫu",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}
