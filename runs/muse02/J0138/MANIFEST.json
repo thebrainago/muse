@@ -1,0 +1,95 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0138",
+  "alias": "muse02",
+  "job_type": "tong-hop-cong-g1-theo-mon",
+  "status": "done",
+  "started_at": "2026-12-16T15:15:08Z",
+  "finished_at": "2026-12-16T15:33:01Z",
+  "inputs": [
+    {
+      "name": "jobs/J0138_muse02.md",
+      "source": "thebrainago/muse-inbox",
+      "commit": "e580b2f29b625501be44245702662ee2e4f4a32a"
+    },
+    {
+      "name": "21 bộ đầu vào + J0137 đối chiếu",
+      "source": "thebrainago/muse",
+      "commit": "4c86f66ed6a9580b5f75e634877e2e2e52b765cb",
+      "runs": [
+        "runs/muse01/J0082",
+        "runs/muse05/J0083",
+        "runs/muse02/J0084",
+        "runs/muse03/J0085",
+        "runs/muse04/J0086",
+        "runs/muse01/J0106",
+        "runs/muse02/J0107",
+        "runs/muse02/J0108",
+        "runs/muse03/J0109",
+        "runs/muse04/J0111",
+        "runs/muse04/J0112",
+        "runs/muse05/J0113",
+        "runs/muse02/J0117",
+        "runs/muse02/J0118",
+        "runs/muse03/J0119",
+        "runs/muse04/J0121",
+        "runs/muse04/J0122",
+        "runs/muse05/J0123",
+        "runs/muse05/J0124",
+        "runs/muse02/J0132",
+        "runs/muse05/J0136",
+        "runs/muse05/J0137/BANG_SO_LIEU.csv"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_G1.csv",
+      "bytes": 42436,
+      "sha256": "b86bd64f082440335e9ee560dc3d3a2c2eee963b1018ae8f4ad3c4dcfe27b6ce"
+    },
+    {
+      "path": "BANG_G1.md",
+      "bytes": 26065,
+      "sha256": "910552e64501bd34f644241dab55bd6c28e3b35d7cc173eb07c9cd656320db3c"
+    },
+    {
+      "path": "DE_XUAT_TIEP.md",
+      "bytes": 8963,
+      "sha256": "19f7c4b4562c0555ffc637e823fda27730b9bf4de96f0f608cde97d16c518bfc"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2044,
+      "sha256": "1b3b90587d3252c325eb0288023e3dd62ab42dcb850009ebae5a6a9c993fb35d"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 2207,
+      "sha256": "6d5411ce2831eaa3c58c2093e6864031ec8123532e1e6de2f38052e9c65a2097"
+    },
+    {
+      "path": "THEO_MON.md",
+      "bytes": 12531,
+      "sha256": "0888c6d81bfc89eb37b6f5570b83d9bf4830432eaa13130c6d48ada6b4272c79"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 4434,
+      "sha256": "3c6ff316415582e1f867062a2c78bb457920c6ced000c0daa2e5e172bf54d7ec"
+    },
+    {
+      "path": "U2_DANH_GIA.md",
+      "bytes": 11606,
+      "sha256": "e7406e60e72bfc4bab7dfe61e3bcf914a8fc9a0e1f8bb295551b2bba7f348f53"
+    },
+    {
+      "path": "code/tinh_lai_g1.py",
+      "bytes": 57834,
+      "sha256": "d622c9e0d33e8c3a201190fcae04017b6f21aba0556a61fd84902eb5c50eed92"
+    }
+  ],
+  "notes": "Tổng hợp cổng G1 từ 21 bộ đầu vào, tính lại 78 dòng từ file chi tiết bằng code/tinh_lai_g1.py; G1 chưa đạt ở mọi môn; U2 lặp lại một lần ở J0132 nhưng chưa khẳng định; quyết định cỡ mẫu U2 100/120 để sau theo chủ việc; không chọn mẫu mới, không chạy phép kiểm mới",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}
