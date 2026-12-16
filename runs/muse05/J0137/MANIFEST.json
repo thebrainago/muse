@@ -1,0 +1,67 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0137",
+  "alias": "muse05",
+  "job_type": "tong-hop-kiem-ke",
+  "status": "done",
+  "started_at": "2026-12-16T21:42:49+07:00",
+  "finished_at": "2026-12-16T22:10:50+07:00",
+  "inputs": [
+    {
+      "name": "thebrainago/muse runs/*/ (96 thu muc job)",
+      "source": "https://github.com/thebrainago/muse.git HEAD 7c37efde7366a6026dd3860d3ae62f0b1f95d0cb"
+    },
+    {
+      "name": "muse-inbox jobs/ (136 file de) va jobs/J0137_muse05.md",
+      "source": "thebrainago/muse-inbox commit e580b2f29b625501be44245702662ee2e4f4a32a"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_SO_LIEU.csv",
+      "bytes": 7195,
+      "sha256": "9627e1c70b18ebf67a04d20c7c4ffd99f3912cd5ae6fdee93ff44b05fd48e58e"
+    },
+    {
+      "path": "CHUA_NOP.md",
+      "bytes": 3902,
+      "sha256": "b2cb09f38ef7d3d1d16ac9c3f5632a9b8292cfe48b6a4b2dd44201657dec001c"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2722,
+      "sha256": "f7d4dc49469b2b39190264fb5e382a935d916382018b3c75259cb53184f05a00"
+    },
+    {
+      "path": "JOB_MOI_TU_0440.md",
+      "bytes": 29168,
+      "sha256": "bdea307ed099c30d6fd7bbc908870136f6b22bf3743c43042bea3f0771b5b0ab"
+    },
+    {
+      "path": "KIEM_KE.csv",
+      "bytes": 10898,
+      "sha256": "afe18d54d15eeba937d77ce70bf71dd0310f11966a460e8202ec3f0ae4da6ac2"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 4094,
+      "sha256": "796dc9421be67d39f9c1be6d3f70ff486fdb4f05e0708ce59697e5fc86b52169"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 7671,
+      "sha256": "a6b10db094971e4bb25ba953d2ad706178ff00ab86264e7a15d9b9a29f151dc4"
+    },
+    {
+      "path": "code/bang_so_lieu.py",
+      "bytes": 1868,
+      "sha256": "30333c43948d8292c6729f4c2a7fdc47f4184c063f86cfe8d3bbb2fb8ed922ac"
+    },
+    {
+      "path": "code/kiem_ke.py",
+      "bytes": 4618,
+      "sha256": "c2ac2df6f5d7a0d562adf8a0fdc88153809775b7b90a2ddbb40d703d557d08c2"
+    }
+  ],
+  "notes": "Kiem ke 96 job muse01-05, chua nop gom J0134/J0135 va 46 de muse06-09 qua bundle, doc ky J0132/J0133/J0136, bang so lieu 61 dong phep thu cua 21 job ca that; chi 7 dong p<0.05 deu thuoc Manh Phai U2/cham lai J0108. Khong PDF/anh/toan van sach."
+}

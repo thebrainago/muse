@@ -1,0 +1,62 @@
+job,alias,mon,loai,so_ca_hoac_nguoi,ty_le_trung,ty_le_nen,p_hoan_vi,dang_ky_truoc,nhan_dinh_dong_bang_truoc,mu,hoi_to,vuot_nen,file_nguon
+J0082,muse01,ky-mon,ca that - co hoc chuyen ban,22,68.8,63.6,,,,khong,co,co,runs/muse01/J0082/TY_LE.md
+J0083,muse05,ky-mon,ca that - rubric nguong >=2,28,39.3,75.0,,khong,co,khong,co,khong,runs/muse05/J0083/TY_LE.md
+J0084,muse02,manh-phai,ca that - trung chat,15,24.0,,,,co,co,,,runs/muse02/J0084/TY_LE.md
+J0084,muse02,manh-phai,ca that - trung mo rong,15,80.0,,,,co,co,,,runs/muse02/J0084/TY_LE.md
+J0085,muse03,manh-phai,ca that - trung nghiem ngat,9,63.0,,,khong,khong,khong,co,,runs/muse03/J0085/TY_LE.md
+J0085,muse03,manh-phai,ca that - trung cong trung phan,9,94.4,,,khong,khong,khong,co,,runs/muse03/J0085/TY_LE.md
+J0086,muse04,vedic,ca that - khop han,15,77.3,,,khong,khong,khong,co,,runs/muse04/J0086/TY_LE.md
+J0086,muse04,vedic,ca that - diem nhan,15,88.7,,,khong,khong,khong,co,,runs/muse04/J0086/TY_LE.md
+J0106,muse01,ky-mon,ca that - nhanh A can nam,22,51.1,63.6,,co,co,khong,co,khong,runs/muse01/J0106/TY_LE.md
+J0106,muse01,ky-mon,ca that - nhanh B can ngay,22,45.5,63.6,,co,co,khong,co,khong,runs/muse01/J0106/TY_LE.md
+J0107,muse02,manh-phai,ca that - gop 8 cau,24,53.9,72.3,0.441,co,co,co,,khong,runs/muse02/J0107/TY_LE.md
+J0108,muse02,manh-phai,ca that - J0084 tong menh de,15,66.2,46.9,0.001,co,co,co,khong,co,runs/muse02/J0108/TY_LE_NEN.md
+J0108,muse02,manh-phai,ca that - J0084 ung ky tho+bien co,15,83.3,,0.001,co,co,co,khong,co,runs/muse02/J0108/TY_LE_NEN.md
+J0108,muse02,manh-phai,ca that - J0084 phi ung ky,15,54.5,,0.22,co,co,co,khong,khong,runs/muse02/J0108/TY_LE_NEN.md
+J0108,muse02,manh-phai,ca that - J0085 hoi to,17,85.7,54.2,0.001,khong,khong,khong,co,co,runs/muse02/J0108/TY_LE_NEN.md
+J0108,muse02,manh-phai,ca that - doi chung 12 hoc gia Q1-Q8,12,60.0,78.9,0.55,co,co,co,,khong,runs/muse02/J0108/TY_LE_NEN.md
+J0109,muse03,vedic,ca that - gop 5 cau,24,49.2,71.7,,co,co,mot_phan,co,khong,runs/muse03/J0109/TY_LE.md
+J0111,muse04,vedic,ca that - gop 5 cau co hoc,23,46.5,57.9,0.695,khong,co,mot_phan,co,khong,runs/muse04/J0111/TY_LE_NEN.md
+J0112,muse04,ky-mon,ca that - AUC sach bo,40,59.9,50.0,0.177,khong,co,mot_phan,co,co,runs/muse04/J0112/TY_LE.md
+J0112,muse04,ky-mon,ca that - AUC sieu than xap xi,40,48.0,50.0,0.664,khong,co,mot_phan,co,khong,runs/muse04/J0112/TY_LE.md
+J0113,muse05,manh-phai,ca that - gop 4 cau,24,53.1,61.5,,co,co,khong,co,khong,runs/muse05/J0113/TY_LE.md
+J0117,muse02,manh-phai,ca that - gop U1-U4,27,21.7,15.8,0.0549,co,co,co,khong,co,runs/muse02/J0117/TY_LE.md
+J0117,muse02,manh-phai,ca that - U1 tuoi mat,27,7.4,15.4,0.9421,co,co,co,khong,khong,runs/muse02/J0117/TY_LE.md
+J0117,muse02,manh-phai,ca that - U2 bien co bat loi,27,33.3,10.5,0.003,co,co,co,khong,co,runs/muse02/J0117/TY_LE.md
+J0117,muse02,manh-phai,ca that - U3 hon nhan,27,18.2,19.2,0.6983,co,co,co,khong,khong,runs/muse02/J0117/TY_LE.md
+J0117,muse02,manh-phai,ca that - U4 dinh nghe,27,25.9,20.2,0.2547,co,co,co,khong,co,runs/muse02/J0117/TY_LE.md
+J0117,muse02,manh-phai,ca that - F1 mat truoc 70,27,33.3,59.3,,co,co,co,khong,khong,runs/muse02/J0117/TY_LE.md
+J0117,muse02,manh-phai,ca that - F2 tung ly hon,27,40.0,92.0,,co,co,co,khong,khong,runs/muse02/J0117/TY_LE.md
+J0118,muse02,manh-phai,ca that - H1 dang the quyen,112,55.4,80.4,0.3956,co,co,mot_phan,co,khong,runs/muse02/J0118/TY_LE.md
+J0118,muse02,manh-phai,ca that - H2 che than mat truoc 60,112,51.8,65.2,0.6673,co,co,mot_phan,co,khong,runs/muse02/J0118/TY_LE.md
+J0118,muse02,manh-phai,ca that - H3 dang the tai,112,53.6,71.4,0.4625,co,co,mot_phan,co,khong,runs/muse02/J0118/TY_LE.md
+J0119,muse03,ky-mon,ca that - nhanh A can nam,120,54.2,80.0,0.691,co,co,khong,khong,khong,runs/muse03/J0119/TY_LE.md
+J0119,muse03,ky-mon,ca that - nhanh B can ngay,120,61.7,80.0,0.102,co,co,khong,khong,khong,runs/muse03/J0119/TY_LE.md
+J0121,muse04,vedic,ca that - V1 cuoi,17,29.4,17.9,,co,co,mot_phan,khong,co,runs/muse04/J0121/TY_LE.md
+J0121,muse04,vedic,ca that - V2 bien co,24,8.3,10.0,,co,co,mot_phan,khong,khong,runs/muse04/J0121/TY_LE.md
+J0121,muse04,vedic,ca that - V3 dinh nghe,24,12.5,13.9,,co,co,mot_phan,khong,khong,runs/muse04/J0121/TY_LE.md
+J0121,muse04,vedic,ca that - V4 tuoi mat,24,8.3,24.4,,co,co,mot_phan,khong,khong,runs/muse04/J0121/TY_LE.md
+J0121,muse04,vedic,ca that - gop ung ky V1-V4,89,13.5,16.7,0.897,co,co,mot_phan,khong,khong,runs/muse04/J0121/TY_LE.md
+J0121,muse04,vedic,ca that - F1 tho tren 70,24,41.7,62.5,,co,co,mot_phan,khong,khong,runs/muse04/J0121/TY_LE.md
+J0121,muse04,vedic,ca that - F2 hon nhan ben,24,66.7,66.7,,co,co,mot_phan,khong,khong,runs/muse04/J0121/TY_LE.md
+J0122,muse04,ky-mon,ca that doi chung - sach bo AUC,80,52.7,50.0,0.456,co,co,mot_phan,khong,khong,runs/muse04/J0122/TY_LE.md
+J0122,muse04,ky-mon,ca that doi chung - sieu than AUC,80,47.3,50.0,0.656,co,co,mot_phan,khong,khong,runs/muse04/J0122/TY_LE.md
+J0123,muse05,manh-phai,ca that - H1 cuoi cua so 8 nam,24,4.2,,,co,co,mot_phan,khong,,runs/muse05/J0123/TY_LE.md
+J0123,muse05,manh-phai,ca that - H2 tan vo hon nhan,24,12.5,,,co,co,mot_phan,khong,,runs/muse05/J0123/TY_LE.md
+J0123,muse05,manh-phai,ca that - L1 cha mat cua so 15 nam,24,20.8,,,co,co,mot_phan,khong,,runs/muse05/J0123/TY_LE.md
+J0123,muse05,manh-phai,ca that - L2 me mat,22,22.7,,,co,co,mot_phan,khong,,runs/muse05/J0123/TY_LE.md
+J0123,muse05,manh-phai,ca that - gop cua so H1 H2 L1 L2,94,14.9,15.9,0.656,co,co,mot_phan,khong,khong,runs/muse05/J0123/TY_LE.md
+J0123,muse05,manh-phai,ca that - hai cau co dinh gop,48,66.7,,,co,co,mot_phan,khong,khong,runs/muse05/J0123/TY_LE.md
+J0124,muse05,tu-binh-dang-the,ca that - dai van thuan nghich,155,54.2,61.9,0.274,co,co,mot_phan,co,khong,runs/muse05/J0124/TY_LE.md
+J0124,muse05,tu-binh-dang-the,ca that - cap trong cung nguoi,213,56.3,,,co,co,mot_phan,co,,runs/muse05/J0124/TY_LE.md
+J0132,muse02,manh-phai,ca that - U2 chinh trung vi 3 nhom,30,36.7,22.8,0.039,co,co,mot_phan,khong,co,runs/muse02/J0132/TY_LE.md
+J0132,muse02,manh-phai,ca that - U2 loai bien co bien gioi,30,23.3,17.2,0.2268,co,co,mot_phan,khong,khong,runs/muse02/J0132/TY_LE.md
+J0132,muse02,manh-phai,ca that - U1 tuoi mat tham khao,30,20.0,12.9,0.1568,co,co,mot_phan,khong,khong,runs/muse02/J0132/TY_LE.md
+J0132,muse02,manh-phai,ca that - U4 dinh nghe tham khao,30,10.0,19.7,0.964,co,co,mot_phan,khong,khong,runs/muse02/J0132/TY_LE.md
+J0132,muse02,manh-phai,ca that - U2 gop J0117 J0132,57,35.1,17.0,0.001,co,co,mot_phan,khong,co,runs/muse02/J0132/TY_LE.md
+J0132,muse02,manh-phai,ca that - U2 gop loai bien gioi,57,24.6,13.6,0.006,co,co,mot_phan,khong,co,runs/muse02/J0132/TY_LE.md
+J0136,muse05,vedic,ca that - V1 mat truoc 60,30,50.0,60.0,,co,co,mot_phan,khong,khong,runs/muse05/J0136/TY_LE.md
+J0136,muse05,vedic,ca that - V2 tung ket hon,30,76.7,83.3,,co,co,mot_phan,khong,khong,runs/muse05/J0136/TY_LE.md
+J0136,muse05,vedic,ca that - V3 bien co 30-60,30,20.0,90.0,,co,co,mot_phan,khong,khong,runs/muse05/J0136/TY_LE.md
+J0136,muse05,vedic,ca that - V4 dinh cao sau 40,30,56.7,66.7,,co,co,mot_phan,khong,khong,runs/muse05/J0136/TY_LE.md
+J0136,muse05,vedic,ca that - gop V1-V4,120,50.8,75.0,0.898,co,co,mot_phan,khong,khong,runs/muse05/J0136/TY_LE.md
