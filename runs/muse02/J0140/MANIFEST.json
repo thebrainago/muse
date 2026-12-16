@@ -1,0 +1,66 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0140",
+  "alias": "muse02",
+  "job_type": "dang-ky-truoc-u2-khang-dinh",
+  "status": "done",
+  "started_at": "2026-12-16T16:41:08Z",
+  "finished_at": "2026-12-16T16:47:16Z",
+  "inputs": [
+    {
+      "name": "jobs/J0140_muse02.md",
+      "source": "thebrainago/muse-inbox",
+      "commit": "2e82a4da78f2f64d093a37274a1fd1d03439d23a"
+    },
+    {
+      "name": "J0117/J0132/J0138/J0009 + NHAN_VAT J0084/J0107/J0117/J0123/J0132",
+      "source": "thebrainago/muse",
+      "commit": "c4f40b0c7374dc3195aaa2152ca03f2c56c30554"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "DANG_KY_TRUOC_U2_KHANG_DINH.md",
+      "bytes": 25315,
+      "sha256": "e7b359229212dc02f6575cfb09069d0eed46f885b2100739e01b398fbd4fb590"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2203,
+      "sha256": "b125b9f03bdbfc10187acc62c94732759336dbc1128b153eaf8f3319e42f800c"
+    },
+    {
+      "path": "KHUNG_MAU.csv",
+      "bytes": 1458,
+      "sha256": "48b1560fadffbc9d51cca0a5009ce7d8865f56e95dc5d4e0975d5c5707409b87"
+    },
+    {
+      "path": "KHUNG_MAU.md",
+      "bytes": 9177,
+      "sha256": "8060bef00b3f7345284d54ce4d260ffe7c31ca8794e381663dff36af237ba316"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1945,
+      "sha256": "153963051dc9b8ad7ad970ec80bedc69d4cf4569d46ad3a9a5e78f52ccba151e"
+    },
+    {
+      "path": "THUAT_TOAN_U2.md",
+      "bytes": 11512,
+      "sha256": "0ee39a733653b3c7a6fe93e3d129b923eb90b4aed4e5c0c7c5c548614f375f03"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 3953,
+      "sha256": "b4132dadbc999ebdc358f52429b6460860ae053151ae93db0050e53908ddf472"
+    },
+    {
+      "path": "code/u2_algo.py",
+      "bytes": 18646,
+      "sha256": "cacdb343da5b62942864b3df63623ad93c52a22dce3228ce2ccb4528338fcd78"
+    }
+  ],
+  "notes": "Soạn đăng ký trước kiểm chứng khẳng định U2: bản đăng ký hoàn chỉnh với hai phương án n=100/120 chưa chọn, thuật toán đơn lẻ code/u2_algo.py chạy thử trên dữ kiện sinh J0132 (trùng đại vận trung vị 13/30, không chấm kết cục), khung mẫu 4 chính + 2 dự phòng kèm loại trừ J0084/J0107/J0117/J0123/J0132; không chọn mẫu, không mở tiểu sử",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}
