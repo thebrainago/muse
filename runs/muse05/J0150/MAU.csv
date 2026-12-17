@@ -1,45 +1,45 @@
 id_ca,linh_vuc,ten,ngay,gio,hang_rodden,url,nhan_ket_cuc
-X001,nguoi_doan_tho,Giacomo Rondinella,1923-08-30,16:40,AA,"https://www.astro.com/astro-databank/Rondinella,_Giacomo",
+X001,nguoi_doan_tho,Giacomo Rondinella,1923-08-30,16:40,AA,"https://www.astro.com/astro-databank/Rondinella,_Giacomo",0
 X002,nguoi_doan_tho,John Ruckelshaus,1930-01-04,15:10,AA,"https://www.astro.com/astro-databank/Ruckelshaus,_John",
-X003,nguoi_doan_tho,Stella Rush,1925-04-30,00:30,AA,"https://www.astro.com/astro-databank/Rush,_Stella",
-X004,nguoi_doan_tho,Thorbjørn Rygh,1924-02-24,08:00,AA,"https://www.astro.com/astro-databank/Rygh,_Thorbj%C3%B8rn",
-X005,nguoi_doan_tho,Umberto Sacripante,1904-10-02,09:00,AA,"https://www.astro.com/astro-databank/Sacripante,_Umberto",
-X006,nguoi_doan_tho,Wallace Sampson,1930-03-29,16:24,AA,"https://www.astro.com/astro-databank/Sampson,_Wallace",
-X007,nguoi_doan_tho,Lawrence F. Scalise,1933-04-25,04:32,AA,"https://www.astro.com/astro-databank/Scalise,_Lawrence_F.",
-X008,nguoi_doan_tho,Charles Schmid,1942-07-08,06:13,AA,"https://www.astro.com/astro-databank/Schmid,_Charles",
-X009,nguoi_doan_tho,Ernst Schmidt,1892-02-11,17:00,AA,"https://www.astro.com/astro-databank/Schmidt,_Ernst_(1892)",
-X010,nguoi_doan_tho,Hans Schmidt,1882-08-31,14:00,AA,"https://www.astro.com/astro-databank/Schmidt,_Hans",
-X011,nguoi_doan_tho,Helmut Schmidt,1918-12-23,22:15,AA,"https://www.astro.com/astro-databank/Schmidt,_Helmut",
-X012,nguoi_doan_tho,Stanley F. Schmidt,1926-01-21,16:00,AA,"https://www.astro.com/astro-databank/Schmidt,_Stanley_F.",
-X013,nguoi_doan_tho,Jack Lund Schofield,1923-04-25,14:35,AA,"https://www.astro.com/astro-databank/Schofield,_Jack_Lund",
-X014,nguoi_doan_tho,Hermann Schomberg,1907-08-12,04:15,AA,"https://www.astro.com/astro-databank/Schomberg,_Hermann",
-X015,nguoi_doan_tho,Robert Schuller,1926-09-16,22:45,AA,"https://www.astro.com/astro-databank/Schuller,_Robert",
-X016,nguoi_doan_tho,Michele Federico Sciacca,1908-07-12,20:30,AA,"https://www.astro.com/astro-databank/Sciacca,_Michele_Federico",
-X017,nguoi_doan_tho,Jam Sebastian,1986-03-20,19:37,AA,"https://www.astro.com/astro-databank/Sebastian,_Jam",
-X018,nguoi_doan_tho,Joan Sebastian,1951-04-08,08:00,A,"https://www.astro.com/astro-databank/Sebastian,_Joan",
-X019,nguoi_doan_tho,Franca Sebastiani,1949-01-25,16:00,AA,"https://www.astro.com/astro-databank/Sebastiani,_Franca",
-X020,nguoi_doan_tho,Lee Sechrest,1929-01-01,13:30,A,"https://www.astro.com/astro-databank/Sechrest,_Lee",
+X003,nguoi_doan_tho,Stella Rush,1925-04-30,00:30,AA,"https://www.astro.com/astro-databank/Rush,_Stella",0
+X004,nguoi_doan_tho,Thorbjørn Rygh,1924-02-24,08:00,AA,"https://www.astro.com/astro-databank/Rygh,_Thorbj%C3%B8rn",0
+X005,nguoi_doan_tho,Umberto Sacripante,1904-10-02,09:00,AA,"https://www.astro.com/astro-databank/Sacripante,_Umberto",0
+X006,nguoi_doan_tho,Wallace Sampson,1930-03-29,16:24,AA,"https://www.astro.com/astro-databank/Sampson,_Wallace",0
+X007,nguoi_doan_tho,Lawrence F. Scalise,1933-04-25,04:32,AA,"https://www.astro.com/astro-databank/Scalise,_Lawrence_F.",0
+X008,nguoi_doan_tho,Charles Schmid,1942-07-08,06:13,AA,"https://www.astro.com/astro-databank/Schmid,_Charles",1
+X009,nguoi_doan_tho,Ernst Schmidt,1892-02-11,17:00,AA,"https://www.astro.com/astro-databank/Schmidt,_Ernst_(1892)",0
+X010,nguoi_doan_tho,Hans Schmidt,1882-08-31,14:00,AA,"https://www.astro.com/astro-databank/Schmidt,_Hans",0
+X011,nguoi_doan_tho,Helmut Schmidt,1918-12-23,22:15,AA,"https://www.astro.com/astro-databank/Schmidt,_Helmut",0
+X012,nguoi_doan_tho,Stanley F. Schmidt,1926-01-21,16:00,AA,"https://www.astro.com/astro-databank/Schmidt,_Stanley_F.",0
+X013,nguoi_doan_tho,Jack Lund Schofield,1923-04-25,14:35,AA,"https://www.astro.com/astro-databank/Schofield,_Jack_Lund",0
+X014,nguoi_doan_tho,Hermann Schomberg,1907-08-12,04:15,AA,"https://www.astro.com/astro-databank/Schomberg,_Hermann",1
+X015,nguoi_doan_tho,Robert Schuller,1926-09-16,22:45,AA,"https://www.astro.com/astro-databank/Schuller,_Robert",0
+X016,nguoi_doan_tho,Michele Federico Sciacca,1908-07-12,20:30,AA,"https://www.astro.com/astro-databank/Sciacca,_Michele_Federico",1
+X017,nguoi_doan_tho,Jam Sebastian,1986-03-20,19:37,AA,"https://www.astro.com/astro-databank/Sebastian,_Jam",1
+X018,nguoi_doan_tho,Joan Sebastian,1951-04-08,08:00,A,"https://www.astro.com/astro-databank/Sebastian,_Joan",1
+X019,nguoi_doan_tho,Franca Sebastiani,1949-01-25,16:00,AA,"https://www.astro.com/astro-databank/Sebastiani,_Franca",1
+X020,nguoi_doan_tho,Lee Sechrest,1929-01-01,13:30,A,"https://www.astro.com/astro-databank/Sechrest,_Lee",0
 X021,nguoi_doan_tho,Margherita Seglin,1888-12-10,07:15,AA,"https://www.astro.com/astro-databank/Seglin,_Margherita",
-X022,nguoi_doan_tho,Francis Sejersted,1936-02-08,09:45,AA,"https://www.astro.com/astro-databank/Sejersted,_Francis",
-X023,nguoi_doan_tho,Fritz Selbmann,1899-09-29,17:30,AA,"https://www.astro.com/astro-databank/Selbmann,_Fritz",
-X024,nguoi_doan_tho,Rod Serling,1924-12-25,03:07,AA,"https://www.astro.com/astro-databank/Serling,_Rod",
-X025,nguoi_doan_tho,Richard Sharpe Shaver,1907-10-08,05:30,AA,"https://www.astro.com/astro-databank/Shaver,_Richard_Sharpe",
-X026,nguoi_doan_tho,Jimmy Sherman,1908-08-17,04:30,AA,"https://www.astro.com/astro-databank/Sherman,_Jimmy",
-X027,nguoi_doan_tho,Michel Simon,1895-04-09,23:30,AA,"https://www.astro.com/astro-databank/Simon,_Michel",
-X028,nguoi_doan_tho,Charles J. Solomon,1906-02-12,15:10,AA,"https://www.astro.com/astro-databank/Solomon,_Charles_J.",
-X029,nguoi_doan_tho,Charles Spaak,1903-05-25,23:30,AA,"https://www.astro.com/astro-databank/Spaak,_Charles",
-X030,nguoi_doan_tho,James Stagg,1900-06-30,01:20,AA,"https://www.astro.com/astro-databank/Stagg,_James",
-X031,nguoi_doan_tho,Paul Stehlin,1907-08-11,16:00,AA,"https://www.astro.com/astro-databank/Stehlin,_Paul",
-X032,nguoi_doan_tho,Jean Stelli,1894-12-06,10:00,AA,"https://www.astro.com/astro-databank/Stelli,_Jean",
-X033,nguoi_doan_tho,Ernest Sterckx,1922-12-01,22:00,AA,"https://www.astro.com/astro-databank/Sterckx,_Ernest",
+X022,nguoi_doan_tho,Francis Sejersted,1936-02-08,09:45,AA,"https://www.astro.com/astro-databank/Sejersted,_Francis",0
+X023,nguoi_doan_tho,Fritz Selbmann,1899-09-29,17:30,AA,"https://www.astro.com/astro-databank/Selbmann,_Fritz",0
+X024,nguoi_doan_tho,Rod Serling,1924-12-25,03:07,AA,"https://www.astro.com/astro-databank/Serling,_Rod",1
+X025,nguoi_doan_tho,Richard Sharpe Shaver,1907-10-08,05:30,AA,"https://www.astro.com/astro-databank/Shaver,_Richard_Sharpe",1
+X026,nguoi_doan_tho,Jimmy Sherman,1908-08-17,04:30,AA,"https://www.astro.com/astro-databank/Sherman,_Jimmy",1
+X027,nguoi_doan_tho,Michel Simon,1895-04-09,23:30,AA,"https://www.astro.com/astro-databank/Simon,_Michel",0
+X028,nguoi_doan_tho,Charles J. Solomon,1906-02-12,15:10,AA,"https://www.astro.com/astro-databank/Solomon,_Charles_J.",1
+X029,nguoi_doan_tho,Charles Spaak,1903-05-25,23:30,AA,"https://www.astro.com/astro-databank/Spaak,_Charles",0
+X030,nguoi_doan_tho,James Stagg,1900-06-30,01:20,AA,"https://www.astro.com/astro-databank/Stagg,_James",0
+X031,nguoi_doan_tho,Paul Stehlin,1907-08-11,16:00,AA,"https://www.astro.com/astro-databank/Stehlin,_Paul",1
+X032,nguoi_doan_tho,Jean Stelli,1894-12-06,10:00,AA,"https://www.astro.com/astro-databank/Stelli,_Jean",0
+X033,nguoi_doan_tho,Ernest Sterckx,1922-12-01,22:00,AA,"https://www.astro.com/astro-databank/Sterckx,_Ernest",1
 X034,nguoi_doan_tho,Robert J. Stevenson,1915-10-10,21:55,AA,"https://www.astro.com/astro-databank/Stevenson,_Robert_J.",
-X035,cong_ty_giai_the,CrowdStrike,2011-08-29,,,https://www.wikidata.org/wiki/Q24890758,
-X036,cong_ty_giai_the,Cloudflare,2009-07-17,,,https://www.wikidata.org/wiki/Q4778915,
-X037,cong_ty_giai_the,Pinterest,2010-01-16,,,https://www.wikidata.org/wiki/Q255381,
-X038,cong_ty_giai_the,Snap Inc.,2011-09-16,,,https://www.wikidata.org/wiki/Q27022329,
-X039,cong_ty_giai_the,Coinbase,2012-06-20,,,https://www.wikidata.org/wiki/Q16972754,
-X040,cong_ty_giai_the,SpaceX,2002-03-14,,,https://www.wikidata.org/wiki/Q193701,
-X041,cong_ty_giai_the,OpenAI,2015-12-11,,,https://www.wikidata.org/wiki/Q21708200,
-X042,cong_ty_giai_the,Anthropic,2021-01-26,,,https://www.wikidata.org/wiki/Q116758847,
-X043,cong_ty_giai_the,Reddit,2005-06-23,,,https://www.wikidata.org/wiki/Q1136,
-X044,cong_ty_giai_the,Unity Technologies,2004-08-02,,,https://www.wikidata.org/wiki/Q7893816,
+X035,cong_ty_giai_the,CrowdStrike,2011-08-29,,,https://www.wikidata.org/wiki/Q24890758,0
+X036,cong_ty_giai_the,Cloudflare,2009-07-17,,,https://www.wikidata.org/wiki/Q4778915,0
+X037,cong_ty_giai_the,Pinterest,2010-01-16,,,https://www.wikidata.org/wiki/Q255381,0
+X038,cong_ty_giai_the,Snap Inc.,2011-09-16,,,https://www.wikidata.org/wiki/Q27022329,0
+X039,cong_ty_giai_the,Coinbase,2012-06-20,,,https://www.wikidata.org/wiki/Q16972754,0
+X040,cong_ty_giai_the,SpaceX,2002-03-14,,,https://www.wikidata.org/wiki/Q193701,0
+X041,cong_ty_giai_the,OpenAI,2015-12-11,,,https://www.wikidata.org/wiki/Q21708200,0
+X042,cong_ty_giai_the,Anthropic,2021-01-26,,,https://www.wikidata.org/wiki/Q116758847,0
+X043,cong_ty_giai_the,Reddit,2005-06-23,,,https://www.wikidata.org/wiki/Q1136,0
+X044,cong_ty_giai_the,Unity Technologies,2004-08-02,,,https://www.wikidata.org/wiki/Q7893816,0

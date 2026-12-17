@@ -1,0 +1,127 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0150",
+  "alias": "muse05",
+  "job_type": "manh-phai-tong-hop-bo-loc",
+  "status": "partial",
+  "started_at": "2026-12-17T04:59:00Z",
+  "finished_at": "2026-12-17T05:05:30Z",
+  "inputs": [
+    "runs/muse05/J0145",
+    "runs/muse07/J0146",
+    "runs/muse05/J0149"
+  ],
+  "outputs": [
+    {
+      "path": "BO_LOC_QUYET_DINH.md",
+      "bytes": 310,
+      "sha256": "965609fcb04133e1ea308d934602ec06b20d0988e0f0926ce434b31cb83f1b57"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 296,
+      "sha256": "2ea9e87f08416980c5a734a9b7e1309b257f95c0632008201b34b8e074c35cea"
+    },
+    {
+      "path": "DAC_TRUNG.csv",
+      "bytes": 2177,
+      "sha256": "2a6795af23bb38ef4b64cf7dfa51b9a9014b27baa1208b3168dc98f1ba677566"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 1369,
+      "sha256": "72e757cf142e4e9a4131cddf5192523ae38c631db5d4d7bd29ba9349da93da00"
+    },
+    {
+      "path": "DU_DOAN_TEST.csv",
+      "bytes": 428,
+      "sha256": "3c5854a2e0fc4cfcbd65bb29554ce882fc9976a455fd7ba3525a9df4268fc919"
+    },
+    {
+      "path": "GOP_DU_LIEU.csv",
+      "bytes": 3906,
+      "sha256": "695ed1223b41ff20f0f86e0dcd538f4afcc49ace3d1be4c3b716897b3173db81"
+    },
+    {
+      "path": "GOP_DU_LIEU.md",
+      "bytes": 676,
+      "sha256": "e97c29f461c2c03e6d42ee8c122a422c513c360d3f4ae24bed20121ecf565bdb"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 273,
+      "sha256": "b5821bdbf4e744b812eb0e4e61e68055379711068a3cb0201bb37892d1118363"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 341,
+      "sha256": "12e51924b2167152854ac94e6f844b9480fe19c28f39d29d6aa317fbe06e1102"
+    },
+    {
+      "path": "LUAT_KHOA.md",
+      "bytes": 544,
+      "sha256": "8dd5e6f8b22c95e74f80cc05fcbd15b92d6f4fb341a7b9747703cdf49610effa"
+    },
+    {
+      "path": "MAU.csv",
+      "bytes": 4861,
+      "sha256": "26e912592f56d4e80a4ef5a5137cbe597879ade08d693b7c554269713c39c348"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 511,
+      "sha256": "baa90749c65826cc937f16497fa8b2a2d21b83add1b3f066b547a7b47c6e35ac"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 529,
+      "sha256": "fd440d6d723eb07f043c68f167a144ee8f479534918c523b7ed07de8c56014cc"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 140,
+      "sha256": "d9ea44b84d979ee418573dadb40b2afbbaf0efd72f909c0723744e1f1994c1dc"
+    },
+    {
+      "path": "TRA_LOI_CHU_VIEC.md",
+      "bytes": 690,
+      "sha256": "d30c12198d40c748b2068d451be85a420704d45b8776ab7b556a04907009fbaf"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 236,
+      "sha256": "95df006b80cb03ea3ff1e97fb097849cf7252ce9256330c371c5874acfb18ebf"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 768,
+      "sha256": "a7b0ec27c97a907d13bf2879ec0533c9156d8e7f0a39a6ee485f3480f0e3fae3"
+    },
+    {
+      "path": "XAC_NHAN_MOI.csv",
+      "bytes": 4861,
+      "sha256": "26e912592f56d4e80a4ef5a5137cbe597879ade08d693b7c554269713c39c348"
+    },
+    {
+      "path": "code/bo_loc.py",
+      "bytes": 1897,
+      "sha256": "5a1d454345d1ee0400babd94d0e9d44079f19f144d0579d1c4babc499d48745a"
+    },
+    {
+      "path": "code/thang_luc.py",
+      "bytes": 3579,
+      "sha256": "0225e196456aeaf97659e6dc991633800a976e3e24a33e610d38efa344a1b2ce"
+    },
+    {
+      "path": "ready/manhphai__J0145-mau-thuan-thang-luc__READY.md",
+      "bytes": 447,
+      "sha256": "554fdff9b079c375e3214710d24404b48e143f332e25f0112555f6056f4762de"
+    },
+    {
+      "path": "ready/manhphai__J0150-bo-loc-70pct__READY.md",
+      "bytes": 470,
+      "sha256": "8b0f3bc1a83cc129b59fea9bd9653ebeec3f29ac9e22cdbf7afdc6688faa29d2"
+    }
+  ],
+  "notes": "Partial: J0147/J0148 thieu. Bo loc phat trien precision 90% ban 10/135, xac nhan moi 44 ca ban 0 coverage 0%: KHONG DAT 70%, khong promote."
+}
