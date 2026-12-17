@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "idle",
- "job": null,
- "updated_at": "2026-12-17T08:05:23Z",
- "lease_until": null,
+ "state": "busy",
+ "job": "J0151",
+ "updated_at": "2026-12-17T10:06:29Z",
+ "lease_until": "2026-12-17T14:06:29Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "idle; queue/muse05 trong, queue/any J0147-J0150 da claim+MANIFEST partial, khong viec moi"
+ "note": "busy J0151 manhphai engine v2; da claim tag claim/J0151"
 }

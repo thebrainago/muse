@@ -1,0 +1,22 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0151",
+ "alias": "muse05",
+ "job_type": "manh-phai-engine-v2",
+ "status": "running",
+ "started_at": "2026-12-17T10:06:29Z",
+ "finished_at": null,
+ "inputs": [
+  "queue/any/J0151_manh-phai-engine-v2-the-dung-tac-cong.md",
+  "runs/muse02/J0142/KHUNG_MAU.csv",
+  "runs/muse05/J0145/code/thang_luc.py"
+ ],
+ "outputs": [
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 10280,
+   "sha256": "89a467e3b38386f071070e5da72627e2bcbc385c7ee2ae23f4d8ed5d23901657"
+  }
+ ],
+ "notes": "running: dang ky truoc, chua viet code"
+}
