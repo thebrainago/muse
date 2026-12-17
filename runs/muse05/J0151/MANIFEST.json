@@ -3,20 +3,77 @@
  "job_id": "J0151",
  "alias": "muse05",
  "job_type": "manh-phai-engine-v2",
- "status": "running",
- "started_at": "2026-12-17T10:06:29Z",
- "finished_at": null,
+ "status": "done",
+ "started_at": "2026-12-17T10:05:30Z",
+ "finished_at": "2026-12-17T10:09:06Z",
  "inputs": [
   "queue/any/J0151_manh-phai-engine-v2-the-dung-tac-cong.md",
   "runs/muse02/J0142/KHUNG_MAU.csv",
-  "runs/muse05/J0145/code/thang_luc.py"
+  "runs/muse05/J0145/code/thang_luc.py",
+  "muse-inbox/books/manh-phai-trung-cao-cap-giang-nghia",
+  "muse-inbox/books/manh-phai-2022-bac-kinh-cao-cap"
  ],
  "outputs": [
+  {
+   "path": "CA_KIEM_THU.csv",
+   "bytes": 5185,
+   "sha256": "1b28cdafdf73afb9c81132d83c0947d806ebb45d1c751fa9fc1b0009fa44c73c"
+  },
+  {
+   "path": "DANG_KY_BO_SUNG.md",
+   "bytes": 1720,
+   "sha256": "0dc750b493f320a15393a841e603e973f472d749442304b404fcd1455bdaf9df"
+  },
   {
    "path": "DANG_KY_TRUOC.md",
    "bytes": 10280,
    "sha256": "89a467e3b38386f071070e5da72627e2bcbc385c7ee2ae23f4d8ed5d23901657"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 583,
+   "sha256": "c50a6e4172455a36ff077605218654a70430fe733c94738335babe6fc4f94ae0"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 3226,
+   "sha256": "c0e27a3c120c6f23b83997483824c16a871b66412c5d324d30ff268255d12be7"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2058,
+   "sha256": "ca6125a8a83b0a5b8232fa7181ddb322e5fc9340f5e1d93275cc6e80d4b69015"
+  },
+  {
+   "path": "QUY_UOC.md",
+   "bytes": 7807,
+   "sha256": "c99db3f4cf3b500f2a92bd5bd613d6c252a1fc9d961c1c03a96d20ad92b175c0"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1642,
+   "sha256": "d5710adb52ca5683bdc1fa9c0584c1a08bc0a4720ad1880f5a988dbb919a4d18"
+  },
+  {
+   "path": "TEST_LOG.txt",
+   "bytes": 129,
+   "sha256": "0800204c2a7df866bf056451bdea50a415b54c964833b201ec55a859b771143d"
+  },
+  {
+   "path": "shared/manhphai_v2.py",
+   "bytes": 33162,
+   "sha256": "fc2153710263b6e2762b007680d00983bbbb21966fad27738bed82c2247f9c78"
+  },
+  {
+   "path": "shared/test_manhphai_v2.py",
+   "bytes": 9462,
+   "sha256": "2acc332393e130444c2a33680d681e9bb26ebbc85732a99841f493bb35c44db9"
+  },
+  {
+   "path": "shared/manhphai_v2_README.md",
+   "bytes": 1456,
+   "sha256": "30c787a498ddf75d53d2228da89c8141b6257c083241b12753b2f265836636be"
   }
  ],
- "notes": "running: dang ky truoc, chua viet code"
+ "notes": "Engine manhphai_v2 + 16 unittest OK (15 ca AA khop sxtwl tren Chan Thai Duong Thoi, EoT sai so lon nhat 0,38 phut). huyen-hoc 403 nen dung sach muse-inbox. MANIFEST done vi test chay duoc va pass 100% nhung dap an tru la doi chieu sxtwl (ghi ro o KHOANG_TRONG)."
 }

@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0151",
- "updated_at": "2026-12-17T10:06:29Z",
- "lease_until": "2026-12-17T14:06:29Z",
+ "state": "idle",
+ "job": null,
+ "updated_at": "2026-12-17T10:09:06Z",
+ "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "busy J0151 manhphai engine v2; da claim tag claim/J0151"
+ "note": "idle; J0151 done (engine v2, 16 test OK); J0152-J0154 chua claim trong luot nay"
 }
