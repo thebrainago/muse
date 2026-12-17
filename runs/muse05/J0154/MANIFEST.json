@@ -1,0 +1,76 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0154",
+ "alias": "muse05",
+ "job_type": "manh-phai-tong-hop-dot2",
+ "status": "done",
+ "started_at": "2026-12-17T12:16:24Z",
+ "finished_at": "2026-12-17T12:23:41Z",
+ "inputs": [
+  "queue/any/J0154_tong-hop-toi-uu-manh-phai-dot-2.md",
+  "runs/muse05/J0145/",
+  "runs/muse07/J0146/",
+  "runs/muse05/J0147/",
+  "runs/muse05/J0148/",
+  "runs/muse05/J0149/",
+  "runs/muse05/J0150/",
+  "runs/muse05/J0151/ (done)",
+  "runs/muse05/J0152/ (partial)",
+  "runs/muse05/J0153/ (partial)",
+  "shared/manhphai_v2.py",
+  "shared/datasets/adb_master_400.csv"
+ ],
+ "outputs": [
+  {
+   "path": "runs/muse05/J0154/DANG_KY_TRUOC.md",
+   "bytes": 3114,
+   "sha256": "f02c5112c44929c7f02ce4fc042f8678247f14791210af9de2bd10f464238a29"
+  },
+  {
+   "path": "runs/muse05/J0154/DE_XUAT_TIEP.md",
+   "bytes": 4826,
+   "sha256": "24584e1ca046e62916378adc4416788157556f8c985d783ecb5c2ac2e0e3a62a"
+  },
+  {
+   "path": "runs/muse05/J0154/KIEM_TOAN.md",
+   "bytes": 3452,
+   "sha256": "c25da01ae6669033c72a0295913b93a7f5f440a4de7d309bf33d89859659549c"
+  },
+  {
+   "path": "runs/muse05/J0154/LIFT_THAT_VS_NHIEU.md",
+   "bytes": 3561,
+   "sha256": "e0e36b233f7478befbb475f27dfc9d7863ef9061fd1267fff14134b5be2b8742"
+  },
+  {
+   "path": "runs/muse05/J0154/NOTES.md",
+   "bytes": 1501,
+   "sha256": "dbb9671a9b77f90eb447bceb5f5804f57450fab7be57ed6a1e480c957616c40c"
+  },
+  {
+   "path": "runs/muse05/J0154/SO_SANH_DOT1_DOT2.md",
+   "bytes": 3853,
+   "sha256": "5b57fb3ac6497da1b11c99c96735fb932a624114e2daeb37061f5ae8fe228b49"
+  },
+  {
+   "path": "runs/muse05/J0154/SUMMARY.md",
+   "bytes": 1698,
+   "sha256": "61385fbc8522e87afcdbd970149fb335702a0a42600488a4398564cf38be0544"
+  },
+  {
+   "path": "runs/muse05/J0154/TRA_LOI_CHU_VIEC.md",
+   "bytes": 1936,
+   "sha256": "ffb97319ccd072d50526e2cb528eb28f42f3dd2b93921805acca2b2be53b632f"
+  },
+  {
+   "path": "runs/muse05/J0154/audit_results.json",
+   "bytes": 5037,
+   "sha256": "24a4f3dd09a492a9f3f4d52050dce25665a31304637d176fb83257b617dc9dfa"
+  },
+  {
+   "path": "runs/muse05/J0154/code/audit.py",
+   "bytes": 5662,
+   "sha256": "8e72ab10b0474b1634ace5970f0cd4604920712674643acd930895247c0472f9"
+  }
+ ],
+ "notes": "done: kiem toan J0151-J0153 sach (unit test + verify PASS, sha256 khop, thu tu commit dung, 10 luat/10 phep kiem); 0 luat dat chuan promote ca hai dot; khong lift lap lai duoc theo tieu chi (b) - MP01 chi la ung vien yeu can mau moi. Khong co goi ready/. Dau vao J0152/J0153 partial vi mau n=213."
+}

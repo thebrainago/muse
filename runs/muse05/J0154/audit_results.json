@@ -1,0 +1,244 @@
+{
+ "j0151_unittest": {
+  "rc": 0,
+  "tail": [
+   "Ran 16 tests in 0.059s",
+   "",
+   "OK"
+  ]
+ },
+ "j0153_verify": {
+  "rc": 0,
+  "tail": [
+   "[1] DU_DOAN_TEST: 94 ca test có trụ, fired khớp tính lại: True",
+   "[2] Thống kê test trong results.json khớp tính lại (gồm p hoán vị seed cố định).",
+   "VERIFY: PASS"
+  ]
+ },
+ "manifest_sha": {
+  "J0151": {
+   "status": "done",
+   "n_outputs": 12,
+   "bad": []
+  },
+  "J0152": {
+   "status": "partial",
+   "n_outputs": 11,
+   "bad": []
+  },
+  "J0153": {
+   "status": "partial",
+   "n_outputs": 13,
+   "bad": []
+  }
+ },
+ "j0153_commit_order": {
+  "DANG_KY_TRUOC.md": {
+   "commit": "f20fc3e65296058a0fdce9c56560cd998f682278",
+   "ts": 1797509566
+  },
+  "DU_DOAN_TEST.csv": {
+   "commit": "a3bec250cc74350d5bfd43fe3f0ad7a3351ec516",
+   "ts": 1797509599
+  },
+  "LUAT_KHOA.md": {
+   "commit": "a3bec250cc74350d5bfd43fe3f0ad7a3351ec516",
+   "ts": 1797509599
+  },
+  "TY_LE.md": {
+   "commit": "13c0a59009ee7ae48c952d49791951cfa4787f47",
+   "ts": 1797509755
+  },
+  "results.json": {
+   "commit": "13c0a59009ee7ae48c952d49791951cfa4787f47",
+   "ts": 1797509755
+  }
+ },
+ "j0153_order_ok": true,
+ "j0153_n_rules_khoa": 10,
+ "j0153_n_primary_tests": 10,
+ "j0153_lifts": {
+  "MP01": {
+   "task": "giau_lon",
+   "direction": 1,
+   "test_lift_pp": 14.8,
+   "train_lift_pp": 44.7,
+   "test_n_fired": 5,
+   "train_n_fired": 1,
+   "test_precision": 0.6,
+   "test_base": 0.4523809523809524,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP02": {
+   "task": "giau_lon",
+   "direction": 1,
+   "test_lift_pp": 11.9,
+   "train_lift_pp": -12.4,
+   "test_n_fired": 7,
+   "train_n_fired": 7,
+   "test_precision": 0.5714285714285714,
+   "test_base": 0.4523809523809524,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP03": {
+   "task": "giau_lon",
+   "direction": 0,
+   "test_lift_pp": null,
+   "train_lift_pp": 55.3,
+   "test_n_fired": 0,
+   "train_n_fired": 1,
+   "test_precision": null,
+   "test_base": 0.5476190476190477,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP04": {
+   "task": "tho",
+   "direction": 1,
+   "test_lift_pp": -38.1,
+   "train_lift_pp": -7.6,
+   "test_n_fired": 7,
+   "train_n_fired": 9,
+   "test_precision": 0.2857142857142857,
+   "test_base": 0.6666666666666666,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP05": {
+   "task": "tho",
+   "direction": 1,
+   "test_lift_pp": 33.3,
+   "train_lift_pp": 0.7,
+   "test_n_fired": 1,
+   "train_n_fired": 4,
+   "test_precision": 1.0,
+   "test_base": 0.6666666666666666,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP06": {
+   "task": "tai_tieng",
+   "direction": 1,
+   "test_lift_pp": 6.4,
+   "train_lift_pp": -3.7,
+   "test_n_fired": 39,
+   "train_n_fired": 35,
+   "test_precision": 0.15384615384615385,
+   "test_base": 0.08955223880597014,
+   "q": 0.29897010298970106,
+   "dat": false
+  },
+  "MP07": {
+   "task": "tai_tieng",
+   "direction": 0,
+   "test_lift_pp": 1.1,
+   "train_lift_pp": -2.0,
+   "test_n_fired": 51,
+   "train_n_fired": 47,
+   "test_precision": 0.9215686274509803,
+   "test_base": 0.9104477611940298,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP08": {
+   "task": "hon_nhan",
+   "direction": 1,
+   "test_lift_pp": -4.2,
+   "train_lift_pp": 0.0,
+   "test_n_fired": 8,
+   "train_n_fired": 5,
+   "test_precision": 0.625,
+   "test_base": 0.6666666666666666,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP09": {
+   "task": "hon_nhan",
+   "direction": 0,
+   "test_lift_pp": 0.0,
+   "train_lift_pp": 0.0,
+   "test_n_fired": 9,
+   "train_n_fired": 5,
+   "test_precision": 0.3333333333333333,
+   "test_base": 0.3333333333333333,
+   "q": 1.0,
+   "dat": false
+  },
+  "MP10": {
+   "task": "giau_lon",
+   "direction": 1,
+   "test_lift_pp": 0.9,
+   "train_lift_pp": -0.7,
+   "test_n_fired": 26,
+   "train_n_fired": 22,
+   "test_precision": 0.46153846153846156,
+   "test_base": 0.4523809523809524,
+   "q": 1.0,
+   "dat": false
+  }
+ },
+ "lift_candidates_criterion_b": [
+  {
+   "code": "MP01",
+   "reasons": [],
+   "test_lift_in_band": true,
+   "note": "lift trong băng ở đúng 1 bài toán, cần thêm bài/đợt cùng hướng mới đạt (b)"
+  },
+  {
+   "code": "MP02",
+   "reasons": [],
+   "test_lift_in_band": true,
+   "note": "lift trong băng ở đúng 1 bài toán, cần thêm bài/đợt cùng hướng mới đạt (b)"
+  },
+  {
+   "code": "MP03",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  },
+  {
+   "code": "MP04",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  },
+  {
+   "code": "MP05",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  },
+  {
+   "code": "MP06",
+   "reasons": [],
+   "test_lift_in_band": true,
+   "note": "lift trong băng ở đúng 1 bài toán, cần thêm bài/đợt cùng hướng mới đạt (b)"
+  },
+  {
+   "code": "MP07",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  },
+  {
+   "code": "MP08",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  },
+  {
+   "code": "MP09",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  },
+  {
+   "code": "MP10",
+   "reasons": [],
+   "test_lift_in_band": false,
+   "note": ""
+  }
+ ]
+}
