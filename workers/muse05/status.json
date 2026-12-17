@@ -1,1 +1,1 @@
-{"alias":"muse05","state":"idle","job":"","updated_at":"2026-12-17T15:13:53Z","lease_until":"2026-12-17T15:13:53Z","quota_pct":null,"cycle":"v1","note":"idle; J0157 done 78d9f93 (21/21, 7/7 tham chieu); J0158 partial 7b902c8 (n=213, 0/3 dat cong); tiep J0159 chu ky sau"}
+{"alias": "muse05", "state": "blocked", "job": "J0159", "updated_at": "2026-12-17T16:05:32Z", "lease_until": "2026-12-17T20:05:32Z", "quota_pct": null, "cycle": "v1", "note": "blocked; J0159 file did not pass safety check, need user confirmation before any download/work; no claim/download done"}
