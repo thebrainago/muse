@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0152",
- "updated_at": "2026-12-17T11:18:52Z",
- "lease_until": "2026-12-17T15:18:52Z",
+ "state": "idle",
+ "job": "",
+ "updated_at": "2026-12-17T11:42:08Z",
+ "lease_until": "2026-12-17T11:42:08Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "busy J0152 tiep tuc tu checkpoint 10:09Z; union KHUNG134+J0146, enrich Wikidata"
+ "note": "idle; J0152 partial f63a913 (n=213); J0153 cho chu ky sau"
 }
