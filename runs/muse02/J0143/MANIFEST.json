@@ -1,0 +1,146 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0143",
+  "alias": "muse02",
+  "job_type": "kiem-chung-u2-manh-phai",
+  "status": "done",
+  "started_at": "2026-12-17T00:51:44Z",
+  "finished_at": "2026-12-17T01:12:04Z",
+  "inputs": [
+    {
+      "name": "jobs/J0143_muse02.md",
+      "source": "thebrainago/muse-inbox",
+      "commit": "38519480faad3a874355e1333931f6aa1a978052"
+    },
+    {
+      "name": "J0140/J0117/J0132/J0009/J0084/J0107/J0123",
+      "source": "thebrainago/muse",
+      "commit": "3f61e9f07f18058eee5cae96eb3ea1bdd5e2cfb8"
+    },
+    {
+      "name": "DANG_KY_TRUOC.md (commit dang ky)",
+      "source": "thebrainago/muse",
+      "commit": "c13ea31833eb7ad7548bd04acb579635581ff8ca"
+    },
+    {
+      "name": "NHAN_DINH_TRUOC.csv (commit nhan dinh)",
+      "source": "thebrainago/muse",
+      "commit": "2bd6d253323d2510736b1412c34674760f3c1d08"
+    },
+    {
+      "name": "Wikipedia list snapshots 2026-12-17 (F1/F2/F3/F4) + public biography sources per case",
+      "source": "https://en.wikipedia.org/",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 4365,
+      "sha256": "2aaeeebecea939e276014a746534be3922c6d211beff2018804ada7b57091ac5"
+    },
+    {
+      "path": "CA.md",
+      "bytes": 259818,
+      "sha256": "3a8cf710b575b792fdb8a348efd5bf5c8ba4a06ce15fd118b17a2b8cabdf774d"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 12162,
+      "sha256": "d2ecfd8b58281d2a4dace28ab42917b011b8fb385b55888021b6ac2a42fe04cc"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 25411,
+      "sha256": "d4e584b4763c3017dc72804642a8a30ca6419d80c583ac380b3323f4c72cbc82"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 3037,
+      "sha256": "d7ab955004f1e35c4d10738770ec097ff2ab91207daed102337f21be67f4c52d"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 5569,
+      "sha256": "c785c3395e68d035b5552805e5a298b261c200a8836eab93eab3ff8bacccf7b8"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 165406,
+      "sha256": "37edacbfbfaa0ae2de10f8a526967fc7e9fb1af57da9bd21a90957980f4c4ee7"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 44494,
+      "sha256": "a0442106eb85dacbd8d02edfea9718f8c4a34b248a7aab20c9eda72ab09cd98b"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 4610,
+      "sha256": "303a98c414b74c109f6e69ecff5afa394e7efceac980ed87c5838c5338d9c3ca"
+    },
+    {
+      "path": "SO_SANH_J0117_J0132.md",
+      "bytes": 4107,
+      "sha256": "c620de519ec0a22fd18a3997d1472409282eeb9eb5d550c62527404e28c2b634"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1456,
+      "sha256": "2aa91bc2b66e4993f909470096c6ceed70114487e43936eefdceb91edf45eeed"
+    },
+    {
+      "path": "SU_KIEN.csv",
+      "bytes": 187367,
+      "sha256": "fdb4969444a6b0550bae6da8b86af9a80976c356873fb528275d16b5d3fe0c7f"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 3134,
+      "sha256": "0e9f9cf05b2f91919ded7bf0dc47a9e581339496f4b6ba62e2481da36e88cca2"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 4610,
+      "sha256": "dd08ebf41c8b08de9dfd02f5ec0b59d96d8bdf01f759c8b800f9f5494c2a7d8a"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 4891,
+      "sha256": "b2bec6d94b3ee504041ee6d43bc40173a777aa6e37cca2226e236835c73fc359"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 5393,
+      "sha256": "87df7f364b320462081706e8fbfc7e45b4a215fed6f0a754904101fcdfb2803d"
+    },
+    {
+      "path": "code/build_predictions.py",
+      "bytes": 4913,
+      "sha256": "76b1f86c72bf1672234039974222ebc3249aeb7e7006b7e145f8e22ff0416ae5"
+    },
+    {
+      "path": "code/lap_la_so.py",
+      "bytes": 5038,
+      "sha256": "d5b76f7fc81a7a04c03be4c30d3af3282d6078ba3d32908efd489fb7964d4c1e"
+    },
+    {
+      "path": "code/phan_loai_lai.py",
+      "bytes": 7726,
+      "sha256": "db58cdc7267824dc765f6fee8d8cc852a88e222d35e82d239eb9be0937ad2958"
+    },
+    {
+      "path": "code/thong_ke.py",
+      "bytes": 10548,
+      "sha256": "299bfc366f444367f321a1a2d780541e08743667105cc498a47570c6c3238c27"
+    },
+    {
+      "path": "code/u2_algo.py",
+      "bytes": 18646,
+      "sha256": "cacdb343da5b62942864b3df63623ad93c52a22dce3228ce2ccb4528338fcd78"
+    }
+  ],
+  "notes": "Kiểm chứng khẳng định U2 n=120 theo đăng ký J0140: U2 chính 7/120=5,8% so nền chéo 5,9%, p=0,5674 — KHÔNG ĐẠT theo vùng kết luận 6.2; thuật toán phụ 7/120 p=0,4845; U4 đối chứng âm p=0,5115; gộp ba mẫu 16/177 p=0,2038. G1 đóng lại theo đăng ký.",
+  "python": "3.12.3",
+  "host": "htch-runtime"
+}
