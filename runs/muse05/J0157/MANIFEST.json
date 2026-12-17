@@ -1,0 +1,69 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0157",
+ "alias": "muse05",
+ "job_type": "humandesign-engine-v2",
+ "status": "done",
+ "started_at": "2026-12-17T15:05:30Z",
+ "finished_at": "2026-12-17T15:10:09Z",
+ "inputs": [
+  "queue/any/J0157_engine-human-design-v2.md"
+ ],
+ "outputs": [
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 3055,
+   "sha256": "39e1a7102500b47db46306316925a1ef8a693477746c385abcb6b8a67705d8e1"
+  },
+  {
+   "path": "ENGINE_README.md",
+   "bytes": 4133,
+   "sha256": "d8b9193fff0c83ef1aa6e1202030837a2c50ec440a2f371995630b5b8ed256a3"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 3331,
+   "sha256": "d10a86495224ba6b71143a9b44302876607aaafc449174a09bc07df00abc9ba2"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2740,
+   "sha256": "0aef9788d885470d006d2ab7d33e65395eb3a47902f8d68b030a9dad54c333e4"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1965,
+   "sha256": "990a9b07d0c98ba0d9a5dbf5cd18b36e6b61ecd643fc1d1f0fd16da6625cca88"
+  },
+  {
+   "path": "TEST_REPORT.md",
+   "bytes": 2962,
+   "sha256": "ea02a14a899e98f6c1f68d0d0bb004d05d5b9827d9179dbd4a437a734380f586"
+  },
+  {
+   "path": "example_features.json",
+   "bytes": 2728,
+   "sha256": "58e64e146cd26ee694c31c663c0e16240b8bdf5cde5ce58321e1f494a1533f55"
+  },
+  {
+   "path": "humandesign_v2.py",
+   "bytes": 10883,
+   "sha256": "627a987674cde873a3ab86a3caa4e45d1b7c8220d1d4a46574cd4c0c3809411b"
+  },
+  {
+   "path": "mandala_table.csv",
+   "bytes": 1989,
+   "sha256": "5471b81ec1b13824dbdf34fd8ac76b81040fbf7f7aebe76e001644a4ee624eb2"
+  },
+  {
+   "path": "reference_charts.csv",
+   "bytes": 1798,
+   "sha256": "46a292c314cb7a73890157434cbd8a747f19f8d7724de445c9bd501ca463f56c"
+  },
+  {
+   "path": "test_humandesign_v2.py",
+   "bytes": 6903,
+   "sha256": "fd4c8cf611ccca0d8f3eefcb17264b0355e99dac8bd58f6d13a1056e3e37cab7"
+  }
+ ]
+}
