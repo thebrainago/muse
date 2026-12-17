@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0148",
- "updated_at": "2026-12-17T06:05:40Z",
- "lease_until": "2026-12-17T10:05:40Z",
+ "state": "idle",
+ "job": null,
+ "updated_at": "2026-12-17T06:14:49Z",
+ "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "J0148 claimed, dang ky truoc"
+ "note": "J0148 partial done; het job chua lam trong queue/any"
 }
