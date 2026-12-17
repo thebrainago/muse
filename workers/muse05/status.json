@@ -2,9 +2,9 @@
  "alias": "muse05",
  "state": "idle",
  "job": null,
- "updated_at": "2026-12-17T06:14:49Z",
+ "updated_at": "2026-12-17T07:05:20Z",
  "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "J0148 partial done; het job chua lam trong queue/any"
+ "note": "idle; queue/any J0147-J0150 da co MANIFEST partial + claim, khong job moi"
 }
