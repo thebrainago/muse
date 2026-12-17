@@ -1,0 +1,117 @@
+{
+ "locked": "R01",
+ "train": {
+  "n_nam": 706,
+  "fired": 16,
+  "hits": 0,
+  "precision": 0.0,
+  "wilson_lo": 0,
+  "wilson_hi": 0.19361341827271994,
+  "coverage": 0,
+  "nen": 0.0,
+  "su_kien": 0
+ },
+ "test": {
+  "n_nam": 665,
+  "fired": 17,
+  "hits": 0,
+  "precision": 0.0,
+  "wilson_lo": 0,
+  "wilson_hi": 0.18432366037156456,
+  "coverage": 0.0,
+  "nen": 0.007518796992481203,
+  "su_kien": 5
+ },
+ "all": {
+  "n_nam": 1371,
+  "fired": 33,
+  "hits": 0,
+  "precision": 0.0,
+  "wilson_lo": 0,
+  "wilson_hi": 0.10427343003561192,
+  "coverage": 0.0,
+  "nen": 0.0036469730123997084,
+  "su_kien": 5
+ },
+ "all_rules_test": {
+  "R01": {
+   "fired": 17,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R02": {
+   "fired": 16,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R03": {
+   "fired": 0,
+   "hits": 0,
+   "precision": 0,
+   "coverage": 0.0
+  },
+  "R04": {
+   "fired": 9,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R05": {
+   "fired": 5,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R06": {
+   "fired": 7,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R07": {
+   "fired": 14,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R08": {
+   "fired": 0,
+   "hits": 0,
+   "precision": 0,
+   "coverage": 0.0
+  },
+  "R09": {
+   "fired": 27,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R10": {
+   "fired": 22,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  },
+  "R11": {
+   "fired": 0,
+   "hits": 0,
+   "precision": 0,
+   "coverage": 0.0
+  },
+  "R12": {
+   "fired": 1,
+   "hits": 0,
+   "precision": 0.0,
+   "coverage": 0.0
+  }
+ },
+ "perm_p": 1.0,
+ "perm_N": 2000,
+ "ca_nguoi": {
+  "n1_test": 5,
+  "ban_dung_nam": 0,
+  "coverage_nguoi": 0.0
+ }
+}

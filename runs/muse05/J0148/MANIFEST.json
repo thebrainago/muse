@@ -1,0 +1,163 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0148",
+ "alias": "muse05",
+ "job_type": "manh-phai-suc-khoe-loc-hep",
+ "status": "partial",
+ "started_at": "2026-12-17T06:05:40Z",
+ "finished_at": "2026-12-17T06:14:45Z",
+ "inputs": [
+  "queue/any/J0148_manh-phai-suc-khoe-tai-hoa-loc-hep.md",
+  "runs/muse02/J0142/KHUNG_MAU.csv",
+  "Wikidata P570/P509/P21",
+  "Wikipedia extracts"
+ ],
+ "outputs": [
+  {
+   "path": "BO_LOC.md",
+   "bytes": 781,
+   "sha256": "cdf09211c9d627ab9910eaae5450d875e5a65f41d4ee1dc02cdd630a08e56ac7"
+  },
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 728,
+   "sha256": "3433316b3242032cf907cef84b23ea97a765a8f750e7da9edba25f96a16e97aa"
+  },
+  {
+   "path": "DAC_TRUNG.csv",
+   "bytes": 2005,
+   "sha256": "40aebb41564a8db0d11236cc6aef48412ce622103476e038fffa3bf79ad1b880"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 6279,
+   "sha256": "6c9d704e218cd11a012a24b3c98c4393565e381d779b65f326a85fecaa207d6b"
+  },
+  {
+   "path": "DU_DOAN_TEST.csv",
+   "bytes": 406,
+   "sha256": "617cb15849e4b84425a8009ee02354de6a08c16020d0c8827f7366b4f06077b7"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 727,
+   "sha256": "1d490fa5bd655c434e5db099a9232cb502ecf046fa5f2339f1d260c5e7f6d756"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 1473,
+   "sha256": "66a014c58bc15cc5b738cced16687b30b4818a5a337a63376efbf69b44929b29"
+  },
+  {
+   "path": "LUAT_KHOA.md",
+   "bytes": 1295,
+   "sha256": "781137de9e1a425f1534f6816718795decbea96cfe178f25ebc3d7080b7f70b0"
+  },
+  {
+   "path": "MAU.csv",
+   "bytes": 5259,
+   "sha256": "6b77210b37461451c47eb34eb86f60580cb4c79778b09db1536f3651145e709f"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1039,
+   "sha256": "9bdbe2d3ca94cda732cab9e90725610603f76146af015aa2aa04ba9d1f9dc614"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1016,
+   "sha256": "b775c2c11aafa9236ad553f89ac9212634325dc91c8b90ce5813cbd248698f40"
+  },
+  {
+   "path": "SU_KIEN_SUC_KHOE.csv",
+   "bytes": 672,
+   "sha256": "1b81337698c01b32458b911a1545588b4040b81b0e2be53c2de5efd06d5d0928"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 776,
+   "sha256": "03ffb87fadcf5a82f3c5dc0e2561f690d592dd0c93f9c06a07b5fb1fdd402318"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 1472,
+   "sha256": "a8e9505b9172b019f03c955fc6271c953d01dfe2b786d2c3c6f69622023b8cf1"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 1588,
+   "sha256": "06eacdabaafcbb08742fb498dd77e5bf9fa199e91777902fc8c1fb95ff97f9c0"
+  },
+  {
+   "path": "code/__pycache__/suckhoe.cpython-312.pyc",
+   "bytes": 10654,
+   "sha256": "8eaf6a3cac8315c9ac0b15f91f6a901fedc12004d0f93638cb2426e10a18ce3a"
+  },
+  {
+   "path": "code/build_data.py",
+   "bytes": 5315,
+   "sha256": "bbfa86eb043c9c3ccc58906235e45e8ee67758ff297a906b1701acfaafa104b8"
+  },
+  {
+   "path": "code/cham.py",
+   "bytes": 2925,
+   "sha256": "06839b9f1945234ea71972c965daca3962aa8efd12240f74fba5408994f3da2b"
+  },
+  {
+   "path": "code/chon_luat.py",
+   "bytes": 1556,
+   "sha256": "8c8852a8d584b9b7275021cffe9062bf232252224f86eaca82e83bf25f4d5371"
+  },
+  {
+   "path": "code/fetch_full.py",
+   "bytes": 1189,
+   "sha256": "b165eaab906bc5e13b3707f1e633201fcd40c380cfe3be42d6841841d970f01b"
+  },
+  {
+   "path": "code/lay_mau.py",
+   "bytes": 3187,
+   "sha256": "6a17545f85d4f4dd453ada45abfff521fd6271fa2cded23679be50c40a50b164"
+  },
+  {
+   "path": "code/lay_mau2.py",
+   "bytes": 2054,
+   "sha256": "cb9b69479c01525643e3c45e46025ff336c733222e3150b11c713ffea7a3f5b1"
+  },
+  {
+   "path": "code/suckhoe.py",
+   "bytes": 5447,
+   "sha256": "b296dbed4b9c195f79d80dc2c93142e23a15ac6cb298a8367e5db15701dd47ca"
+  },
+  {
+   "path": "excluded.csv",
+   "bytes": 9709,
+   "sha256": "330ecfcb85dc07919abf3c9d673764bbf0c90194578ad32e336b0aff5221bc75"
+  },
+  {
+   "path": "raw2.jsonl",
+   "bytes": 30716,
+   "sha256": "ad9134341748fe0ac70cf11832f03990529d5fb556dc7c79c05078f17a835d69"
+  },
+  {
+   "path": "raw3.jsonl",
+   "bytes": 25495,
+   "sha256": "7fe285150e46dce2e2d1fb558b7065bf4000f22ce9e6e0acfe59291d6ac20a31"
+  },
+  {
+   "path": "raw_wikidata.jsonl",
+   "bytes": 19077,
+   "sha256": "bcc73f063bdfa69b6df18d00e1f16231a56ddd6e16c1bc9e0bc33db0edca82ea"
+  },
+  {
+   "path": "results.json",
+   "bytes": 1753,
+   "sha256": "e79360c072dcc33ad441716807e91a122777d597d786d909ad6d18f9d49c0344"
+  },
+  {
+   "path": "train_rules.json",
+   "bytes": 565,
+   "sha256": "ea96d62fb9d375f8e6ea8aca3a34e0900db76c712b47c5def1a212e2bfa94112"
+  }
+ ],
+ "notes": "Partial: mau 29<60, nhan1=5<30 (khung J0142 thieu P509 o 81/134). Bo loc khoa R01: test precision 0,0% ban 17/665 trung 0/5, nen 0,75%, p hoan vi 1,000. KHONG DAT >=70%."
+}
