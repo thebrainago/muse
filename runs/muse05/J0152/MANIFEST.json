@@ -3,20 +3,77 @@
  "job_id": "J0152",
  "alias": "muse05",
  "job_type": "manh-phai-dataset-n400",
- "status": "running",
+ "status": "partial",
  "started_at": "2026-12-17T10:09:31Z",
- "finished_at": null,
+ "finished_at": "2026-12-17T11:41:00Z",
  "inputs": [
   "queue/any/J0152_bo-mau-chuan-lon-n400-chan-thai-duong.md",
   "runs/muse02/J0142/KHUNG_MAU.csv",
+  "runs/muse07/J0146/MAU.csv",
+  "runs/muse05/J0145/MAU.csv",
+  "runs/muse05/J0147/MAU.csv",
+  "runs/muse05/J0147/SU_KIEN_HON_NHAN.csv",
+  "runs/muse05/J0148/MAU.csv",
+  "runs/muse05/J0149/MAU.csv",
+  "runs/muse05/J0150/GOP_DU_LIEU.csv",
   "shared/manhphai_v2.py (J0151)"
  ],
  "outputs": [
   {
-   "path": "DANG_KY_TRUOC.md",
+   "path": "shared/datasets/adb_master_400.csv",
+   "bytes": 78028,
+   "sha256": "e83cc04a94bf5b7b39854804609ab2b737cd08dc2c24303edb0790c67c2e70cc"
+  },
+  {
+   "path": "shared/datasets/README.md",
+   "bytes": 3901,
+   "sha256": "3d712e9e0ad6feff29e6e695ad1cb55ad4a1e3ba3184d3def68d63bd3c15cc2f"
+  },
+  {
+   "path": "runs/muse05/J0152/DANG_KY_TRUOC.md",
    "bytes": 5352,
    "sha256": "973f1cbe489a447e113edcae37eab14b740af5ef70463d17afbb8cb401dd3293"
+  },
+  {
+   "path": "runs/muse05/J0152/THONG_KE_SPLIT.md",
+   "bytes": 960,
+   "sha256": "e3bc1c2e9878b487dc65fd337a0ad03c05eae4c1908977e9ff04e12afa89d479"
+  },
+  {
+   "path": "runs/muse05/J0152/KIEM_TRA_CHAT_LUONG.md",
+   "bytes": 2003,
+   "sha256": "4ca4356e647f54b389b08c6cf5f61a1d2ad64c9a2e23ac1cf3ffd864384e5a5a"
+  },
+  {
+   "path": "runs/muse05/J0152/excluded.csv",
+   "bytes": 248,
+   "sha256": "b30341193579ea8dc0552b3dc84cae3a33086e68e8798e1f04aaa5708f1f4011"
+  },
+  {
+   "path": "runs/muse05/J0152/code/build_master.py",
+   "bytes": 18379,
+   "sha256": "39690c40ad9992df995b27f2e9832945f08bfb4693c4d17de546df9412540452"
+  },
+  {
+   "path": "runs/muse05/J0152/KHOANG_TRONG.md",
+   "bytes": 1665,
+   "sha256": "f0654d3eaa112c87355fdfad6e6a5447c136e20303f31b7a8ec23e0fbf37f615"
+  },
+  {
+   "path": "runs/muse05/J0152/NOTES.md",
+   "bytes": 2274,
+   "sha256": "8fd77b6e66eeae60dd576a430a4b540285e370cd2e9e33f44641649874d35a10"
+  },
+  {
+   "path": "runs/muse05/J0152/SUMMARY.md",
+   "bytes": 1009,
+   "sha256": "9aeb884d2d4a1abcee1d2121e1f8aa7a258d6b47dbdc7d4085c8bc0952eb21a1"
+  },
+  {
+   "path": "runs/muse05/J0152/tai_tieng_hits.csv",
+   "bytes": 28304,
+   "sha256": "0ccbc23047d16def3b81d29aff6038900604441966b5157039ea670ad8be8fc8"
   }
  ],
- "notes": "running: dang ky truoc + claim claim/J0152; chua thu nhan ca, chua tinh nhan/split"
+ "notes": "partial: n=213 <400 (nguon AA/A da kiem trong repo; astro.com Cloudflare chan harvest), co_du 181/213=85.0% <95%, hon_nhan 16/3, tai_tieng 10/135; split dung dang ky nhung khong dat >=25 moi lop -> partial theo spec. Chi tiet THONG_KE_SPLIT.md + KHOANG_TRONG.md."
 }
