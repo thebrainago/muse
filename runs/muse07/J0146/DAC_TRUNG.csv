@@ -1,0 +1,81 @@
+id_ca,ten,split,nhan_giau_lon,tru_nam,tru_thang,tru_ngay,tru_gio,nhat_chu,hanh_tai,tai_kho_branch,tai_kho_co,tai_kho_mo,tai_count,quan_count,thuc_thuong_count,ty_kiep_count,an_count,che_quan_thuc,che_quan_ty,che_quan_any,che_sach,che_khong_sach,tai_chu_vi,tai_tan_vi,quan_chu_vi,quan_tan_vi,tai_ve_chu_hop,duong_tai_chuoi,duong_tai_ty,dang_the,dang_manh,tai_thuc,tai_hu,xung_count,hop_count,hai_count,hinh_count,diem_giau
+C03,Alan Turing,test,0,壬子 (Nhâm Tý),丙午 (Bính Ngọ),庚午 (Canh Ngọ),丁丑 (Đinh Sửu),庚 Canh Kim,Mộc,未 (Mùi),0,0,0,4,2,0,1,1,0,1,0,1,0,0,1,1,0,0,0,1,0,0,0,2,1,2,1,0
+C01,Albert Einstein,test,0,己卯 (Kỷ Mão),丁卯 (Đinh Mão),丙申 (Bính Thân),甲午 (Giáp Ngọ),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,1,0,1,2,3,0,0,0,0,0,1,0,0,0,0,0,1,5,1,0,0,0,0,0,0,2
+C40,Alberto Ascari,train,0,戊午 (Mậu Ngọ),己未 (Kỷ Mùi),辛酉 (Tân Dậu),乙未 (Ất Mùi),辛 Tân Kim,Mộc,未 (Mùi),1,0,1,1,0,1,4,0,1,1,1,0,1,0,0,1,0,0,1,5,1,0,0,0,2,0,0,3
+C11,Anaïs Nin,test,0,癸卯 (Quý Mão),甲寅 (Giáp Dần),庚辰 (Canh Thìn),丙戌 (Bính Tuất),庚 Canh Kim,Mộc,未 (Mùi),0,0,3,1,1,0,2,1,0,1,1,0,0,1,1,0,1,1,0,2,0,1,0,1,1,1,0,3
+C25,Audrey Hepburn,test,0,己巳 (Kỷ Tỵ),戊辰 (Mậu Thìn),己酉 (Kỷ Dậu),丙寅 (Bính Dần),己 Kỷ Thổ,Thủy,辰 (Thìn),1,0,0,1,1,3,2,1,1,1,1,0,0,0,1,0,0,0,0,5,1,0,0,0,1,1,1,2
+C27,Bette Davis,train,0,戊申 (Mậu Thân),丙辰 (Bính Thìn),庚寅 (Canh Dần),丁亥 (Đinh Hợi),庚 Canh Kim,Mộc,未 (Mùi),0,0,1,2,1,1,2,1,1,1,1,0,1,0,1,1,0,1,1,3,1,0,0,1,1,1,1,4
+C23,Billie Holiday,test,0,乙卯 (Ất Mão),庚辰 (Canh Thìn),戊辰 (Mậu Thìn),癸丑 (Quý Sửu),戊 Mậu Thổ,Thủy,辰 (Thìn),1,1,1,2,1,3,0,1,1,1,1,0,1,0,0,1,0,1,1,3,1,0,0,0,0,2,1,5
+C34,Bruce Lee,train,0,庚辰 (Canh Thìn),丁亥 (Đinh Hợi),甲戌 (Giáp Tuất),戊辰 (Mậu Thìn),甲 Giáp Mộc,Thổ,辰 (Thìn),1,1,4,1,1,0,1,1,0,1,1,0,1,1,0,1,0,1,0,1,0,1,0,2,0,0,1,5
+C04,Carl Sagan,train,0,甲戌 (Giáp Tuất),乙亥 (Ất Hợi),甲申 (Giáp Thân),癸酉 (Quý Dậu),甲 Giáp Mộc,Thổ,辰 (Thìn),0,0,1,2,0,2,2,0,1,1,1,0,0,1,1,0,0,0,1,4,1,0,1,0,0,2,0,2
+C13,Douglas Adams,train,0,壬辰 (Nhâm Thìn),癸卯 (Quý Mão),丙辰 (Bính Thìn),甲午 (Giáp Ngọ),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,0,2,2,1,2,1,1,1,1,0,0,0,0,1,0,0,0,3,1,0,0,0,0,2,1,2
+C22,Ella Fitzgerald,test,0,丁巳 (Đinh Tỵ),甲辰 (Giáp Thìn),丁酉 (Đinh Dậu),丙午 (Bính Ngọ),丁 Đinh Hỏa,Kim,丑 (Sửu),0,0,1,0,1,4,1,0,0,0,0,0,1,0,0,0,0,0,1,5,1,0,0,0,1,0,0,2
+C10,Ernest Hemingway,test,0,己亥 (Kỷ Hợi),辛未 (Tân Mùi),庚寅 (Canh Dần),庚辰 (Canh Thìn),庚 Canh Kim,Mộc,未 (Mùi),1,0,1,0,1,2,3,0,0,0,0,0,1,0,0,0,0,0,1,5,1,0,0,0,1,0,0,2
+C19,Frida Kahlo,train,0,丁未 (Đinh Mùi),丙午 (Bính Ngọ),丙辰 (Bính Thìn),壬辰 (Nhâm Thìn),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,0,1,3,3,0,1,1,1,1,0,0,0,1,0,0,0,0,3,1,0,0,0,1,0,1,2
+C35,Garry Kasparov,test,0,癸卯 (Quý Mão),丙辰 (Bính Thìn),丙戌 (Bính Tuất),戊子 (Mậu Tý),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,0,2,3,1,1,1,1,1,1,0,0,0,1,1,0,0,0,2,0,0,0,1,1,1,1,1
+C39,Hans Krebs,train,0,庚子 (Canh Tý),甲申 (Giáp Thân),庚午 (Canh Ngọ),戊寅 (Mậu Dần),庚 Canh Kim,Mộc,未 (Mùi),0,0,2,1,1,2,1,1,1,1,1,0,1,1,1,0,0,1,1,3,1,1,0,2,0,0,1,5
+C28,James Dean,train,0,辛未 (Tân Mùi),庚寅 (Canh Dần),甲午 (Giáp Ngọ),己巳 (Kỷ Tỵ),甲 Giáp Mộc,Thổ,辰 (Thìn),0,0,2,2,2,1,0,1,1,1,1,0,1,1,0,1,1,1,1,1,0,1,0,0,1,1,1,4
+C05,James Watson,test,0,戊辰 (Mậu Thìn),丙辰 (Bính Thìn),丙子 (Bính Tý),己丑 (Kỷ Sửu),丙 Bính Hỏa,Kim,丑 (Sửu),1,0,0,1,5,1,0,1,1,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,1,1
+C37,Jürgen Habermas,test,0,己巳 (Kỷ Tỵ),庚午 (Canh Ngọ),甲午 (Giáp Ngọ),甲戌 (Giáp Tuất),甲 Giáp Mộc,Thổ,辰 (Thìn),0,0,2,1,3,1,0,1,1,1,1,0,1,1,0,1,1,1,1,1,0,1,0,0,0,0,1,4
+C26,Katharine Hepburn,test,0,丁未 (Đinh Mùi),乙巳 (Ất Tỵ),辛酉 (Tân Dậu),丁酉 (Đinh Dậu),辛 Tân Kim,Mộc,未 (Mùi),1,0,1,3,0,2,1,0,1,1,0,1,0,1,1,1,0,0,1,3,1,0,0,0,0,0,1,1
+C36,Le Corbusier,test,0,丁亥 (Đinh Hợi),己酉 (Kỷ Dậu),甲辰 (Giáp Thìn),乙亥 (Ất Hợi),甲 Giáp Mộc,Thổ,辰 (Thìn),1,0,2,1,1,1,2,1,1,1,1,0,1,1,0,1,1,1,1,3,1,1,0,0,1,0,1,5
+C30,Liza Minnelli,test,0,丙戌 (Bính Tuất),辛卯 (Tân Mão),乙酉 (Ất Dậu),庚辰 (Canh Thìn),乙 Ất Mộc,Thổ,辰 (Thìn),1,1,2,3,1,1,0,1,1,1,0,1,1,1,1,1,0,1,1,1,0,1,0,2,2,2,0,4
+C21,Louis Armstrong,train,0,辛丑 (Tân Sửu),乙未 (Ất Mùi),甲寅 (Giáp Dần),乙亥 (Ất Hợi),甲 Giáp Mộc,Thổ,辰 (Thìn),0,0,2,1,0,3,1,0,1,1,1,0,0,1,0,1,0,0,1,4,1,1,0,1,1,0,1,3
+C32,Margaret Cho,test,0,戊申 (Mậu Thân),癸亥 (Quý Hợi),己酉 (Kỷ Dậu),丁卯 (Đinh Mão),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,2,1,2,1,1,1,1,1,1,0,0,1,1,0,0,1,1,2,0,1,0,1,0,1,0,3
+C07,Margaret Mead,test,0,辛丑 (Tân Sửu),庚子 (Canh Tý),戊辰 (Mậu Thìn),丁巳 (Đinh Tỵ),戊 Mậu Thổ,Thủy,辰 (Thìn),1,0,1,0,2,2,2,0,0,0,0,0,0,1,0,0,0,0,1,4,1,1,0,0,1,0,0,2
+C24,Marilyn Monroe,train,0,丙寅 (Bính Dần),癸巳 (Quý Tỵ),辛酉 (Tân Dậu),癸巳 (Quý Tỵ),辛 Tân Kim,Mộc,未 (Mùi),0,0,1,3,2,1,0,1,1,1,0,1,0,1,1,1,0,1,1,1,0,0,1,0,0,2,1,1
+C38,Max Weber,train,0,甲子 (Giáp Tý),戊辰 (Mậu Thìn),丙辰 (Bính Thìn),己亥 (Kỷ Hợi),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,0,2,4,0,1,1,0,1,1,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,1,1
+C15,Maya Angelou,test,0,戊辰 (Mậu Thìn),乙卯 (Ất Mão),甲戌 (Giáp Tuất),辛未 (Tân Mùi),甲 Giáp Mộc,Thổ,辰 (Thìn),1,1,4,1,0,2,0,0,1,1,1,0,1,1,1,0,1,0,1,2,0,1,0,1,1,1,1,4
+C33,Muhammad Ali,train,0,辛巳 (Tân Tỵ),辛丑 (Tân Sửu),庚午 (Canh Ngọ),乙酉 (Ất Dậu),庚 Canh Kim,Mộc,未 (Mùi),0,0,1,2,0,3,1,0,1,1,1,0,1,0,1,1,0,0,1,4,1,0,0,0,0,1,0,3
+C18,Paul Gauguin,test,0,戊申 (Mậu Thân),戊午 (Mậu Ngọ),己卯 (Kỷ Mão),己巳 (Kỷ Tỵ),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,0,1,1,3,2,1,1,1,1,0,0,0,1,0,0,0,0,5,1,0,0,0,1,0,1,2
+C16,Peter Handke,test,0,壬午 (Nhâm Ngọ),辛亥 (Tân Hợi),癸巳 (Quý Tỵ),乙卯 (Ất Mão),癸 Quý Thủy,Hỏa,戌 (Tuất),0,0,2,0,2,2,1,0,0,0,0,0,1,1,0,0,0,0,1,3,1,1,0,1,0,0,0,3
+C20,Peter Serkin,train,0,丁亥 (Đinh Hợi),丁未 (Đinh Mùi),甲辰 (Giáp Thìn),甲子 (Giáp Tý),甲 Giáp Mộc,Thổ,辰 (Thìn),1,0,2,0,2,1,2,0,0,0,0,0,1,1,0,0,0,0,1,3,1,1,0,0,0,1,0,3
+C31,Robin Williams,test,0,辛卯 (Tân Mão),乙未 (Ất Mùi),壬戌 (Nhâm Tuất),丁未 (Đinh Mùi),壬 Nhâm Thủy,Hỏa,戌 (Tuất),1,1,1,3,2,0,1,1,0,1,0,1,1,0,1,1,0,1,0,1,0,0,0,0,1,0,1,3
+C12,Roger Zelazny,test,0,丁丑 (Đinh Sửu),乙巳 (Ất Tỵ),庚子 (Canh Tý),丁丑 (Đinh Sửu),庚 Canh Kim,Mộc,未 (Mùi),0,0,1,3,1,0,2,1,0,1,0,1,0,1,1,1,1,1,0,2,0,0,0,0,2,0,0,1
+C08,Simone de Beauvoir,test,0,丁未 (Đinh Mùi),癸丑 (Quý Sửu),癸亥 (Quý Hợi),甲寅 (Giáp Dần),癸 Quý Thủy,Hỏa,戌 (Tuất),0,0,1,2,2,2,0,1,1,1,1,0,0,1,0,1,0,1,1,2,0,0,1,1,1,0,1,2
+C06,Stephen Jay Gould,test,0,辛巳 (Tân Tỵ),丁酉 (Đinh Dậu),辛酉 (Tân Dậu),癸巳 (Quý Tỵ),辛 Tân Kim,Mộc,未 (Mùi),0,0,0,3,1,3,0,1,1,1,0,1,0,0,1,1,0,0,0,3,1,0,0,0,0,0,1,1
+C29,Steve McQueen,test,0,庚午 (Canh Ngọ),己卯 (Kỷ Mão),癸酉 (Quý Dậu),戊午 (Mậu Ngọ),癸 Quý Thủy,Hỏa,戌 (Tuất),0,0,2,2,1,0,2,1,0,1,0,0,1,1,1,1,0,1,0,2,0,1,0,1,0,0,1,3
+C14,Toni Morrison,train,0,辛未 (Tân Mùi),庚寅 (Canh Dần),甲辰 (Giáp Thìn),庚午 (Canh Ngọ),甲 Giáp Mộc,Thổ,辰 (Thìn),1,0,2,3,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,0,0,3
+C09,Umberto Eco,test,0,辛未 (Tân Mùi),庚子 (Canh Tý),乙丑 (Ất Sửu),乙酉 (Ất Dậu),乙 Ất Mộc,Thổ,辰 (Thìn),0,0,2,3,0,1,1,0,1,1,0,1,1,1,1,1,1,0,1,2,0,1,0,1,1,1,1,2
+C17,Vincent van Gogh,train,0,癸丑 (Quý Sửu),乙卯 (Ất Mão),丙申 (Bính Thân),甲午 (Giáp Ngọ),丙 Bính Hỏa,Kim,丑 (Sửu),1,0,1,1,1,1,3,1,1,1,1,0,1,0,0,1,0,1,1,4,1,0,0,0,0,1,0,4
+C02,Werner Heisenberg,train,0,辛丑 (Tân Sửu),己亥 (Kỷ Hợi),丁巳 (Đinh Tỵ),戊申 (Mậu Thân),丁 Đinh Hỏa,Kim,丑 (Sửu),1,0,2,1,3,1,0,1,1,1,1,0,1,1,0,1,0,1,1,1,0,1,0,1,1,1,1,4
+G22,Abigail Johnson,test,1,辛丑 (Tân Sửu),庚子 (Canh Tý),丙戌 (Bính Tuất),乙未 (Ất Mùi),丙 Bính Hỏa,Kim,丑 (Sửu),1,1,2,1,3,0,1,1,0,1,1,0,0,1,0,1,1,1,0,1,0,1,0,1,1,1,3,4
+G05,Anita Roddick,test,1,壬午 (Nhâm Ngọ),庚戌 (Canh Tuất),己酉 (Kỷ Dậu),庚午 (Canh Ngọ),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,1,0,3,1,2,0,0,0,0,0,0,1,0,0,0,0,1,3,1,0,1,0,0,1,1,1
+G10,Bernard Arnault,train,1,己丑 (Kỷ Sửu),丙寅 (Bính Dần),甲午 (Giáp Ngọ),癸酉 (Quý Dậu),甲 Giáp Mộc,Thổ,辰 (Thìn),0,0,2,1,2,1,1,1,1,1,1,0,0,1,1,0,1,1,1,2,0,1,0,0,0,1,0,3
+G35,Beyoncé,train,1,辛酉 (Tân Dậu),丙申 (Bính Thân),乙酉 (Ất Dậu),丁亥 (Đinh Hợi),乙 Ất Mộc,Thổ,辰 (Thìn),0,0,0,4,2,0,1,1,0,1,0,1,0,0,1,1,0,0,0,1,0,0,0,0,0,1,1,0
+G01,Bill Gates,train,1,乙未 (Ất Mùi),丙戌 (Bính Tuất),壬戌 (Nhâm Tuất),辛亥 (Tân Hợi),壬 Nhâm Thủy,Hỏa,戌 (Tuất),1,1,1,3,1,1,1,1,1,1,0,1,0,1,1,1,0,1,1,2,0,0,0,0,0,0,1,2
+G31,Carl Benz,train,1,甲辰 (Giáp Thìn),乙亥 (Ất Hợi),己酉 (Kỷ Dậu),甲子 (Giáp Tý),己 Kỷ Thổ,Thủy,辰 (Thìn),1,0,2,3,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,0,0,1,0,0,3
+G07,Charlie Munger,test,1,癸亥 (Quý Hợi),甲子 (Giáp Tý),己卯 (Kỷ Mão),丁卯 (Đinh Mão),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,3,3,0,0,1,0,0,0,0,1,0,1,1,1,0,0,0,1,0,1,0,0,0,0,1,1
+G11,Coco Chanel,test,1,癸未 (Quý Mùi),庚申 (Canh Thân),乙未 (Ất Mùi),甲申 (Giáp Thân),乙 Ất Mộc,Thổ,辰 (Thìn),0,0,2,3,0,1,1,0,1,1,0,1,1,1,1,1,0,0,1,2,0,1,0,0,0,0,0,2
+G23,David Packard,test,1,壬子 (Nhâm Tý),戊申 (Mậu Thân),丙戌 (Bính Tuất),乙未 (Ất Mùi),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,1,2,3,0,1,1,0,1,1,0,0,1,0,1,0,1,0,1,0,1,0,0,0,1,1,3
+G33,Diane von Fürstenberg,test,1,丙戌 (Bính Tuất),庚子 (Canh Tý),己卯 (Kỷ Mão),丙寅 (Bính Dần),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,1,2,1,1,2,1,1,1,1,0,0,1,1,0,1,1,1,3,1,1,0,0,1,0,1,4
+G09,Donald Trump,train,1,丙戌 (Bính Tuất),甲午 (Giáp Ngọ),己未 (Kỷ Mùi),己巳 (Kỷ Tỵ),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,0,1,0,3,3,0,1,1,1,0,0,0,0,1,0,0,0,6,1,0,0,0,1,0,1,2
+G38,Dwayne Johnson,test,1,壬子 (Nhâm Tý),甲辰 (Giáp Thìn),癸巳 (Quý Tỵ),辛酉 (Tân Dậu),癸 Quý Thủy,Hỏa,戌 (Tuất),0,0,1,1,1,2,2,1,1,1,1,0,1,0,0,1,0,1,1,4,1,0,0,0,1,0,0,4
+G36,Francis Ford Coppola,train,1,己卯 (Kỷ Mão),戊辰 (Mậu Thìn),甲戌 (Giáp Tuất),乙丑 (Ất Sửu),甲 Giáp Mộc,Thổ,辰 (Thìn),1,1,5,0,0,2,0,0,0,0,0,0,1,1,0,0,1,0,1,2,0,1,0,1,1,1,1,3
+G13,George Lucas,test,1,甲申 (Giáp Thân),己巳 (Kỷ Tỵ),戊寅 (Mậu Dần),乙卯 (Ất Mão),戊 Mậu Thổ,Thủy,辰 (Thìn),0,0,0,4,1,1,1,1,1,1,0,1,0,0,1,1,0,0,0,2,0,0,0,1,1,1,3,0
+G17,Gordon Getty,test,1,癸酉 (Quý Dậu),甲子 (Giáp Tý),庚申 (Canh Thân),庚辰 (Canh Thìn),庚 Canh Kim,Mộc,未 (Mùi),0,0,1,0,2,3,1,0,0,0,0,0,0,1,0,0,1,0,1,4,1,0,0,0,1,0,0,1
+G39,Gwyneth Paltrow,train,1,壬子 (Nhâm Tý),己酉 (Kỷ Dậu),辛酉 (Tân Dậu),丁酉 (Đinh Dậu),辛 Tân Kim,Mộc,未 (Mùi),0,0,0,1,2,3,1,1,1,1,1,0,0,0,1,0,0,0,0,4,1,0,0,0,0,0,3,2
+G32,Henry Ford II,test,1,丁巳 (Đinh Tỵ),戊申 (Mậu Thân),己酉 (Kỷ Dậu),癸酉 (Quý Dậu),己 Kỷ Thổ,Thủy,辰 (Thìn),0,0,1,0,3,1,2,0,0,0,0,0,1,0,0,0,0,0,1,3,1,0,0,0,1,0,2,2
+G25,Hubert de Givenchy,train,1,丁卯 (Đinh Mão),壬寅 (Nhâm Dần),乙酉 (Ất Dậu),壬午 (Nhâm Ngọ),乙 Ất Mộc,Thổ,辰 (Thìn),0,0,0,1,2,2,2,1,1,1,1,0,0,0,1,0,0,0,0,4,1,0,0,1,0,0,0,2
+G12,Hugh Hefner,test,1,丙寅 (Bính Dần),壬辰 (Nhâm Thìn),戊辰 (Mậu Thìn),庚申 (Canh Thân),戊 Mậu Thổ,Thủy,辰 (Thìn),1,1,1,1,2,2,1,1,1,1,1,0,0,1,0,1,0,1,1,3,1,0,0,1,0,0,2,4
+G37,Jessica Alba,test,1,辛酉 (Tân Dậu),壬辰 (Nhâm Thìn),丙子 (Bính Tý),乙未 (Ất Mùi),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,2,2,2,0,1,1,0,1,1,0,0,1,1,1,1,1,0,1,0,1,0,0,1,1,0,3
+G29,Kim Kardashian,train,1,庚申 (Canh Thân),丙戌 (Bính Tuất),丁卯 (Đinh Mão),乙巳 (Ất Tỵ),丁 Đinh Hỏa,Kim,丑 (Sửu),0,0,2,0,1,2,2,0,0,0,0,0,0,1,0,0,1,0,1,4,1,1,0,0,2,0,1,2
+G30,LeBron James,train,1,甲子 (Giáp Tý),丙子 (Bính Tý),戊戌 (Mậu Tuất),庚申 (Canh Thân),戊 Mậu Thổ,Thủy,辰 (Thìn),0,0,2,1,2,1,1,1,1,1,1,0,0,1,0,1,0,1,1,2,0,1,0,0,0,0,0,3
+G27,Leonardo Del Vecchio,test,1,乙亥 (Ất Hợi),辛巳 (Tân Tỵ),戊戌 (Mậu Tuất),甲寅 (Giáp Dần),戊 Mậu Thổ,Thủy,辰 (Thìn),0,0,1,3,1,1,1,1,1,1,0,1,0,1,1,1,1,1,1,2,0,0,1,1,1,1,1,1
+G20,Liliane Bettencourt,test,1,壬戌 (Nhâm Tuất),庚戌 (Canh Tuất),壬戌 (Nhâm Tuất),乙巳 (Ất Tỵ),壬 Nhâm Thủy,Hỏa,戌 (Tuất),1,0,1,3,1,1,1,1,1,1,0,1,1,0,1,1,0,1,1,2,0,0,0,0,0,0,0,2
+G18,Michael Bloomberg,train,1,壬午 (Nhâm Ngọ),壬寅 (Nhâm Dần),戊戌 (Mậu Tuất),庚申 (Canh Thân),戊 Mậu Thổ,Thủy,辰 (Thìn),0,0,2,1,2,1,1,1,1,1,1,0,0,1,0,1,0,1,1,2,0,1,0,1,0,0,1,3
+G26,Michele Ferrero,test,1,乙丑 (Ất Sửu),庚辰 (Canh Thìn),庚辰 (Canh Thìn),壬午 (Nhâm Ngọ),庚 Canh Kim,Mộc,未 (Mùi),0,0,1,1,1,1,3,1,1,1,1,0,0,1,1,0,1,1,1,4,1,0,1,0,0,1,1,3
+G03,Oprah Winfrey,test,1,癸巳 (Quý Tỵ),乙丑 (Ất Sửu),乙酉 (Ất Dậu),戊寅 (Mậu Dần),乙 Ất Mộc,Thổ,辰 (Thìn),0,0,2,1,1,2,1,1,1,1,1,0,1,1,1,0,0,1,1,3,1,1,0,0,0,1,1,5
+G21,Pierre Cardin,test,1,壬戌 (Nhâm Tuất),丙午 (Bính Ngọ),辛未 (Tân Mùi),乙未 (Ất Mùi),辛 Tân Kim,Mộc,未 (Mùi),1,1,1,2,1,0,3,1,0,1,0,0,1,0,0,1,0,1,0,3,1,0,0,0,2,0,1,4
+G02,Richard Branson,train,1,庚寅 (Canh Dần),癸未 (Quý Mùi),甲寅 (Giáp Dần),戊辰 (Mậu Thìn),甲 Giáp Mộc,Thổ,辰 (Thìn),1,0,3,1,0,2,1,0,1,1,1,0,1,1,0,1,0,0,1,3,1,1,0,0,0,0,0,4
+G08,Steve Jobs,test,1,乙未 (Ất Mùi),戊寅 (Mậu Dần),丙辰 (Bính Thìn),戊戌 (Mậu Tuất),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,0,0,5,0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,1,0,0,1,0
+G15,Steve Wozniak,train,1,庚寅 (Canh Dần),甲申 (Giáp Thân),戊寅 (Mậu Dần),丁巳 (Đinh Tỵ),戊 Mậu Thổ,Thủy,辰 (Thìn),0,0,0,3,2,0,2,1,0,1,0,1,0,0,1,1,0,0,0,2,0,0,0,2,1,2,3,0
+G14,Steven Spielberg,train,1,丙戌 (Bính Tuất),庚子 (Canh Tý),丙寅 (Bính Dần),丁酉 (Đinh Dậu),丙 Bính Hỏa,Kim,丑 (Sửu),0,0,2,1,1,2,1,1,1,1,1,0,1,1,0,1,0,1,1,3,1,1,0,0,0,1,0,5
+G16,Ted Turner,test,1,戊寅 (Mậu Dần),癸亥 (Quý Hợi),乙卯 (Ất Mão),庚辰 (Canh Thìn),乙 Ất Mộc,Thổ,辰 (Thìn),1,0,2,1,0,2,2,0,1,1,1,0,1,1,1,0,0,0,1,4,1,1,0,0,1,1,0,4
+G34,Tyler Perry,train,1,己酉 (Kỷ Dậu),癸酉 (Quý Dậu),辛卯 (Tân Mão),癸巳 (Quý Tỵ),辛 Tân Kim,Mộc,未 (Mùi),0,0,1,1,2,2,1,1,1,1,1,0,1,0,1,0,0,1,1,3,1,0,0,2,0,0,1,4
+G24,Valentino Garavani,train,1,壬申 (Nhâm Thân),乙巳 (Ất Tỵ),壬申 (Nhâm Thân),甲辰 (Giáp Thìn),壬 Nhâm Thủy,Hỏa,戌 (Tuất),0,0,1,1,2,1,2,1,1,1,1,0,0,1,1,0,1,1,1,3,1,1,0,0,2,0,1,4
+G28,Vincent Bolloré,test,1,壬辰 (Nhâm Thìn),癸卯 (Quý Mão),丁丑 (Đinh Sửu),己酉 (Kỷ Dậu),丁 Đinh Hỏa,Kim,丑 (Sửu),1,0,1,2,3,0,1,1,0,1,1,0,1,0,0,1,0,1,0,1,0,0,0,1,1,1,0,3
+G04,Walt Disney,train,1,辛丑 (Tân Sửu),己亥 (Kỷ Hợi),丁巳 (Đinh Tỵ),庚子 (Canh Tý),丁 Đinh Hỏa,Kim,丑 (Sửu),1,0,2,2,2,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,0,1,0,1,1,0,0,4
+G40,Will Smith,test,1,戊申 (Mậu Thân),辛酉 (Tân Dậu),戊戌 (Mậu Tuất),癸亥 (Quý Hợi),戊 Mậu Thổ,Thủy,辰 (Thìn),0,0,2,0,3,2,0,0,0,0,0,0,1,0,0,0,0,0,1,2,0,1,0,0,0,2,0,2
+G06,William Randolph Hearst,train,1,癸亥 (Quý Hợi),丙辰 (Bính Thìn),戊午 (Mậu Ngọ),乙卯 (Ất Mão),戊 Mậu Thổ,Thủy,辰 (Thìn),1,0,2,2,0,1,2,0,1,1,0,0,0,1,1,0,1,0,1,3,1,1,0,0,0,1,0,2
+G19,Yves Saint Laurent,test,1,丙子 (Bính Tý),乙未 (Ất Mùi),乙卯 (Ất Mão),丙戌 (Bính Tuất),乙 Ất Mộc,Thổ,辰 (Thìn),0,0,2,0,2,2,1,0,0,0,0,0,1,1,0,0,0,0,1,3,1,1,0,0,1,1,2,3

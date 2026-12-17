@@ -1,0 +1,129 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0146",
+  "alias": "muse07",
+  "job_type": "manh-phai-su-nghiep-giau",
+  "status": "done",
+  "n": 80,
+  "label_counts": {
+    "0": 40,
+    "1": 40
+  },
+  "rodden_counts": {
+    "A": 14,
+    "AA": 66
+  },
+  "locked_rule": "R10",
+  "test_precision": 0.5,
+  "test_coverage": 0.2608695652173913,
+  "p_perm": 0.5617191404297851,
+  "passed_70": false,
+  "note": "Local/public-source only; no git/SSH/token/repo. MANIFEST.json sha256 is null (self-reference); all other files hashed.",
+  "files": [
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 888,
+      "sha256": "17d20b3ef683f2536d2d7d74879e3d8b32a5d5b1d9ae49726df03d005fd3c70b"
+    },
+    {
+      "path": "DAC_TRUNG.csv",
+      "bytes": 16158,
+      "sha256": "8128b6a0f98cad55caa81a0925abdc24660908b44f5ec220663eeb1cd784f36b"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 8134,
+      "sha256": "8cbb983b35dc25733028bbe4492c21147064ff905c5cf707cd3c8e3e044b6067"
+    },
+    {
+      "path": "DU_DOAN_TEST.csv",
+      "bytes": 1222,
+      "sha256": "591377b032ba11945da3932c236626a9582bc461f00913f6e57f52dee7872dd4"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 520,
+      "sha256": "c8bb090d77ba78148d754d24339a6dd4a624aef45218df98905fa54c00730a3f"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 3892,
+      "sha256": "ed93e708f68e9e561d9634cfa751563ab0ee9bfeca8705a5beb392566b3ac1b5"
+    },
+    {
+      "path": "LUAT_KHOA.md",
+      "bytes": 1717,
+      "sha256": "4852998362a3cfa12da59711ef13e89750c7b1508435a26ccedad604ee68c9bf"
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 3598,
+      "sha256": null
+    },
+    {
+      "path": "MAU.csv",
+      "bytes": 16469,
+      "sha256": "0dd7bf3b90d2a0062599fd3b95f3dab6c656bb01979de85b5d4178b9a1deeef2"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1242,
+      "sha256": "e2a18c5632b864de40d47916d93b1d094bc012393c12d03c4c8dd6ea5516bd5d"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 893,
+      "sha256": "f96b19649669ba8bf8d4ba1f36a66c742206f46b30e48031c879aaf974e4a9e2"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 3276,
+      "sha256": "72037f4b8ff2d9267f1135ede1d1f5b6988b61c91411b32090937b81186e81e8"
+    },
+    {
+      "path": "TIEU_CHI_XEP_LOP.md",
+      "bytes": 2982,
+      "sha256": "4bc75c28b93651d073090a19db269c900f4176f0a8dcbdb16f8cc128cc0e9633"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 489,
+      "sha256": "64e3611920352039887c16f04e399efadd67f4f4c3733c8b3522ba9185980e88"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 2359,
+      "sha256": "4bc90784b57d224cf66dde17e5c4470a0988cea5d893eb41bfc6e70aae4e92d9"
+    },
+    {
+      "path": "code/features.py",
+      "bytes": 9462,
+      "sha256": "6f50285cccb8b4266b3aac86cc66a4cfb7bcbff9d6ac7ec0ba96175114025f97"
+    },
+    {
+      "path": "code/make_manifest.py",
+      "bytes": 2535,
+      "sha256": "7b5ca22b2f418553810ff15dede1e09bdb5689657de17b78ba0f28d31a797bdb"
+    },
+    {
+      "path": "code/results.json",
+      "bytes": 966,
+      "sha256": "97e62b79ce636177b9076e78d0c196c7c65bf2d8f2b50e52788822465313553d"
+    },
+    {
+      "path": "code/run_all.py",
+      "bytes": 19488,
+      "sha256": "9e2cd6fc4d6ad6e3a45437bd2c0810c7371672f2b24fdffcebb50d1ce0f93a25"
+    },
+    {
+      "path": "code/sample_data.py",
+      "bytes": 33685,
+      "sha256": "ecb4953d8f92381b3ff8923f1b47d9c54677dda873ef345d2d7e908c1dceb16a"
+    },
+    {
+      "path": "code/verify.py",
+      "bytes": 3387,
+      "sha256": "71967706bae4d5fb5a55586304f7f927c334b4517a91fb6336cb40d6cd27323c"
+    }
+  ]
+}

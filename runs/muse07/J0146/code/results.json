@@ -1,0 +1,51 @@
+{
+  "n": 80,
+  "label_counts": {
+    "0": 40,
+    "1": 40
+  },
+  "rodden_counts": {
+    "A": 14,
+    "AA": 66
+  },
+  "split_label_counts": {
+    "test_0": 24,
+    "test_1": 22,
+    "train_0": 16,
+    "train_1": 18
+  },
+  "locked_rule": "R10",
+  "locked_desc": "tai_ve_chu_hop",
+  "train_metrics": {
+    "n": 34,
+    "fired": 9,
+    "tp": 7,
+    "precision": 0.7777777777777778,
+    "coverage": 0.2647058823529412
+  },
+  "test_metrics": {
+    "n": 46,
+    "fired": 12,
+    "tp": 6,
+    "precision": 0.5,
+    "coverage": 0.2608695652173913
+  },
+  "test_wilson": [
+    0.25378159616252394,
+    0.7462184038374761
+  ],
+  "base_test": 0.5217391304347826,
+  "base_all": 0.5,
+  "p_perm": 0.5617191404297851,
+  "n_perm": 2000,
+  "fired_needed": 10,
+  "passed_70": false,
+  "status": "done",
+  "best_test_rule_descriptive": {
+    "rule": "R20",
+    "desc": "tai_count>=1 & tai_hu=0 & che_sach",
+    "precision": 0.6,
+    "coverage": 0.32608695652173914,
+    "fired": 15
+  }
+}
