@@ -1,0 +1,106 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0149",
+  "alias": "muse05",
+  "job_type": "manh-phai-doanh-nghiep",
+  "status": "partial",
+  "started_at": "2026-12-17T04:52:00Z",
+  "finished_at": "2026-12-17T05:00:03Z",
+  "inputs": [
+    "queue/any/J0149_manh-phai-doanh-nghiep-ipo-bien-co.md",
+    "Wikidata P571/P576"
+  ],
+  "outputs": [
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 175,
+      "sha256": "9072e4868325a5f8fabff9f67930ddfce4896a7faf0799d8aea34c0d662747dc"
+    },
+    {
+      "path": "DAC_TRUNG.csv",
+      "bytes": 1951,
+      "sha256": "a7d1df95f391552e7c652cf0aed2c63a3b2c141bb974366cb4585e22c5274de7"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 2050,
+      "sha256": "13fb39acaadcf0542e7e711470383339313f4198b80afa000a9205af1ffa7f80"
+    },
+    {
+      "path": "DU_DOAN_TEST.csv",
+      "bytes": 197,
+      "sha256": "bd713103d55f1cecbaebf313731d38d9314adc6890615e413e789254f3e11ac9"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 226,
+      "sha256": "a007b306e138d97f9f830b57826e15fba928596a98c08149211048b784ea2a57"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 434,
+      "sha256": "668cd9836f20695b3b0253178db61df4da7192ade26c92d288054e9b48987fe9"
+    },
+    {
+      "path": "LUAT_KHOA.md",
+      "bytes": 472,
+      "sha256": "2bad096c1b71d39af5e70ffa0e16b995054899546539b167f657d2eac56f4aaf"
+    },
+    {
+      "path": "MAU.csv",
+      "bytes": 2731,
+      "sha256": "ebf21544ebb53683d85ae90b85c19845806d1c5284fdf1926ef302bc8413eca0"
+    },
+    {
+      "path": "MOC_LAP_LA_SO.md",
+      "bytes": 394,
+      "sha256": "427f0101848acbcf281d39ba05b5a431a5bd4006caf91b6a59616a929b524b45"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 451,
+      "sha256": "1249b6c089affccd23f838bef21e215572fd6e41b63caf6d6f6f6e3cdf221f04"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 692,
+      "sha256": "2730eded52a06d69ef1cf1f47a60f482f2ccac0c936f7f105327c4cd8481a7b8"
+    },
+    {
+      "path": "SU_KIEN_CONG_TY.csv",
+      "bytes": 376,
+      "sha256": "80f653f4f1cb8fba22300955f88f09991ba8f13eaa12a69f03904467793238e7"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 151,
+      "sha256": "551bb425ec3af37e2d4c180c36656512dcdc73ac40679d63dc43519e5b05314d"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 165,
+      "sha256": "130c9936dd33e7874bbe3a68531111a8d3f278a65b35ecd9bf46bc88afa4f968"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 535,
+      "sha256": "f3420a837a31b21f99057651128003c1773bdca0942a0788165a6db505ac627b"
+    },
+    {
+      "path": "code/chon_luat.py",
+      "bytes": 4231,
+      "sha256": "eedf0f94dfde248744ea29bf5f2ce53d90d45b3f4eab7b3b0815cfbfc7ecf852"
+    },
+    {
+      "path": "code/lay_mau.py",
+      "bytes": 3259,
+      "sha256": "3b6e8ab5e270555bce0204233bfa03f95fe0897460a44fda9a4ae0230d278f34"
+    },
+    {
+      "path": "code/thang_luc.py",
+      "bytes": 3561,
+      "sha256": "4bbda21688efc67b756537fc78d80d85b44cab15e5f2481bd4c2bcaa431ea54d"
+    }
+  ],
+  "notes": "Partial: mau 35<50, 6 giai the. Luat khoa luc_hop<=3 test precision 36,4% coverage 64,7% p=0,1389 KHONG DAT."
+}
