@@ -1,0 +1,12 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0155",
+ "alias": "muse05",
+ "job_type": "tuvi-engine-v2",
+ "status": "running",
+ "started_at": "2026-12-17T13:05:42Z",
+ "inputs": [
+  "queue/any/J0155_engine-tu-vi-dau-so-v2.md"
+ ],
+ "outputs": []
+}
