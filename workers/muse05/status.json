@@ -2,9 +2,9 @@
  "alias": "muse05",
  "state": "busy",
  "job": "J0152",
- "updated_at": "2026-12-17T10:09:31Z",
- "lease_until": "2026-12-17T14:09:31Z",
+ "updated_at": "2026-12-17T11:18:52Z",
+ "lease_until": "2026-12-17T15:18:52Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "busy J0152 adb_master_400; J0151 done cung luot nay"
+ "note": "busy J0152 tiep tuc tu checkpoint 10:09Z; union KHUNG134+J0146, enrich Wikidata"
 }
