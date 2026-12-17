@@ -3,10 +3,119 @@
  "job_id": "J0156",
  "alias": "muse05",
  "job_type": "tuvi-kiem-dinh-n400",
- "status": "running",
+ "status": "partial",
  "started_at": "2026-12-17T13:10:31Z",
+ "finished_at": "2026-12-17T13:12:21Z",
  "inputs": [
-  "queue/any/J0156_kiem-dinh-10-luat-tu-vi-n400.md"
+  "queue/any/J0156_kiem-dinh-10-luat-tu-vi-n400.md",
+  "runs/muse05/J0155/tuvi_v2.py",
+  "shared/datasets/adb_master_400.csv (J0152 partial n=213)"
  ],
- "outputs": []
+ "outputs": [
+  {
+   "path": "ABLATION.md",
+   "bytes": 932,
+   "sha256": "734e5cca13518ca2ac99ec5b9b3670cabea49b76a5b508234196ca9822ba5aac"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 7222,
+   "sha256": "2a969a6d5434706c84e23a4637e368c814f88f446754975b1c4e272ea322ffad"
+  },
+  {
+   "path": "DU_DOAN_TEST.csv",
+   "bytes": 2229,
+   "sha256": "c2ac30cf216464611df274b1164ce7124a50d791550188ffaa5de34071cd20c0"
+  },
+  {
+   "path": "KET_QUA.csv",
+   "bytes": 2487,
+   "sha256": "181d948b763b3557dc9529b786bbfd93d8f203404e3325f593bd11793ac0ac6b"
+  },
+  {
+   "path": "KET_QUA.json",
+   "bytes": 5797,
+   "sha256": "7da268b9ae5225e6000125f008fc6a4de074ca8bb7f153ac6b8358039148c40e"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 2214,
+   "sha256": "55b932d9821a8a8ebc6ea44ce55dd6893f256a3d0b6b5d399d5115812f31d0f6"
+  },
+  {
+   "path": "KIEM_TRA_CHAT_LUONG.md",
+   "bytes": 1003,
+   "sha256": "e6763e933dba82a582e9c2928dece8f0d5f15f160914332b68f29e0f5dd2fd82"
+  },
+  {
+   "path": "LUAT_KHOA.md",
+   "bytes": 1207,
+   "sha256": "7b21ea57cfafe4d138c9f55a0a2b9c66402986f4bea3e33a387d02c0df40fb93"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1263,
+   "sha256": "178ec3c3b119b3743b7a6ba4c8a1bb7009dd58d73a0c00f5bf7804a72a221ae3"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 2479,
+   "sha256": "4c65113b7c570a56fbe2450bca5f8c8d9fdcf4783a71c9c31e4c554721029102"
+  },
+  {
+   "path": "THONG_KE_SPLIT.md",
+   "bytes": 1063,
+   "sha256": "76c3ac1808305f353bccb8cf8caebdac2031ee02d853ec7d6e4149f68fa789d7"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 2385,
+   "sha256": "387de5fdab655503357dc7c9a2b1da6f1fe915090bc45d79926e6fe47a999085"
+  },
+  {
+   "path": "charts_features.csv",
+   "bytes": 132077,
+   "sha256": "a9a96928ee5606a46630b11e7408e79c75fbc67781eb6c557dc2095c7a451bf3"
+  },
+  {
+   "path": "code/build_dataset.py",
+   "bytes": 5563,
+   "sha256": "340d55108a5dba5fa7ebec825df8c2321966743d268e8de2da1d969cf428d9a6"
+  },
+  {
+   "path": "code/charts.py",
+   "bytes": 4439,
+   "sha256": "b0aa0975833802df08186286cb722d6e29f8053b16c834737e4cea38a07d2624"
+  },
+  {
+   "path": "code/laws.py",
+   "bytes": 3681,
+   "sha256": "50c272bcb2a55acb1a7624f38d5c71a5a4cc72407d27c426cbbe36c11d8ad571"
+  },
+  {
+   "path": "code/score.py",
+   "bytes": 12413,
+   "sha256": "bc9bf63a1182e05b4ce217e5cea1f47c87c50860ba98c4584bf9b03a0af6bb8b"
+  },
+  {
+   "path": "code/tuvi_v2.py",
+   "bytes": 29140,
+   "sha256": "da7c7d77eb8792e2f48aaefd7292d10846ee07147960e25d54b486d84c547afc"
+  },
+  {
+   "path": "dataset_n400.csv",
+   "bytes": 63550,
+   "sha256": "414a82f042ae33a4b164adc0c470c11ffc11f58dbbf711ffca604feb6e3e5ea1"
+  },
+  {
+   "path": "excluded.csv",
+   "bytes": 4995,
+   "sha256": "d112dc9d638f06a26b736fd181fd75f784b0ecc1aecf0bbf8c3129d936d26779"
+  },
+  {
+   "path": "verify.py",
+   "bytes": 5793,
+   "sha256": "e7ad1fd468d6120bcdd539cc753577c1a34b0dd714b1ed9f4e6afaf625e04e26"
+  }
+ ]
 }
