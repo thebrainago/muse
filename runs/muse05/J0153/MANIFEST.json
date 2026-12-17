@@ -1,0 +1,86 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0153",
+ "alias": "muse05",
+ "job_type": "manh-phai-kiem-dinh-10-luat-n400",
+ "status": "partial",
+ "started_at": "2026-12-17T12:06:52Z",
+ "finished_at": "2026-12-17T12:15:51Z",
+ "inputs": [
+  "queue/any/J0153_kiem-dinh-10-luat-cot-loi-manh-phai-n400.md",
+  "shared/manhphai_v2.py (J0151)",
+  "shared/test_manhphai_v2.py (J0151)",
+  "shared/datasets/adb_master_400.csv (J0152 partial n=213)",
+  "shared/datasets/README.md (J0152)",
+  "runs/muse05/J0151/QUY_UOC.md",
+  "runs/muse05/J0145/code/ (tham chieu ablation v1)"
+ ],
+ "outputs": [
+  {
+   "path": "runs/muse05/J0153/ABLATION.md",
+   "bytes": 3970,
+   "sha256": "b04f4ac7e060df25cf958b581eb08e7bf3b6dac313e34ada5523354ca66eba7e"
+  },
+  {
+   "path": "runs/muse05/J0153/DANG_KY_TRUOC.md",
+   "bytes": 8328,
+   "sha256": "3c713f89d3160ea886d3c0eee4888deb13311d0e46682cfa28d63a8476ab20ad"
+  },
+  {
+   "path": "runs/muse05/J0153/DU_DOAN_TEST.csv",
+   "bytes": 8822,
+   "sha256": "57cdbb427129422f5431cc88803e5635168d09f0b8cb8124021514e78a301ef4"
+  },
+  {
+   "path": "runs/muse05/J0153/KHOANG_TRONG.md",
+   "bytes": 2399,
+   "sha256": "7739425bab4e9eaf6538ae99283347b82639c9796d73db3a73e1e18bf5b8de22"
+  },
+  {
+   "path": "runs/muse05/J0153/LUAT_KHOA.md",
+   "bytes": 1350,
+   "sha256": "301d9e82b95420bef87a476131ee263c02ae233c02c4f55d6c1cba753a88ab4a"
+  },
+  {
+   "path": "runs/muse05/J0153/NOTES.md",
+   "bytes": 2277,
+   "sha256": "1875e056cb24ea83916f486717636b2003791f2ba0864eaec3ffc9954e210483"
+  },
+  {
+   "path": "runs/muse05/J0153/SUMMARY.md",
+   "bytes": 1560,
+   "sha256": "a1f0340278578b055c3af88266acf800e71d9f292b12c5bf8cdb9f4eaf698339"
+  },
+  {
+   "path": "runs/muse05/J0153/TY_LE.md",
+   "bytes": 4863,
+   "sha256": "ed9d423f9d1c47c0d64f4ed7f4fb22e36bbb048a8e0a87fb5077c9bd9159c4aa"
+  },
+  {
+   "path": "runs/muse05/J0153/results.json",
+   "bytes": 9310,
+   "sha256": "6ea05ca03897bb04d3bb12225e42f0d454d5c6015d24ef7b72760b2f2e920387"
+  },
+  {
+   "path": "runs/muse05/J0153/verify.py",
+   "bytes": 2262,
+   "sha256": "5aae826fc9713873da22f0997fbe715cb5aa710794ac88b41386f6d6582980c1"
+  },
+  {
+   "path": "runs/muse05/J0153/code/lock_predictions.py",
+   "bytes": 3180,
+   "sha256": "0f9705cab17421698a5e31dc06aed288d888df8b78891fd9107273671d32aaf1"
+  },
+  {
+   "path": "runs/muse05/J0153/code/rules.py",
+   "bytes": 2692,
+   "sha256": "cde01ce9b08b791ca0fcbdd8eaa7c7fa6790270b675f9696b4f27d045e0b8ca3"
+  },
+  {
+   "path": "runs/muse05/J0153/code/score.py",
+   "bytes": 9019,
+   "sha256": "daf066384eb3a4bef6a018d35c032cdae6080beece4901e362ca53d1ca5244a1"
+  }
+ ],
+ "notes": "partial: quy trinh dang ky truoc (f20fc3e) -> khoa (a3bec25) -> cham test mot lan day du; 0/10 luat dat tieu chi dong thoi. Mau J0152 chi n=213, test theo bai 42/9/42/67 (<200) nen chua dat chuan mau cua de. Chi tiet TY_LE.md, ABLATION.md, KHOANG_TRONG.md."
+}

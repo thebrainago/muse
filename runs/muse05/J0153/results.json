@@ -1,0 +1,470 @@
+{
+ "seed": 2078603574,
+ "nperm": 10000,
+ "n_total": 213,
+ "n_train": 104,
+ "n_test": 109,
+ "n_test_ctdt": 94,
+ "n_train_ctdt": 87,
+ "label_counts": {
+  "giau_lon": {
+   "train_1": 21,
+   "train_0": 17,
+   "test_1": 19,
+   "test_0": 23
+  },
+  "hon_nhan": {
+   "train_1": 7,
+   "train_0": 0,
+   "test_1": 9,
+   "test_0": 3
+  },
+  "tho": {
+   "train_1": 29,
+   "train_0": 11,
+   "test_1": 28,
+   "test_0": 14
+  },
+  "tai_tieng": {
+   "train_1": 4,
+   "train_0": 66,
+   "test_1": 6,
+   "test_0": 69
+  }
+ },
+ "test_ctdt": {
+  "MP01": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 5,
+   "k_correct": 3,
+   "precision": 0.6,
+   "coverage": 0.11904761904761904,
+   "base": 0.4523809523809524,
+   "wilson_lo": 0.2307242812760128,
+   "wilson_hi": 0.882379225767352,
+   "p_perm": 0.41535846415358463,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP02": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 7,
+   "k_correct": 4,
+   "precision": 0.5714285714285714,
+   "coverage": 0.16666666666666666,
+   "base": 0.4523809523809524,
+   "wilson_lo": 0.2504583645276572,
+   "wilson_hi": 0.8417801447485302,
+   "p_perm": 0.38706129387061294,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP03": {
+   "task": "giau_lon",
+   "direction": 0,
+   "n": 42,
+   "n_fired": 0,
+   "k_correct": 0,
+   "precision": null,
+   "coverage": 0.0,
+   "base": 0.5476190476190477,
+   "wilson_lo": 0.0,
+   "wilson_hi": 1.0,
+   "p_perm": 1.0,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP04": {
+   "task": "tho",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 7,
+   "k_correct": 2,
+   "precision": 0.2857142857142857,
+   "coverage": 0.16666666666666666,
+   "base": 0.6666666666666666,
+   "wilson_lo": 0.08221892400405678,
+   "wilson_hi": 0.6410655481673808,
+   "p_perm": 0.9972002799720028,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP05": {
+   "task": "tho",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 1,
+   "k_correct": 1,
+   "precision": 1.0,
+   "coverage": 0.023809523809523808,
+   "base": 0.6666666666666666,
+   "wilson_lo": 0.20654931437723745,
+   "wilson_hi": 1.0,
+   "p_perm": 0.6661333866613338,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP06": {
+   "task": "tai_tieng",
+   "direction": 1,
+   "n": 67,
+   "n_fired": 39,
+   "k_correct": 6,
+   "precision": 0.15384615384615385,
+   "coverage": 0.582089552238806,
+   "base": 0.08955223880597014,
+   "wilson_lo": 0.07247472376982099,
+   "wilson_hi": 0.29729463648926696,
+   "p_perm": 0.029897010298970104,
+   "q_bh": 0.29897010298970106,
+   "dat": false
+  },
+  "MP07": {
+   "task": "tai_tieng",
+   "direction": 0,
+   "n": 67,
+   "n_fired": 51,
+   "k_correct": 47,
+   "precision": 0.9215686274509803,
+   "coverage": 0.7611940298507462,
+   "base": 0.9104477611940298,
+   "wilson_lo": 0.8150005368740411,
+   "wilson_hi": 0.9690778032115107,
+   "p_perm": 0.43785621437856215,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP08": {
+   "task": "hon_nhan",
+   "direction": 1,
+   "n": 9,
+   "n_fired": 8,
+   "k_correct": 5,
+   "precision": 0.625,
+   "coverage": 0.8888888888888888,
+   "base": 0.6666666666666666,
+   "wilson_lo": 0.30574239460262737,
+   "wilson_hi": 0.8631557141764026,
+   "p_perm": 1.0,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP09": {
+   "task": "hon_nhan",
+   "direction": 0,
+   "n": 9,
+   "n_fired": 9,
+   "k_correct": 3,
+   "precision": 0.3333333333333333,
+   "coverage": 1.0,
+   "base": 0.3333333333333333,
+   "wilson_lo": 0.1205838183869109,
+   "wilson_hi": 0.6457978644196036,
+   "p_perm": 1.0,
+   "q_bh": 1.0,
+   "dat": false
+  },
+  "MP10": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 26,
+   "k_correct": 12,
+   "precision": 0.46153846153846156,
+   "coverage": 0.6190476190476191,
+   "base": 0.4523809523809524,
+   "wilson_lo": 0.2875585353039122,
+   "wilson_hi": 0.6454206125314121,
+   "p_perm": 0.5718428157184282,
+   "q_bh": 1.0,
+   "dat": false
+  }
+ },
+ "train_ctdt": {
+  "MP01": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 38,
+   "n_fired": 1,
+   "precision": 1.0,
+   "coverage": 0.02631578947368421,
+   "base": 0.5526315789473685
+  },
+  "MP02": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 38,
+   "n_fired": 7,
+   "precision": 0.42857142857142855,
+   "coverage": 0.18421052631578946,
+   "base": 0.5526315789473685
+  },
+  "MP03": {
+   "task": "giau_lon",
+   "direction": 0,
+   "n": 38,
+   "n_fired": 1,
+   "precision": 1.0,
+   "coverage": 0.02631578947368421,
+   "base": 0.4473684210526316
+  },
+  "MP04": {
+   "task": "tho",
+   "direction": 1,
+   "n": 35,
+   "n_fired": 9,
+   "precision": 0.6666666666666666,
+   "coverage": 0.2571428571428571,
+   "base": 0.7428571428571429
+  },
+  "MP05": {
+   "task": "tho",
+   "direction": 1,
+   "n": 35,
+   "n_fired": 4,
+   "precision": 0.75,
+   "coverage": 0.11428571428571428,
+   "base": 0.7428571428571429
+  },
+  "MP06": {
+   "task": "tai_tieng",
+   "direction": 1,
+   "n": 61,
+   "n_fired": 35,
+   "precision": 0.02857142857142857,
+   "coverage": 0.5737704918032787,
+   "base": 0.06557377049180328
+  },
+  "MP07": {
+   "task": "tai_tieng",
+   "direction": 0,
+   "n": 61,
+   "n_fired": 47,
+   "precision": 0.9148936170212766,
+   "coverage": 0.7704918032786885,
+   "base": 0.9344262295081968
+  },
+  "MP08": {
+   "task": "hon_nhan",
+   "direction": 1,
+   "n": 5,
+   "n_fired": 5,
+   "precision": 1.0,
+   "coverage": 1.0,
+   "base": 1.0
+  },
+  "MP09": {
+   "task": "hon_nhan",
+   "direction": 0,
+   "n": 5,
+   "n_fired": 5,
+   "precision": 0.0,
+   "coverage": 1.0,
+   "base": 0.0
+  },
+  "MP10": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 38,
+   "n_fired": 22,
+   "precision": 0.5454545454545454,
+   "coverage": 0.5789473684210527,
+   "base": 0.5526315789473685
+  }
+ },
+ "ablation_clock_diff": {
+  "nam": 0,
+  "nguyet": 0,
+  "ngay": 3,
+  "gio": 32,
+  "n_both": 181
+ },
+ "test_clock": {
+  "MP01": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 5,
+   "precision": 0.6,
+   "coverage": 0.11904761904761904,
+   "base": 0.4523809523809524
+  },
+  "MP02": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 6,
+   "precision": 0.5,
+   "coverage": 0.14285714285714285,
+   "base": 0.4523809523809524
+  },
+  "MP03": {
+   "task": "giau_lon",
+   "direction": 0,
+   "n": 42,
+   "n_fired": 0,
+   "precision": null,
+   "coverage": 0.0,
+   "base": 0.5476190476190477
+  },
+  "MP04": {
+   "task": "tho",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 5,
+   "precision": 0.4,
+   "coverage": 0.11904761904761904,
+   "base": 0.6666666666666666
+  },
+  "MP05": {
+   "task": "tho",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 1,
+   "precision": 1.0,
+   "coverage": 0.023809523809523808,
+   "base": 0.6666666666666666
+  },
+  "MP06": {
+   "task": "tai_tieng",
+   "direction": 1,
+   "n": 67,
+   "n_fired": 39,
+   "precision": 0.1282051282051282,
+   "coverage": 0.582089552238806,
+   "base": 0.08955223880597014
+  },
+  "MP07": {
+   "task": "tai_tieng",
+   "direction": 0,
+   "n": 67,
+   "n_fired": 53,
+   "precision": 0.9245283018867925,
+   "coverage": 0.7910447761194029,
+   "base": 0.9104477611940298
+  },
+  "MP08": {
+   "task": "hon_nhan",
+   "direction": 1,
+   "n": 9,
+   "n_fired": 8,
+   "precision": 0.625,
+   "coverage": 0.8888888888888888,
+   "base": 0.6666666666666666
+  },
+  "MP09": {
+   "task": "hon_nhan",
+   "direction": 0,
+   "n": 9,
+   "n_fired": 9,
+   "precision": 0.3333333333333333,
+   "coverage": 1.0,
+   "base": 0.3333333333333333
+  },
+  "MP10": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 24,
+   "precision": 0.4583333333333333,
+   "coverage": 0.5714285714285714,
+   "base": 0.4523809523809524
+  }
+ },
+ "test_v1tho": {
+  "MP01": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 2,
+   "precision": 0.0,
+   "coverage": 0.047619047619047616,
+   "base": 0.4523809523809524
+  },
+  "MP02": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 18,
+   "precision": 0.5555555555555556,
+   "coverage": 0.42857142857142855,
+   "base": 0.4523809523809524
+  },
+  "MP03": {
+   "task": "giau_lon",
+   "direction": 0,
+   "n": 42,
+   "n_fired": 0,
+   "precision": null,
+   "coverage": 0.0,
+   "base": 0.5476190476190477
+  },
+  "MP04": {
+   "task": "tho",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 7,
+   "precision": 0.2857142857142857,
+   "coverage": 0.16666666666666666,
+   "base": 0.6666666666666666
+  },
+  "MP05": {
+   "task": "tho",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 0,
+   "precision": null,
+   "coverage": 0.0,
+   "base": 0.6666666666666666
+  },
+  "MP06": {
+   "task": "tai_tieng",
+   "direction": 1,
+   "n": 67,
+   "n_fired": 51,
+   "precision": 0.11764705882352941,
+   "coverage": 0.7611940298507462,
+   "base": 0.08955223880597014
+  },
+  "MP07": {
+   "task": "tai_tieng",
+   "direction": 0,
+   "n": 67,
+   "n_fired": 64,
+   "precision": 0.90625,
+   "coverage": 0.9552238805970149,
+   "base": 0.9104477611940298
+  },
+  "MP08": {
+   "task": "hon_nhan",
+   "direction": 1,
+   "n": 9,
+   "n_fired": 6,
+   "precision": 0.6666666666666666,
+   "coverage": 0.6666666666666666,
+   "base": 0.6666666666666666
+  },
+  "MP09": {
+   "task": "hon_nhan",
+   "direction": 0,
+   "n": 9,
+   "n_fired": 4,
+   "precision": 0.25,
+   "coverage": 0.4444444444444444,
+   "base": 0.3333333333333333
+  },
+  "MP10": {
+   "task": "giau_lon",
+   "direction": 1,
+   "n": 42,
+   "n_fired": 24,
+   "precision": 0.4583333333333333,
+   "coverage": 0.5714285714285714,
+   "base": 0.4523809523809524
+  }
+ }
+}
