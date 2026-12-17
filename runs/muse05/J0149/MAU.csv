@@ -1,0 +1,36 @@
+id_ca,ten,ngay_thanh_lap,ngay_giai_the,url,split,nhan_ket_cuc
+D001,Pan Am,1927-03-14,1991-12-04,https://www.wikidata.org/wiki/Q8681,test,1
+D002,Compaq,1982-02-16,2002-05-07,https://www.wikidata.org/wiki/Q324603,train,1
+D003,Sun Microsystems,1982-02-24,2010-01-27,https://www.wikidata.org/wiki/Q14647,test,1
+D004,Netscape,1994-04-04,2003-07-15,https://www.wikidata.org/wiki/Q210057,train,1
+D005,Merrill,1914-01-06,,https://www.wikidata.org/wiki/Q334122,test,1
+D006,Countrywide Financial,1969-03-14,2008-07-01,https://www.wikidata.org/wiki/Q100987849,test,1
+D007,Apple Inc.,1976-04-01,,https://www.wikidata.org/wiki/Q312,test,0
+D008,Microsoft,1975-04-04,,https://www.wikidata.org/wiki/Q2283,test,0
+D009,Amazon,1994-07-05,,https://www.wikidata.org/wiki/Q3884,test,0
+D010,Alphabet Inc.,2015-07-23,,https://www.wikidata.org/wiki/Q20800404,train,0
+D011,Meta Platforms,2004-07-29,,https://www.wikidata.org/wiki/Q380,train,0
+D012,Berkshire Hathaway,1998-06-16,,https://www.wikidata.org/wiki/Q217583,test,0
+D013,Walmart,1962-07-02,,https://www.wikidata.org/wiki/Q483551,train,0
+D014,ExxonMobil,1882-08-05,,https://www.wikidata.org/wiki/Q156238,train,0
+D015,The Coca-Cola Company,1886-05-08,,https://www.wikidata.org/wiki/Q3295867,train,0
+D016,McDonald's,1940-05-15,,https://www.wikidata.org/wiki/Q38076,train,0
+D017,The Walt Disney Company,1923-10-16,,https://www.wikidata.org/wiki/Q7414,train,0
+D018,Nike,1964-01-25,,https://www.wikidata.org/wiki/Q483915,train,0
+D019,IBM,1911-06-16,,https://www.wikidata.org/wiki/Q37156,test,0
+D020,Intel,1968-07-18,,https://www.wikidata.org/wiki/Q248,test,0
+D021,Oracle Corporation,1977-06-16,,https://www.wikidata.org/wiki/Q19900,test,0
+D022,Salesforce,1999-02-03,,https://www.wikidata.org/wiki/Q941127,test,0
+D023,Adobe,1982-02-28,,https://www.wikidata.org/wiki/Q11463,train,0
+D024,"Netflix, Inc.",1997-08-29,,https://www.wikidata.org/wiki/Q116452644,train,0
+D025,Tesla,2003-07-01,,https://www.wikidata.org/wiki/Q478214,test,0
+D026,Boeing,1916-07-15,,https://www.wikidata.org/wiki/Q66,train,0
+D027,Ford Motor Company,1903-06-16,,https://www.wikidata.org/wiki/Q44294,train,0
+D028,General Motors,1908-09-16,,https://www.wikidata.org/wiki/Q81965,train,0
+D029,AT&T,1983-10-05,,https://www.wikidata.org/wiki/Q35476,test,0
+D030,Verizon,1983-10-07,,https://www.wikidata.org/wiki/Q467752,train,0
+D031,The Home Depot,1978-02-06,,https://www.wikidata.org/wiki/Q864407,test,0
+D032,Nvidia,1993-04-05,,https://www.wikidata.org/wiki/Q182477,train,0
+D033,Texas Instruments,1930-12-06,,https://www.wikidata.org/wiki/Q193412,train,0
+D034,eBay,1995-09-03,,https://www.wikidata.org/wiki/Q58024,test,0
+D035,Zoom Communications,2011-04-21,,https://www.wikidata.org/wiki/Q17460900,test,0
