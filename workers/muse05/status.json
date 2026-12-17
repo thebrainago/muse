@@ -1,0 +1,10 @@
+{
+ "alias": "muse05",
+ "state": "idle",
+ "job": null,
+ "updated_at": "2026-12-17T03:04:35Z",
+ "lease_until": null,
+ "quota_pct": null,
+ "cycle": "v1",
+ "note": "onboard"
+}
