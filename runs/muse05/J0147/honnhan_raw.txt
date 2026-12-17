@@ -1,0 +1,134 @@
+UV001 | Herman Jan van Aalderen | nam | 1945 | khong_tim_thay | https://nl.wikipedia.org/wiki/Herman_Jan_van_Aalderen
+UV002 | Willem Jan Aalders | nam | 1945 | khong_tim_thay | https://nl.wikipedia.org/wiki/Willem_Jan_Aalders
+UV003 | Louis Adlon | nam | 1945 | Tilly~khong_ro~khong_ro~ly_hon; Hedwig Leythen~1922~1945~mat_menh_chu | https://en.wikipedia.org/wiki/Lorenz_Adlon
+UV004 | James Agee | nam | 1955 | Via Saunders~1933~1938~ly_hon; Alma Mailman~1938~1941~ly_hon; Mia Fritsch~1946~1955~mat_menh_chu | https://en.wikipedia.org/wiki/James_Agee
+UV005 | Edoardo Agnelli | nam | 1935 | Virginia Bourbon del Monte~khong_ro~1935~mat_menh_chu | https://en.wikipedia.org/wiki/Edoardo_Agnelli_(industrialist)
+UV006 | Giovanni Agnelli | nam | 1945 | Clara Boselli~khong_ro~1945~mat_menh_chu | https://en.wikipedia.org/w/index.php?title=Agnelli_family&oldid=1364051548
+UV007 | Augusto Agostini | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV008 | Henri Alby | nam | 1935 | Amélie Jeanne Eugénie de Barrau de Muratel~1893~1935~mat_menh_chu | https://en.wikipedia.org/wiki/Henri_Alby
+UV009 | F.M. Alexander | nam | 1955 | Edith Young~1914~1938~mat_vo | https://en.wikipedia.org/wiki/F._Matthias_Alexander
+UV010 | Albert Amrhein | nam | 1945 | khong_tim_thay | https://en.wikipedia.org/wiki/Albert_Amrhein
+UV011 | Hans Konrad Andersen | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV012 | Kåre Lorang Andersen | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV013 | Emile Andrieu | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/%C3%89mile_Andrieu
+UV014 | Maurice Archambaud | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/Maurice_Archambaud
+UV015 | Christian Argentin | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/Christian_Argentin
+UV016 | Alfred Argus | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV017 | Henry Armetta | nam | 1945 | Iole Armetta~1920~1945~mat_menh_chu | https://en.wikipedia.org/wiki/Henry_Armetta
+UV018 | Étienne Arnaud | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV019 | Hansi Arnstaedt | nu | 1945 | khong_tim_thay | https://en.wikipedia.org/wiki/Hansi_Arnstaedt
+UV020 | Nicolas Maurice Arthus | nam | 1945 | Marie-Thérèse Weissenbach~1893~1942~mat_vo | https://en.wikipedia.org/wiki/Nicolas_Maurice_Arthus
+UV021 | Alberto Ascari | nam | 1955 | Mietta Tavola~1942~1955~mat_menh_chu | https://en.wikipedia.org/wiki/Alberto_Ascari
+UV022 | Margot Asquith | nu | 1945 | H. H. Asquith~1894~1928~mat_chong | https://en.wikipedia.org/wiki/Margot_Asquith
+UV023 | Francesco Aufray | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV024 | Albert Ayat | nam | 1935 | khong_tim_thay | https://en.wikipedia.org/wiki/Albert_Ayat
+UV025 | Fernand Aymé | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV026 | Manny Ayulo | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/Manny_Ayulo
+UV027 | Julius Bab | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/Julius_Bab
+UV028 | André Bacqué | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV029 | Aristide Baghetti | nam | 1955 | Tullia Baghetti~khong_ro~1955~mat_menh_chu | https://it.wikipedia.org/wiki/Aristide_Baghetti
+UV030 | Paul Bar | nam | 1945 | khong_tim_thay | https://en.wikipedia.org/wiki/Paul_Bar
+UV031 | Henri Barbusse | nam | 1935 | Helyonne Holmès~1898~khong_ro~khong_ro; khong_ro~1918~1935~mat_menh_chu | https://en.wikipedia.org/wiki/Henri_Barbusse
+UV032 | Willi Baumeister | nam | 1955 | Margarete Oehm~1926~1955~mat_menh_chu | https://en.wikipedia.org/wiki/Willi_Baumeister
+UV033 | Richard Becker | nam | 1955 | khong_tim_thay | https://kiwix.drnathanhutchins.com/content/wikipedia_en_all_maxi_2026-02/Richard_Becker_(physicist)
+UV034 | Walter Behrmann | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/Walter_Behrmann
+UV035 | Astrid Queen of Belgium | nu | 1935 | Leopold III of Belgium~1926~1935~mat_menh_chu | https://en.wikipedia.org/wiki/Astrid_of_Sweden
+UV036 | Bob Bellinger | nam | 1955 | khong_tim_thay | https://en.wikipedia.org/wiki/Bob_Bellinger
+UV037 | Azeglio Bemporad | nam | 1945 | khong_tim_thay | https://it.wikipedia.org/wiki/Azeglio_Bemporad
+UV038 | Léon Bernard | nam | 1935 | khong_tim_thay | https://fr.wikipedia.org/wiki/L%C3%A9on_Bernard
+UV039 | André Besnier | nam | 1955 | khong_tim_thay | https://fr.wikipedia.org/wiki/Andr%C3%A9_Besnier
+UV040 | Marie-Gabriel Biessy | nam | 1935 | Marthe Gambier~khong_ro~1935~mat_menh_chu | https://fr.wikipedia.org/wiki/Gabriel_Biessy
+UV041 | Georges Biscot | nam | 1944 | khong_tim_thay | https://en.wikipedia.org/wiki/Georges_Biscot
+UV042 | Benno Bleyer | nam | 1945 | Emilie Greiner~khong_ro~khong_ro~khong_ro | https://de.wikipedia.org/wiki/Benno_Bleyer
+UV043 | Harlon Block | nam | 1945 | khong_tim_thay | https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima
+UV044 | Paul Bourget | nam | 1935 | Minnie David~1890~khong_ro~khong_ro | https://fr.wikipedia.org/wiki/Paul_Bourget
+UV045 | Adolf von Brauchitsch | nam | 1935 | khong_tim_thay | https://en.wikipedia.org/wiki/Adolf_von_Brauchitsch
+UV046 | Ernst Bresslau | nam | 1935 | Louise Hoff~1908~khong_ro~khong_ro | https://de.wikipedia.org/wiki/Ernst_Bresslau
+UV047 | Guy Camberabero | nam | 2023 | khong_tim_thay | https://en.wikipedia.org/wiki/Guy_Camberabero
+UV048 | Lois Carey | nu | khong_ro | khong_tim_thay | khong_ro
+UV049 | Paulo Caruso | nam | 2023 | khong_tim_thay | https://en.wikipedia.org/wiki/Paulo_Caruso
+UV050 | Josephine Chaplin | nu | 2023 | Nicholas Sistovaris~1969~1977~ly_hon; Jean-Claude Gardin~1989~2013~mat_chong | https://en.wikipedia.org/wiki/Josephine_Chaplin
+UV051 | Charles Timothée Louis Charlier | nam | khong_ro | khong_tim_thay | khong_ro
+UV052 | Marina Cicogna | nu | 2023 | chua_cuoi | https://en.wikipedia.org/wiki/Marina_Cicogna
+UV053 | André Citroën | nam | 1935 | Georgina Bingen~1914~1935~mat_menh_chu | https://fr.wikipedia.org/wiki/Andr%C3%A9_Citro%C3%ABn
+UV054 | Phyllis Coates | nu | 2023 | Richard L. Bare~1948~1949~ly_hon; Robert Nelms~1950~1953~ly_hon; Norman Tokar~1955~1956~ly_hon; Howard Irving Press~1962~1986~ly_hon | https://en.wikipedia.org/wiki/Phyllis_Coates
+UV055 | Christiane Collange | nu | 2023 | Jean-François Coblence~khong_ro~khong_ro~ly_hon; Jean Ferniot~khong_ro~khong_ro~ly_hon; Jean Ravel~khong_ro~khong_ro~ly_hon | https://fr.wikipedia.org/wiki/Christiane_Collange
+UV056 | Álvaro Colom | nam | 2023 | Patricia Szarata~1971~1977~mat_vo; Karen Steele~khong_ro~khong_ro~ly_hon; Sandra Torres~2002~2011~ly_hon | https://en.wikipedia.org/wiki/Alvaro_Colom
+UV057 | Boyd Baker Coman | nam | khong_ro | khong_tim_thay | khong_ro
+UV058 | Max Cremer | nam | 1935 | Elsbeth Rothmund~khong_ro~khong_ro~khong_ro | https://de.wikipedia.org/wiki/Max_Cremer
+UV059 | Hélène Carrère d'Encausse | nu | 2023 | Louis Carrère d'Encausse~1952~2023~khong_ro | https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Carr%C3%A8re_d%27Encausse
+UV060 | Edgar de Cooman d'Herlinckhove | nam | khong_ro | khong_tim_thay | khong_ro
+UV061 | Mary Princess of England | nu | 1965 | Henry Lascelles~1922~1947~mat_chong | https://en.wikipedia.org/wiki/Mary,_Princess_Royal_and_Countess_of_Harewood
+UV062 | Julio Scherer García | nam | 2015 | Susana Ibarra~khong_ro~khong_ro~khong_ro | https://es.wikipedia.org/wiki/Julio_Scherer_Garc%C3%ADa
+UV063 | Georgette Hagedoorn | nu | 1995 | Benjamin Lucien Royaards~1931~1948~ly_hon; Martinus Nijhoff~1952~1953~mat_chong | https://de.wikipedia.org/wiki/Georgette_Hagedoorn
+UV064 | Margarete Haller | nu | 1995 | khong_tim_thay | https://de.wikipedia.org/wiki/Margarete_Haller
+UV065 | George Hammack | nam | khong_ro | khong_tim_thay | khong_ro
+UV066 | Bruce Hammerslough | nam | khong_ro | khong_tim_thay | khong_ro
+UV067 | Estelle Harman | nu | 1995 | Samuel Harman~1947~1995~mat_menh_chu | https://en.wikipedia.org/wiki/Estelle_Harman
+UV068 | John Hayter | nam | 1995 | khong_tim_thay | https://en.wikipedia.org/wiki/John_Price_Hayter
+UV069 | Stuart Henry | nam | 1995 | Ollie Henry~1976~1995~mat_menh_chu | https://en.wikipedia.org/wiki/Stuart_Henry_(DJ)
+UV070 | Michael A. Hess | nam | 1995 | chua_cuoi | https://en.wikipedia.org/wiki/Michael_A._Hess
+UV071 | Patricia Highsmith | nu | 1995 | chua_cuoi | https://en.wikipedia.org/wiki/Patricia_Highsmith?oldid=1318135678
+UV072 | Gunvor Hofmo | nu | 1995 | chua_cuoi | https://en.wikipedia.org/wiki/Gunvor_Hofmo
+UV073 | Germaine Holley | nu | khong_ro | khong_tim_thay | khong_tim_thay
+UV074 | Philip Lamantia | nam | 2005 | Nancy Peters~khong_ro~2005~mat_menh_chu | https://en.wikipedia.org/wiki/Philip_Lamantia
+UV075 | Roger Lambrechts | nam | 2005 | khong_tim_thay | https://nl.wikipedia.org/wiki/Roger_Lambrechts
+UV076 | Ernesto Leal | nam | 2005 | Carolina Medal~khong_ro~khong_ro~khong_ro; Gioconda Padilla Godoy~khong_ro~2005~mat_menh_chu | https://en.wikipedia.org/wiki/Ernesto_Leal
+UV077 | Eugene Gordon Lee | nam | 2005 | khong_ro~khong_ro~1971~khong_ro | https://en.wikipedia.org/wiki/Eugene_%22Porky%22_Lee
+UV078 | Howard Scholer Liebengood | nam | 2005 | Deanna Mickey~khong_ro~2005~mat_menh_chu | https://en.wikipedia.org/wiki/Howard_Scholer_Liebengood
+UV079 | Bernard Logue | nam | khong_ro | khong_tim_thay | khong_tim_thay
+UV080 | Richard Lupino | nam | 2005 | khong_tim_thay | https://en.wikipedia.org/wiki/Lupino
+UV081 | Eva Magni | nu | 2005 | Renzo Ricci~1961~1978~mat_chong | https://en.wikipedia.org/wiki/Eva_Magni
+UV082 | Gilles Margaritis | nam | 1965 | Hélène~khong_ro~1965~mat_menh_chu | https://fr.wikipedia.org/wiki/Gilles_Margaritis
+UV083 | Francesco Martino | nam | 1965 | khong_tim_thay | https://en.wikipedia.org/wiki/Francesco_Martino_(gymnast)
+UV084 | José María Ruiz Mateos | nam | 2015 | Teresa Rivero~1958~2015~mat_menh_chu | https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Ruiz-Mateos
+UV085 | Jeanne Mauchain | nu | 1965 | Jean Gabin~1933~1943~ly_hon | https://fr.wikipedia.org/wiki/Jeanne_Mauchain
+UV086 | Julius Karl Mayr | nam | 1965 | khong_tim_thay | https://de.wikipedia.org/wiki/Julius_K._Mayr
+UV087 | Hans Meerwein | nam | 1965 | chua_cuoi | https://en.wikipedia.org/wiki/Hans_Meerwein
+UV088 | Albert Gregory Meyer | nam | 1965 | chua_cuoi | https://web-wp.archive.org/web/20260622105854/https://en.wikipedia.org/wiki/Albert_Gregory_Meyer
+UV089 | Albert Michotte | nam | 1965 | Lucie Mulle~khong_ro~1958~mat_vo | http://en.wikipedia.org/wiki/Albert_Michotte
+UV090 | Irma Capece Minutolo | nu | 2023 | khong_tim_thay | https://en.wikipedia.org/wiki/Irma_Capece_Minutolo
+UV091 | Antonin Morlet | nam | khong_ro | khong_tim_thay | https://fr.wikipedia.org/wiki/Glozel
+UV092 | Paul Muller | nam | 1965 | Friedel Rüegsegger~1927~1965~mat_menh_chu | https://en.wikipedia.org/wiki/Paul_Hermann_M%C3%BCller
+UV093 | Carl Oberg | nam | 1965 | khong_tim_thay | https://en.wikipedia.org/wiki/Carl_Oberg
+UV094 | Paul Le Person | nam | 2005 | khong_tim_thay | https://fr.wikipedia.org/wiki/Paul_Le_Person
+UV095 | Eligio Perucca | nam | 1965 | khong_tim_thay | https://en.wikipedia.org/wiki/Eligio_Perucca
+UV096 | Joseph L. Reid | nam | 2015 | khong_tim_thay | https://en.wikipedia.org/wiki/Deaths_in_April_2015
+UV097 | James B. Rhoads | nam | 2015 | Sadie Angela Handy~khong_ro~2007~mat_vo | https://en.wikipedia.org/wiki/James_B._Rhoads
+UV098 | Aminah Robinson | nu | 2015 | Clarence Robinson~1964~1971~ly_hon | https://en.wikipedia.org/wiki/Aminah_Robinson
+UV099 | Happy Rockefeller | nu | 2015 | James Murphy~1949~1963~ly_hon; Nelson Rockefeller~1963~1979~mat_chong | https://en.wikipedia.org/wiki/Happy_Rockefeller
+UV100 | Luca Ronconi | nam | 2015 | khong_tim_thay | https://it.wikipedia.org/wiki/Luca_Ronconi
+UV101 | Giacomo Rondinella | nam | 2015 | Rosa Alese~1947~2013~mat_vo | https://it.wikipedia.org/wiki/Giacomo_Rondinella
+UV102 | John Ruckelshaus | nam | 2015 | Patricia~khong_ro~2015~mat_menh_chu | https://en.wikipedia.org/wiki/John_C._Ruckelshaus
+UV103 | Stella Rush | nu | 2015 | khong_ro | https://en.wikipedia.org/wiki/Stella_Rush
+UV104 | Thorbjørn Rygh | nam | 2015 | khong_ro | https://en.wikipedia.org/wiki/2015_in_Norway
+UV105 | Umberto Sacripante | nam | khong_ro | Assunta Lelli~khong_ro~khong_ro~khong_ro | https://en.wikipedia.org/wiki/Umberto_Sacripante
+UV106 | Wallace Sampson | nam | 2015 | khong_ro | https://en.wikipedia.org/wiki/Wallace_Sampson
+UV107 | Lawrence F. Scalise | nam | 2015 | khong_ro | http://en.wikipedia.org/wiki/Lawrence_F._Scalise
+UV108 | Charles Schmid | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Charles_Schmid
+UV109 | Ernst Schmidt | nam | 1975 | Sophie Rotthammer~1921~khong_ro~khong_ro | https://de.wikipedia.org/wiki/Ernst_Schmidt_(Thermodynamiker)
+UV110 | Hans Schmidt | nam | khong_ro | khong_tim_thay | khong_ro
+UV111 | Helmut Schmidt | nam | 2015 | Hannelore Glaser~1942~2010~mat_vo | https://en.wikipedia.org/wiki/Helmut_Schmidt
+UV112 | Stanley F. Schmidt | nam | 2015 | Meredith Hallenbeck~khong_ro~2015~mat_menh_chu | https://en.wikipedia.org/wiki/Stanley_F._Schmidt
+UV113 | Jack Lund Schofield | nam | 2015 | Alene Earl~khong_ro~2015~mat_menh_chu | https://en.wikipedia.org/wiki/Jack_Lund_Schofield
+UV114 | Hermann Schomberg | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Hermann_Schomberg
+UV115 | Robert Schuller | nam | 2015 | Arvella De Haan~1950~2014~mat_vo | https://en.wikipedia.org/wiki/Robert_H._Schuller
+UV116 | Michele Federico Sciacca | nam | 1975 | khong_ro | https://it.wikipedia.org/wiki/Michele_Federico_Sciacca
+UV117 | Jam Sebastian | nam | 2015 | chua_cuoi | https://en.wikipedia.org/wiki/Jam_Sebastian
+UV118 | Joan Sebastian | nam | 2015 | Teresa Gonzalez~1976~1992~ly_hon; Maribel Guardia~1992~1996~ly_hon; Alina Espino~2002~2015~mat_menh_chu | https://en.wikipedia.org/wiki/Joan_Sebastian?oldid=748604268
+UV119 | Franca Sebastiani | nu | 2015 | khong_ro | https://en.wikipedia.org/wiki/Deaths_in_May_2015
+UV120 | Lee Sechrest | nam | 2015 | khong_ro | https://en.wikipedia.org/wiki/Lee_Sechrest
+UV121 | Margherita Seglin | nu | 1975 | Carlo Micheluzzi~1923~1973~mat_chong | https://en.wikipedia.org/wiki/Carlo_Micheluzzi
+UV122 | Francis Sejersted | nam | 2015 | Hilde Robberstad~khong_ro~2015~mat_menh_chu | https://en.wikipedia.org/wiki/Hilde_Sejersted
+UV123 | Fritz Selbmann | nam | 1975 | Käte Müller~khong_ro~1962~mat_vo | https://en.wikipedia.org/wiki/Fritz_Selbmann
+UV124 | Rod Serling | nam | 1975 | Carolyn Louise Kramer~1948~1975~mat_menh_chu | https://en.wikipedia.org/wiki/Rod_Serling
+UV125 | Richard Sharpe Shaver | nam | 1975 | Sophie Gurvitch~1934~khong_ro~mat_vo; Virginia Fenwick~1943~1946~ly_hon; Dorothy Bailey~1947~1975~mat_menh_chu | https://en.wikipedia.org/wiki/Richard_Sharpe_Shaver
+UV126 | Jimmy Sherman | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Jimmy_Sherman
+UV127 | Michel Simon | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Michel_Simon
+UV128 | Charles J. Solomon | nam | 1975 | Margery Mastbaum Golder~1948~1975~mat_menh_chu | https://en.wikipedia.org/wiki/Charles_J._Solomon
+UV129 | Charles Spaak | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Charles_Spaak
+UV130 | James Stagg | nam | khong_ro | Elizabeth Nancy Kidner~1940~khong_ro~khong_ro | https://en.wikipedia.org/wiki/James_Stagg
+UV131 | Paul Stehlin | nam | khong_ro | Anne-Marie Schwob~1951~khong_ro~khong_ro | https://en.wikipedia.org/wiki/Paul_Stehlin
+UV132 | Jean Stelli | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Jean_Stelli
+UV133 | Ernest Sterckx | nam | 1975 | khong_ro | https://en.wikipedia.org/wiki/Ernest_Sterckx
+UV134 | Robert J. Stevenson | nam | 1975 | Peggy Stevenson~khong_ro~1975~mat_menh_chu | https://en.wikipedia.org/wiki/Robert_J._Stevenson

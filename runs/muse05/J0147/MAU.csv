@@ -1,0 +1,29 @@
+id_ca,ten,ngay_sinh,gio_sinh,hang_rodden,gioi,split,nhan_ket_cuc,url_nguon_sinh,url_nguon_hon_nhan,nam_mat
+UV003,Louis Adlon,1874-10-03,23:00,AA,nam,test,1,"https://www.astro.com/astro-databank/Adlon,_Louis",https://en.wikipedia.org/wiki/Lorenz_Adlon,1945
+UV004,James Agee,1909-11-27,07:00,AA,nam,train,1,"https://www.astro.com/astro-databank/Agee,_James",https://en.wikipedia.org/wiki/James_Agee,1955
+UV008,Henri Alby,1858-11-05,01:00,AA,nam,train,0,"https://www.astro.com/astro-databank/Alby,_Henri",https://en.wikipedia.org/wiki/Henri_Alby,1935
+UV017,Henry Armetta,1887-05-16,10:00,AA,nam,test,0,"https://www.astro.com/astro-databank/Armetta,_Henry",https://en.wikipedia.org/wiki/Henry_Armetta,1945
+UV020,Nicolas Maurice Arthus,1862-01-09,08:00,AA,nam,train,0,"https://www.astro.com/astro-databank/Arthus,_Nicolas_Maurice",https://en.wikipedia.org/wiki/Nicolas_Maurice_Arthus,1945
+UV022,Margot Asquith,1864-02-02,03:30,AA,nu,test,0,"https://www.astro.com/astro-databank/Asquith,_Margot",https://en.wikipedia.org/wiki/Margot_Asquith,1945
+UV032,Willi Baumeister,1889-01-22,09:00,AA,nam,test,0,"https://www.astro.com/astro-databank/Baumeister,_Willi",https://en.wikipedia.org/wiki/Willi_Baumeister,1955
+UV050,Josephine Chaplin,1949-03-28,00:10,A,nu,test,1,"https://www.astro.com/astro-databank/Chaplin,_Josephine",https://en.wikipedia.org/wiki/Josephine_Chaplin,2023
+UV054,Phyllis Coates,1927-01-15,03:30,AA,nu,test,1,"https://www.astro.com/astro-databank/Coates,_Phyllis",https://en.wikipedia.org/wiki/Phyllis_Coates,2023
+UV055,Christiane Collange,1930-10-29,23:10,AA,nu,train,1,"https://www.astro.com/astro-databank/Collange,_Christiane",https://fr.wikipedia.org/wiki/Christiane_Collange,2023
+UV056,Álvaro Colom,1951-06-15,15:00,AA,nam,train,1,"https://www.astro.com/astro-databank/Colom,_%C3%81lvaro",https://en.wikipedia.org/wiki/Alvaro_Colom,2023
+UV059,Hélène Carrère d'Encausse,1929-07-06,19:00,AA,nu,train,0,"https://www.astro.com/astro-databank/Carr%C3%A8re_d%27Encausse,_H%C3%A9l%C3%A8ne",https://fr.wikipedia.org/wiki/H%C3%A9l%C3%A8ne_Carr%C3%A8re_d%27Encausse,2023
+UV061,Mary Princess of England,1897-04-25,15:30,A,nu,test,0,"https://www.astro.com/astro-databank/Mary,_Princess_of_England","https://en.wikipedia.org/wiki/Mary,_Princess_Royal_and_Countess_of_Harewood",1965
+UV063,Georgette Hagedoorn,1910-04-04,21:00,AA,nu,test,1,"https://www.astro.com/astro-databank/Hagedoorn,_Georgette",https://de.wikipedia.org/wiki/Georgette_Hagedoorn,1995
+UV067,Estelle Harman,1922-09-11,08:20,AA,nu,test,0,"https://www.astro.com/astro-databank/Harman,_Estelle",https://en.wikipedia.org/wiki/Estelle_Harman,1995
+UV084,José María Ruiz Mateos,1931-04-11,05:00,AA,nam,test,0,"https://www.astro.com/astro-databank/Ruiz_Mateos,_Jos%C3%A9_Mar%C3%ADa",https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Ruiz-Mateos,2015
+UV085,Jeanne Mauchain,1900-04-17,09:30,AA,nu,test,1,"https://www.astro.com/astro-databank/Mauchain,_Jeanne",https://fr.wikipedia.org/wiki/Jeanne_Mauchain,1965
+UV092,Paul Muller,1899-01-12,04:30,AA,nam,test,0,"https://www.astro.com/astro-databank/Muller,_Paul",https://en.wikipedia.org/wiki/Paul_Hermann_M%C3%BCller,1965
+UV098,Aminah Robinson,1940-02-18,07:28,AA,nu,train,1,"https://www.astro.com/astro-databank/Robinson,_Aminah",https://en.wikipedia.org/wiki/Aminah_Robinson,2015
+UV099,Happy Rockefeller,1926-06-09,05:37,AA,nu,test,1,"https://www.astro.com/astro-databank/Rockefeller,_Happy",https://en.wikipedia.org/wiki/Happy_Rockefeller,2015
+UV101,Giacomo Rondinella,1923-08-30,16:40,AA,nam,train,0,"https://www.astro.com/astro-databank/Rondinella,_Giacomo",https://it.wikipedia.org/wiki/Giacomo_Rondinella,2015
+UV111,Helmut Schmidt,1918-12-23,22:15,AA,nam,train,0,"https://www.astro.com/astro-databank/Schmidt,_Helmut",https://en.wikipedia.org/wiki/Helmut_Schmidt,2015
+UV115,Robert Schuller,1926-09-16,22:45,AA,nam,test,0,"https://www.astro.com/astro-databank/Schuller,_Robert",https://en.wikipedia.org/wiki/Robert_H._Schuller,2015
+UV118,Joan Sebastian,1951-04-08,08:00,A,nam,train,1,"https://www.astro.com/astro-databank/Sebastian,_Joan",https://en.wikipedia.org/wiki/Joan_Sebastian?oldid=748604268,2015
+UV121,Margherita Seglin,1888-12-10,07:15,AA,nu,test,0,"https://www.astro.com/astro-databank/Seglin,_Margherita",https://en.wikipedia.org/wiki/Carlo_Micheluzzi,1975
+UV124,Rod Serling,1924-12-25,03:07,AA,nam,train,0,"https://www.astro.com/astro-databank/Serling,_Rod",https://en.wikipedia.org/wiki/Rod_Serling,1975
+UV125,Richard Sharpe Shaver,1907-10-08,05:30,AA,nam,test,1,"https://www.astro.com/astro-databank/Shaver,_Richard_Sharpe",https://en.wikipedia.org/wiki/Richard_Sharpe_Shaver,1975
+UV128,Charles J. Solomon,1906-02-12,15:10,AA,nam,train,0,"https://www.astro.com/astro-databank/Solomon,_Charles_J.",https://en.wikipedia.org/wiki/Charles_J._Solomon,1975
