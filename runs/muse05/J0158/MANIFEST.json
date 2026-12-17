@@ -1,0 +1,71 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0158",
+ "alias": "muse05",
+ "job_type": "humandesign-kiem-dinh-n400",
+ "status": "running",
+ "started_at": "2026-12-17T15:10:30Z",
+ "finished_at": "",
+ "inputs": [
+  "queue/any/J0158_kiem-dinh-10-luat-human-design-n400.md",
+  "runs/muse05/J0156/dataset_n400.csv",
+  "runs/muse05/J0157/humandesign_v2.py"
+ ],
+ "outputs": [
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 4318,
+   "sha256": "94e9be96e4cd71371fea3beac65825f173780e69d5cd23388b80f1ad58a62dd9"
+  },
+  {
+   "path": "DU_DOAN_TEST.csv",
+   "bytes": 1202,
+   "sha256": "6189a0d174e224cd11d558ffd79f0acfb074ea287fe68806559b00db5b095ac6"
+  },
+  {
+   "path": "LUAT_KHOA.md",
+   "bytes": 470,
+   "sha256": "d7885d9bf4cc187966309291ac2d134c733c29974fa699f4ad444346ff1fee10"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1606,
+   "sha256": "3e5e9b0cd2db3c0358a19b7934612f54478667d8d8b4b09fe608dec74409148f"
+  },
+  {
+   "path": "THONG_KE_SPLIT.md",
+   "bytes": 881,
+   "sha256": "a979e49380931f03b8bf623860e2c7ecde1270bf5d255ec61675b215da07e989"
+  },
+  {
+   "path": "charts_features.csv",
+   "bytes": 62100,
+   "sha256": "5b9e09396639ed8ef77a48c954f74e38ef2536cec13aede965f08393aa5cebb2"
+  },
+  {
+   "path": "dataset_n400.csv",
+   "bytes": 64449,
+   "sha256": "398f9a70f4e9daee2cf89cf10da62f54a0abdcafa992e6bb72ac3bcda5fda5f8"
+  },
+  {
+   "path": "excluded.csv",
+   "bytes": 4995,
+   "sha256": "d112dc9d638f06a26b736fd181fd75f784b0ecc1aecf0bbf8c3129d936d26779"
+  },
+  {
+   "path": "code/build_dataset.py",
+   "bytes": 2107,
+   "sha256": "4b4542d9ec83b6c716598e07383a0ce85ee9027c64a54d2bc448ffe33b08c73f"
+  },
+  {
+   "path": "code/humandesign_v2.py",
+   "bytes": 10883,
+   "sha256": "627a987674cde873a3ab86a3caa4e45d1b7c8220d1d4a46574cd4c0c3809411b"
+  },
+  {
+   "path": "code/run_hd.py",
+   "bytes": 2877,
+   "sha256": "c1bf5e91df3449d6009190ebe81d809667d7e0f9b0d9dc504b7296d0556a2479"
+  }
+ ]
+}
