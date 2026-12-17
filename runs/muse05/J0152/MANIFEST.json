@@ -1,0 +1,22 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0152",
+ "alias": "muse05",
+ "job_type": "manh-phai-dataset-n400",
+ "status": "running",
+ "started_at": "2026-12-17T10:09:31Z",
+ "finished_at": null,
+ "inputs": [
+  "queue/any/J0152_bo-mau-chuan-lon-n400-chan-thai-duong.md",
+  "runs/muse02/J0142/KHUNG_MAU.csv",
+  "shared/manhphai_v2.py (J0151)"
+ ],
+ "outputs": [
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 5352,
+   "sha256": "973f1cbe489a447e113edcae37eab14b740af5ef70463d17afbb8cb401dd3293"
+  }
+ ],
+ "notes": "running: dang ky truoc + claim claim/J0152; chua thu nhan ca, chua tinh nhan/split"
+}

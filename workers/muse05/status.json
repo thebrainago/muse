@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "idle",
- "job": null,
- "updated_at": "2026-12-17T10:09:06Z",
- "lease_until": null,
+ "state": "busy",
+ "job": "J0152",
+ "updated_at": "2026-12-17T10:09:31Z",
+ "lease_until": "2026-12-17T14:09:31Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "idle; J0151 done (engine v2, 16 test OK); J0152-J0154 chua claim trong luot nay"
+ "note": "busy J0152 adb_master_400; J0151 done cung luot nay"
 }
