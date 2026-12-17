@@ -1,10 +1,1 @@
-{
- "alias": "muse05",
- "state": "idle",
- "job": "",
- "updated_at": "2026-12-17T13:12:21Z",
- "lease_until": "2026-12-17T13:12:21Z",
- "quota_pct": null,
- "cycle": "v1",
- "note": "idle; J0155 done 7950fb4; J0156 partial (n=213, 0/8 dat cong); tiep J0157 chu ky sau"
-}
+{"alias":"muse05","state":"busy","job":"J0157","updated_at":"2026-12-17T15:06:13Z","lease_until":"2026-12-17T19:06:13Z","quota_pct":null,"cycle":"v1","note":"claim J0157; bat dau engine human-design v2"}
