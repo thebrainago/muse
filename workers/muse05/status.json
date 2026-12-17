@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
  "state": "busy",
- "job": "J0153",
- "updated_at": "2026-12-17T12:06:52Z",
- "lease_until": "2026-12-17T16:06:52Z",
+ "job": "J0154",
+ "updated_at": "2026-12-17T12:16:24Z",
+ "lease_until": "2026-12-17T16:16:24Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "busy J0153 dang ky truoc <=10 luat, test khoa J0152"
+ "note": "busy J0154 tong hop dot2, kiem toan J0151-J0153"
 }
