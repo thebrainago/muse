@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
  "state": "busy",
- "job": "J0155",
- "updated_at": "2026-12-17T13:05:30Z",
- "lease_until": "2026-12-17T17:05:30Z",
+ "job": "J0156",
+ "updated_at": "2026-12-17T13:10:31Z",
+ "lease_until": "2026-12-17T17:10:31Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "busy J0155 tuvi engine v2; da claim tag"
+ "note": "busy J0156 tuvi kiem dinh; da claim tag; J0155 done 7950fb4"
 }
