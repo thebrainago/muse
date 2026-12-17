@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "idle",
- "job": "",
- "updated_at": "2026-12-17T11:42:08Z",
- "lease_until": "2026-12-17T11:42:08Z",
+ "state": "busy",
+ "job": "J0153",
+ "updated_at": "2026-12-17T12:06:52Z",
+ "lease_until": "2026-12-17T16:06:52Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "idle; J0152 partial f63a913 (n=213); J0153 cho chu ky sau"
+ "note": "busy J0153 dang ky truoc <=10 luat, test khoa J0152"
 }
