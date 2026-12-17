@@ -1,0 +1,121 @@
+{
+ "schema": "muse-manifest/1",
+ "job_id": "J0147",
+ "alias": "muse05",
+ "job_type": "manh-phai-hon-nhan",
+ "status": "partial",
+ "started_at": "2026-12-17T05:06:37Z",
+ "finished_at": "2026-12-17T05:17:56Z",
+ "inputs": [
+  "queue/any/J0147_manh-phai-hon-nhan-gia-dao-co-dinh.md",
+  "runs/muse02/J0142/KHUNG_MAU.csv (UV001-UV134)"
+ ],
+ "outputs": [
+  {
+   "path": "CHAM_DIEM.md",
+   "bytes": 1453,
+   "sha256": "939d14f8a45a3b81c66c39be9c66d019541f693fe41c3ffec545e97237de7986"
+  },
+  {
+   "path": "DAC_TRUNG.csv",
+   "bytes": 2463,
+   "sha256": "a1d31272ab8500692d36bdd745b62a3dd5603bd5d5cebdcd4b1b281a48d5619e"
+  },
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 6366,
+   "sha256": "7879911b9e2fd5415cd60bb61437d469f643274e7d162d5ce0861d4d39dbd3a1"
+  },
+  {
+   "path": "DU_DOAN_TEST.csv",
+   "bytes": 199,
+   "sha256": "dd2e26877c5f4e85fa417fd397567ec16ba15a74df07d120d2b95117dbe489a7"
+  },
+  {
+   "path": "INDEX.md",
+   "bytes": 1079,
+   "sha256": "3a06f822f0e5f4c37fb40b06ff580243f5935f58fc0b90af4194479cead84b55"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 1973,
+   "sha256": "92c99876805053b4addb4389aca8c80d9721f79f1a601ec7e4e87e3a1519d3af"
+  },
+  {
+   "path": "LUAT_KHOA.md",
+   "bytes": 1681,
+   "sha256": "906da80ddda46264b66ec1c91c50ebeb8cd7fa442ce61dd398e6a0f78a1f0d44"
+  },
+  {
+   "path": "MAU.csv",
+   "bytes": 4817,
+   "sha256": "46068bf68730e6c707dd92885ba931e4ff9f583e1826534d7477428fab7d680b"
+  },
+  {
+   "path": "MAU_THUAN_HON_NHAN.md",
+   "bytes": 1688,
+   "sha256": "ddcf4ca15fd52681bd507260e7b7fb0903e9e6fb0dc90e08f52a0b390b3fad77"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 1248,
+   "sha256": "1a59569702be90075506ba740c656bdf4fcb84b5bf7466da70c00dee7e2cf885"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 994,
+   "sha256": "792e996d05b6095b168774d57ebe7a154789fd91116527b68fef0c695693629b"
+  },
+  {
+   "path": "SU_KIEN_HON_NHAN.csv",
+   "bytes": 3696,
+   "sha256": "8eb70b056a8659f21240e8cd06f1c5aa86d4ad2bcf95aa6b93a91f6a040bb006"
+  },
+  {
+   "path": "THONG_TIN_NGUON.md",
+   "bytes": 917,
+   "sha256": "2eb3cc36f3d9ec810be40b0d8f3521eaeefa1ce48e7e1d1158b2b8d00a2fd8f6"
+  },
+  {
+   "path": "TU_KIEM.md",
+   "bytes": 1989,
+   "sha256": "ebda0717c7e068c5cc2deb603ac6244d176c866d430fbea44ed512299e3833d5"
+  },
+  {
+   "path": "TY_LE.md",
+   "bytes": 2616,
+   "sha256": "e7a2d7ee329a1e7430621295065b913a5253e0476c7b889f7c7d0d61bc31c964"
+  },
+  {
+   "path": "code/build_data.py",
+   "bytes": 5486,
+   "sha256": "c72a908641f19ff7444306653050ac0c774b12b609380da7f46d1e4418d2938e"
+  },
+  {
+   "path": "code/cham.py",
+   "bytes": 4436,
+   "sha256": "619af8811e2006f93b32f22e2e9a356c905436d035c943d7c0796313fa57a548"
+  },
+  {
+   "path": "code/chon_luat.py",
+   "bytes": 3479,
+   "sha256": "6d37cad3144e670ec6f7871a0753f0ced9856cd2b749ef13b99b5748d4de6d1a"
+  },
+  {
+   "path": "code/honnhan.py",
+   "bytes": 5913,
+   "sha256": "fdd0e8d0886039d796b0d4ebdfbcffbb7f7fc5aefaa43cdd5dc6291fd1b218a0"
+  },
+  {
+   "path": "honnhan_raw.txt",
+   "bytes": 15589,
+   "sha256": "4e7c7a5bdf1340879d4e0c9460ca2ef2777debdf074a2062338a3aa70d3710e5"
+  },
+  {
+   "path": "results.json",
+   "bytes": 730,
+   "sha256": "7fe3bf7c9ecc634d18a16a109baedb3f77c60431b2e9b288355f4e0c9bcd4216"
+  }
+ ],
+ "notes": "Partial: mau phan loai duoc n=28<80 (16 on dinh, 12 bat on). Luat khoa R12: test precision 50.0% fired 8/16 coverage 50.0% Wilson [21.5%;78.5%] nen 56.3% p=0.477 KHONG DAT >=70%. Ung ky test hit_any 21.2% < nen 31.3% p=0.96."
+}
