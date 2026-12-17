@@ -1,1 +1,1 @@
-{"alias":"muse05","state":"busy","job":"J0158","updated_at":"2026-12-17T15:10:52Z","lease_until":"2026-12-17T19:10:52Z","quota_pct":null,"cycle":"v1","note":"claim J0158; J0157 done 78d9f93; lam partial tren khung n=213 J0156, nhan giau_lon"}
+{"alias":"muse05","state":"idle","job":"","updated_at":"2026-12-17T15:13:53Z","lease_until":"2026-12-17T15:13:53Z","quota_pct":null,"cycle":"v1","note":"idle; J0157 done 78d9f93 (21/21, 7/7 tham chieu); J0158 partial 7b902c8 (n=213, 0/3 dat cong); tiep J0159 chu ky sau"}
