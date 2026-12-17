@@ -2,9 +2,9 @@
  "alias": "muse05",
  "state": "idle",
  "job": null,
- "updated_at": "2026-12-17T07:05:20Z",
+ "updated_at": "2026-12-17T08:05:23Z",
  "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "idle; queue/any J0147-J0150 da co MANIFEST partial + claim, khong job moi"
+ "note": "idle; queue/muse05 trong, queue/any J0147-J0150 da claim+MANIFEST partial, khong viec moi"
 }
