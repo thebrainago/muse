@@ -1,3 +1,9 @@
-# J0155 NOTES
+# NOTES — J0155
 
-- 2026-12-17T13:05:42Z Đã claim tag claim/J0155, status busy. Đang viết engine tuvi_v2.py + test (subagent), output vào ~/workspace/J0155/out/, sẽ copy vào runs/muse05/J0155/ khi kiểm chứng xong.
+- `DANG_KY_TRUOC.md` tạo lúc 2026-12-17 13:07 UTC (trước mọi lần chạy test), sha256 = `a13dbe38c9761ca763ad87318de0959d03fa2a10150c0acd267d21e144efc59a`. Job này không kiểm luật thống kê nên không có đăng ký giả thuyết/thống kê; tiêu chí đạt đã đăng ký trước: ≥15 test pass + ≥5 lá số tham chiếu kiểm chứng được.
+- Nguồn tham chiếu lá số (đều công khai, không đăng nhập): thientue.vn (lịch lá số 27/9/1988 và 7/5/1991 — dùng nhiều canh giờ trong cùng ngày để đối chiếu cả Mệnh/Cục/Tử Vi/phụ tinh/Tứ Hóa), tài liệu x-iztro trên PyPI (ví dụ 2000-08-16 Dần), ezfate.com (ví dụ dùng chung 1983-04-16), wicklune.app (ví dụ 1995-10-03 New York, gồm tháng nhuận 8). URL đầy đủ trong `reference_charts.csv`.
+- Cài đặt: `pip install lunardate` và `x-iztro` (pypi, đã duyệt trước). `lunardate` là lịch Trung Quốc UTC+8; engine khai báo quy ước UTC+7 và hiệu chỉnh cửa sổ 1985 + ngày Tết lệch 1 ngày (1968, 1969, 2007, 2030, 2053) theo 123tool.online/lichvansu.com (thuật toán Hồ Ngọc Đức). Chưa hiệu chỉnh cửa sổ 1987 — xem KHOANG_TRONG.md.
+- Lỗi lập trình đã bắt và sửa trong quá trình làm (đều do đối chiếu tham chiếu): (1) can cung ở chi Tý/Sửu khi tính Ngũ Hổ Độn phải lấy offset modulo 12 trước khi modulo 10; (2) công thức an Tử Vi: số dư `rem` chẵn đi thuận, lẻ đi nghịch (bản đầu đi nghịch mọi trường hợp, sai 40/150 ô bảng Tử Vi; bản đúng khớp 150/150 ô với x-iztro và khớp thientue ở ca phân biệt 1991 giờ Mão).
+- Đối chiếu chéo x-iztro chỉ để soát lỗi lập trình (9/9 ca khớp cục/Mệnh/Thân/Tử Vi), không dùng làm nguồn luật; luật an sao lấy từ bảng/quy tắc công khai (tuvikeuoanhtran.com dẫn Phan Tử Ngư; Toàn Thư quyển II bản dịch công khai cho Văn Xương/Văn Khúc theo giờ).
+- Không có nguồn nào bị chặn trong đợt này. Không dùng LibGen/Anna's Archive/Scribd. Mọi ca trong test đều là ví dụ công khai của trang lập lá số/tài liệu thư viện, không phải người thật riêng tư; giờ sinh trong test là giờ đồng hồ mẫu của các ví dụ đó (đánh dấu `hour_mode="clock"` khi đối chiếu trang theo canh giờ).
+- `example_features.json` lấy từ ví dụ công khai của x-iztro (2000-08-16 Dần, nữ), có ghi nguồn trong file.

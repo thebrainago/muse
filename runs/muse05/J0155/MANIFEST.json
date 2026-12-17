@@ -3,10 +3,62 @@
  "job_id": "J0155",
  "alias": "muse05",
  "job_type": "tuvi-engine-v2",
- "status": "running",
- "started_at": "2026-12-17T13:05:42Z",
+ "status": "done",
+ "started_at": "2026-12-17T13:05:30Z",
+ "finished_at": "2026-12-17T13:10:16Z",
  "inputs": [
   "queue/any/J0155_engine-tu-vi-dau-so-v2.md"
  ],
- "outputs": []
+ "outputs": [
+  {
+   "path": "DANG_KY_TRUOC.md",
+   "bytes": 1795,
+   "sha256": "a13dbe38c9761ca763ad87318de0959d03fa2a10150c0acd267d21e144efc59a"
+  },
+  {
+   "path": "ENGINE_README.md",
+   "bytes": 8428,
+   "sha256": "2e0f7d2a53aff1e826b1bfbc3d330715f8d65fea2d272d35dfdefb81e2e2c2f2"
+  },
+  {
+   "path": "KHOANG_TRONG.md",
+   "bytes": 5218,
+   "sha256": "0531a891174a66d22f2ab7819a02962101075a2d4317fe5c40d637a2c45990a1"
+  },
+  {
+   "path": "NOTES.md",
+   "bytes": 2585,
+   "sha256": "c47ec9a9027f24f1616d3c54ab0992aaa482a1bbbab932be8d95a52a7792f038"
+  },
+  {
+   "path": "SUMMARY.md",
+   "bytes": 1757,
+   "sha256": "4795089684f326e155166dbb4d476e64c4ff86f806b0405f38c92fd738947bdf"
+  },
+  {
+   "path": "TEST_REPORT.md",
+   "bytes": 3224,
+   "sha256": "57450fcd5bdb1a16018569116760a18853c33e705993d38d2ae4c341b6aed488"
+  },
+  {
+   "path": "example_features.json",
+   "bytes": 5366,
+   "sha256": "6e9b3f1ead290129a9fc1db4e5e83c5dbfd969add0e386e206444ecaf070f93f"
+  },
+  {
+   "path": "reference_charts.csv",
+   "bytes": 3739,
+   "sha256": "eace11874eec4fdec4daa8e1f919c0a319adb60242c1dcecf830b2027b7cedfc"
+  },
+  {
+   "path": "test_tuvi_v2.py",
+   "bytes": 18245,
+   "sha256": "dbe35eb4fc3124ca4379588862cb37d09d7312e1fdc7bfba94d6ee91d02b57cd"
+  },
+  {
+   "path": "tuvi_v2.py",
+   "bytes": 29140,
+   "sha256": "da7c7d77eb8792e2f48aaefd7292d10846ee07147960e25d54b486d84c547afc"
+  }
+ ]
 }
