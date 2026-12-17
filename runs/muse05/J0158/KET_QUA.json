@@ -1,0 +1,161 @@
+{
+ "hypotheses": [
+  {
+   "code": "HD01",
+   "feature": "center_Heart",
+   "target": "giau_lon=1",
+   "train": {
+    "n": 40,
+    "n_fired": 14,
+    "hits": 4,
+    "precision": 0.2857142857142857,
+    "coverage": 0.35,
+    "base": 0.5,
+    "lift": -0.2142857142857143,
+    "wilson_lo": 0.11721378562701742,
+    "wilson_hi": 0.5464908452599742,
+    "fisher_p": 0.9906494369786918,
+    "binom_p": 0.9713134765625
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 14,
+    "hits": 7,
+    "precision": 0.5,
+    "coverage": 0.35,
+    "base": 0.5,
+    "lift": 0.0,
+    "wilson_lo": 0.2679920230881164,
+    "wilson_hi": 0.7320079769118836,
+    "fisher_p": 0.6294731884275823,
+    "binom_p": 0.604736328125,
+    "perm_p": 0.631036896310369,
+    "q_bh": 0.6294731884275823
+   },
+   "gate_pass_without_ablation": false
+  },
+  {
+   "code": "HD02",
+   "feature": "channel_21_45",
+   "target": "giau_lon=1",
+   "train": {
+    "n": 40,
+    "n_fired": 5,
+    "hits": 0,
+    "precision": 0.0,
+    "coverage": 0.125,
+    "base": 0.5,
+    "lift": -0.5,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.43448246865939283,
+    "fisher_p": 1.0,
+    "binom_p": 1.0
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 6,
+    "hits": 4,
+    "precision": 0.6666666666666666,
+    "coverage": 0.15,
+    "base": 0.5,
+    "lift": 0.16666666666666663,
+    "wilson_lo": 0.29999331299474324,
+    "wilson_hi": 0.9032285897864654,
+    "fisher_p": 0.33070983070983073,
+    "binom_p": 0.34375,
+    "perm_p": 0.3297670232976702,
+    "q_bh": 0.4960647460647461
+   },
+   "gate_pass_without_ablation": false
+  },
+  {
+   "code": "HD07",
+   "feature": "center_Sacral",
+   "target": "giau_lon=1",
+   "train": {
+    "n": 40,
+    "n_fired": 32,
+    "hits": 17,
+    "precision": 0.53125,
+    "coverage": 0.8,
+    "base": 0.5,
+    "lift": 0.03125,
+    "wilson_lo": 0.36449516999131165,
+    "wilson_hi": 0.6913061300233958,
+    "fisher_p": 0.34738234738234736,
+    "binom_p": 0.4300250329542905
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 26,
+    "hits": 16,
+    "precision": 0.6153846153846154,
+    "coverage": 0.65,
+    "base": 0.5,
+    "lift": 0.11538461538461542,
+    "wilson_lo": 0.42534849943440245,
+    "wilson_hi": 0.775714056651308,
+    "fisher_p": 0.047922783740358826,
+    "binom_p": 0.16346979141235352,
+    "perm_p": 0.0476952304769523,
+    "q_bh": 0.14376835122107648
+   },
+   "gate_pass_without_ablation": false
+  }
+ ],
+ "ablation_design": {
+  "HD01": {
+   "45": {
+    "precision": 0.36363636363636365,
+    "coverage": 0.275,
+    "n_fired": 11
+   },
+   "135": {
+    "precision": 0.4375,
+    "coverage": 0.4,
+    "n_fired": 16
+   }
+  },
+  "HD02": {
+   "45": {
+    "precision": 0.5,
+    "coverage": 0.1,
+    "n_fired": 4
+   },
+   "135": {
+    "precision": 0.5,
+    "coverage": 0.1,
+    "n_fired": 4
+   }
+  },
+  "HD07": {
+   "45": {
+    "precision": 0.52,
+    "coverage": 0.625,
+    "n_fired": 25
+   },
+   "135": {
+    "precision": 0.5769230769230769,
+    "coverage": 0.65,
+    "n_fired": 26
+   }
+  }
+ },
+ "ablation_shuffle": {
+  "HD01": {
+   "obs_precision": 0.5,
+   "pct_ge_obs": 60.9,
+   "n_perm": 1000
+  },
+  "HD02": {
+   "obs_precision": 0.6666666666666666,
+   "pct_ge_obs": 32.7,
+   "n_perm": 1000
+  },
+  "HD07": {
+   "obs_precision": 0.6153846153846154,
+   "pct_ge_obs": 3.8,
+   "n_perm": 1000
+  }
+ }
+}
