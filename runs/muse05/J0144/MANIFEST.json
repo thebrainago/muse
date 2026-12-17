@@ -1,0 +1,99 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0144",
+  "alias": "muse05",
+  "job_type": "lap-lai-tho70-vedic",
+  "status": "done",
+  "started_at": "2026-12-17T08:00:57+07:00",
+  "finished_at": "2026-12-17T08:10:01+07:00",
+  "inputs": [
+    "runs/muse02/J0142/DANG_KY_TRUOC_THO70.md",
+    "runs/muse02/J0142/KHUNG_MAU.csv",
+    "runs/muse02/J0142/code/tho70.py",
+    "runs/muse04/J0111/",
+    "jobs/J0144_muse05.md (muse-inbox 3851948)"
+  ],
+  "outputs": [
+    {
+      "path": "BANG_BIEN_THE.md",
+      "bytes": 1552,
+      "sha256": "2e0a2a3682be60709cb62d36ac107cf48699c6dc1f840112ebacb35c3b027abc"
+    },
+    {
+      "path": "CHAM_DIEM.md",
+      "bytes": 2761,
+      "sha256": "0f96496568b8bdff82fe5af17035abd1954bc2adf93fe67fcb382977a98cefdc"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 11483,
+      "sha256": "b462e4faf05ad035ea5519805a1b32581eb5950913d3d697b1fd63814db924d5"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 1037,
+      "sha256": "56e1a9d5c563dfec1dba4e4aab3d76bf2cca9534aa6370afae397bb9eef101e8"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 1842,
+      "sha256": "5597e03013279d35322f1e185232a163243f22f6aef1cfc3086f6512f8083ee8"
+    },
+    {
+      "path": "NHAN_DINH_TRUOC.csv",
+      "bytes": 6362,
+      "sha256": "4aef9e6eef93320b0c93bfedc770a9858ee206a3e440b9c6fa902bfbe94e0375"
+    },
+    {
+      "path": "NHAN_VAT.csv",
+      "bytes": 13021,
+      "sha256": "d6a65f18f50f38b4036ff4981b24f112d94b014a916c444d1a999388f37d7815"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1814,
+      "sha256": "219f88553cd0c73a9acfbb3ead8f5f118541325d76252fb27e6de64acb783206"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1184,
+      "sha256": "0840b573c4e6c8f0ca6ed13d2d7144bfef9eb2986cc02a104ada6c3abac40d64"
+    },
+    {
+      "path": "SU_KIEN.csv",
+      "bytes": 14316,
+      "sha256": "e4da204cc848590a1fce31243b30e5d7549d7550475070a5d7068963a891e66d"
+    },
+    {
+      "path": "THONG_TIN_NGUON.md",
+      "bytes": 830,
+      "sha256": "de8b97223fe54f05f7cc7d48f9ceef947321c6355f7e52827ffbd0c67af1bdf2"
+    },
+    {
+      "path": "THUC_CHIEN.md",
+      "bytes": 1337,
+      "sha256": "ecf1a0c329a0cd119f637501574944726219bc4c078e25c17d60f2c91b35a7ec"
+    },
+    {
+      "path": "TU_KIEM.md",
+      "bytes": 1323,
+      "sha256": "b6a74c3879b9d755114f7acac1711c26d009fbff09f58ce72c3d941d1bb6918b"
+    },
+    {
+      "path": "TY_LE.md",
+      "bytes": 2735,
+      "sha256": "59068278074fe9e44cd39c2d7f6f3e97441e1976bb2968bcbec6e69739149a50"
+    },
+    {
+      "path": "code/tho70.py",
+      "bytes": 10508,
+      "sha256": "c30e0a04c6df059526dd2c876e8947aead88403e68b5b951ca27a6c99e6856af"
+    },
+    {
+      "path": "code/thong_ke.py",
+      "bytes": 3844,
+      "sha256": "b7c0e2e63726f118f74aa4dcd4abaaa0769b1a63ff9f1bb6b1edb84a2092b8fb"
+    }
+  ],
+  "notes": "Dang ky commit d15695b11739ec02772720238c1de20685b83286, nhan dinh commit a7166cb07b7f9c8e14952c9907376e52952ebd5b, deu push truoc khi tra tuoi mat. Mau 100, trung 55/100=55,0%, nen da so 52,0%, hoan vi 10000 seed 20261220 p=0,2394: KHONG DAT tieu chi chinh."
+}
