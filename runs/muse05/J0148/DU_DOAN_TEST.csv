@@ -1,0 +1,16 @@
+id,split,bo_loc_khoa,cac_nam_ban,so_nam_ban
+UV005,test,R01,1918,1
+UV011,test,R01,,0
+UV021,test,R01,1939,1
+UV026,test,R01,,0
+UV043,test,R01,,0
+UV062,test,R01,1995;2007,2
+UV071,test,R01,,0
+UV080,test,R01,1972;1984;1996,3
+UV098,test,R01,1999;2011,2
+UV099,test,R01,1948,1
+UV111,test,R01,1992;2004,2
+UV118,test,R01,1995;2007,2
+UV122,test,R01,,0
+UV124,test,R01,,0
+UV131,test,R01,1929;1941;1953,3
