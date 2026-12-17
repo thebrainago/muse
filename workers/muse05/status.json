@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0154",
- "updated_at": "2026-12-17T12:16:24Z",
- "lease_until": "2026-12-17T16:16:24Z",
+ "state": "idle",
+ "job": "",
+ "updated_at": "2026-12-17T12:23:47Z",
+ "lease_until": "2026-12-17T12:23:47Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "busy J0154 tong hop dot2, kiem toan J0151-J0153"
+ "note": "idle; J0153 partial 13c0a59 (0/10 dat); J0154 done b932cfd; tiep J0155 chu ky sau"
 }
