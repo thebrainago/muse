@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "idle",
- "job": null,
- "updated_at": "2026-12-18T10:17:53Z",
- "lease_until": null,
+ "state": "busy",
+ "job": "J0174",
+ "updated_at": "2026-12-18T16:49:50Z",
+ "lease_until": "2026-12-18T20:49:50Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "J0170 done: tai lap J0158 khop, 1 loi goc Incarnation Cross da sua, 0/3 luat cu va 0/10 luat moi exploratory qua cong"
+ "note": "running powerpack install"
 }
