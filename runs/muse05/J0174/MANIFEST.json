@@ -1,0 +1,45 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0174",
+  "alias": "muse05",
+  "job_type": "cai-dat-powerpack",
+  "status": "done",
+  "started_at": "2026-12-18T16:50:00Z",
+  "finished_at": "2026-12-18T17:01:06Z",
+  "inputs": [
+    "tools/muse-powerpack"
+  ],
+  "outputs": [
+    {
+      "path": "HUONG_DAN_GOI.md",
+      "bytes": 325,
+      "sha256": "e4b2f16a80a2f2b9dc3467d131f173772aea5e6914b52a2e0ebee38d4f603218"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 246,
+      "sha256": "70776015e0888272cca66abe25fcce4dcb6aa7382253f919e5f3a1698bb74dd0"
+    },
+    {
+      "path": "SMOKE_TEST.json",
+      "bytes": 1005,
+      "sha256": "7cca2cd222d63c6a320e9fd6c64040fc9a034cd7a982ad962a4ce65e562998f6"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 731,
+      "sha256": "6f06a80e93abaa549721e9b27be29fa285204e2a50369dbab839172d9acd3861"
+    },
+    {
+      "path": "install_run1.log",
+      "bytes": 3174,
+      "sha256": "278cee3bc4c28ec1397d9105ae47f19cd9d1aa619b8cb455681fca1304ef434b"
+    },
+    {
+      "path": "install_run2.log",
+      "bytes": 3156,
+      "sha256": "799a19b901dada9a2593a8b86474658fdc03e16f6ebb5234e094f8ef1af49c9c"
+    }
+  ],
+  "notes": "Install 2 lan exit 0 idempotent; xkit OK, bilibili/v2ex/xueqiu OK, github/web/youtube FAIL, 4 skill OK; grok DOWN, aimlapi SKIP."
+}

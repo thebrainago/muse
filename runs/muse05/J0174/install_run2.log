@@ -1,0 +1,84 @@
+[powerpack] muse-xkit @ 72602c6dbecf3ae7927119e6e5e00788a8701705
+[powerpack] Agent-Reach @ 3bf3f00078d32d023b3ee150906e7cd006312e8a
+[powerpack] skills -> /home/hatch/workspace/custom-skills: bayesian-statistics deep-research market-research stock-analysis
+[powerpack] smoke xkit_help: OK
+[powerpack] smoke xkit_trends: OK
+[powerpack] smoke xkit_read: OK
+[powerpack] smoke xkit_user: OK
+[powerpack] smoke xkit_scrape: OK
+[powerpack] smoke xkit_search: OK
+[powerpack] smoke ar_doctor: OK
+[powerpack] smoke ar_youtube_search: FAIL
+[powerpack] smoke ar_youtube_subtitle: FAIL
+[powerpack] smoke ar_bilibili_search: OK
+[powerpack] smoke ar_bilibili_read: OK
+[powerpack] smoke ar_bilibili_hot: OK
+[powerpack] smoke ar_v2ex_hot: OK
+[powerpack] smoke ar_xueqiu_quote: OK
+[powerpack] smoke ar_xueqiu_search: OK
+[powerpack] smoke ar_web_read: FAIL
+[powerpack] smoke ar_github_read: FAIL
+[powerpack] smoke skill_stock_ratios_help: OK
+[powerpack] SMOKE_TEST.json hợp lệ
+
+## muse-powerpack — kết quả smoke test
+
+| Thành phần | Kiểm tra | Kết quả |
+|---|---|---|
+| Agent-Reach | ar_bilibili_hot | OK |
+| Agent-Reach | ar_bilibili_read | OK |
+| Agent-Reach | ar_bilibili_search | OK |
+| Agent-Reach | ar_doctor | OK |
+| Agent-Reach | ar_github_read | FAIL |
+| Agent-Reach | ar_v2ex_hot | OK |
+| Agent-Reach | ar_web_read | FAIL |
+| Agent-Reach | ar_xueqiu_quote | OK |
+| Agent-Reach | ar_xueqiu_search | OK |
+| Agent-Reach | ar_youtube_search | FAIL |
+| Agent-Reach | ar_youtube_subtitle | FAIL |
+| skills | skill_bayesian-statistics | OK |
+| skills | skill_deep-research | OK |
+| skills | skill_market-research | OK |
+| skills | skill_stock-analysis | OK |
+| skills | skill_stock_ratios_help | OK |
+| muse-xkit | xkit_help | OK |
+| muse-xkit | xkit_read | OK |
+| muse-xkit | xkit_scrape | OK |
+| muse-xkit | xkit_search | OK |
+| muse-xkit | xkit_trends | OK |
+| muse-xkit | xkit_user | OK |
+
+Lệnh: `/home/hatch/tools/muse-powerpack/bin/xkit <lệnh>`, `/home/hatch/tools/muse-powerpack/bin/agent-reach <kênh> <hành động>`. Log chi tiết: `/home/hatch/tools/muse-powerpack/smoke/`. JSON: `/home/hatch/tools/muse-powerpack/SMOKE_TEST.json`
+
+{
+  "generated_at": "2026-12-18T17:00:51Z",
+  "host": "htch-runtime",
+  "python": "Python 3.12.3",
+  "muse_xkit_sha": "72602c6dbecf3ae7927119e6e5e00788a8701705", "muse_xkit_installed": true,
+  "agent_reach_sha": "3bf3f00078d32d023b3ee150906e7cd006312e8a", "agent_reach_installed": true,
+  "skills_dir": "/home/hatch/workspace/custom-skills",
+  "tests": {
+    "ar_bilibili_hot": "OK",
+    "ar_bilibili_read": "OK",
+    "ar_bilibili_search": "OK",
+    "ar_doctor": "OK",
+    "ar_github_read": "FAIL",
+    "ar_v2ex_hot": "OK",
+    "ar_web_read": "FAIL",
+    "ar_xueqiu_quote": "OK",
+    "ar_xueqiu_search": "OK",
+    "ar_youtube_search": "FAIL",
+    "ar_youtube_subtitle": "FAIL",
+    "skill_bayesian-statistics": "OK",
+    "skill_deep-research": "OK",
+    "skill_market-research": "OK",
+    "skill_stock-analysis": "OK",
+    "skill_stock_ratios_help": "OK",
+    "xkit_help": "OK",
+    "xkit_read": "OK",
+    "xkit_scrape": "OK",
+    "xkit_search": "OK",
+    "xkit_trends": "OK",
+    "xkit_user": "OK"
+  }
+}

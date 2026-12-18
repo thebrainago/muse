@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-18T17:00:51Z",
+  "host": "htch-runtime",
+  "python": "Python 3.12.3",
+  "muse_xkit_sha": "72602c6dbecf3ae7927119e6e5e00788a8701705", "muse_xkit_installed": true,
+  "agent_reach_sha": "3bf3f00078d32d023b3ee150906e7cd006312e8a", "agent_reach_installed": true,
+  "skills_dir": "/home/hatch/workspace/custom-skills",
+  "tests": {
+    "ar_bilibili_hot": "OK",
+    "ar_bilibili_read": "OK",
+    "ar_bilibili_search": "OK",
+    "ar_doctor": "OK",
+    "ar_github_read": "FAIL",
+    "ar_v2ex_hot": "OK",
+    "ar_web_read": "FAIL",
+    "ar_xueqiu_quote": "OK",
+    "ar_xueqiu_search": "OK",
+    "ar_youtube_search": "FAIL",
+    "ar_youtube_subtitle": "FAIL",
+    "skill_bayesian-statistics": "OK",
+    "skill_deep-research": "OK",
+    "skill_market-research": "OK",
+    "skill_stock-analysis": "OK",
+    "skill_stock_ratios_help": "OK",
+    "xkit_help": "OK",
+    "xkit_read": "OK",
+    "xkit_scrape": "OK",
+    "xkit_search": "OK",
+    "xkit_trends": "OK",
+    "xkit_user": "OK"
+  }
+}

@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0174",
- "updated_at": "2026-12-18T16:49:50Z",
- "lease_until": "2026-12-18T20:49:50Z",
+ "state": "idle",
+ "job": null,
+ "updated_at": "2026-12-18T17:01:06Z",
+ "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "running powerpack install"
+ "note": "J0174 done"
 }
