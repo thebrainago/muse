@@ -1,0 +1,75 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0169",
+  "alias": "muse07",
+  "status": "done",
+  "started_at": "2026-12-18T16:36:24+07:00",
+  "finished_at": "2026-12-18T16:39:22+07:00",
+  "outputs": [
+    {
+      "path": "DEMO_AP_DUNG.md",
+      "bytes": 9213,
+      "sha256": "10c30240b26ed56ca0d85dd5145de625719db03f2173bb6ff3e97f4232e09300"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 2800,
+      "sha256": "e81e6653de1fc0a58e0894bd5b180c82c57b09409463fbf547844e3c9ba2e5d1"
+    },
+    {
+      "path": "NGUON.md",
+      "bytes": 3251,
+      "sha256": "65a4f8f4f8e7a5b99e3983dca7c34cce51208a7abfa8f411826e4a305906cda3"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1166,
+      "sha256": "1f5081f7c5154ffd77c679654eb36a2278689c0d242a976277d491b29f58d357"
+    },
+    {
+      "path": "RULEBOOK.md",
+      "bytes": 71993,
+      "sha256": "d8d1c163eb671ce5e6686c799605ca7b28f68ffd50fd30d8d3883e332078118f"
+    },
+    {
+      "path": "SO_SANH_MANH_PHAI_TU_BINH.md",
+      "bytes": 3497,
+      "sha256": "aaf7973554ad19b4156c067b3ba992a33f8f2fb756e92248ff1ed4db9e00c2b7"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 811,
+      "sha256": "3a7d1bd25e434b59cfdab7a069c75958f4a57869c17bd6454f9a260f5f25070b"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 6415,
+      "sha256": "435332f3216b0c5051e7fc6c887ee378ce91d9c35a06edd090ccd7f02e3eecde"
+    },
+    {
+      "path": "rules.json",
+      "bytes": 74078,
+      "sha256": "df39ed70a81b97b9b253fdd873c18db4a74079fa4b608a67af32cf195ce9a3ba"
+    },
+    {
+      "path": "code/apply_rules_demo.py",
+      "bytes": 10491,
+      "sha256": "d9450fb0bfa935e360846cb581b135e8077d62b3cef4e25005b29b8fbb50baf6"
+    },
+    {
+      "path": "code/bazi_relations.py",
+      "bytes": 11711,
+      "sha256": "6335ad31667d87c37e2c568fc1f288def23d3133b2a2f3baaa9ac3318b4c35fa"
+    },
+    {
+      "path": "code/build_rules.py",
+      "bytes": 62146,
+      "sha256": "17dcce849fda45b5378fdd938d49a1f76f3de821ccfa72a5d3c5e0eb499d66ea"
+    },
+    {
+      "path": "code/test_bazi_relations.py",
+      "bytes": 6686,
+      "sha256": "0d969289534bb4d29d8de6197270d8aa5d5f0588e601ac1c014b7d892a779da0"
+    }
+  ]
+}
