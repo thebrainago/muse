@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "idle",
- "job": null,
- "updated_at": "2026-12-18T09:08:04Z",
- "lease_until": null,
+ "state": "busy",
+ "job": "J0170",
+ "updated_at": "2026-12-18T10:07:18Z",
+ "lease_until": "2026-12-18T14:07:18Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "queue/any empty; no claimable job"
+ "note": "claimed J0170 from queue/any; diagnosis HD v2"
 }
