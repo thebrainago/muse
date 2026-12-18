@@ -1,0 +1,97 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0170",
+  "alias": "muse05",
+  "job_type": "chan-doan-va-sua-loi-human-design-v2",
+  "status": "running",
+  "started_at": "2026-12-18T10:07:18Z",
+  "finished_at": null,
+  "inputs": [
+    "runs/muse05/J0158",
+    "runs/muse05/J0157",
+    "runs/muse05/J0156",
+    "runs/muse05/J0168"
+  ],
+  "outputs": [
+    {
+      "path": "CHAN_DOAN.md",
+      "bytes": 3862,
+      "sha256": "1586650466e2ec4d7f1c984ecc8efb9ea9863bb8190ff0bfc7d8396c50c6a315"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 2216,
+      "sha256": "2a601f7857d0be9f7b5cea10076cdcb409c9f3e03f0e22e79ce80242e55ac042"
+    },
+    {
+      "path": "KIEM_ENGINE.md",
+      "bytes": 4721,
+      "sha256": "f28df9056b9831a242c3a68e6004f8799a06e89b7d7b317f5c33cb0158fbdbc9"
+    },
+    {
+      "path": "PHAN_BO_DAC_TRUNG.csv",
+      "bytes": 8297,
+      "sha256": "c181372f23f2511355ef6b6b96643c9c227c9cb3ecb6c5f709b6b5afe6112ba0"
+    },
+    {
+      "path": "POWER_ANALYSIS.md",
+      "bytes": 2570,
+      "sha256": "71f29ed418b7f9b755a14a869e00bb279c3f0504dffd04c782a4e4f5e3dddc5e"
+    },
+    {
+      "path": "TAI_LAP_J0158.md",
+      "bytes": 1731,
+      "sha256": "190b1d8296c80200b7ee9cd18b13e242a1ac47740b76e63a3cab03359ba45d39"
+    },
+    {
+      "path": "THAY_DOI.md",
+      "bytes": 915,
+      "sha256": "beada627591f854ce2f19bd9be4e534be32cd4996479521715c8fadb593e3307"
+    },
+    {
+      "path": "THIET_KE_LUAT.md",
+      "bytes": 2508,
+      "sha256": "96adec5bbd856a5dc49d91822b48a53c008049f16404b11bf100fcc45a917680"
+    },
+    {
+      "path": "charts_features.csv",
+      "bytes": 62100,
+      "sha256": "5b9e09396639ed8ef77a48c954f74e38ef2536cec13aede965f08393aa5cebb2"
+    },
+    {
+      "path": "code/diagnose.py",
+      "bytes": 7011,
+      "sha256": "aa015aed441b521076088229226f308e882766e8ba7242671e35d26fbbe60e4e"
+    },
+    {
+      "path": "code/make_manifest.py",
+      "bytes": 1710,
+      "sha256": "be20420518c268190251370ce47658275d650560f6714abfa5c0d3f3b5e5b57e"
+    },
+    {
+      "path": "code/rules.py",
+      "bytes": 2519,
+      "sha256": "86f199de9d5a1cc8b4d2178bbe5f9879614a06a21ec73b07243ae71ff6a96c8b"
+    },
+    {
+      "path": "code/stats_hd.py",
+      "bytes": 2838,
+      "sha256": "c8b33efe5b36794c812dd81cf8252872a876dd540864126be7916b32f87a7ac5"
+    },
+    {
+      "path": "dataset.csv",
+      "bytes": 64449,
+      "sha256": "398f9a70f4e9daee2cf89cf10da62f54a0abdcafa992e6bb72ac3bcda5fda5f8"
+    },
+    {
+      "path": "hd_v2_fixed.py",
+      "bytes": 11953,
+      "sha256": "5e3ec5d3a89abc2d79d92eb2e2489957f3bc6c26467419378aad9897e2da7999"
+    },
+    {
+      "path": "test_hd_v2_fixed.py",
+      "bytes": 9766,
+      "sha256": "9af2f1a557cde7bf2d11e67b030445e775ccc0d143ee38cdfee3f389ee80fc60"
+    }
+  ]
+}
