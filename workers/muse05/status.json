@@ -2,9 +2,9 @@
  "alias": "muse05",
  "state": "idle",
  "job": null,
- "updated_at": "2026-12-18T01:40:55Z",
+ "updated_at": "2026-12-18T02:05:54Z",
  "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "J0168 done; J0164-J0167 skipped per user"
+ "note": "queue/any empty; no claimable job"
 }
