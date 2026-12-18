@@ -1,0 +1,126 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0173",
+  "alias": "muse10",
+  "status": "done",
+  "started_at": "2026-12-18T08:39:04+07:00",
+  "finished_at": "2026-12-18T08:41:46+07:00",
+  "outputs": [
+    {
+      "path": "DEMO.md",
+      "bytes": 2803,
+      "sha256": "ea460c9944cd75175364c48cdb07f8051470d8fd0ed29bb08725d839beae1dbf"
+    },
+    {
+      "path": "DEMO_KET_QUA.json",
+      "bytes": 20496,
+      "sha256": "4e57d357c75f4a55715bd3e6b0744ff9407737845eea24dbc8213030b365ab7b"
+    },
+    {
+      "path": "HUONG_DAN.md",
+      "bytes": 3097,
+      "sha256": "829af7a185d9565ac30aa314496ab69aa6b0a61f5649d881fcab702b51c53d6a"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 2980,
+      "sha256": "c3b30a86e38037d6bf965504eefa915fa8e83ebb6d340a1453453655f511fc5c"
+    },
+    {
+      "path": "KIEN_TRUC.md",
+      "bytes": 8367,
+      "sha256": "a8c3a9a180d64ba0b71a6ed76074eb6f64f2c8e6e1a0d0ba82925c0d26cd85c3"
+    },
+    {
+      "path": "MAU_THUAN.md",
+      "bytes": 3779,
+      "sha256": "def015096fa4ea67049a95866c671dd16746d3298abedc3dc7b9541426d2a76d"
+    },
+    {
+      "path": "NGUON.md",
+      "bytes": 2727,
+      "sha256": "3e0750d175a69bd6d75bb48a7d3d6a5dd26703db496f2c91c52a8879f0023249"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1540,
+      "sha256": "23150d6f0fad8a7ee89720c31452082315dc9971e3e64c5ddf3e533d214eea10"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1963,
+      "sha256": "54ca49c504bb16bdcfec0f63a3da7bb1712a20743faf1ea413d4f10b8b7409a0"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 2113,
+      "sha256": "6f02b4d50c6bc64c30f492ee028265f8d17891fc4efbd4277f600c0f17b97de4"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 3515,
+      "sha256": "6615d03630712d57a22130d60eb453a47fe4e202d0f213ee01eebfb21eba4a42"
+    },
+    {
+      "path": "adapters/__init__.py",
+      "bytes": 323,
+      "sha256": "248970903bbc736bd7f871bcb1ad3b2e502df727ff447e1d1dad61b8331770a6"
+    },
+    {
+      "path": "adapters/common.py",
+      "bytes": 6081,
+      "sha256": "ed2b3e213d5f73b8aab905320842bf2ba278c5f1818e092f221138555c2e7c6c"
+    },
+    {
+      "path": "adapters/human_design.py",
+      "bytes": 4723,
+      "sha256": "298832dcc617a6537beea9240f2d3fc24a15ad00bc9ae79bd20e972402a0d2e1"
+    },
+    {
+      "path": "adapters/manh_phai.py",
+      "bytes": 5564,
+      "sha256": "f65e5f4c6a46ea18ce312b5319e7c75cb2337c2670af363f8f6ea512f53a61ea"
+    },
+    {
+      "path": "adapters/tu_vi.py",
+      "bytes": 6074,
+      "sha256": "7aa92bf66f24f9ff6a082c8ddfb1a89cc2ab47efae7b4a63594be605f6984c1a"
+    },
+    {
+      "path": "confluence_engine.py",
+      "bytes": 17972,
+      "sha256": "42ea6751d1e29dde4ab2f537761db5f0885099991747644fb5c46d39ec0ff41f"
+    },
+    {
+      "path": "examples/events.json",
+      "bytes": 2428,
+      "sha256": "4b9bd8a073b9d1670ccdaed95f91bb71867bcc6e66f161e1a541d91cfbacb3d0"
+    },
+    {
+      "path": "examples/persons.json",
+      "bytes": 597,
+      "sha256": "bd43ca0911bdf75a4b26c008c3a6bf45f9e3a178da6d7623b8df583644b0299c"
+    },
+    {
+      "path": "schema/event.schema.json",
+      "bytes": 5879,
+      "sha256": "75ffd9ae932a4f32d7783a2129c31709234b0fd1a94ac43f50925347a4c5a263"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_confluence.py",
+      "bytes": 12564,
+      "sha256": "1fd52f553841fafc32849172c6577664d677c0d3df452a3b0ab89ec967651149"
+    },
+    {
+      "path": "weights.json",
+      "bytes": 1789,
+      "sha256": "520fc0e73af173fc0e1731fc904c9370b5b489cfe2d433f12e8e3ea5ec77ceb4"
+    }
+  ],
+  "ghi_chu": "MANIFEST.json khong tu liet ke chinh no vi khong the chua sha256 cua chinh no; moi file ket qua con lai deu co mat."
+}

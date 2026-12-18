@@ -1,0 +1,126 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0172",
+  "alias": "muse09",
+  "status": "done",
+  "started_at": "2026-12-18T08:38:30+07:00",
+  "finished_at": "2026-12-18T08:41:22+07:00",
+  "note": "outputs liệt kê mọi file trừ chính MANIFEST.json (không tự hash chính nó). Dữ liệu: DU_LIEU_MO_PHONG null thuần.",
+  "outputs": [
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 2992,
+      "sha256": "e53e8652413a6759567bda94aca6e53aa3e6eb30e0869e882b5e87ea660f9884"
+    },
+    {
+      "path": "HUONG_DAN.md",
+      "bytes": 2046,
+      "sha256": "5ea0f979983cb27a96179c15cabf8f4d3b747553665fab2cd1412a86d3e75005"
+    },
+    {
+      "path": "KET_QUA.csv",
+      "bytes": 5592,
+      "sha256": "28a89aac4d2aafd9bd04dbac57a45a5d28b6205af87e4cf47c2072f3661fdf8c"
+    },
+    {
+      "path": "KET_QUA.json",
+      "bytes": 14616,
+      "sha256": "fd2e73fb66c1617da75e4311dafa6da6248fef58df3886edfe7dd91ed65eb92a"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 3058,
+      "sha256": "7163f4ced789b4308c4e2d1d3a5bea602a0ab92515cea196278eaa069771c6a7"
+    },
+    {
+      "path": "LUAT_15.md",
+      "bytes": 7234,
+      "sha256": "7407a08e3d7e880c2f23ddb57299d4771c398239e80f59790cfe837e5df5099f"
+    },
+    {
+      "path": "NGUON.md",
+      "bytes": 2659,
+      "sha256": "1e52b67d6bffac595a936dbe5f899824f81cc3787fb4a5f7c900c86628785058"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1658,
+      "sha256": "e13788d358727d4c10ddb191e6eaa6b62772a4acff40d44afbeab31c670abe78"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 835,
+      "sha256": "0a2f11d82efc367758ad9966a5f6fc31cfa641645d805cd036bcd6b3d637c761"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 2437,
+      "sha256": "eb64885b754bdb051de7abe785e75f1d6120ac99efe5b5952dd0cbff6dc233ea"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 3006,
+      "sha256": "a44c28d2bd5089f03116b2682a01d1bc291e267035ae97b398c2270724ef7a77"
+    },
+    {
+      "path": "code/__init__.py",
+      "bytes": 50,
+      "sha256": "f6a80738df3091d9d6d32938d7410f761e97c69d6d6d25111b86f95faeba5128"
+    },
+    {
+      "path": "code/bazi.py",
+      "bytes": 7384,
+      "sha256": "700d1b384c99d95c8faee80406bc816afd1daf4258e809b88c4a012d87dfbfc1"
+    },
+    {
+      "path": "code/features.py",
+      "bytes": 8614,
+      "sha256": "d3add152c45d89676ca33b11f3916371d30272b73b778d8c6f496ba8c5d44f73"
+    },
+    {
+      "path": "code/laws.py",
+      "bytes": 12488,
+      "sha256": "ce1b7e460a5c203919bf783dd09709d17f9c8f95dd0c770c46b3e3155c1613dd"
+    },
+    {
+      "path": "code/stats.py",
+      "bytes": 6764,
+      "sha256": "4a051e4c1c0db928a3edd889d91495eb910ddebec372db77d2f1553d5348ec50"
+    },
+    {
+      "path": "dataset.csv",
+      "bytes": 125542,
+      "sha256": "c6c2d927a9d5b2d1cebc7ec4a7dd399ad06d4c64634b7309ce0efa9e44e9218b"
+    },
+    {
+      "path": "manhphai_validator.py",
+      "bytes": 15723,
+      "sha256": "0e9b393df2a5a53e67e235a9fd9703cf1e44825e78a3f1b48b68cce6eb5cd945"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_bazi.py",
+      "bytes": 1934,
+      "sha256": "8847fe575d4bc1cc19f3cba6dcdc32ea8d8c35571b3cc5be27fbbdde298792a5"
+    },
+    {
+      "path": "tests/test_features_laws.py",
+      "bytes": 4077,
+      "sha256": "2133c267da72e545728b165ddfaae1a40bb73f99e975041fc3f6385a363af531"
+    },
+    {
+      "path": "tests/test_prereg.py",
+      "bytes": 1413,
+      "sha256": "da46ff00e3da4d0c512037c3bc3815a976cc8d4dde94824ecd41642262004129"
+    },
+    {
+      "path": "tests/test_stats.py",
+      "bytes": 2256,
+      "sha256": "89b772507f0bc81d7e1b06159dd9652dfc32aa8a01ec5771e2079be6caa376cd"
+    }
+  ]
+}

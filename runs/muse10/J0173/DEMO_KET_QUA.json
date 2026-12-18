@@ -1,0 +1,560 @@
+{
+  "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+  "results": [
+    {
+      "diem_hoi_tu": 0.3067,
+      "event_id": "E01",
+      "mau_thuan": [],
+      "muc_dong_thuan": "trung_binh",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.3
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2019-06-01",
+            "ket_thuc": "2019-12-31"
+          },
+          "do_manh": 0.3,
+          "du_doan": "ung_ho",
+          "event_id": "E01",
+          "giai_thich": "Can lưu niên Kỷ (Thổ) sinh can năm sinh (Kim). Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": [
+            "MP06_CAN_LUU_NIEN_SINH_CAN_SINH"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2019-06-01",
+            "ket_thuc": "2019-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E01",
+          "giai_thich": "Cung chủ đề ước lượng Quan Lộc tại chi Tuất (xấp xỉ từ tháng dương lịch và giờ sinh, chưa chắc, không phải lá số thật). Không luật tối thiểu nào kích hoạt; tín hiệu trung lập.",
+          "he": "tu_vi",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.5
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2019-06-01",
+            "ket_thuc": "2019-12-31"
+          },
+          "do_manh": 0.5,
+          "du_doan": "ung_ho",
+          "event_id": "E01",
+          "giai_thich": "Tuổi tại sự kiện khoảng 29.0. Thổ Tinh phản hồi lần một (khoảng 29 tuổi): giai đoạn tái cấu trúc đời sống. Adapter chu kỳ tối thiểu, không tính bodygraph/cổng/kênh.",
+          "he": "human_design",
+          "luat_kich_hoat": [
+            "HD01_THO_TINH_PHAN_HOI_1"
+          ]
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "human_design": 0.303318,
+        "manh_phai": 0.350184,
+        "tu_vi": 0.346498
+      }
+    },
+    {
+      "diem_hoi_tu": -0.1733,
+      "event_id": "E02",
+      "mau_thuan": [],
+      "muc_dong_thuan": "thap",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2022-03-01",
+            "ket_thuc": "2022-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E02",
+          "giai_thich": "Không luật tối thiểu nào kích hoạt; tín hiệu trung lập. Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": -0.5
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2022-03-01",
+            "ket_thuc": "2022-12-31"
+          },
+          "do_manh": 0.5,
+          "du_doan": "phan_doi",
+          "event_id": "E02",
+          "giai_thich": "Cung chủ đề ước lượng Tài Bạch tại chi Ngọ (xấp xỉ từ tháng dương lịch và giờ sinh, chưa chắc, không phải lá số thật). Lưu Hóa Kỵ tại Vũ Khúc, sao gắn chủ đề tai_loc.",
+          "he": "tu_vi",
+          "luat_kich_hoat": [
+            "TV05_LUU_HOA_KY_CHAM_CHU_DE"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2022-03-01",
+            "ket_thuc": "2022-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E02",
+          "giai_thich": "Tuổi tại sự kiện khoảng 31.8. Ngoài các cửa sổ chu kỳ tối thiểu; tín hiệu trung lập. Adapter chu kỳ tối thiểu, không tính bodygraph/cổng/kênh.",
+          "he": "human_design",
+          "luat_kich_hoat": []
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "human_design": 0.252898,
+        "manh_phai": 0.400421,
+        "tu_vi": 0.346681
+      }
+    },
+    {
+      "diem_hoi_tu": 0.0902,
+      "event_id": "E03",
+      "mau_thuan": [],
+      "muc_dong_thuan": "thap",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.3
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2012-09-15",
+            "ket_thuc": "2012-09-15"
+          },
+          "do_manh": 0.3,
+          "du_doan": "ung_ho",
+          "event_id": "E03",
+          "giai_thich": "Can lưu niên Nhâm (Thủy) sinh can năm sinh (Mộc). Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": [
+            "MP06_CAN_LUU_NIEN_SINH_CAN_SINH"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2012-09-15",
+            "ket_thuc": "2012-09-15"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E03",
+          "giai_thich": "Cung chủ đề ước lượng Phu Thê tại chi Dần (xấp xỉ từ tháng dương lịch và giờ sinh, chưa chắc, không phải lá số thật). Không luật tối thiểu nào kích hoạt; tín hiệu trung lập.",
+          "he": "tu_vi",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2012-09-15",
+            "ket_thuc": "2012-09-15"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E03",
+          "giai_thich": "Tuổi tại sự kiện khoảng 27.9. Ngoài các cửa sổ chu kỳ tối thiểu; tín hiệu trung lập. Adapter chu kỳ tối thiểu, không tính bodygraph/cổng/kênh.",
+          "he": "human_design",
+          "luat_kich_hoat": []
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "human_design": 0.30735,
+        "manh_phai": 0.300668,
+        "tu_vi": 0.391982
+      }
+    },
+    {
+      "diem_hoi_tu": 0.3638,
+      "event_id": "E04",
+      "mau_thuan": [],
+      "muc_dong_thuan": "trung_binh",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2025-04-01",
+            "ket_thuc": "2025-09-30"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E04",
+          "giai_thich": "Không luật tối thiểu nào kích hoạt; tín hiệu trung lập. Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.4
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2025-04-01",
+            "ket_thuc": "2025-09-30"
+          },
+          "do_manh": 0.4,
+          "du_doan": "ung_ho",
+          "event_id": "E04",
+          "giai_thich": "Cung chủ đề ước lượng Thiên Di tại chi Ngọ (xấp xỉ từ tháng dương lịch và giờ sinh, chưa chắc, không phải lá số thật). Lưu Hóa Lộc tại Thiên Cơ, sao gắn chủ đề chuyen_noi_o.",
+          "he": "tu_vi",
+          "luat_kich_hoat": [
+            "TV04_LUU_HOA_LOC_CHAM_CHU_DE"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.55
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2025-04-01",
+            "ket_thuc": "2025-09-30"
+          },
+          "do_manh": 0.55,
+          "du_doan": "ung_ho",
+          "event_id": "E04",
+          "giai_thich": "Tuổi tại sự kiện khoảng 40.4. Thiên Vương tinh đối (khoảng 40-42 tuổi): giai đoạn biến động, đổi hướng. Adapter chu kỳ tối thiểu, không tính bodygraph/cổng/kênh.",
+          "he": "human_design",
+          "luat_kich_hoat": [
+            "HD02_THIEN_VUONG_TINH_DOI"
+          ]
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "human_design": 0.357381,
+        "manh_phai": 0.349612,
+        "tu_vi": 0.293008
+      }
+    },
+    {
+      "diem_hoi_tu": 0.0,
+      "event_id": "E05",
+      "mau_thuan": [
+        {
+          "da_phan_xu": false,
+          "he_lien_quan": [
+            "tu_vi"
+          ],
+          "loai": "thieu_du_kien",
+          "mo_ta": "Hệ tu_vi thiếu dữ kiện: Thiếu giờ sinh nên không xác định được cung Mệnh/cung chủ đề; Tử Vi báo thiếu dữ kiện thay vì đoán.",
+          "quy_tac_phan_xu": "Loại hệ thiếu dữ kiện khỏi chuẩn hóa trọng số; không suy đoán thay."
+        },
+        {
+          "da_phan_xu": false,
+          "he_lien_quan": [
+            "human_design"
+          ],
+          "loai": "thieu_du_kien",
+          "mo_ta": "Hệ human_design thiếu dữ kiện: Thiếu giờ sinh nên không xác định được mốc chu kỳ; Human Design báo thiếu dữ kiện thay vì đoán.",
+          "quy_tac_phan_xu": "Loại hệ thiếu dữ kiện khỏi chuẩn hóa trọng số; không suy đoán thay."
+        }
+      ],
+      "muc_dong_thuan": "thap",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2025-01-01",
+            "ket_thuc": "2025-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E05",
+          "giai_thich": "Không luật tối thiểu nào kích hoạt; tín hiệu trung lập. Thiếu giờ sinh: độ mạnh nhân 0,7 vì chưa xét trụ giờ. Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2025-01-01",
+            "ket_thuc": "2025-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "khong_du_du_kien",
+          "event_id": "E05",
+          "giai_thich": "Thiếu giờ sinh nên không xác định được cung Mệnh/cung chủ đề; Tử Vi báo thiếu dữ kiện thay vì đoán.",
+          "he": "tu_vi",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2025-01-01",
+            "ket_thuc": "2025-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "khong_du_du_kien",
+          "event_id": "E05",
+          "giai_thich": "Thiếu giờ sinh nên không xác định được mốc chu kỳ; Human Design báo thiếu dữ kiện thay vì đoán.",
+          "he": "human_design",
+          "luat_kich_hoat": []
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "manh_phai": 1.0
+      }
+    },
+    {
+      "diem_hoi_tu": 0.5677,
+      "event_id": "E06",
+      "mau_thuan": [
+        {
+          "da_phan_xu": false,
+          "he_lien_quan": [
+            "tu_vi"
+          ],
+          "loai": "trong_cung_he",
+          "mo_ta": "Các luật Tử Vi tối thiểu kích hoạt ngược dấu nhau: TV04_LUU_HOA_LOC_CHAM_CHU_DE=+0.40, TV05_LUU_HOA_KY_CHAM_CHU_DE=-0.50",
+          "quy_tac_phan_xu": "Giữ nguyên tín hiệu tổng của hệ và hạ mức đồng thuận; cần engine đầy đủ của hệ để phân xử."
+        }
+      ],
+      "muc_dong_thuan": "trung_binh",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": -0.6
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2026-06-01",
+            "ket_thuc": "2026-12-31"
+          },
+          "do_manh": 0.6,
+          "du_doan": "ung_ho",
+          "event_id": "E06",
+          "giai_thich": "Lưu niên Bính Ngọ xung chi năm sinh Tý. Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": [
+            "MP02_LUU_NIEN_XUNG"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "mau_thuan_noi_bo": [
+              "Các luật Tử Vi tối thiểu kích hoạt ngược dấu nhau: TV04_LUU_HOA_LOC_CHAM_CHU_DE=+0.40, TV05_LUU_HOA_KY_CHAM_CHU_DE=-0.50"
+            ],
+            "valence_noi_bo": -0.38
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2026-06-01",
+            "ket_thuc": "2026-12-31"
+          },
+          "do_manh": 0.38,
+          "du_doan": "ung_ho",
+          "event_id": "E06",
+          "giai_thich": "Cung chủ đề ước lượng Phu Thê tại chi Dần (xấp xỉ từ tháng dương lịch và giờ sinh, chưa chắc, không phải lá số thật). Lưu Hóa Lộc tại Thiên Đồng, sao gắn chủ đề ly_hon. Lưu Hóa Kỵ tại Liêm Trinh, sao gắn chủ đề ly_hon.",
+          "he": "tu_vi",
+          "luat_kich_hoat": [
+            "TV04_LUU_HOA_LOC_CHAM_CHU_DE",
+            "TV05_LUU_HOA_KY_CHAM_CHU_DE"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": -0.45
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2026-06-01",
+            "ket_thuc": "2026-12-31"
+          },
+          "do_manh": 0.45,
+          "du_doan": "ung_ho",
+          "event_id": "E06",
+          "giai_thich": "Tuổi tại sự kiện khoảng 41.6. Thiên Vương tinh đối (khoảng 40-42 tuổi): giai đoạn biến động, đổi hướng. Adapter chu kỳ tối thiểu, không tính bodygraph/cổng/kênh.",
+          "he": "human_design",
+          "luat_kich_hoat": [
+            "HD02_THIEN_VUONG_TINH_DOI"
+          ]
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "human_design": 0.30735,
+        "manh_phai": 0.300668,
+        "tu_vi": 0.391982
+      }
+    },
+    {
+      "diem_hoi_tu": -0.21,
+      "event_id": "E07",
+      "mau_thuan": [
+        {
+          "da_phan_xu": false,
+          "he_lien_quan": [
+            "tu_vi"
+          ],
+          "loai": "thieu_du_kien",
+          "mo_ta": "Hệ tu_vi thiếu dữ kiện: Thiếu giờ sinh nên không xác định được cung Mệnh/cung chủ đề; Tử Vi báo thiếu dữ kiện thay vì đoán.",
+          "quy_tac_phan_xu": "Loại hệ thiếu dữ kiện khỏi chuẩn hóa trọng số; không suy đoán thay."
+        },
+        {
+          "da_phan_xu": false,
+          "he_lien_quan": [
+            "human_design"
+          ],
+          "loai": "thieu_du_kien",
+          "mo_ta": "Hệ human_design thiếu dữ kiện: Thiếu giờ sinh nên không xác định được mốc chu kỳ; Human Design báo thiếu dữ kiện thay vì đoán.",
+          "quy_tac_phan_xu": "Loại hệ thiếu dữ kiện khỏi chuẩn hóa trọng số; không suy đoán thay."
+        }
+      ],
+      "muc_dong_thuan": "thap",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": -0.3
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2020-01-01",
+            "ket_thuc": "2020-12-31"
+          },
+          "do_manh": 0.21,
+          "du_doan": "phan_doi",
+          "event_id": "E07",
+          "giai_thich": "Can lưu niên Canh (Kim) khắc can năm sinh (Mộc). Thiếu giờ sinh: độ mạnh nhân 0,7 vì chưa xét trụ giờ. Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": [
+            "MP07_CAN_LUU_NIEN_KHAC_CAN_SINH"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2020-01-01",
+            "ket_thuc": "2020-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "khong_du_du_kien",
+          "event_id": "E07",
+          "giai_thich": "Thiếu giờ sinh nên không xác định được cung Mệnh/cung chủ đề; Tử Vi báo thiếu dữ kiện thay vì đoán.",
+          "he": "tu_vi",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2020-01-01",
+            "ket_thuc": "2020-12-31"
+          },
+          "do_manh": 0.0,
+          "du_doan": "khong_du_du_kien",
+          "event_id": "E07",
+          "giai_thich": "Thiếu giờ sinh nên không xác định được mốc chu kỳ; Human Design báo thiếu dữ kiện thay vì đoán.",
+          "he": "human_design",
+          "luat_kich_hoat": []
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "manh_phai": 1.0
+      }
+    },
+    {
+      "diem_hoi_tu": 0.0415,
+      "event_id": "E08",
+      "mau_thuan": [
+        {
+          "da_phan_xu": false,
+          "he_lien_quan": [
+            "human_design",
+            "manh_phai"
+          ],
+          "loai": "huong",
+          "mo_ta": "Hướng đối nghịch: ủng hộ bởi ['human_design'], phản đối bởi ['manh_phai']; sức ủng hộ 0.137, sức phản đối 0.045.",
+          "quy_tac_phan_xu": null
+        }
+      ],
+      "muc_dong_thuan": "mau_thuan",
+      "phien_ban_trong_so": "weights-0.1.0-gia-dinh",
+      "tin_hieu_theo_he": [
+        {
+          "chi_tiet": {
+            "valence_noi_bo": -0.15
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2014-09-01",
+            "ket_thuc": "2016-06-30"
+          },
+          "do_manh": 0.15,
+          "du_doan": "phan_doi",
+          "event_id": "E08",
+          "giai_thich": "Lưu niên trùng chi năm sinh Ngọ (năm tuổi theo chi). Adapter tối thiểu, chưa phải lá số Bát Tự đầy đủ (chưa chắc ở sự kiện tháng 1-2 do chưa xét ranh giới Lập Xuân).",
+          "he": "manh_phai",
+          "luat_kich_hoat": [
+            "MP04_LUU_NIEN_TRUNG_CHI"
+          ]
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.0
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2014-09-01",
+            "ket_thuc": "2016-06-30"
+          },
+          "do_manh": 0.0,
+          "du_doan": "trung_lap",
+          "event_id": "E08",
+          "giai_thich": "Cung chủ đề ước lượng Quan Lộc tại chi Tuất (xấp xỉ từ tháng dương lịch và giờ sinh, chưa chắc, không phải lá số thật). Không luật tối thiểu nào kích hoạt; tín hiệu trung lập.",
+          "he": "tu_vi",
+          "luat_kich_hoat": []
+        },
+        {
+          "chi_tiet": {
+            "valence_noi_bo": 0.45
+          },
+          "cua_so_thoi_gian": {
+            "bat_dau": "2014-09-01",
+            "ket_thuc": "2016-06-30"
+          },
+          "do_manh": 0.45,
+          "du_doan": "ung_ho",
+          "event_id": "E08",
+          "giai_thich": "Tuổi tại sự kiện khoảng 24.3. Gần mốc Mộc Tinh phản hồi khoảng 23.7 tuổi. Adapter chu kỳ tối thiểu, không tính bodygraph/cổng/kênh.",
+          "he": "human_design",
+          "luat_kich_hoat": [
+            "HD05_MOC_TINH_PHAN_HOI"
+          ]
+        }
+      ],
+      "trong_so_chuan_hoa": {
+        "human_design": 0.303477,
+        "manh_phai": 0.300316,
+        "tu_vi": 0.396207
+      }
+    }
+  ]
+}
