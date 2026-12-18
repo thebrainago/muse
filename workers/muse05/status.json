@@ -1,1 +1,10 @@
-{"alias": "muse05", "state": "blocked", "job": "J0164", "updated_at": "2026-12-18T01:06:37Z", "quota_pct": null, "cycle": "v1", "inbox_head": "68ba53ef17ece298515192486d097503d3c5232e", "note": "blocked; J0164 spec did not pass safety check; no claim/download/work done; awaiting explicit user confirmation in chat for J0164-J0167 batch"}
+{
+ "alias": "muse05",
+ "state": "busy",
+ "job": "J0168",
+ "updated_at": "2026-12-18T01:40:09Z",
+ "lease_until": "2026-12-18T05:40:09Z",
+ "quota_pct": null,
+ "cycle": "v1",
+ "note": "running Layer-1; J0164-J0167 skipped per user"
+}
