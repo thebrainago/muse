@@ -1,0 +1,75 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0171",
+  "alias": "muse02",
+  "status": "done",
+  "started_at": "2026-12-18T01:37:30Z",
+  "finished_at": "2026-12-18T09:37:27Z",
+  "outputs": [
+    {
+      "path": "BANG_TU_HOA.csv",
+      "bytes": 1616,
+      "sha256": "a62c2c66016a1f4d3b224a39795c3ea05f75948617df283faa983d5e270a179c"
+    },
+    {
+      "path": "DEMO_AP_DUNG.md",
+      "bytes": 39051,
+      "sha256": "79847babd23a314ffaaa02cf75e35bdf5875ebc64931a77f2bded42778553711"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 7358,
+      "sha256": "371359da09dd972a0349bd8db591f9316d6fa2e397d1a9b1b73357d72625f797"
+    },
+    {
+      "path": "NGUON.md",
+      "bytes": 7994,
+      "sha256": "9a5bffeb17b6a3e7ed414088af21e324d373be0f98144821e12d29a66909065a"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 4298,
+      "sha256": "9d42922faf3b35208c22d13258eae554d50b1ed09c3fcd76a8e415834423ae1b"
+    },
+    {
+      "path": "RULEBOOK.md",
+      "bytes": 64427,
+      "sha256": "633e85d77a46b910c5ac8d8a1f5edd5349a50ae6934c5ba4b7fee137c5000aa6"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1597,
+      "sha256": "c7b37e4cf1622bdccb15851d0a4e39f5b7cf352174541657878e6fdfa2758b8c"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 6267,
+      "sha256": "647afb3705a6cc43009d654dc383ecc828dc6b5c68a0ef68a1ba070f38d51bc4"
+    },
+    {
+      "path": "code/apply_rules_demo.py",
+      "bytes": 15373,
+      "sha256": "3fd6bb86011b00d83d340a5b005c8b17962015cb2b371eb6b3ddf7504643444d"
+    },
+    {
+      "path": "code/build_rules.py",
+      "bytes": 95515,
+      "sha256": "7d1ae932b5b59e2df7419ba830c57b3c1b6fd2fa13fd11956cc0b7bd638fe6da"
+    },
+    {
+      "path": "code/test_tuvi_core.py",
+      "bytes": 11415,
+      "sha256": "a5d41bb729973dcc4babf249e95afec35d945c16e094cefef4069c63090ba2a7"
+    },
+    {
+      "path": "code/tuvi_core.py",
+      "bytes": 30908,
+      "sha256": "601fae87909f82b4a96aa60ebe1ecc9259ce4ec980af94b043a43b83c38b5eb0"
+    },
+    {
+      "path": "rules.json",
+      "bytes": 119126,
+      "sha256": "31246771a981a2b88309490351e93b9fec3e2cf2afaeef9657cedc3404160c1f"
+    }
+  ]
+}

@@ -1,0 +1,1784 @@
+{
+  "schema": "tuvi-rules/1",
+  "job_id": "J0171",
+  "tong_so_luat": 98,
+  "thong_ke": {
+    "theo_nhom": {
+      "cach_cuc": 16,
+      "chinh_tinh": 22,
+      "cung": 12,
+      "han": 10,
+      "phu_tinh": 16,
+      "tam_phuong": 8,
+      "tu_hoa": 14
+    },
+    "theo_do_tin_cay_nguon": {
+      "da_doi_chieu": 94,
+      "dien_giai": 4
+    },
+    "theo_linh_vuc": {
+      "hôn nhân": 2,
+      "sức khỏe": 4,
+      "sự nghiệp": 57,
+      "thọ": 2,
+      "tài lộc": 22,
+      "tính cách": 11
+    },
+    "kiem_dinh_duoc_bang_code": 90,
+    "khong_kiem_dinh_duoc_bang_code": 8
+  },
+  "rules": [
+    {
+      "id": "TV001",
+      "nhom": "chinh_tinh",
+      "ten": "Tử Vi thủ Mệnh",
+      "phat_bieu": "Tử Vi (紫微), đế tinh thuộc Thổ, dương, thủ cung Mệnh: người có khí chất lãnh đạo, trọng danh dự, thích nắm quyền chủ động; cần Tả Phù, Hữu Bật, Văn Xương, Văn Khúc, Thiên Khôi, Thiên Việt hội chiếu mới thành cách quý hiển, thiếu phụ tá thì cô độc, 'đế tinh không người phò'.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Tử Vi",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Có tố chất lãnh đạo và danh vị; thành tựu lớn khi tam phương tứ chính có cát tinh phò tá.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Mệnh gặp Không Kiếp, Kình Đà, Hỏa Linh đồng cung/xung chiếu; Tử Vi hãm địa (Mão, Dậu) lại không có cát tinh hội chiếu thì giảm quý, dễ cô độc, tự phụ.",
+      "nguon": "Toàn Thư, 《諸星問答論》 '問紫微所主若何' và 《太微賦》: '紫微天府全依輔弼之功' (Tử Vi Thiên Phủ toàn nhờ công phụ bật).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Tử Vi'"
+    },
+    {
+      "id": "TV002",
+      "nhom": "chinh_tinh",
+      "ten": "Thiên Cơ thủ Mệnh",
+      "phat_bieu": "Thiên Cơ (天機), thuộc Mộc, âm, thủ Mệnh: thông minh, mưu trí, linh hoạt, giỏi tính toán và thích ứng; đời nhiều biến động, hay thay đổi nghề nghiệp, chỗ ở.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thiên Cơ",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Trí tuệ và khả năng ứng biến tốt; hợp công việc cần mưu lược, kỹ thuật, di chuyển.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Thiên Cơ hãm địa gặp sát tinh, Hóa Kỵ: đa mưu nhưng bất an, lo xa, dễ suy nhược thần kinh; gặp Cự Môn hãm thì thị phi.",
+      "nguon": "Toàn Thư, 《諸星問答論》 '問天機所主如何'; 《形性賦》: '天機為不長不短之姿，情懷好善'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thiên Cơ'"
+    },
+    {
+      "id": "TV003",
+      "nhom": "chinh_tinh",
+      "ten": "Thái Dương thủ Mệnh",
+      "phat_bieu": "Thái Dương (太陽), thuộc Hỏa, dương, chủ quý (danh vị): thủ Mệnh đắc địa (Dần đến Ngọ, sáng nhất tại Ngọ 'Nhật lệ trung thiên') thì quang minh, nhiệt tình, có danh vị; hãm địa (Tuất đến Sửu) thì lao tâm, bỏ sức nhiều mà danh ít.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thái Dương",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đắc địa: quý hiển, danh tiếng, hợp vị trí lãnh đạo, công chúng. Hãm địa: vất vả vì người, cần cát tinh cứu giải.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thái Dương hãm địa gặp Hóa Kỵ, sát tinh: tổn danh, mệt mỏi, quan hệ với cha/chồng trắc trở; 'Nhật Nguyệt phản bối' là điều cổ thư kiêng nhất.",
+      "nguon": "《太微賦》: '太陽居午，謂之日麗中天，有專權之貴' và '日月最嫌反背'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thái Dương'"
+    },
+    {
+      "id": "TV004",
+      "nhom": "chinh_tinh",
+      "ten": "Vũ Khúc thủ Mệnh",
+      "phat_bieu": "Vũ Khúc (武曲), tài tinh thuộc Kim, âm, thủ Mệnh: cương quyết, thực tế, giỏi quản lý tiền tài và hành động; đắc địa (Thìn Tuất Sửu Mùi, Tý Ngọ) thì giàu có, uy quyền tài chính.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Vũ Khúc",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Khả năng kiếm tiền và quản trị tài chính mạnh; hợp tài chính, kinh doanh, kỹ thuật.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Vũ Khúc hãm địa gặp sát tinh, Hóa Kỵ: cô khắc, hao tài vì quyết đoán sai, tình cảm trắc trở; gặp Phá Quân hãm thì phá tài.",
+      "nguon": "Toàn Thư, 《諸星問答論》 '問武曲星所主為何'; 《形性賦》: '武曲乃至剛至毅之星，心性果決'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Vũ Khúc'"
+    },
+    {
+      "id": "TV005",
+      "nhom": "chinh_tinh",
+      "ten": "Thiên Đồng thủ Mệnh",
+      "phat_bieu": "Thiên Đồng (天同), phúc tinh thuộc Thủy, dương, thủ Mệnh: ôn hòa, phúc hậu, trọng hưởng thụ, ít tranh đấu; đắc địa thì an nhàn, được hưởng phúc; cần Hóa Quyền, Hóa Lộc kích phát mới có chí tiến thủ mạnh.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thiên Đồng",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đời sống êm ả, nhân duyên tốt, phúc khí; thành tựu đến từ sự ổn định hơn là tranh đoạt.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Thiên Đồng hãm địa gặp sát tinh: lười biếng, trì trệ, dễ bị động; tại Tuất là 'phản bối' theo Cốt Tủy Phú, cần hóa cát mới quý.",
+      "nguon": "《骨髓賦》: '天同戌宮為反背，丁人化吉主大貴'; Toàn Thư 《諸星問答論》 '問天同星所主若何'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thiên Đồng'"
+    },
+    {
+      "id": "TV006",
+      "nhom": "chinh_tinh",
+      "ten": "Liêm Trinh thủ Mệnh",
+      "phat_bieu": "Liêm Trinh (廉貞), thuộc Hỏa, âm, đào hoa kiêm quan lộc, thủ Mệnh: đa tình, trọng nguyên tắc, có sức hút và khả năng quản lý; đắc địa (Dần Ngọ Thân) thì thanh quý, hãm địa thì thị phi, quan tụng, tình cảm phức tạp.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Liêm Trinh",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đắc địa hội cát: thanh liêm, có địa vị, nhân duyên tốt. Hãm địa gặp sát: dễ vướng pháp lý, tình cảm rắc rối.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Liêm Trinh hãm địa gặp Thất Sát ('Liêm Sát'), Kình Đà, Hóa Kỵ: cổ thư cảnh báo hình thương, tù ngục ('刑囚夾印' khi kèm Thiên Tướng bị kẹp).",
+      "nguon": "《太微賦》: '刑囚夾印，刑杖惟司'; Toàn Thư 《諸星問答論》 '問廉貞所主若何'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Liêm Trinh'"
+    },
+    {
+      "id": "TV007",
+      "nhom": "chinh_tinh",
+      "ten": "Thiên Phủ thủ Mệnh",
+      "phat_bieu": "Thiên Phủ (天府), kho tàng thuộc Thổ, dương, thủ Mệnh: ổn trọng, bao dung, giỏi quản lý và tích lũy tài sản; là 'tài khố' nên hợp quản lý tài chính, bất động sản; cần cát tinh hội chiếu để kho có của.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thiên Phủ",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Tài sản tích lũy bền, đời sống sung túc, khả năng quản trị tốt.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Thiên Phủ gặp Địa Không, Địa Kiếp: 'kho trống' — có vị thế mà tài hao, tích lũy khó; gặp sát tinh thì bảo thủ, trì trệ.",
+      "nguon": "《太微賦》: '金星專司財庫，最怕空亡' (tài khố sợ nhất Không Vong); Toàn Thư 《諸星問答論》 '問天府所主若何'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thiên Phủ'"
+    },
+    {
+      "id": "TV008",
+      "nhom": "chinh_tinh",
+      "ten": "Thái Âm thủ Mệnh",
+      "phat_bieu": "Thái Âm (太陰), thuộc Thủy, âm, chủ phú (tài sản), thủ Mệnh: ôn nhu, tinh tế, giỏi tích lũy; đắc địa (Dậu đến Sửu, sáng nhất tại Tý 'Thủy trừng quế ngạc', tại Hợi 'Nguyệt lãng thiên môn') thì phú quý; hãm địa (Dần đến Mùi) thì đa sầu, tài tụ tán thất thường.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thái Âm",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đắc địa: phú quý, tài sản bền, hợp tích lũy, bất động sản. Hãm địa: bất an, cần cát hóa cứu giải.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Thái Âm hãm địa gặp Hóa Kỵ, sát tinh: tổn tài, sức khỏe và quan hệ với mẹ/vợ trắc trở; 'Nhật Nguyệt phản bối' giảm phúc.",
+      "nguon": "《太微賦》: '太陰居子，號曰水澄桂萼，得清要之職，忠諫之材'; 《骨髓賦》: '月朗天門進爵封侯'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thái Âm'"
+    },
+    {
+      "id": "TV009",
+      "nhom": "chinh_tinh",
+      "ten": "Tham Lang thủ Mệnh",
+      "phat_bieu": "Tham Lang (貪狼), thuộc Thủy đới Mộc, dương, đào hoa và dục vọng, thủ Mệnh: đa tài đa nghệ, khéo giao tế, ham học hỏi lẫn hưởng thụ; đắc địa (Thìn Tuất Sửu Mùi) thì phát đạt, gặp Hỏa Tinh/Linh Tinh đắc địa thành cách phát bạo (Hỏa Tham/Linh Tham).",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Tham Lang",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đa tài, giao tế giỏi, có khả năng phát đạt lớn khi đắc địa hội cát; hợp kinh doanh, nghệ thuật, ngoại giao.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Tham Lang hãm địa gặp sát tinh, Hóa Kỵ: sa đà hưởng lạc, đào hoa thị phi; tại Hợi Tý là 'phiếm thủy đào hoa' theo Thái Vi Phú.",
+      "nguon": "《太微賦》: '貪居亥子，名為泛水桃花'; 《骨髓賦》: '貪狼火星居廟旺名鎮諸邦'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Tham Lang'"
+    },
+    {
+      "id": "TV010",
+      "nhom": "chinh_tinh",
+      "ten": "Cự Môn thủ Mệnh",
+      "phat_bieu": "Cự Môn (巨門), ám tinh thuộc Thủy, âm, chủ khẩu thiệt, thủ Mệnh: giỏi ăn nói nhưng hay nghi ngờ, dễ thị phi; đắc địa (Dần Thân Tý Ngọ) và hóa Lộc/Khoa thì thành tài biện luận, giáo dục, nghiên cứu; tại Tý Ngọ là cách 'Thạch trung ẩn ngọc'.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Cự Môn",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đắc địa hóa cát: tài ăn nói, học thuật, danh tiếng nhờ ngôn ngữ. Hãm địa: thị phi, khẩu thiệt.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Cự Môn hãm địa (Thìn Tuất Sửu Mùi) gặp Hóa Kỵ, sát tinh: thị phi nặng, kiện tụng, cô độc; cổ thư gọi Thìn Tuất là hãm địa của Cự Môn.",
+      "nguon": "《骨髓賦》: '子午巨門石中隱玉'; '巨門辰戌為陷地，辛人化吉祿崢嶸'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Cự Môn'"
+    },
+    {
+      "id": "TV011",
+      "nhom": "chinh_tinh",
+      "ten": "Thiên Tướng thủ Mệnh",
+      "phat_bieu": "Thiên Tướng (天相), ấn tinh thuộc Thủy, dương, thủ Mệnh: trung hậu, trọng tín nghĩa, đoan chính, giỏi phò tá; là sao phụ tá nên cần chính tinh mạnh (Tử Vi, Thiên Phủ) hội chiếu mới tự lập lớn; bị Kình Đà hoặc Liêm Trinh kẹp hai bên là 'Hình tù giáp ấn' bất lợi.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thiên Tướng",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Tín nghĩa, khả năng phụ tá và quản lý hành chính tốt; thành tựu bền khi có sao mạnh hội chiếu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thiên Tướng bị Kình Dương, Đà La hoặc Liêm Trinh giáp hai cung kề: '刑囚夾印' — dễ vướng pháp lý, thị phi; gặp sát tinh thì mất tín nghĩa.",
+      "nguon": "《太微賦》: '刑囚夾印，刑杖惟司'; 《骨髓賦》: '天府天相乃為衣祿之神'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thiên Tướng'"
+    },
+    {
+      "id": "TV012",
+      "nhom": "chinh_tinh",
+      "ten": "Thiên Lương thủ Mệnh",
+      "phat_bieu": "Thiên Lương (天梁), ấm tinh thuộc Thổ đới Mộc, dương, thủ Mệnh: nhân hậu, thanh cao, chủ che chở và giải nạn, hợp nghề y, giáo dục, giám sát; đắc địa (Ngọ, Thìn Tuất Sửu Mùi) thì thọ, gặp nạn có người cứu; đôi khi cô cao, khó gần.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thiên Lương",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Phúc thọ, khả năng giải nạn, hợp nghề giúp người; đời sống thanh cao.",
+      "linh_vuc": "thọ",
+      "dieu_kien_pha": "Thiên Lương hãm địa gặp sát tinh: cô độc, thanh cao quá mức thành khó hòa nhập; gặp Thiên Mã hãm thì phiêu bạt ('Thiên Lương ngộ mã' cổ thư chê).",
+      "nguon": "《骨髓賦》: '梁居午位官資清顯'; Toàn Thư 《諸星問答論》 '問天梁星所主若何'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thiên Lương'"
+    },
+    {
+      "id": "TV013",
+      "nhom": "chinh_tinh",
+      "ten": "Thất Sát thủ Mệnh",
+      "phat_bieu": "Thất Sát (七殺), tướng tinh thuộc Kim đới Hỏa, dương, thủ Mệnh: quyết liệt, uy nghiêm, dám khai sáng; đắc địa (Dần Thân Tý Ngọ) hội cát tinh và Hóa Quyền/Lộc thì quyền quý, hợp quân sự, quản trị, cạnh tranh; hãm địa gặp sát thì hình thương, cô độc.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Thất Sát",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Đắc địa hội cát: uy quyền, thành tựu lớn nhờ quyết đoán. Hãm địa gặp sát: biến động, hình thương.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thất Sát hãm địa gặp Kình Đà Hỏa Linh, Hóa Kỵ: cổ thư cảnh báo tai nạn, cô độc; 'Thất Sát lâm thân mệnh gia ác sát' là điềm hung trong Thái Vi Phú.",
+      "nguon": "《骨髓賦》: '七殺朝鬥爵祿榮昌'; 《太微賦》: '七殺臨於身命加惡殺，必定死亡' (lời cổ thư, cần hiểu theo mức độ hội sát).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Thất Sát'"
+    },
+    {
+      "id": "TV014",
+      "nhom": "chinh_tinh",
+      "ten": "Phá Quân thủ Mệnh",
+      "phat_bieu": "Phá Quân (破軍), hao tinh thuộc Thủy, âm, thủ Mệnh: mạnh mẽ, thích phá cũ lập mới, đời nhiều biến động; đắc địa (Tý Ngọ) hóa Quyền/Lộc thì khai sáng thành công; hãm địa thì hao tán, tiên phá hậu thành.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung",
+        "sao": "Phá Quân",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Khả năng đổi mới và tiên phong mạnh; thành tựu sau biến động khi đắc địa hóa cát.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Phá Quân hãm địa gặp sát tinh, Không Kiếp: hao tài, phá sản, đời lênh đênh; tại Mão Dậu hãm địa cổ thư chê là không thanh.",
+      "nguon": "《骨髓賦》: '子午破軍加官進祿'; 《十二宮諸星失陷貧賤論》: '破軍卯酉不為清'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao in sao_tai_cung(la_so, 'Mệnh') and sao == 'Phá Quân'"
+    },
+    {
+      "id": "TV015",
+      "nhom": "chinh_tinh",
+      "ten": "Tử Phủ đồng cung",
+      "phat_bieu": "Tử Vi và Thiên Phủ đồng cung (chỉ tại Dần hoặc Thân theo vòng sao): đế tinh gặp kho tàng, cổ thư gọi 'Tử Phủ đồng cung, chung thân phúc hậu' — vừa quý vừa phú, nền tảng vững.",
+      "dieu_kien": {
+        "loai": "sao_dong_cung",
+        "sao": [
+          "Tử Vi",
+          "Thiên Phủ"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Quý phú song toàn, nền tảng sự nghiệp và tài sản vững; phát huy mạnh nhất khi có Tả Hữu, Xương Khúc hội chiếu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Đồng cung tại Dần/Thân nhưng gặp Không Kiếp, sát tinh xung phá: kho trống, quý mà không phú; thiếu cát tinh phò tá thì giảm cách.",
+      "nguon": "《骨髓賦》: '紫府同宮終身福厚'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Tử Vi','Thiên Phủ']) <= set(sao_tai_cung(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV016",
+      "nhom": "chinh_tinh",
+      "ten": "Tử Tướng đồng cung/đối chiếu",
+      "phat_bieu": "Tử Vi gặp Thiên Tướng (đồng cung tại Thìn Tuất, hoặc hội chiếu): đế tinh có ấn tinh phò tá, chủ quý hiển, có địa vị quản lý; Tử Vi cư Thìn Tuất gặp Phá Quân đối chiếu thì 'phú nhi bất quý, hữu hư danh' theo Cốt Tủy Phú nếu thiếu cát tinh.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Tử Vi",
+          "Thiên Tướng"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Có địa vị và khả năng quản lý; quý hiển khi hội thêm cát tinh, Hóa Quyền/Khoa.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Tử Vi Thìn Tuất gặp Phá Quân xung chiếu mà không có cát tinh cứu: phú mà hư danh; Thiên Tướng bị giáp Kình Đà/Liêm Trinh thì phá cách.",
+      "nguon": "《骨髓賦》: '紫微辰戌遇破軍，富而不貴有虛名'; 《太微賦》: '刑囚夾印，刑杖惟司'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Tử Vi','Thiên Tướng']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV017",
+      "nhom": "chinh_tinh",
+      "ten": "Cơ Nguyệt Đồng Lương hội chiếu",
+      "phat_bieu": "Thiên Cơ, Thái Âm, Thiên Đồng, Thiên Lương hội chiếu tam phương tứ chính của Mệnh (Cơ Nguyệt Đồng Lương): tổ hợp văn nhã, phúc hậu, hợp công chức, giáo dục, hành chính; cổ thư: 'Cơ Nguyệt Đồng Lương tác lại nhân' — làm quan lại, công chức ổn định.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Thiên Cơ",
+          "Thái Âm",
+          "Thiên Đồng",
+          "Thiên Lương"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Hợp nghề công chức, giáo dục, hành chính; đời ổn định, phúc hậu; phát đạt hơn khi có Hóa Lộc/Khoa, Xương Khúc hội chiếu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Bốn sao đều hãm địa hoặc gặp sát tinh, Hóa Kỵ xung phá: phúc giảm, dễ an phận, trì trệ; Thái Âm hãm địa thì tài phúc giảm.",
+      "nguon": "《骨髓賦》: '機月同梁作吏人'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thiên Cơ','Thái Âm','Thiên Đồng','Thiên Lương']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV018",
+      "nhom": "chinh_tinh",
+      "ten": "Sát Phá Tham hội chiếu",
+      "phat_bieu": "Thất Sát, Phá Quân, Tham Lang hội chiếu tam phương tứ chính của Mệnh (Sát Phá Tham): tổ hợp khai sáng, biến động, hợp cạnh tranh, kinh doanh, quân sự; cổ thư: 'Thất Sát Phá Quân nghi xuất ngoại' — hợp lập nghiệp xa nhà, tiên phá hậu thành.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Thất Sát",
+          "Phá Quân",
+          "Tham Lang"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Khả năng khai sáng và cạnh tranh mạnh; thành tựu lớn khi đắc địa, có Hóa Quyền/Lộc; đời nhiều biến động, hợp xuất ngoại lập nghiệp.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Ba sao hãm địa gặp thêm Kình Đà Hỏa Linh, Không Kiếp: biến động thành phá tán, hình thương; thiếu Hóa Quyền/Lộc thì khó tụ tài.",
+      "nguon": "《骨髓賦》: '七殺破軍宜出外，機月同梁作吏人'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thất Sát','Phá Quân','Tham Lang']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV019",
+      "nhom": "chinh_tinh",
+      "ten": "Cự Nhật đồng cung/đối chiếu",
+      "phat_bieu": "Cự Môn gặp Thái Dương (đồng cung tại Dần Thân, hoặc đối chiếu): Thái Dương hóa giải ám tính của Cự Môn, chủ quý hiển, danh tiếng nhờ ngôn ngữ, ngoại giao; cổ thư: 'Cự Nhật đồng cung, quan phong tam đại'.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Cự Môn",
+          "Thái Dương"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Quý hiển, tài ăn nói và danh tiếng tốt; hợp ngoại giao, truyền thông, giáo dục; mạnh nhất khi Thái Dương đắc địa, có Hóa Lộc/Khoa.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thái Dương hãm địa hoặc Hóa Kỵ: Cự Môn ám tính không được giải, thị phi; Cự Môn hãm địa gặp sát tinh thì phá cách.",
+      "nguon": "《骨髓賦》: '巨日同宮官封三代'; 《十二宮諸星得地富貴論》: '寅宮最喜逢陽巨'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Cự Môn','Thái Dương']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV020",
+      "nhom": "chinh_tinh",
+      "ten": "Nhật Nguyệt đồng cung",
+      "phat_bieu": "Thái Dương và Thái Âm đồng cung (Sửu Mùi): Nhật Nguyệt cùng sáng, chủ quý phú song toàn khi đắc địa hội cát; tại Sửu là cách 'Nhật Nguyệt đồng lâm' cổ thư khen; cần xem sinh ban ngày hay ban đêm để định sao nào mạnh hơn.",
+      "dieu_kien": {
+        "loai": "sao_dong_cung",
+        "sao": [
+          "Thái Dương",
+          "Thái Âm"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Quý phú song toàn, danh tiếng và tài sản đều có; phát huy khi có Hóa Khoa/Lộc, Xương Khúc hội chiếu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Nhật Nguyệt đồng cung mà gặp sát tinh, Hóa Kỵ xung phá: danh tài đều tổn; sinh giờ không hợp (Dương hãm ban đêm, Âm hãm ban ngày) thì giảm sáng.",
+      "nguon": "《骨髓賦》: '日月同臨官居侯伯'; 《定貴局》: '日月同臨'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thái Dương','Thái Âm']) <= set(sao_tai_cung(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV021",
+      "nhom": "chinh_tinh",
+      "ten": "Nhật Nguyệt phản bối",
+      "phat_bieu": "Thái Dương hãm địa (Tuất đến Sửu) và Thái Âm hãm địa (Dần đến Mùi) cùng lúc, tức Nhật Nguyệt đều mất sáng: cổ thư kiêng nhất 'Nhật Nguyệt tối hiềm phản bối' — chủ danh tài đều khó, lao tâm, cần cát tinh và Hóa Khoa/Lộc cứu giải mới giảm hung.",
+      "dieu_kien": {
+        "loai": "nhat_nguyet_phan_boi"
+      },
+      "ket_luan": "Danh vị và tài lộc đều trắc trở, dễ lao tâm; cần Hóa Khoa, Hóa Lộc, cát tinh hội chiếu để cứu giải, hợp nghề kỹ thuật, nghiên cứu kín đáo hơn là công chúng.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Một trong hai sao đắc địa hoặc được Hóa Lộc/Khoa, cát tinh hội chiếu mạnh: phản bối được giải một phần; mệnh có chính tinh mạnh khác (Tử Phủ) hội chiếu thì giảm hung rõ.",
+      "nguon": "《太微賦》: '日月最嫌反背'; 《骨髓賦》: '日月最嫌反背乃為失輝'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "trang_thai_sao('Thái Dương', chi('Thái Dương'))=='ham' and trang_thai_sao('Thái Âm', chi('Thái Âm'))=='ham'"
+    },
+    {
+      "id": "TV022",
+      "nhom": "chinh_tinh",
+      "ten": "Vũ Tham đồng cung",
+      "phat_bieu": "Vũ Khúc và Tham Lang đồng cung (Sửu Mùi, hoặc đối chiếu Thìn Tuất): tài tinh gặp đào hoa đa tài, chủ phát tài nhờ giao tế, kinh doanh; cổ thư: 'Tham Vũ đồng hành, uy trấn biên di' khi đắc địa hội cát; tại Sửu Mùi là 'Tham Vũ mộ trung cư, tam thập tài phát phúc' — phát muộn sau 30.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Vũ Khúc",
+          "Tham Lang"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Khả năng phát tài nhờ kinh doanh, giao tế; phát đạt muộn mà bền khi tại mộ địa (Sửu Mùi Thìn Tuất) hội cát.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Vũ Tham hãm địa gặp sát tinh, Hóa Kỵ: tài tụ tán, đào hoa thị phi; thiếu Hóa Lộc/Quyền thì khó phát lớn.",
+      "nguon": "《骨髓賦》: '貪武同行威鎮邊夷'; '貪武墓中居三十才發福'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Vũ Khúc','Tham Lang']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV023",
+      "nhom": "phu_tinh",
+      "ten": "Tả Phù Hữu Bật hội chiếu Mệnh",
+      "phat_bieu": "Tả Phù (左輔) và Hữu Bật (右弼) hội chiếu tam phương tứ chính của Mệnh: trợ lực và quý nhân phò tá, tăng sức cho chính tinh, đặc biệt Tử Vi, Thiên Phủ; cổ thư: 'Tử Vi Thiên Phủ toàn y phụ bật chi công'.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Tả Phù",
+          "Hữu Bật"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Có quý nhân và trợ lực, chính tinh Mệnh phát huy tối đa; hợp làm việc nhóm, được đề bạt.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Chỉ một trong hai sao hội chiếu mà sao còn lại gặp sát tinh: trợ lực yếu; Tả Hữu gặp Không Kiếp thì trợ lực hư hao.",
+      "nguon": "《太微賦》: '紫微天府全依輔弼之功'; 《定貴局》: '輔弼拱主'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Tả Phù','Hữu Bật']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV024",
+      "nhom": "phu_tinh",
+      "ten": "Tả Hữu giáp Mệnh",
+      "phat_bieu": "Tả Phù và Hữu Bật nằm ở hai cung kề hai bên cung Mệnh (giáp Mệnh): thế 'phụ bật giáp đế' cổ thư gọi là thượng phẩm khi Mệnh có Tử Vi; trợ lực trực tiếp và bền.",
+      "dieu_kien": {
+        "loai": "sao_giap_cung",
+        "sao": [
+          "Tả Phù",
+          "Hữu Bật"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Quý nhân phò tá sát sao, địa vị vững; với Tử Vi thủ Mệnh là cách 'phụ bật giáp đế' thượng phẩm.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Hai cung kề đồng thời có sát tinh (Kình Đà Hỏa Linh) giáp: trợ lực bị sát khí lấn, giảm cát; Mệnh vô chính diệu mà chỉ có Tả Hữu giáp thì vẫn cần đối cung có sao mạnh.",
+      "nguon": "《太微賦》: '輔弼夾帝為上品'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Tả Phù') in cung_ke(chi_cua_cung('Mệnh')) and chi('Hữu Bật') in cung_ke(chi_cua_cung('Mệnh'))"
+    },
+    {
+      "id": "TV025",
+      "nhom": "phu_tinh",
+      "ten": "Văn Xương Văn Khúc hội chiếu Mệnh",
+      "phat_bieu": "Văn Xương (文昌) và Văn Khúc (文曲) hội chiếu Mệnh: văn học, khoa cử, tài nghệ, danh tiếng học thuật; cổ thư: 'Lộc văn củng mệnh, quý nhi thả hiền' khi kèm Hóa Lộc; Xương Khúc giáp Mệnh là cách 'Xương Khúc giáp trì' quý hiển.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Văn Xương",
+          "Văn Khúc"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Học vấn và tài nghệ tốt, danh tiếng văn học; hợp giáo dục, văn chương, nghệ thuật, thi cử.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Xương Khúc hóa Kỵ (can Tân Xương Kỵ, can Kỷ Khúc Kỵ): trắc trở văn thư, thi cử, thị phi giấy tờ; gặp sát tinh thì văn tài bị phá.",
+      "nguon": "《太微賦》: '祿文拱命，貴而且賢'; 《骨髓賦》: '昌曲夾墀男命貴而且顯'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Văn Xương','Văn Khúc']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV026",
+      "nhom": "phu_tinh",
+      "ten": "Thiên Khôi Thiên Việt hội chiếu Mệnh",
+      "phat_bieu": "Thiên Khôi (天魁) và Thiên Việt (天鉞) hội chiếu Mệnh: quý nhân, cơ hội và đề bạt; cổ thư: 'Khôi Việt đồng hành, vị cư đài phụ'; một sao thủ Mệnh một sao hội chiếu là 'tọa quý hướng quý'.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Thiên Khôi",
+          "Thiên Việt"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Quý nhân trợ giúp, cơ hội thăng tiến, danh vị tốt; hợp vị trí cần đề bạt, thi cử.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Khôi Việt gặp Không Kiếp, sát tinh: quý nhân hư, cơ hội đến rồi mất; chỉ một sao hội chiếu thì lực yếu hơn.",
+      "nguon": "《太微賦》: '魁鉞同行，位居臺輔'; 《定貴局》: '坐貴向貴'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thiên Khôi','Thiên Việt']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV027",
+      "nhom": "phu_tinh",
+      "ten": "Lộc Tồn thủ Mệnh/Tài Bạch",
+      "phat_bieu": "Lộc Tồn (祿存) thủ cung Mệnh hoặc Tài Bạch: tài lộc bền, tích lũy, phúc thọ; cổ thư: 'Lộc Tồn thủ vu điền tài, đôi kim tích ngọc'; nhưng Lộc Tồn luôn bị Kình Dương Đà La kẹp hai bên nên vừa có lộc vừa có áp lực cạnh tranh.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung_bat_ky",
+        "sao": "Lộc Tồn",
+        "cung": [
+          "Mệnh",
+          "Tài Bạch"
+        ]
+      },
+      "ket_luan": "Tài lộc bền vững, khả năng tích lũy tốt, phúc thọ; hợp tích sản, bất động sản.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Lộc Tồn gặp Địa Không Địa Kiếp đồng cung/xung chiếu: 'Lộc phùng xung phá, cát xứ tàng hung' — lộc bị phá, hao tán; gặp Hóa Kỵ xung chiếu cũng giảm lộc.",
+      "nguon": "《太微賦》: '祿存守於田財，堆金積玉'; '祿逢沖破，吉處藏兇'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Lộc Tồn') in [chi_cua_cung(c) for c in ['Mệnh','Tài Bạch']]"
+    },
+    {
+      "id": "TV028",
+      "nhom": "phu_tinh",
+      "ten": "Thiên Mã hội Lộc (Lộc Mã giao trì)",
+      "phat_bieu": "Thiên Mã (天馬) gặp Lộc Tồn hoặc Hóa Lộc đồng cung/hội chiếu tam phương: 'Lộc Mã giao trì' — phát tài nhờ di chuyển, đi xa, kinh doanh lưu động; cổ thư: 'Lộc Mã tối hỷ giao trì'.",
+      "dieu_kien": {
+        "loai": "loc_ma"
+      },
+      "ket_luan": "Tài lộc đến từ di chuyển, xuất ngoại, kinh doanh xa; càng động càng phát.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Thiên Mã gặp Địa Không Địa Kiếp: 'Mã ngộ không vong, chung thân bôn tẩu' — chạy ngược xuôi mà không tụ tài; Mã gặp Hóa Kỵ xung chiếu cũng giảm phát.",
+      "nguon": "《太微賦》: '祿馬最喜交馳'; '馬遇空亡，終身奔走'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Thiên Mã') in cac_cung_hoi_chieu(chi('Lộc Tồn')) or hoa_tai_cung('Hóa Lộc', chi('Thiên Mã'))"
+    },
+    {
+      "id": "TV029",
+      "nhom": "phu_tinh",
+      "ten": "Kình Dương đắc địa",
+      "phat_bieu": "Kình Dương (擎羊) tại Thìn Tuất Sửu Mùi (tứ mộ, đắc địa): sát tinh đắc địa hóa thành uy quyền, quyết liệt có kiểm soát; gặp Thiên Mã là 'Mã đầu đới kiếm' chủ uy quyền quân sự; cổ thư định 'Dương nhận nhập miếu' là quý cách khi gặp cát tinh.",
+      "dieu_kien": {
+        "loai": "sao_tai_chi",
+        "sao": "Kình Dương",
+        "chi": [
+          "Thìn",
+          "Tuất",
+          "Sửu",
+          "Mùi"
+        ]
+      },
+      "ket_luan": "Uy quyền, quyết đoán, hợp quân sự, pháp luật, cạnh tranh; sát khí được chế hóa thành sức mạnh.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Kình Dương hãm địa (Tý Ngọ Mão Dậu) gặp thêm sát tinh: hình thương, tai nạn, thị phi pháp lý; tại Mệnh/Thân càng nặng.",
+      "nguon": "《太微賦》: '馬頭帶劍，鎮衛邊疆'; 《定貴局》: '羊刃入廟'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "CHI[chi('Kình Dương')] in ['Thìn','Tuất','Sửu','Mùi']"
+    },
+    {
+      "id": "TV030",
+      "nhom": "phu_tinh",
+      "ten": "Kình Dương hãm địa thủ Mệnh",
+      "phat_bieu": "Kình Dương hãm địa (Tý Ngọ Mão Dậu) thủ Mệnh hoặc Thân: hình thương, cạnh tranh gay gắt, dễ tai nạn, phẫu thuật, thị phi pháp lý; cổ thư: 'Kình Dương thân mệnh chi vị khước thụ cô đan'.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung_va_ham",
+        "sao": "Kình Dương",
+        "cung": [
+          "Mệnh"
+        ],
+        "chi_ham": [
+          "Tý",
+          "Ngọ",
+          "Mão",
+          "Dậu"
+        ]
+      },
+      "ket_luan": "Cần thận trọng về tai nạn, pháp lý; hợp nghề dùng sát khí có kiểm soát (quân sự, y khoa phẫu thuật) để hóa giải.",
+      "linh_vuc": "sức khỏe",
+      "dieu_kien_pha": "Kình Dương được cát tinh hội chiếu, chính tinh Mệnh đắc địa hóa Quyền: sát khí được chế, giảm hung, có thể thành uy quyền.",
+      "nguon": "《鬥數準繩》: '擎羊身命之位卻受孤單'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Kình Dương')==chi_cua_cung('Mệnh') and CHI[chi('Kình Dương')] in ['Tý','Ngọ','Mão','Dậu']"
+    },
+    {
+      "id": "TV031",
+      "nhom": "phu_tinh",
+      "ten": "Đà La thủ Mệnh/Tật Ách",
+      "phat_bieu": "Đà La (陀羅) thủ Mệnh hoặc Tật Ách: trì trệ, dây dưa, ám tật, thị phi kéo dài; đắc địa (Thìn Tuất Sửu Mùi) thì giảm hung, hóa thành bền bỉ; hãm địa gặp sát tinh thì bệnh mãn tính, trắc trở dai dẳng.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung_bat_ky",
+        "sao": "Đà La",
+        "cung": [
+          "Mệnh",
+          "Tật Ách"
+        ]
+      },
+      "ket_luan": "Sự việc hay dây dưa, chậm trễ; sức khỏe cần chú ý bệnh mãn tính; đắc địa thì bền bỉ thành công muộn.",
+      "linh_vuc": "sức khỏe",
+      "dieu_kien_pha": "Đà La đắc địa hội cát tinh, Hóa Khoa: trì trệ giảm, thành kiên nhẫn; gặp thêm Hóa Kỵ, sát tinh thì hung tăng.",
+      "nguon": "Toàn Thư, 《諸星問答論》 '問陀羅星所主若何'; 《鬥數準繩》: '羊陀守疾厄，眼目昏肓' (lời cổ thư về tật ách).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Đà La') in [chi_cua_cung(c) for c in ['Mệnh','Tật Ách']]"
+    },
+    {
+      "id": "TV032",
+      "nhom": "phu_tinh",
+      "ten": "Hỏa Tinh Linh Tinh hội chiếu Mệnh",
+      "phat_bieu": "Hỏa Tinh (火星) và Linh Tinh (鈴星) hội chiếu Mệnh: bộc phát, nóng nảy, đột biến; gặp Tham Lang đắc địa thì thành cách phát bạo, gặp chính tinh hãm địa thì tai họa bất ngờ; cổ thư: 'Hỏa Linh chuyên tác họa' khi hội sát phá cách.",
+      "dieu_kien": {
+        "loai": "sao_hoi_chieu",
+        "sao": [
+          "Hỏa Tinh",
+          "Linh Tinh"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Tính cách nóng vội, đời nhiều đột biến; phát bạo nếu gặp Tham Lang đắc địa, tai họa nếu gặp sao hãm địa.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Hỏa Linh gặp cát tinh, chính tinh đắc địa hóa cát: đột biến hóa thành cơ hội; Hỏa Linh tại cung hãm địa của chính tinh đi cùng thì hung tăng.",
+      "nguon": "《骨髓賦》: '火星鈴星專作禍，劫空傷使禍重重'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Hỏa Tinh','Linh Tinh']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV033",
+      "nhom": "phu_tinh",
+      "ten": "Địa Không Địa Kiếp giáp Mệnh",
+      "phat_bieu": "Địa Không (地空) và Địa Kiếp (地劫) nằm hai cung kề cung Mệnh (giáp Mệnh) hoặc đồng cung Mệnh: hư hao, phá tài, trắc trở; cổ thư: 'Giáp không giáp kiếp chủ bần tiện'; nhưng gặp cát tinh chế hóa thì hợp tu hành, nghiên cứu huyền học, nghề sáng tạo phá cách.",
+      "dieu_kien": {
+        "loai": "sao_giap_hoac_thu",
+        "sao": [
+          "Địa Không",
+          "Địa Kiếp"
+        ],
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Tài lộc khó tụ, đời nhiều trắc trở hư hao; hợp nghề sáng tạo, huyền học, tu hành nếu có cát tinh chế hóa.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Mệnh có chính tinh đắc địa hóa Lộc/Quyền, cát tinh hội chiếu mạnh: Không Kiếp bị chế, giảm hao; Không Kiếp tại Mão Dậu (tứ chính) cổ thư còn gọi 'Mão Dậu nhị không' có thể phát về tư tưởng.",
+      "nguon": "《骨髓賦》: '夾空夾劫主貧賤'; '卯酉二空聰明發福' (《增補太微賦》).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Địa Không') in cung_ke_hoac_ban(chi_cua_cung('Mệnh')) and chi('Địa Kiếp') in cung_ke_hoac_ban(chi_cua_cung('Mệnh'))"
+    },
+    {
+      "id": "TV034",
+      "nhom": "phu_tinh",
+      "ten": "Địa Không Địa Kiếp thủ Tài Bạch",
+      "phat_bieu": "Địa Không, Địa Kiếp thủ cung Tài Bạch: tài đến rồi hao, khó tích lũy, dễ phá tài bất ngờ; cổ thư: 'Tài cư không vong' là điềm hao tài; hợp kiếm tiền bằng tư tưởng, nghề lưu động hơn là tích sản cố định.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung_bat_ky_2",
+        "sao": [
+          "Địa Không",
+          "Địa Kiếp"
+        ],
+        "cung": [
+          "Tài Bạch"
+        ]
+      },
+      "ket_luan": "Tài lộc tụ tán thất thường, cần quản lý rủi ro; hợp nghề sáng tạo, tư vấn, lưu động.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Tài Bạch có Vũ Khúc, Thiên Phủ đắc địa hóa Lộc hội chiếu: hao giảm, vẫn tích lũy được; gặp Hóa Lộc tại Tài Bạch thì cứu giải một phần.",
+      "nguon": "《形性賦》: '財源卻怕逢空亡'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "any(chi(s)==chi_cua_cung('Tài Bạch') for s in ['Địa Không','Địa Kiếp'])"
+    },
+    {
+      "id": "TV035",
+      "nhom": "phu_tinh",
+      "ten": "Xương Khúc hóa Kỵ",
+      "phat_bieu": "Văn Xương hóa Kỵ (can Tân) hoặc Văn Khúc hóa Kỵ (can Kỷ): trắc trở văn thư, thi cử, giấy tờ, thị phi chữ nghĩa; cổ thư: 'Văn Xương Văn Khúc hội Liêm Trinh, táng mệnh thiên niên' là lời nặng khi kèm sát tinh, cần hiểu theo mức hội chiếu.",
+      "dieu_kien": {
+        "loai": "hoa_tai_sao",
+        "sao": [
+          "Văn Xương",
+          "Văn Khúc"
+        ],
+        "hoa": "Hóa Kỵ"
+      },
+      "ket_luan": "Cần cẩn thận giấy tờ, thi cử, hợp đồng; danh tiếng học thuật dễ bị thị phi.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Xương Khúc hóa Kỵ mà đắc địa, có Hóa Khoa hội chiếu: trắc trở giảm, thành cẩn trọng văn thư; gặp cát tinh thì cứu giải.",
+      "nguon": "《骨髓賦》: '文昌文曲會廉貞喪命天年'; bảng Tứ Hóa Toàn Thư 〈安祿權科忌四星變化訣〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "tu_hoa.get('Văn Xương')=='Hóa Kỵ' or tu_hoa.get('Văn Khúc')=='Hóa Kỵ'"
+    },
+    {
+      "id": "TV036",
+      "nhom": "phu_tinh",
+      "ten": "Lộc Tồn bị Kình Đà giáp",
+      "phat_bieu": "Lộc Tồn luôn có Kình Dương ở cung sau và Đà La ở cung trước (giáp Lộc Tồn): có lộc nhưng áp lực cạnh tranh, thị phi hai bên; đây là cấu trúc cố định của vòng Lộc Tồn, luận cát hung phải xem Lộc Tồn tại cung nào và có bị Không Kiếp xung phá hay không.",
+      "dieu_kien": {
+        "loai": "loc_ton_giap"
+      },
+      "ket_luan": "Có tài lộc nhưng kèm áp lực; vị trí Lộc Tồn đắc địa (Mệnh, Tài, Điền) và không bị xung phá thì lộc bền.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Lộc Tồn gặp Không Kiếp, Hóa Kỵ xung chiếu: lộc bị phá, 'cát xứ tàng hung'; Lộc Tồn tại cung yếu (Nô Bộc) thì lộc khó hưởng trọn.",
+      "nguon": "《太微賦》: '祿逢沖破，吉處藏兇'; cấu trúc an sao Lộc Tồn/Kình Đà theo Toàn Thư quyển hai.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Kình Dương')==(chi('Lộc Tồn')+1)%12 and chi('Đà La')==(chi('Lộc Tồn')-1)%12"
+    },
+    {
+      "id": "TV037",
+      "nhom": "phu_tinh",
+      "ten": "Thiên Mã thủ Mệnh/Thiên Di",
+      "phat_bieu": "Thiên Mã thủ Mệnh hoặc Thiên Di: đời nhiều di chuyển, đi xa, thay đổi chỗ ở, nghề nghiệp lưu động; cổ thư: 'Thiên Lương ngộ mã' chê phiêu bạt, nhưng Mã gặp Lộc thì phát tài nhờ di chuyển.",
+      "dieu_kien": {
+        "loai": "sao_thu_cung_bat_ky",
+        "sao": "Thiên Mã",
+        "cung": [
+          "Mệnh",
+          "Thiên Di"
+        ]
+      },
+      "ket_luan": "Hợp nghề di chuyển, xuất ngoại, kinh doanh xa; càng động càng có cơ hội khi Mã hội Lộc.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Mã gặp Không Kiếp: bôn ba không tụ tài; Mã gặp sát tinh tại Thiên Di: tai nạn di chuyển, cần thận trọng.",
+      "nguon": "《太微賦》: '馬遇空亡，終身奔走'; 《骨髓賦》: '天梁遇馬女命賤而且淫' (lời cổ thư theo bối cảnh xưa, nay hiểu là phiêu bạt bất định).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Thiên Mã') in [chi_cua_cung(c) for c in ['Mệnh','Thiên Di']]"
+    },
+    {
+      "id": "TV038",
+      "nhom": "phu_tinh",
+      "ten": "Sát tinh đắc địa chế hóa",
+      "phat_bieu": "Nguyên tắc chế hóa: sát tinh (Kình Đà Hỏa Linh) đắc địa và gặp cát tinh, chính tinh đắc địa thì hung hóa thành uy quyền, quyết đoán; cổ thư: 'Chư hung tại khẩn yếu chi hương tối nghi chế' — hung tinh ở chỗ quan trọng nhất cần được chế hóa.",
+      "dieu_kien": {
+        "loai": "nguyen_tac"
+      },
+      "ket_luan": "Sát tinh được chế hóa thì thành sức mạnh cạnh tranh, uy quyền; không được chế thì thành hình thương, tai họa.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Sát tinh hãm địa, hội thêm Hóa Kỵ, Không Kiếp: không chế hóa được, hung tăng; chính tinh đi cùng hãm địa thì sát khí lấn át.",
+      "nguon": "《鬥數準繩》: '諸兇在緊要之鄉最宜製'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Nguyên tắc định tính: đánh giá miếu hãm của sát tinh + cát tinh hội chiếu; không tự động hóa hoàn toàn"
+    },
+    {
+      "id": "TV039",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Lộc chủ phúc tài",
+      "phat_bieu": "Hóa Lộc (化祿): chủ phúc khí, tài lộc, duyên phận, sự thuận lợi; sao hóa Lộc tại cung nào thì cung đó được tăng phúc tài; cổ thư xếp Hóa Lộc là cát hóa mạnh nhất về tài phúc, nhưng gặp Không Kiếp xung phá thì 'lộc phùng xung phá' giảm cát.",
+      "dieu_kien": {
+        "loai": "hoa_y_nghia",
+        "hoa": "Hóa Lộc"
+      },
+      "ket_luan": "Cung có Hóa Lộc được tăng tài phúc, thuận lợi, nhân duyên; sao hóa Lộc phát huy mặt cát của sao đó.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Hóa Lộc gặp Địa Không Địa Kiếp đồng cung/xung chiếu, hoặc sao hóa Lộc hãm địa: lộc hư hao, 'cát xứ tàng hung'.",
+      "nguon": "Toàn Thư, 《諸星問答論》 '問化祿星所主若何'; 《太微賦》: '祿逢沖破，吉處藏兇'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Ý nghĩa định tính của hóa; vị trí hóa kiểm được qua tu_hoa_theo_can"
+    },
+    {
+      "id": "TV040",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Quyền chủ quyền lực",
+      "phat_bieu": "Hóa Quyền (化權): chủ quyền lực, chủ động, quyết đoán, địa vị; sao hóa Quyền tại cung nào thì cung đó tăng sức chủ động và uy quyền; gặp cát tinh thì quyền quý, gặp sát tinh thì tranh quyền, áp lực.",
+      "dieu_kien": {
+        "loai": "hoa_y_nghia",
+        "hoa": "Hóa Quyền"
+      },
+      "ket_luan": "Tăng quyền chủ động và địa vị ở cung có Hóa Quyền; hợp vị trí lãnh đạo, quản lý.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Hóa Quyền gặp sát tinh, Hóa Kỵ xung chiếu: tranh quyền, áp lực, dễ xung đột; sao hóa Quyền hãm địa thì quyền hư.",
+      "nguon": "Toàn Thư, 《諸星問答論》 '問化權星所主若何'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Ý nghĩa định tính của hóa"
+    },
+    {
+      "id": "TV041",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Khoa chủ danh tiếng",
+      "phat_bieu": "Hóa Khoa (化科): chủ danh tiếng, học vấn, văn thư, sự thanh nhã và khả năng giải nạn nhẹ; sao hóa Khoa tại cung nào thì cung đó tăng danh tiếng và sự công nhận; cổ thư: 'Khoa minh lộc ám, vị liệt tam đài' khi Khoa Lộc cùng hội.",
+      "dieu_kien": {
+        "loai": "hoa_y_nghia",
+        "hoa": "Hóa Khoa"
+      },
+      "ket_luan": "Danh tiếng, học vấn, văn thư thuận lợi ở cung có Hóa Khoa; có tác dụng giảm nhẹ hung của sát tinh đi cùng.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Hóa Khoa gặp sát tinh nặng, sao hóa Khoa hãm địa: danh tiếng trắc trở, 'Khoa tinh cư ư hãm địa, đăng hỏa tân cần' — học hành vất vả.",
+      "nguon": "《骨髓賦》: '科明祿暗位列三臺'; 《鬥數發微論》: '科星居於陷地，燈火辛勤'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Ý nghĩa định tính của hóa"
+    },
+    {
+      "id": "TV042",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Kỵ chủ chấp trước trắc trở",
+      "phat_bieu": "Hóa Kỵ (化忌): chủ chấp trước, trắc trở, thị phi, hao tổn ở cung sao hóa Kỵ tọa thủ; là nơi đương số quan tâm nhất nhưng cũng dễ vướng mắc nhất; cổ thư: 'Kỵ ám đồng cư thân mệnh tật ách, trầm khốn ô doanh' khi Kỵ tại Mệnh/Tật Ách kèm sao ám.",
+      "dieu_kien": {
+        "loai": "hoa_y_nghia",
+        "hoa": "Hóa Kỵ"
+      },
+      "ket_luan": "Cung có Hóa Kỵ là trọng điểm trắc trở và chấp trước; cần xem sao hóa Kỵ miếu hãm và cát tinh cứu giải.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Sao hóa Kỵ đắc địa (miếu vượng) và có Hóa Khoa/Lộc hội chiếu: Kỵ giảm hung, thành chuyên tâm, bền bỉ; Nhật Nguyệt hóa Kỵ đắc địa cổ thư còn luận là cát theo điều kiện riêng.",
+      "nguon": "《太微賦》: '忌暗同居身命疾厄，沈困尪贏'; Toàn Thư 《諸星問答論》 '問化忌星所主若何'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Ý nghĩa định tính của hóa; vị trí kiểm được qua tu_hoa_theo_can"
+    },
+    {
+      "id": "TV043",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Lộc nhập Mệnh/Tài/Quan",
+      "phat_bieu": "Hóa Lộc nhập cung Mệnh, Tài Bạch hoặc Quan Lộc (tam phương tài quan): tài phúc và sự nghiệp thuận lợi, cổ thư: 'Xuất thế vinh hoa, Quyền Lộc thủ tài quan chi vị'; song Lộc (Lộc Tồn + Hóa Lộc cùng hội) càng mạnh.",
+      "dieu_kien": {
+        "loai": "hoa_tai_cung",
+        "hoa": "Hóa Lộc",
+        "cung": [
+          "Mệnh",
+          "Tài Bạch",
+          "Quan Lộc"
+        ]
+      },
+      "ket_luan": "Tài phúc, sự nghiệp thuận lợi, dễ phát đạt; song Lộc hội chiếu là cách phú quý.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Hóa Lộc tại tam phương tài quan nhưng gặp Không Kiếp xung phá, Hóa Kỵ xung chiếu: lộc bị phá, phát rồi hao.",
+      "nguon": "《骨髓賦》: '出世榮華權祿守財官之位'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Lộc')) in [chi_cua_cung(c) for c in ['Mệnh','Tài Bạch','Quan Lộc']]"
+    },
+    {
+      "id": "TV044",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Quyền nhập Mệnh/Quan Lộc",
+      "phat_bieu": "Hóa Quyền nhập Mệnh hoặc Quan Lộc: quyền chủ động và địa vị trong sự nghiệp, hợp lãnh đạo, quản lý; Quyền Lộc cùng hội tam phương là cách 'Quyền Lộc sinh phùng' quý hiển khi đắc địa.",
+      "dieu_kien": {
+        "loai": "hoa_tai_cung",
+        "hoa": "Hóa Quyền",
+        "cung": [
+          "Mệnh",
+          "Quan Lộc"
+        ]
+      },
+      "ket_luan": "Địa vị và quyền chủ động trong sự nghiệp mạnh; hợp vị trí quản lý, lãnh đạo.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Hóa Quyền gặp sát tinh, Hóa Kỵ xung chiếu: tranh quyền, áp lực; sao hóa Quyền hãm địa thì quyền không thực.",
+      "nguon": "《定貴局》: '權祿生逢'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Quyền')) in [chi_cua_cung(c) for c in ['Mệnh','Quan Lộc']]"
+    },
+    {
+      "id": "TV045",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Khoa nhập Mệnh/Quan Lộc",
+      "phat_bieu": "Hóa Khoa nhập Mệnh hoặc Quan Lộc: danh tiếng, học vấn, văn thư thuận lợi, hợp thi cử, nghề văn hóa giáo dục; Khoa Quyền Lộc cùng củng tam phương là cách 'Khoa Quyền Lộc củng, danh dự chiêu chương'.",
+      "dieu_kien": {
+        "loai": "hoa_tai_cung",
+        "hoa": "Hóa Khoa",
+        "cung": [
+          "Mệnh",
+          "Quan Lộc"
+        ]
+      },
+      "ket_luan": "Danh tiếng và học vấn tốt, thi cử thuận lợi; hợp nghề văn hóa, giáo dục, hành chính.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Hóa Khoa gặp sát tinh nặng, sao hóa Khoa hãm địa: danh tiếng trắc trở, học hành vất vả.",
+      "nguon": "《骨髓賦》: '科權祿拱名譽昭彰'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Khoa')) in [chi_cua_cung(c) for c in ['Mệnh','Quan Lộc']]"
+    },
+    {
+      "id": "TV046",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Kỵ nhập Mệnh",
+      "phat_bieu": "Hóa Kỵ nhập cung Mệnh: đương số chấp trước, hay lo nghĩ, đời nhiều trắc trở ở phương diện sao hóa Kỵ chủ; cần xem sao hóa Kỵ là sao nào, miếu hãm ra sao và có cát tinh cứu giải hay không; Kỵ nhập Mệnh không tự động là hung tuyệt đối.",
+      "dieu_kien": {
+        "loai": "hoa_tai_cung",
+        "hoa": "Hóa Kỵ",
+        "cung": [
+          "Mệnh"
+        ]
+      },
+      "ket_luan": "Trọng điểm trắc trở nằm ở bản thân, tính cách và hướng đi cuộc đời; chuyên tâm bền bỉ nếu sao hóa Kỵ đắc địa có cát cứu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Sao hóa Kỵ đắc địa, có Hóa Khoa/Lộc hội chiếu: Kỵ giảm hung rõ; sao hóa Kỵ hãm địa gặp thêm sát tinh: hung tăng, cần thận trọng.",
+      "nguon": "《太微賦》: '忌暗同居身命疾厄，沈困尪贏'; diễn giải theo 《諸星問答論》 về Hóa Kỵ.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Kỵ')) == chi_cua_cung('Mệnh')"
+    },
+    {
+      "id": "TV047",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Kỵ xung chiếu Mệnh",
+      "phat_bieu": "Sao hóa Kỵ nằm ở cung đối diện (Thiên Di) xung chiếu cung Mệnh: trắc trở đến từ bên ngoài, đối tác, môi trường; cổ thư luận Hóa Kỵ xung chiếu nặng hơn Hóa Kỵ hội chiếu tam hợp vì xung là trực tiếp đối đầu.",
+      "dieu_kien": {
+        "loai": "hoa_xung_chieu",
+        "hoa": "Hóa Kỵ",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Trắc trở từ bên ngoài, đối tác, thị phi đối đầu; cần cát tinh tại Mệnh để chống đỡ.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Mệnh có chính tinh đắc địa, Hóa Lộc/Khoa hội chiếu: xung Kỵ được chế; sao hóa Kỵ đắc địa thì lực xung giảm.",
+      "nguon": "Nguyên tắc xung chiếu trong 《鬥數發微論》: '對照兮詳兇詳吉'; diễn giải kiến thức chung về Hóa Kỵ xung chiếu.",
+      "do_tin_cay_nguon": "dien_giai",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Kỵ')) == (chi_cua_cung('Mệnh')+6)%12"
+    },
+    {
+      "id": "TV048",
+      "nhom": "tu_hoa",
+      "ten": "Hóa Kỵ nhập Tật Ách",
+      "phat_bieu": "Hóa Kỵ nhập cung Tật Ách: sức khỏe là trọng điểm cần chú ý, bệnh tật liên quan sao hóa Kỵ (ví dụ Cự Môn Kỵ: họng, miệng; Thiên Cơ Kỵ: thần kinh, gan); cổ thư: 'Tật Ách phùng Kỵ định hữu ô doanh'.",
+      "dieu_kien": {
+        "loai": "hoa_tai_cung",
+        "hoa": "Hóa Kỵ",
+        "cung": [
+          "Tật Ách"
+        ]
+      },
+      "ket_luan": "Sức khỏe cần chú ý, nên khám định kỳ; bệnh thường liên quan tính chất sao hóa Kỵ.",
+      "linh_vuc": "sức khỏe",
+      "dieu_kien_pha": "Tật Ách có Thiên Lương, Hóa Khoa hội chiếu: bệnh được giải nhẹ; sao hóa Kỵ đắc địa thì bệnh nhẹ, dễ chữa.",
+      "nguon": "《鬥數準繩》: '疾厄逢忌定有尪贏'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Kỵ')) == chi_cua_cung('Tật Ách')"
+    },
+    {
+      "id": "TV049",
+      "nhom": "tu_hoa",
+      "ten": "Song Lộc hội chiếu",
+      "phat_bieu": "Lộc Tồn và Hóa Lộc cùng hội chiếu tam phương tứ chính của Mệnh (song Lộc): tài phúc dồi dào, cổ thư xếp vào phú cách; 'Minh Lộc Ám Lộc' khi một Lộc thủ Mệnh một Lộc ở cung ám hợp cũng là quý cách.",
+      "dieu_kien": {
+        "loai": "song_loc"
+      },
+      "ket_luan": "Tài phúc mạnh, dễ phú quý; hợp tích sản và kinh doanh.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Song Lộc gặp Không Kiếp xung phá: 'Lưỡng trùng hoa cái' — lộc bị không kiếp phá, phú hư; cần cát tinh cứu.",
+      "nguon": "《定貴局》: '明祿暗祿'; 《定貧賤局》: '兩重華蓋' (Lộc Tồn Hóa Lộc tọa mệnh ngộ Không Kiếp).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Lộc Tồn') in cac_cung_hoi_chieu(chi_cua_cung('Mệnh')) and chi(sao_hoa('Hóa Lộc')) in cac_cung_hoi_chieu(chi_cua_cung('Mệnh'))"
+    },
+    {
+      "id": "TV050",
+      "nhom": "tu_hoa",
+      "ten": "Lộc Kỵ đồng cung",
+      "phat_bieu": "Hóa Lộc và Hóa Kỵ đồng cung (hai sao khác nhau cùng một cung, một hóa Lộc một hóa Kỵ): cát hung lẫn lộn, được rồi mất, tài phúc kèm trắc trở; luận phải xem sao nào mạnh hơn theo miếu hãm.",
+      "dieu_kien": {
+        "loai": "loc_ky_dong_cung"
+      },
+      "ket_luan": "Sự việc ở cung đó cát hung lẫn lộn, thành bại xen kẽ; sao đắc địa hơn sẽ chiếm ưu thế.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Sao hóa Lộc đắc địa, sao hóa Kỵ hãm địa: cát thắng; ngược lại hung thắng; có Hóa Khoa hội chiếu thì hòa giải.",
+      "nguon": "Diễn giải kiến thức chung từ nguyên tắc cát hung đồng cung trong 《鬥數準繩》: '諸星吉，逢兇也吉。諸星兇，逢吉也兇' (《太微賦》).",
+      "do_tin_cay_nguon": "dien_giai",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi(sao_hoa('Hóa Lộc')) == chi(sao_hoa('Hóa Kỵ'))"
+    },
+    {
+      "id": "TV051",
+      "nhom": "tu_hoa",
+      "ten": "Khoa Quyền Lộc củng tam phương",
+      "phat_bieu": "Hóa Khoa, Hóa Quyền, Hóa Lộc cùng hội chiếu tam phương tứ chính của Mệnh: cách 'Khoa Quyền Lộc củng' — danh, quyền, tài đều có, cổ thư: 'Khoa Quyền Lộc củng, định vi ban quế chi cao nhân'.",
+      "dieu_kien": {
+        "loai": "khoa_quyen_loc"
+      },
+      "ket_luan": "Danh quyền tài song toàn, quý hiển; là một trong các quý cách mạnh nhất của Tứ Hóa.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Ba hóa hội chiếu nhưng sao hóa đều hãm địa hoặc gặp sát tinh, Hóa Kỵ xung phá: cách giảm mạnh; thiếu một hóa thì chỉ là bán cách.",
+      "nguon": "《骨髓賦》: '科權祿拱名譽昭彰'; 《增補太微賦》: '科權祿拱，定為扳桂之高人'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "all(chi(sao_hoa(h)) in cac_cung_hoi_chieu(chi_cua_cung('Mệnh')) for h in ['Hóa Khoa','Hóa Quyền','Hóa Lộc'])"
+    },
+    {
+      "id": "TV052",
+      "nhom": "tu_hoa",
+      "ten": "Nhật Nguyệt hóa Kỵ đắc địa giảm hung",
+      "phat_bieu": "Thái Dương hóa Kỵ (can Giáp) đắc địa ban ngày hoặc Thái Âm hóa Kỵ (can Ất) đắc địa ban đêm: cổ thư luận Nhật Nguyệt hóa Kỵ khi đắc địa (miếu vượng) thì giảm hung, thậm chí thành chuyên tâm, danh tiếng nhờ nỗ lực; hãm địa hóa Kỵ mới thật sự hung.",
+      "dieu_kien": {
+        "loai": "nhat_nguyet_hoa_ky"
+      },
+      "ket_luan": "Nhật Nguyệt hóa Kỵ đắc địa: trắc trở giảm, thành nỗ lực chuyên tâm; hãm địa hóa Kỵ: tổn danh tài, cần cát cứu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Nhật Nguyệt hóa Kỵ hãm địa gặp thêm sát tinh: hung tăng; đắc địa mà gặp Hóa Khoa hội chiếu thì càng giảm hung.",
+      "nguon": "Diễn giải kiến thức chung; nền cổ thư: 《太微賦》 luận Nhật Nguyệt miếu hãm và 《諸星問答論》 về Hóa Kỵ.",
+      "do_tin_cay_nguon": "dien_giai",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "(tu_hoa.get('Thái Dương')=='Hóa Kỵ' and trang_thai_sao('Thái Dương',chi('Thái Dương')) in ('mieu','vuong')) or (tu_hoa.get('Thái Âm')=='Hóa Kỵ' and trang_thai_sao('Thái Âm',chi('Thái Âm')) in ('mieu','vuong'))"
+    },
+    {
+      "id": "TV053",
+      "nhom": "tam_phuong",
+      "ten": "Định nghĩa tam phương tứ chính",
+      "phat_bieu": "Tam phương tứ chính (三方四正) của một cung gồm: bản cung, hai cung tam hợp (cách 4 cung, tức chi+4 và chi+8) và cung đối (xung chiếu, chi+6); luận một cung phải xem cả bốn cung này, cổ thư: 'Phân đối cung chi thể dụng, định tam hợp chi nguyên lưu'.",
+      "dieu_kien": {
+        "loai": "dinh_nghia"
+      },
+      "ket_luan": "Mọi luận đoán về một cung đều phải xét sao ở bản cung, hai cung tam hợp và cung đối.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Chỉ xem bản cung mà bỏ qua tam phương tứ chính: kết luận thiếu căn cứ, dễ sai; đây là lỗi phương pháp, không phải phá cách của lá số.",
+      "nguon": "《骨髓賦》: '分對宮之體用，定三合之源流'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "tam_phuong_tu_chinh(chi_cung)  # {ban_cung, tam_hop[2], doi_cung}"
+    },
+    {
+      "id": "TV054",
+      "nhom": "tam_phuong",
+      "ten": "Tam hợp hội chiếu cát tinh",
+      "phat_bieu": "Cát tinh (Tả Hữu, Xương Khúc, Khôi Việt, Lộc Tồn, Hóa Lộc/Khoa/Quyền) ở hai cung tam hợp hội chiếu về cung đang xét: tăng cát cho cung đó, cổ thư: 'Tứ chính cát tinh định vi quý'.",
+      "dieu_kien": {
+        "loai": "tam_hop_cat",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Cung được tam hợp cát tinh hội chiếu thì cát tăng, chính tinh phát huy tốt.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Tam hợp cát tinh nhưng bản cung có sát tinh, Hóa Kỵ nặng: cát bị giảm; cát tinh hãm địa (Xương Khúc hóa Kỵ) thì lực yếu.",
+      "nguon": "《鬥數發微論》: '四正吉星定為貴'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "any(s in sao_tam_hop(la_so,'Mệnh') for s in CAT_TINH)"
+    },
+    {
+      "id": "TV055",
+      "nhom": "tam_phuong",
+      "ten": "Tam hợp hội chiếu sát tinh",
+      "phat_bieu": "Sát tinh (Kình Đà Hỏa Linh, Không Kiếp, Hóa Kỵ) ở hai cung tam hợp hội chiếu về cung đang xét: tăng hung cho cung đó, cổ thư: 'Tam phương sát củng thiểu vi kỳ' — tam phương bị sát tinh củng thì ít thành cách quý.",
+      "dieu_kien": {
+        "loai": "tam_hop_sat",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Cung bị tam hợp sát tinh hội chiếu thì trắc trở tăng; cần cát tinh bản cung/đối cung chế hóa.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Sát tinh đắc địa và có cát tinh chế hóa: hung giảm, có thể thành uy quyền; bản cung có chính tinh đắc địa hóa cát mạnh thì chống đỡ được.",
+      "nguon": "《鬥數發微論》: '三方殺拱少為奇'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "any(s in sao_tam_hop(la_so,'Mệnh') for s in SAT_TINH)"
+    },
+    {
+      "id": "TV056",
+      "nhom": "tam_phuong",
+      "ten": "Cung đối xung chiếu là thể dụng",
+      "phat_bieu": "Cung đối (xung chiếu) là 'thể dụng' của bản cung: sao ở cung đối chiếu thẳng vào bản cung, lực xung chiếu mạnh và trực tiếp; ví dụ Mệnh đối Thiên Di: sao Thiên Di ảnh hưởng trực tiếp tới Mệnh, luận Mệnh không thể bỏ Thiên Di.",
+      "dieu_kien": {
+        "loai": "doi_cung"
+      },
+      "ket_luan": "Sao cung đối ảnh hưởng trực tiếp, mạnh hơn hội chiếu tam hợp về tính đối đầu; cát thì trợ, hung thì xung phá.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Cung đối vô sao (không chính tinh, không phụ tinh quan trọng): lực xung chiếu yếu, bản cung tự chủ hơn.",
+      "nguon": "《骨髓賦》: '分對宮之體用，定三合之源流'; 《鬥數發微論》: '對照兮詳兇詳吉'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "doi = (chi_cung + 6) % 12"
+    },
+    {
+      "id": "TV057",
+      "nhom": "tam_phuong",
+      "ten": "Mệnh vô chính diệu mượn đối cung",
+      "phat_bieu": "Cung Mệnh không có chính tinh (Mệnh vô chính diệu): phải mượn chính tinh cung đối (Thiên Di) để luận, đồng thời xem tam hợp; cổ thư: 'Mệnh vô chính diệu, yểu chiết cô bần' là lời nặng khi đối cung cũng yếu và gặp sát tinh; đối cung có sao mạnh cát thì vẫn thành cách (ví dụ Phủ Tướng triều viên).",
+      "dieu_kien": {
+        "loai": "menh_vo_chinh_dieu"
+      },
+      "ket_luan": "Luận Mệnh bằng chính tinh đối cung + tam hợp; thành bại tùy sao đối cung và cát sát hội chiếu.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Đối cung cũng vô chính diệu hoặc có sao hãm địa gặp sát tinh: cách yếu thật sự; đối cung có Tử Phủ, Nhật Nguyệt đắc địa thì phá được lời hung cổ thư.",
+      "nguon": "《骨髓賦》: '命無正曜，夭折孤貧'; 《定貴局》: '府相朝垣' (Mệnh vô chủ tinh, Phủ cư Quan Lộc, Tướng cư Tài Bạch).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "not any(s in CHINH_TINH_14 for s in sao_tai_cung(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV058",
+      "nhom": "tam_phuong",
+      "ten": "Giáp cung (hai cung kề)",
+      "phat_bieu": "Hai cung kề hai bên một cung gọi là giáp cung: sao ở giáp cung kẹp cung giữa, tạo thế 'giáp' như Tả Hữu giáp Mệnh (cát), Kình Đà giáp Lộc Tồn (cấu trúc cố định), Không Kiếp giáp Mệnh (hung); cổ thư: 'Giáp quý giáp lộc thiếu nhân tri, giáp không giáp kiếp chủ bần tiện'.",
+      "dieu_kien": {
+        "loai": "giap_cung"
+      },
+      "ket_luan": "Giáp cát tinh thì cung giữa được trợ; giáp sát tinh/Không Kiếp thì cung giữa bị kẹp hung.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Chỉ một bên giáp, bên kia trống: lực giáp yếu; cung giữa có chính tinh đắc địa mạnh thì chống được giáp hung.",
+      "nguon": "《骨髓賦》: '夾貴夾祿少人知，夾權夾科世所宜'; '夾空夾劫主貧賤，夾羊夾陀為乞丐'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "ke = [(chi_cung-1)%12, (chi_cung+1)%12]"
+    },
+    {
+      "id": "TV059",
+      "nhom": "tam_phuong",
+      "ten": "Tam hợp cục ngũ hành",
+      "phat_bieu": "Ba cung tam hợp thuộc cùng một cục ngũ hành (Dần Ngọ Tuất Hỏa cục, Thân Tý Thìn Thủy cục, Tỵ Dậu Sửu Kim cục, Hợi Mão Mùi Mộc cục): sao tại tam hợp hợp cục với mệnh cục thì tương sinh tăng cát, khắc cục thì giảm; đây là lớp luận ngũ hành bổ sung cho hội chiếu sao.",
+      "dieu_kien": {
+        "loai": "tam_hop_cuc"
+      },
+      "ket_luan": "Tam hợp hợp cục sinh mệnh cục: cát tăng; khắc mệnh cục: cần cát tinh bù.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Luận ngũ hành cục mà bỏ qua sao hội chiếu thực tế: kết luận lệch; cổ thư đặt sao hội chiếu làm chính, ngũ hành làm phụ.",
+      "nguon": "《星垣論》 luận ngũ hành các cung; diễn giải kiến thức chung về tam hợp cục.",
+      "do_tin_cay_nguon": "dien_giai",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "tam_hop_cuc = {(2,6,10):'Hỏa',(8,0,4):'Thủy',(5,9,1):'Kim',(11,3,7):'Mộc'}"
+    },
+    {
+      "id": "TV060",
+      "nhom": "tam_phuong",
+      "ten": "Hội chiếu đủ bộ sao thành cách",
+      "phat_bieu": "Một cách cục thường cần đủ bộ sao hội chiếu trong tam phương tứ chính (ví dụ Cơ Nguyệt Đồng Lương đủ bốn sao, Khoa Quyền Lộc đủ ba hóa): thiếu một sao thì chỉ là bán cách, lực giảm rõ; cổ thư luận cách luôn kèm điều kiện 'tam phương tứ chính' hội đủ.",
+      "dieu_kien": {
+        "loai": "du_bo_sao"
+      },
+      "ket_luan": "Đủ bộ sao hội chiếu mới thành cách trọn vẹn; thiếu sao thì kết luận phải giảm mức.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Đủ bộ sao nhưng sao hãm địa, gặp sát tinh xung phá: cách thành mà bị phá, kết luận giảm; đây là phá cách chứ không phải thiếu cách.",
+      "nguon": "《定貴局》: '科權祿拱' định nghĩa '命三方四正見科權祿'; 《骨髓賦》 các cách đều kèm điều kiện hội chiếu.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Nguyên tắc phương pháp: kiểm tra đủ bộ sao trong cac_cung_hoi_chieu(chi_cua_cung('Mệnh'))"
+    },
+    {
+      "id": "TV061",
+      "nhom": "cach_cuc",
+      "ten": "Quân Thần Khánh Hội",
+      "phat_bieu": "Quân Thần Khánh Hội (君臣慶會): Tử Vi thủ Mệnh, Tả Phù Hữu Bật đồng cung hoặc hội chiếu, thêm Thiên Tướng, Vũ Khúc, Thái Âm hội chiếu thì càng quý; cổ thư: 'Quân thần khánh hội, tài thiện kinh bang' — vua tôi gặp gỡ, tài giỏi trị nước.",
+      "dieu_kien": {
+        "loai": "cach_quan_than"
+      },
+      "ket_luan": "Quý hiển, tài lãnh đạo và quản trị lớn, hợp vị trí đứng đầu tổ chức, chính trị, quản lý cấp cao.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Tử Vi hãm địa, thiếu Tả Hữu hội chiếu, gặp sát tinh Không Kiếp xung phá: cách không thành hoặc bị phá, chỉ còn danh hư.",
+      "nguon": "《太微賦》: '君臣慶會，材善經邦'; 《定貴局》: '君臣慶會' định nghĩa Tử Vi Tả Hữu đồng thủ Mệnh.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Tử Vi')==chi_cua_cung('Mệnh') and set(['Tả Phù','Hữu Bật']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV062",
+      "nhom": "cach_cuc",
+      "ten": "Tử Phủ Triều Viên",
+      "phat_bieu": "Tử Phủ Triều Viên (紫府朝垣): Tử Vi và Thiên Phủ ở cung miếu vượng hội chiếu cung Mệnh (Mệnh tại Dần Thân có Tử Phủ đối chiếu, hoặc Mệnh vô chính diệu mà Tử Phủ ở tam phương): cổ thư: 'Tử Phủ triều viên, thực lộc vạn chung'.",
+      "dieu_kien": {
+        "loai": "cach_tu_phu_trieu_vien"
+      },
+      "ket_luan": "Quý phú song toàn, địa vị và tài sản đều vững; hợp lãnh đạo, quản trị tài chính.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Tử Phủ hãm địa hoặc gặp Không Kiếp, sát tinh xung phá: triều viên bị phá, quý phú giảm; Mệnh có sát tinh nặng thì cách không trọn.",
+      "nguon": "《骨髓賦》: '紫府朝垣食祿萬鐘'; 《定貴局》: '紫府朝垣'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Tử Vi','Thiên Phủ']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV063",
+      "nhom": "cach_cuc",
+      "ten": "Cơ Nguyệt Đồng Lương cách",
+      "phat_bieu": "Cơ Nguyệt Đồng Lương cách: Thiên Cơ, Thái Âm, Thiên Đồng, Thiên Lương hội chiếu Mệnh, đắc địa và có Hóa Lộc/Khoa, Xương Khúc hội chiếu: cách văn nhã phúc hậu, hợp công chức, giáo dục, hành chính cấp cao; cổ thư: 'Cơ Nguyệt Đồng Lương tác lại nhân'.",
+      "dieu_kien": {
+        "loai": "cach_cndl"
+      },
+      "ket_luan": "Hợp công chức, giáo dục, hành chính; đời ổn định, phúc hậu, danh tiếng văn nhã.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Bốn sao hãm địa, gặp sát tinh Hóa Kỵ xung phá: cách phá, chỉ còn an phận trì trệ; Thái Âm hãm địa thì tài phúc giảm rõ.",
+      "nguon": "《骨髓賦》: '機月同梁作吏人'; 《十二宮諸星得地富貴論》: '辰戌機梁非小補'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thiên Cơ','Thái Âm','Thiên Đồng','Thiên Lương']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV064",
+      "nhom": "cach_cuc",
+      "ten": "Sát Phá Tham cách",
+      "phat_bieu": "Sát Phá Tham cách: Thất Sát, Phá Quân, Tham Lang hội chiếu Mệnh đắc địa, có Hóa Quyền/Lộc: cách khai sáng, cạnh tranh, hợp kinh doanh lớn, quân sự, xuất ngoại; tiên phá hậu thành, phát đạt sau biến động.",
+      "dieu_kien": {
+        "loai": "cach_spt"
+      },
+      "ket_luan": "Khả năng khai sáng, cạnh tranh mạnh; thành tựu lớn sau biến động, hợp xuất ngoại lập nghiệp.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Ba sao hãm địa gặp Kình Đà Hỏa Linh Không Kiếp: cách phá thành phá tán, hình thương; thiếu Hóa Quyền/Lộc thì khó tụ thành tựu.",
+      "nguon": "《骨髓賦》: '七殺破軍宜出外'; 《增補太微賦》: '如武破廉貪固深謀而貴顯，加羊陀空劫反小誌以孤寒'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thất Sát','Phá Quân','Tham Lang']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV065",
+      "nhom": "cach_cuc",
+      "ten": "Lộc Mã giao trì cách",
+      "phat_bieu": "Lộc Mã giao trì cách: Thiên Mã gặp Lộc Tồn hoặc Hóa Lộc đồng cung/hội chiếu tam phương Mệnh, không bị Không Kiếp xung phá: phát tài nhờ di chuyển, đi xa, kinh doanh lưu động; cổ thư: 'Lộc Mã tối hỷ giao trì'.",
+      "dieu_kien": {
+        "loai": "loc_ma"
+      },
+      "ket_luan": "Tài lộc phát nhờ di chuyển, xuất ngoại, kinh doanh xa; càng động càng phát.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Mã gặp Không Kiếp: 'Mã lạc không vong' — bôn ba không tụ tài, cách phá; Mã gặp Hóa Kỵ xung chiếu cũng giảm phát.",
+      "nguon": "《太微賦》: '祿馬最喜交馳'; 《定貧賤局》: '馬落空亡'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Thiên Mã') in cac_cung_hoi_chieu(chi('Lộc Tồn')) or hoa_tai_cung('Hóa Lộc', chi('Thiên Mã'))"
+    },
+    {
+      "id": "TV066",
+      "nhom": "cach_cuc",
+      "ten": "Hỏa Tham cách",
+      "phat_bieu": "Hỏa Tham cách (Hỏa quý cách): Tham Lang đắc địa (Thìn Tuất Sửu Mùi, Tý Ngọ) gặp Hỏa Tinh đồng cung/hội chiếu Mệnh: phát bạo, giàu nhanh, uy quyền; cổ thư: 'Tham Lang Hỏa Tinh cư miếu vượng, danh trấn chư bang'; 'Tham hỏa tương phùng' là quý cách trong Định Quý Cục.",
+      "dieu_kien": {
+        "loai": "cach_hoa_tham"
+      },
+      "ket_luan": "Phát đạt nhanh, giàu có và uy quyền đến bất ngờ; hợp kinh doanh, đầu tư, nghề cạnh tranh.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Tham Lang hãm địa gặp Hỏa Tinh: phát bạo thành họa, nóng vội phá tài; gặp thêm sát tinh, Hóa Kỵ thì cách phá, dễ tai họa bất ngờ.",
+      "nguon": "《骨髓賦》: '貪狼火星居廟旺名鎮諸邦'; 《定貴局》: '貪火相逢'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "'Tham Lang' in sao_hoi_chieu_tat_ca(la_so,'Mệnh') and 'Hỏa Tinh' in sao_hoi_chieu_tat_ca(la_so,'Mệnh') and trang_thai_sao('Tham Lang',chi('Tham Lang')) in ('mieu','vuong')"
+    },
+    {
+      "id": "TV067",
+      "nhom": "cach_cuc",
+      "ten": "Linh Tham cách",
+      "phat_bieu": "Linh Tham cách: Tham Lang đắc địa gặp Linh Tinh đồng cung/hội chiếu Mệnh: tương tự Hỏa Tham nhưng phát chậm và âm ỉ hơn, cổ thư: 'Tham Linh tịnh thủ, tướng tướng chi danh'; cần Tham Lang đắc địa mới thành cách.",
+      "dieu_kien": {
+        "loai": "cach_linh_tham"
+      },
+      "ket_luan": "Phát đạt lớn, có uy quyền; thành tựu đến sau tích lũy, bền hơn Hỏa Tham.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Tham Lang hãm địa gặp Linh Tinh: âm họa, trắc trở bất ngờ; gặp sát tinh Hóa Kỵ thì cách phá.",
+      "nguon": "《骨髓賦》: '貪鈴並守將相之名'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "'Tham Lang' in sao_hoi_chieu_tat_ca(la_so,'Mệnh') and 'Linh Tinh' in sao_hoi_chieu_tat_ca(la_so,'Mệnh') and trang_thai_sao('Tham Lang',chi('Tham Lang')) in ('mieu','vuong')"
+    },
+    {
+      "id": "TV068",
+      "nhom": "cach_cuc",
+      "ten": "Mệnh Vô Chính Diệu cách",
+      "phat_bieu": "Mệnh Vô Chính Diệu: cung Mệnh không có chính tinh; luận bằng sao đối cung và tam hợp; thành cách khi đối cung có chính tinh đắc địa cát (Tử Phủ, Nhật Nguyệt, Phủ Tướng) và tam hợp có cát tinh; cổ thư vừa cảnh báo 'Mệnh vô chính diệu, yểu chiết cô bần' vừa ghi các cách thành như Phủ Tướng triều viên cho Mệnh vô chủ tinh.",
+      "dieu_kien": {
+        "loai": "menh_vo_chinh_dieu"
+      },
+      "ket_luan": "Thành bại tùy sao đối cung: đối cung mạnh cát thì thành cách, yếu hung thì trắc trở; hợp nghề linh hoạt, mượn lực bên ngoài.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Đối cung cũng vô chính diệu hoặc sao hãm địa gặp sát tinh, Không Kiếp giáp Mệnh: cách yếu thật sự, cô độc trắc trở.",
+      "nguon": "《骨髓賦》: '命無正曜，夭折孤貧'; 《定貴局》: '府相朝垣' (命無主星，天府居官祿、天相居財帛).",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "not any(s in CHINH_TINH_14 for s in sao_tai_cung(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV069",
+      "nhom": "cach_cuc",
+      "ten": "Cự Cơ Mão Dậu cách",
+      "phat_bieu": "Cự Cơ Mão Dậu cách: Cự Môn và Thiên Cơ đồng cung tại Mão hoặc Dậu thủ Mệnh: cách quý về văn chương, mưu lược, cổ thư: 'Cự Cơ đồng cung, công khanh chi vị'; tại Mão là 'Cự Cơ cư Mão' trong Định Quý Cục; cần Hóa Lộc/Khoa hội chiếu để trọn cách.",
+      "dieu_kien": {
+        "loai": "cach_cu_co"
+      },
+      "ket_luan": "Quý hiển nhờ mưu lược và ngôn ngữ; hợp chính trị, ngoại giao, giáo dục, tư vấn.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Cự Cơ Mão Dậu gặp sát tinh, Hóa Kỵ: mưu lược thành thị phi, 'Cơ Cự' tại Thân cung cổ thư chê phá cách; thiếu cát hóa thì quý giảm.",
+      "nguon": "《骨髓賦》: '巨機同宮公卿之位'; 《定貴局》: '巨機居卯'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Cự Môn')==chi('Thiên Cơ')==chi_cua_cung('Mệnh') and CHI[chi('Cự Môn')] in ['Mão','Dậu']"
+    },
+    {
+      "id": "TV070",
+      "nhom": "cach_cuc",
+      "ten": "Nhật Lệ Trung Thiên cách",
+      "phat_bieu": "Nhật Lệ Trung Thiên cách: Thái Dương thủ Mệnh tại Ngọ (miếu địa sáng nhất): cổ thư: 'Thái Dương cư Ngọ, vị chi Nhật Lệ Trung Thiên, hữu chuyên quyền chi quý, địch quốc chi phú' — quý hiển, quyền lực, giàu có.",
+      "dieu_kien": {
+        "loai": "cach_nhat_le"
+      },
+      "ket_luan": "Quý hiển, quyền lực và danh tiếng lớn; hợp lãnh đạo, vị trí công chúng.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thái Dương tại Ngọ gặp Hóa Kỵ (can Giáp), sát tinh xung phá: quyền quý giảm, lao tâm; sinh ban đêm thì sáng giảm một phần.",
+      "nguon": "《太微賦》: '太陽居午，謂之日麗中天，有專權之貴，敵國之富'; 《定富局》: '金燦光輝'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Thái Dương')==chi_cua_cung('Mệnh') and CHI[chi('Thái Dương')]=='Ngọ'"
+    },
+    {
+      "id": "TV071",
+      "nhom": "cach_cuc",
+      "ten": "Nguyệt Lãng Thiên Môn cách",
+      "phat_bieu": "Nguyệt Lãng Thiên Môn cách: Thái Âm thủ Mệnh tại Hợi (sáng nhất về đêm, 'Nguyệt lạc Hợi cung'): cổ thư: 'Nguyệt lãng thiên môn, tiến tước phong hầu' — phú quý, danh tiếng thanh nhã.",
+      "dieu_kien": {
+        "loai": "cach_nguyet_lang"
+      },
+      "ket_luan": "Phú quý thanh nhã, danh tiếng tốt; hợp văn hóa, tài chính, bất động sản.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thái Âm tại Hợi gặp Hóa Kỵ, sát tinh: phú quý giảm; sinh ban ngày thì sáng giảm, cần cát tinh bù.",
+      "nguon": "《骨髓賦》: '月朗天門進爵封侯'; 《定貴局》: '月落亥宮'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Thái Âm')==chi_cua_cung('Mệnh') and CHI[chi('Thái Âm')]=='Hợi'"
+    },
+    {
+      "id": "TV072",
+      "nhom": "cach_cuc",
+      "ten": "Thạch Trung Ẩn Ngọc cách",
+      "phat_bieu": "Thạch Trung Ẩn Ngọc cách: Cự Môn thủ Mệnh tại Tý hoặc Ngọ: ngọc ẩn trong đá — tài năng kín đáo, phát muộn mà quý, cổ thư: 'Tử Ngọ Cự Môn, Thạch trung ẩn ngọc'; cần Hóa Lộc/Khoa, cát tinh hội chiếu để ngọc lộ ra.",
+      "dieu_kien": {
+        "loai": "cach_thach_trung"
+      },
+      "ket_luan": "Tài năng kín đáo, phát muộn mà bền quý; hợp nghiên cứu, giáo dục, nghề chuyên môn sâu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Cự Môn Tý Ngọ gặp Hóa Kỵ, sát tinh: ngọc không lộ, thị phi che tài; thiếu cát hóa thì chỉ là tiềm năng chưa phát.",
+      "nguon": "《骨髓賦》: '子午巨門石中隱玉'; 《補遺骨髓賦》: '石中隱玉格'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Cự Môn')==chi_cua_cung('Mệnh') and CHI[chi('Cự Môn')] in ['Tý','Ngọ']"
+    },
+    {
+      "id": "TV073",
+      "nhom": "cach_cuc",
+      "ten": "Phủ Tướng Triều Viên cách",
+      "phat_bieu": "Phủ Tướng Triều Viên cách: Thiên Phủ và Thiên Tướng hội chiếu Mệnh (điển hình: Mệnh vô chính diệu, Phủ cư Quan Lộc, Tướng cư Tài Bạch triều về Mệnh): cổ thư: 'Phủ Tướng đồng lai hội Mệnh cung, toàn gia thực lộc'.",
+      "dieu_kien": {
+        "loai": "cach_phu_tuong"
+      },
+      "ket_luan": "Phú quý, gia đình sung túc, sự nghiệp và tài sản đều vững; hợp quản lý, tài chính.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Phủ Tướng gặp Không Kiếp, sát tinh xung phá: kho trống ấn hư, cách phá; Tướng bị giáp Kình Đà/Liêm Trinh thì giảm quý.",
+      "nguon": "《骨髓賦》: '府相同來會命宮全家食祿'; 《定貴局》: '府相朝垣'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "set(['Thiên Phủ','Thiên Tướng']) <= set(sao_hoi_chieu_tat_ca(la_so,'Mệnh'))"
+    },
+    {
+      "id": "TV074",
+      "nhom": "cach_cuc",
+      "ten": "Thất Sát Triều Đẩu cách",
+      "phat_bieu": "Thất Sát Triều Đẩu cách: Thất Sát thủ Mệnh tại Dần Thân Tý Ngọ, đối cung có Tử Vi (Thất Sát triều về Tử Vi - Bắc Đẩu): cổ thư: 'Thất Sát triều đẩu, tước lộc vinh xương'; cần cát tinh hội chiếu để trọn cách.",
+      "dieu_kien": {
+        "loai": "cach_that_sat_trieu_dau"
+      },
+      "ket_luan": "Tước lộc vinh hiển, uy quyền lớn; hợp quân sự, lãnh đạo, quản trị cấp cao.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thất Sát hãm địa gặp sát tinh, đối cung Tử Vi yếu hoặc gặp Không Kiếp: cách phá, uy quyền thành hình thương.",
+      "nguon": "《骨髓賦》: '七殺朝鬥爵祿榮昌'; 《定貴局》: '七殺朝鬥'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Thất Sát')==chi_cua_cung('Mệnh') and CHI[chi('Thất Sát')] in ['Dần','Thân','Tý','Ngọ'] and chi('Tử Vi')==(chi('Thất Sát')+6)%12"
+    },
+    {
+      "id": "TV075",
+      "nhom": "cach_cuc",
+      "ten": "Nhật Nguyệt Tịnh Minh cách",
+      "phat_bieu": "Nhật Nguyệt Tịnh Minh cách: Thái Dương và Thái Âm đều đắc địa hội chiếu Mệnh (Dương tại Dần–Ngọ, Âm tại Dậu–Sửu): cổ thư: 'Nhật Nguyệt tịnh minh, tá cửu trùng ư Nghiêu điện'; danh tài song toàn.",
+      "dieu_kien": {
+        "loai": "cach_nhat_nguyet_tinh_minh"
+      },
+      "ket_luan": "Danh vị và tài lộc song toàn, quý phú đều có; hợp vị trí công chúng và quản lý tài chính.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Một trong hai sao hãm địa hoặc hóa Kỵ: tịnh minh thành bán cách; cả hai hãm địa là phản bối, cách phá hoàn toàn.",
+      "nguon": "《骨髓賦》: '日月並明佐九重於堯殿'; 《定貴局》: '日月並明'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "trang_thai_sao('Thái Dương',chi('Thái Dương')) in ('mieu','vuong') and trang_thai_sao('Thái Âm',chi('Thái Âm')) in ('mieu','vuong')"
+    },
+    {
+      "id": "TV076",
+      "nhom": "cach_cuc",
+      "ten": "Minh Châu Xuất Hải cách",
+      "phat_bieu": "Minh Châu Xuất Hải cách: Mệnh tại Mùi vô chính diệu, Thái Dương tại Mão, Thái Âm tại Hợi cùng hội chiếu: ngọc minh châu ra biển, quý hiển thanh nhã; cổ thư Định Quý Cục ghi rõ cấu trúc này.",
+      "dieu_kien": {
+        "loai": "cach_minh_chau"
+      },
+      "ket_luan": "Quý hiển thanh nhã, danh tiếng và tài lộc đều tốt; hợp văn hóa, giáo dục, vị trí thanh quý.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Mệnh Mùi gặp sát tinh, Nhật Nguyệt bị Hóa Kỵ xung phá: minh châu bị che, cách phá; Mệnh Mùi có chính tinh khác thì không phải cách này.",
+      "nguon": "《定貴局》: '明珠出海' định nghĩa Mệnh tại Mùi, Dương tại Mão, Âm tại Hợi.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "CHI[chi_cua_cung('Mệnh')]=='Mùi' and CHI[chi('Thái Dương')]=='Mão' and CHI[chi('Thái Âm')]=='Hợi'"
+    },
+    {
+      "id": "TV077",
+      "nhom": "cung",
+      "ten": "Cung Mệnh",
+      "phat_bieu": "Cung Mệnh (命宮) chủ bản thân, tính cách, tướng mạo, hướng đi cuộc đời và nền tảng phú quý thọ yểu; là cung gốc để luận toàn lá số, cổ thư: 'Lập mệnh khả tri quý tiện, an thân tiện hiểu căn cơ'. Chính tinh thủ Mệnh định tính cách cốt lõi, tam phương tứ chính định mức thành tựu.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Mệnh"
+      },
+      "ket_luan": "Tính cách và nền tảng cuộc đời do chính tinh Mệnh + tam phương tứ chính quyết định.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Mệnh vô chính diệu mà đối cung yếu, Mệnh gặp sát tinh Hóa Kỵ nặng: nền tảng trắc trở, cần xem Thân cung và đại hạn cứu giải.",
+      "nguon": "《骨髓賦》: '立命可知貴賤，安身便曉根基'; Toàn Thư quyển hai 〈一 命宮〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Mệnh') + sao_hoi_chieu(la_so, 'Mệnh')"
+    },
+    {
+      "id": "TV078",
+      "nhom": "cung",
+      "ten": "Cung Huynh Đệ",
+      "phat_bieu": "Cung Huynh Đệ (兄弟) chủ anh chị em, bạn bè thân thiết, đồng nghiệp ngang hàng và khả năng hợp tác; cát tinh hội chiếu thì anh em hòa thuận, có trợ lực; sát tinh, Hóa Kỵ thì anh em bất hòa, tranh chấp.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Huynh Đệ"
+      },
+      "ket_luan": "Quan hệ anh em, bạn bè và hợp tác ngang hàng tốt xấu theo cát sát hội chiếu cung này.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Huynh Đệ gặp Cự Môn hãm, sát tinh Hóa Kỵ: anh em thị phi, tranh chấp tài sản; cổ thư: 'Cự đáo nhị cung, tất thị huynh đệ vô nghĩa' khi Cự Môn hãm tại Huynh Đệ.",
+      "nguon": "《鬥數發微論》: '巨到二宮，必是兄弟無義'; Toàn Thư quyển hai 〈二兄弟〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Huynh Đệ') + sao_hoi_chieu(la_so, 'Huynh Đệ')"
+    },
+    {
+      "id": "TV079",
+      "nhom": "cung",
+      "ten": "Cung Phu Thê",
+      "phat_bieu": "Cung Phu Thê (夫妻) chủ hôn nhân, vợ/chồng, tình cảm đôi lứa; cát tinh (Thái Âm, Thiên Đồng, Thiên Tướng, Hóa Lộc/Khoa) hội chiếu thì hôn nhân hòa thuận; sát tinh, Hóa Kỵ, đào hoa tinh hãm địa thì tình cảm trắc trở, dễ ly hợp.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Phu Thê"
+      },
+      "ket_luan": "Hôn nhân hòa thuận hay trắc trở theo sao thủ Phu Thê và tam phương tứ chính của nó; đối cung Quan Lộc cũng ảnh hưởng (sự nghiệp - hôn nhân tương hỗ).",
+      "linh_vuc": "hôn nhân",
+      "dieu_kien_pha": "Phu Thê gặp Thất Sát, Phá Quân hãm, Hóa Kỵ, Không Kiếp: hôn nhân trắc trở, dễ chia ly; cổ thư: 'Sát lâm tam vị, định nhiên thê tử bất hòa'.",
+      "nguon": "《鬥數發微論》: '殺臨三位，定然妻子不和'; Toàn Thư quyển hai 〈三妻妾〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Phu Thê') + sao_hoi_chieu(la_so, 'Phu Thê')"
+    },
+    {
+      "id": "TV080",
+      "nhom": "cung",
+      "ten": "Cung Tử Tức",
+      "phat_bieu": "Cung Tử Tức (子女) chủ con cái, hậu duệ, học trò, cấp dưới và khả năng sinh sản, sáng tạo; cát tinh hội chiếu thì con cái hiếu thuận, có thành tựu; sát tinh, Hóa Kỵ thì con cái trắc trở, khó nuôi hoặc bất hòa.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Tử Tức"
+      },
+      "ket_luan": "Con cái và hậu duệ tốt xấu theo cát sát cung Tử Tức; cũng phản ánh khả năng đào tạo, dẫn dắt người khác.",
+      "linh_vuc": "hôn nhân",
+      "dieu_kien_pha": "Tử Tức gặp Kình Dương, sát tinh, Hóa Kỵ: cổ thư: 'Hình sát thủ tử cung, tử nan phụng lão'; gặp Không Kiếp thì duyên con mỏng.",
+      "nguon": "《鬥數發微論》: '刑殺守子宮，子難奉老'; Toàn Thư quyển hai 〈四子女〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Tử Tức') + sao_hoi_chieu(la_so, 'Tử Tức')"
+    },
+    {
+      "id": "TV081",
+      "nhom": "cung",
+      "ten": "Cung Tài Bạch",
+      "phat_bieu": "Cung Tài Bạch (財帛) chủ tiền tài, cách kiếm tiền, quản lý tài chính và nguồn thu; Vũ Khúc, Thiên Phủ, Thái Âm đắc địa, Hóa Lộc, Lộc Tồn hội chiếu thì giàu có; Không Kiếp, Hóa Kỵ, sát tinh thì hao tài, tụ tán thất thường.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Tài Bạch"
+      },
+      "ket_luan": "Khả năng kiếm tiền và giữ tiền theo sao Tài Bạch + tam phương (Mệnh, Quan Lộc, Phúc Đức hội chiếu Tài).",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Tài Bạch gặp Địa Không Địa Kiếp, Hóa Kỵ xung chiếu: 'Chư hung chiếu tài bạch, tụ tán vô thường' — tài đến rồi đi.",
+      "nguon": "《鬥數發微論》: '諸兇照財帛，聚散無常'; Toàn Thư quyển hai 〈五財帛〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Tài Bạch') + sao_hoi_chieu(la_so, 'Tài Bạch')"
+    },
+    {
+      "id": "TV082",
+      "nhom": "cung",
+      "ten": "Cung Tật Ách",
+      "phat_bieu": "Cung Tật Ách (疾厄) chủ sức khỏe, bệnh tật, tai nạn và thể chất; Thiên Lương, Hóa Khoa hội chiếu thì bệnh nhẹ dễ giải; sát tinh, Hóa Kỵ, Cự Môn ám tinh thì bệnh tật, tai nạn cần chú ý; bệnh cụ thể theo tính chất sao thủ Tật Ách.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Tật Ách"
+      },
+      "ket_luan": "Sức khỏe và nguy cơ bệnh tật theo cát sát Tật Ách; nên dùng để nhắc khám sức khỏe, không thay thế chẩn đoán y khoa.",
+      "linh_vuc": "sức khỏe",
+      "dieu_kien_pha": "Tật Ách gặp Kình Đà Hỏa Linh, Hóa Kỵ nặng: bệnh nặng, tai nạn; cổ thư: 'Dương Đà thủ tật ách, nhãn mục hôn manh' là lời cổ theo sao cụ thể.",
+      "nguon": "《鬥數發微論》: '羊陀守疾厄，眼目昏肓'; Toàn Thư quyển hai 〈六疾厄〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Tật Ách') + sao_hoi_chieu(la_so, 'Tật Ách')"
+    },
+    {
+      "id": "TV083",
+      "nhom": "cung",
+      "ten": "Cung Thiên Di",
+      "phat_bieu": "Cung Thiên Di (遷移) chủ ra ngoài, di chuyển, môi trường bên ngoài, quan hệ xã hội và đối tác; là cung đối của Mệnh nên ảnh hưởng trực tiếp tới Mệnh; cát tinh hội chiếu thì ra ngoài gặp quý nhân, sát tinh thì tai nạn di chuyển, thị phi bên ngoài.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Thiên Di"
+      },
+      "ket_luan": "Vận ra ngoài, di chuyển và quan hệ xã hội tốt xấu theo sao Thiên Di; Thiên Di mạnh cát thì hợp lập nghiệp xa nhà.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Thiên Di gặp sát tinh, Hóa Kỵ xung chiếu Mệnh: trắc trở bên ngoài, tai nạn di chuyển; cổ thư: 'Hỏa Linh đáo thiên di, trường đồ tịch mịch'.",
+      "nguon": "《鬥數發微論》: '火鈴到遷移，長途寂寞'; Toàn Thư quyển hai 〈七遷移〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Thiên Di') + sao_hoi_chieu(la_so, 'Thiên Di')"
+    },
+    {
+      "id": "TV084",
+      "nhom": "cung",
+      "ten": "Cung Nô Bộc",
+      "phat_bieu": "Cung Nô Bộc (奴僕, nay gọi Giao Hữu) chủ bạn bè, cấp dưới, nhân viên, đối tác cấp dưới và người giúp việc; cát tinh hội chiếu thì có trợ lực từ cấp dưới; sát tinh thì cấp dưới phản trắc, khó quản; cổ thư: 'Ác tinh ứng bát cung, nô bộc hữu trợ' — sát tinh tại Nô Bộc đôi khi lại hợp quản người cứng rắn.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Nô Bộc"
+      },
+      "ket_luan": "Quan hệ cấp dưới, bạn bè và khả năng dùng người theo cát sát cung Nô Bộc.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Nô Bộc gặp Hóa Kỵ, sát tinh nặng: cấp dưới bất hòa, bị phản; Lộc Tồn tại Nô Bộc cổ thư chê 'Lộc cư nô bộc túng hữu quan dã bôn trì'.",
+      "nguon": "《太微賦》: '祿居奴仆縱有官也奔馳'; Toàn Thư quyển hai 〈八奴僕〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Nô Bộc') + sao_hoi_chieu(la_so, 'Nô Bộc')"
+    },
+    {
+      "id": "TV085",
+      "nhom": "cung",
+      "ten": "Cung Quan Lộc",
+      "phat_bieu": "Cung Quan Lộc (官祿) chủ sự nghiệp, nghề nghiệp, địa vị công danh; Tử Vi, Thiên Phủ, Thái Dương đắc địa, Hóa Quyền/Khoa/Lộc hội chiếu thì công danh hiển đạt; sát tinh Hóa Kỵ thì sự nghiệp trắc trở, thị phi công việc.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Quan Lộc"
+      },
+      "ket_luan": "Sự nghiệp và công danh theo sao Quan Lộc + tam phương (Mệnh, Tài Bạch hội chiếu Quan).",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Quan Lộc gặp Liêm Trinh sát tinh: cổ thư: 'Hình sát đồng Liêm Trinh ư quan lộc, gia nữu nan đào' — vướng pháp lý công việc; gặp Không Kiếp thì sự nghiệp hư hao.",
+      "nguon": "《太微賦》: '刑殺同廉貞於官祿，枷扭難逃'; Toàn Thư quyển hai 〈九官祿〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Quan Lộc') + sao_hoi_chieu(la_so, 'Quan Lộc')"
+    },
+    {
+      "id": "TV086",
+      "nhom": "cung",
+      "ten": "Cung Điền Trạch",
+      "phat_bieu": "Cung Điền Trạch (田宅) chủ nhà cửa, bất động sản, tài sản cố định và môi trường sống gia đình; Thiên Phủ, Thái Âm, Lộc Tồn, Hóa Lộc hội chiếu thì nhà đất dồi dào; Phá Quân, Không Kiếp thì nhà đất biến động, 'tiên phá hậu thành'.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Điền Trạch"
+      },
+      "ket_luan": "Nhà đất và tài sản cố định theo cát sát Điền Trạch; hợp tích sản bất động sản khi cát tinh hội chiếu.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Điền Trạch gặp Phá Quân hãm, Không Kiếp: nhà đất hao tán, chuyển nhà nhiều; cổ thư: 'Điền trạch ngộ Phá Quân, tiên phá hậu thành'.",
+      "nguon": "《鬥數發微論》: '田宅遇破軍，先破後成'; Toàn Thư quyển hai 〈十田宅〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Điền Trạch') + sao_hoi_chieu(la_so, 'Điền Trạch')"
+    },
+    {
+      "id": "TV087",
+      "nhom": "cung",
+      "ten": "Cung Phúc Đức",
+      "phat_bieu": "Cung Phúc Đức (福德) chủ phúc khí, hưởng thụ tinh thần, thọ yểu và phúc phần tổ tiên; cổ thư xếp Phúc Đức là cung xem đầu tiên sau Mệnh: 'Đệ nhất tiên khán Phúc Đức'; Thiên Đồng, Thiên Lương, Thái Âm đắc địa hội chiếu thì phúc thọ song toàn; Không Kiếp sát tinh thì phúc mỏng, bôn ba.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Phúc Đức"
+      },
+      "ket_luan": "Phúc khí, thọ và chất lượng đời sống tinh thần theo cát sát Phúc Đức; Phúc Đức mạnh thì cứu giải được nhiều hung của Mệnh.",
+      "linh_vuc": "thọ",
+      "dieu_kien_pha": "Phúc Đức gặp Không Kiếp: 'Phúc Đức ngộ Không Kiếp, bôn tẩu vô lực'; gặp sát tinh Hóa Kỵ nặng thì phúc thọ giảm.",
+      "nguon": "《骨髓賦》: '第一先看福德，再三細考遷移'; 《鬥數發微論》: '福德遇空劫，奔走無力'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Phúc Đức') + sao_hoi_chieu(la_so, 'Phúc Đức')"
+    },
+    {
+      "id": "TV088",
+      "nhom": "cung",
+      "ten": "Cung Phụ Mẫu",
+      "phat_bieu": "Cung Phụ Mẫu (父母) chủ cha mẹ, trưởng bối, cấp trên và giấy tờ văn thư (tương thông cung văn thư); Thái Dương chủ cha, Thái Âm chủ mẹ; cát tinh hội chiếu thì cha mẹ phúc hậu, được trưởng bối trợ giúp; sát tinh Hóa Kỵ thì khắc cha mẹ, thị phi với cấp trên, trắc trở văn thư.",
+      "dieu_kien": {
+        "loai": "cung_y_nghia",
+        "cung": "Phụ Mẫu"
+      },
+      "ket_luan": "Quan hệ cha mẹ, trưởng bối, cấp trên và văn thư theo cát sát Phụ Mẫu; Nhật Nguyệt đắc địa thì cha mẹ phúc thọ.",
+      "linh_vuc": "tính cách",
+      "dieu_kien_pha": "Phụ Mẫu gặp sát tinh, Hóa Kỵ: cổ thư: 'Hung tinh hội ư phụ mẫu thiên di, hình thương phá tổ'; Xương Khúc hóa Kỵ tại Phụ Mẫu thì văn thư trắc trở.",
+      "nguon": "《太微賦》: '兇星會於父母遷移，刑傷破祖'; Toàn Thư quyển hai 〈十二父母〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung(la_so, 'Phụ Mẫu') + sao_hoi_chieu(la_so, 'Phụ Mẫu')"
+    },
+    {
+      "id": "TV089",
+      "nhom": "han",
+      "ten": "Khởi đại hạn theo cục và âm dương nam nữ",
+      "phat_bieu": "Đại hạn khởi tại cung Mệnh, mỗi hạn 10 năm, tuổi khởi bằng số cục (Thủy nhị cục từ 2 tuổi, Mộc tam cục từ 3 tuổi, Kim tứ cục từ 4, Thổ ngũ cục từ 5, Hỏa lục cục từ 6, tính tuổi mụ); Dương Nam và Âm Nữ đi thuận, Âm Nam và Dương Nữ đi nghịch; can của cung đại hạn cho Tứ Hóa đại hạn.",
+      "dieu_kien": {
+        "loai": "dai_han_khoi"
+      },
+      "ket_luan": "Xác định được cung đại hạn và khoảng tuổi của từng hạn 10 năm; luận hạn phải kết hợp sao bản mệnh tại cung hạn và Tứ Hóa đại hạn.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Tính sai hướng thuận nghịch (nhầm âm dương can năm hoặc giới tính) hoặc sai cục: toàn bộ chuỗi đại hạn lệch; đây là lỗi kỹ thuật, phải kiểm bằng code.",
+      "nguon": "Toàn Thư quyển hai 〈安大限訣〉, 〈定金木水火土局〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "dai_han(menh_chi, cuc, can_nam, gioi_tinh)"
+    },
+    {
+      "id": "TV090",
+      "nhom": "han",
+      "ten": "Đại hạn gặp Hóa Lộc/Tứ Hóa đại hạn",
+      "phat_bieu": "Luận đại hạn: lấy can của cung đại hạn tra bảng Tứ Hóa được Tứ Hóa đại hạn; Hóa Lộc đại hạn nhập cung hạn hoặc tam phương của hạn thì 10 năm đó tài phúc thuận lợi; Hóa Quyền/Khoa đại hạn tương tự tăng quyền/danh trong hạn.",
+      "dieu_kien": {
+        "loai": "dai_han_hoa"
+      },
+      "ket_luan": "Đại hạn có Lộc Quyền Khoa hội chiếu thì thập niên đó phát đạt về tài, quyền, danh tương ứng.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Tứ Hóa đại hạn gặp Hóa Kỵ đại hạn xung chiếu, sát tinh bản mệnh tại cung hạn: phát đạt giảm, trắc trở tăng; phải xem cả sao lưu niên cùng năm.",
+      "nguon": "Toàn Thư quyển ba 〈論大限十年禍福何如〉; bảng Tứ Hóa 〈安祿權科忌四星變化訣〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "tu_hoa_theo_can(can_cung(can_nam, cung_dai_han))"
+    },
+    {
+      "id": "TV091",
+      "nhom": "han",
+      "ten": "Đại hạn gặp Hóa Kỵ/sát tinh",
+      "phat_bieu": "Đại hạn cung có sát tinh bản mệnh (Kình Đà Hỏa Linh Không Kiếp) và Hóa Kỵ (bản mệnh hoặc đại hạn) hội chiếu: thập niên trắc trở, cần thận trọng sức khỏe, tài chính, pháp lý; cổ thư: 'Dương Đà Thất Sát hạn vận mạc phùng, phùng chi định hữu hình thương'.",
+      "dieu_kien": {
+        "loai": "dai_han_sat"
+      },
+      "ket_luan": "Thập niên hạn đó nhiều trắc trở; mức độ tùy chính tinh cung hạn đắc địa hay hãm địa và cát tinh cứu giải.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Cung hạn có chính tinh đắc địa, Hóa Khoa/Lộc đại hạn hội chiếu: trắc trở giảm rõ; sát tinh đắc địa được chế hóa thì thành thử thách có ích.",
+      "nguon": "《鬥數發微論》: '羊陀七殺限運莫逢，逢之定有刑傷'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "sao_tai_cung_han + tu_hoa_dai_han['Hóa Kỵ']"
+    },
+    {
+      "id": "TV092",
+      "nhom": "han",
+      "ten": "Tiểu hạn khởi theo tam hợp năm sinh",
+      "phat_bieu": "Tiểu hạn khởi cung theo tam hợp địa chi năm sinh: Dần Ngọ Tuất khởi Thìn, Thân Tý Thìn khởi Tuất, Tỵ Dậu Sửu khởi Mùi, Hợi Mão Mùi khởi Sửu; nam đi thuận, nữ đi nghịch, mỗi tuổi một cung; tiểu hạn xem cùng lưu niên để định cát hung năm đó.",
+      "dieu_kien": {
+        "loai": "tieu_han"
+      },
+      "ket_luan": "Xác định cung tiểu hạn từng tuổi; luận năm phải kết hợp tiểu hạn + lưu niên + đại hạn (tam hạn).",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Nhầm cung khởi theo tam hợp năm sinh hoặc nhầm hướng nam nữ: tiểu hạn lệch toàn bộ; phải kiểm bằng code.",
+      "nguon": "Toàn Thư quyển hai 〈安小限訣〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "tieu_han(chi_nam, gioi_tinh, tuoi_mu)"
+    },
+    {
+      "id": "TV093",
+      "nhom": "han",
+      "ten": "Lưu niên Thái Tuế",
+      "phat_bieu": "Lưu niên: cung lưu niên là cung trùng địa chi của năm lưu niên (Thái Tuế nhập cung đó); sao bản mệnh tại cung lưu niên và Tứ Hóa lưu niên (theo can năm lưu niên) định cát hung năm đó; cổ thư có thiên riêng luận lưu niên Thái Tuế cát hung tinh sát.",
+      "dieu_kien": {
+        "loai": "luu_nien"
+      },
+      "ket_luan": "Năm lưu niên cát hung theo sao tại cung Thái Tuế + Tứ Hóa lưu niên + quan hệ với đại hạn, tiểu hạn.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Chỉ xem lưu niên mà bỏ đại hạn/tiểu hạn: kết luận năm thiếu căn cứ; Thái Tuế nhập cung có sát tinh nặng mà đại hạn đang tốt thì hung giảm.",
+      "nguon": "Toàn Thư quyển ba 〈論流年太歲吉凶星殺〉, 〈論二限太歲吉凶〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "luu_nien_cung(chi_nam_luu); tu_hoa_theo_can(can_nam_luu)"
+    },
+    {
+      "id": "TV094",
+      "nhom": "han",
+      "ten": "Lưu Lộc lưu Kỵ và sao lưu",
+      "phat_bieu": "Sao lưu niên: Lưu Lộc Tồn, Lưu Kình Dương, Lưu Đà La theo can năm lưu niên (cùng bảng Lộc Tồn/Kình Đà bản mệnh); Lưu Hóa Lộc/Kỵ theo can lưu niên; lưu Lộc nhập cung hạn thì năm đó tài phúc, lưu Kỵ nhập/xung cung hạn thì năm đó trắc trở ở phương diện cung đó.",
+      "dieu_kien": {
+        "loai": "luu_sao"
+      },
+      "ket_luan": "Năm có lưu Lộc hội hạn: tài phúc thuận; lưu Kỵ nhập/xung hạn: trắc trở, cần thận trọng phương diện cung bị Kỵ.",
+      "linh_vuc": "tài lộc",
+      "dieu_kien_pha": "Lưu Lộc gặp Không Kiếp bản mệnh tại cung lưu: lộc bị phá; lưu Kỵ mà đại hạn đang cát mạnh: hung giảm, chỉ là trắc trở nhỏ.",
+      "nguon": "Toàn Thư quyển hai 〈安流祿流羊流陀訣〉.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "LOC_TON[can_luu], (loc+1)%12, (loc-1)%12; tu_hoa_theo_can(can_luu)"
+    },
+    {
+      "id": "TV095",
+      "nhom": "han",
+      "ten": "Tam hạn tương hợp (đại hạn, tiểu hạn, lưu niên)",
+      "phat_bieu": "Luận hạn phải hợp ba lớp: đại hạn (10 năm) định nền, tiểu hạn và lưu niên (1 năm) định ứng kỳ; cổ thư: 'Nhị hạn tương nhân, cát hung đồng đoạn'; năm mà cả ba lớp cùng cát thì phát lớn, cùng hung thì họa nặng, lệch nhau thì cát hung bù trừ.",
+      "dieu_kien": {
+        "loai": "tam_han"
+      },
+      "ket_luan": "Ứng kỳ năm cụ thể chỉ kết luận khi đại hạn, tiểu hạn, lưu niên cùng chỉ một hướng; lệch hướng thì kết luận giảm mức.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Chỉ một lớp hạn cát/hung mà kết luận tuyệt đối cho năm đó: sai phương pháp; phải ghi rõ lớp nào cát lớp nào hung.",
+      "nguon": "《增補太微賦》: '二限相因，吉兇同斷'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Tổng hợp ba lớp: dai_han + tieu_han + luu_nien; cần đánh giá định tính từng lớp"
+    },
+    {
+      "id": "TV096",
+      "nhom": "han",
+      "ten": "Hạn gặp Không Kiếp",
+      "phat_bieu": "Đại hạn/lưu niên đi tới cung có Địa Không Địa Kiếp bản mệnh: giai đoạn hư hao, phá tài, biến động bất ngờ; cổ thư: 'Hạng Vũ anh hùng, hạn chí Thiên Không nhi táng quốc; Thạch Sùng hào phú, hạn hành Kiếp địa dĩ vong gia' — lời cổ thư nhấn mạnh hạn Không Kiếp là trọng điểm trắc trở, mức độ tùy cát tinh cứu giải.",
+      "dieu_kien": {
+        "loai": "han_khong_kiep"
+      },
+      "ket_luan": "Giai đoạn hạn Không Kiếp: tài lộc và sự nghiệp dễ hư hao, cần phòng thủ, tránh đầu tư mạo hiểm.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Cung hạn Không Kiếp có chính tinh đắc địa hóa Lộc/Quyền, cát tinh hội chiếu: hao giảm, có thể thành chuyển hướng nghề nghiệp tốt; Không Kiếp tại Mão Dậu có cát tinh thì nhẹ hơn.",
+      "nguon": "《骨髓賦》: '項羽英雄限至天空而喪國，石崇豪富限行劫地以亡家'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "chi('Địa Không')==cung_han or chi('Địa Kiếp')==cung_han"
+    },
+    {
+      "id": "TV097",
+      "nhom": "han",
+      "ten": "Hạn tốt xấu theo mệnh thân hạn tương hỗ",
+      "phat_bieu": "Nguyên tắc tổng luận hạn: mệnh tốt, thân tốt, hạn tốt thì đến già vinh xương; mệnh suy, thân suy, hạn suy thì trắc trở cả đời; mệnh tốt mà hạn xấu thì giai đoạn đó khó khăn nhưng nền tảng cứu được; cổ thư: 'Mệnh hảo thân hảo hạn hảo đáo lão vinh xương'.",
+      "dieu_kien": {
+        "loai": "menh_than_han"
+      },
+      "ket_luan": "Kết luận hạn phải đặt trong tương quan mệnh - thân - hạn; không luận hạn tách rời nền mệnh.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Luận một đại hạn hung mà bỏ qua mệnh thân mạnh cát: kết luận quá nặng; ngược lại mệnh yếu mà hạn cát cũng không thành đại phát.",
+      "nguon": "《骨髓賦》: '命好身好限好到老榮昌。命衰身衰限衰終身乞丐'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": false,
+      "ma_gia_code": "# Nguyên tắc tổng hợp định tính: đánh giá mệnh, thân, hạn riêng rồi kết hợp"
+    },
+    {
+      "id": "TV098",
+      "nhom": "han",
+      "ten": "Thái Tuế và vòng sao hạn",
+      "phat_bieu": "Vòng Thái Tuế 12 sao hạn (Thái Tuế, Thiếu Dương, Tang Môn, Thiếu Âm, Quan Phù, Tử Phù, Tuế Phá, Long Đức, Bạch Hổ, Phúc Đức, Điếu Khách, Trực Phù) an theo địa chi năm lưu niên: Thái Tuế tại cung năm đó, các sao còn lại thuận hành; Tang Môn, Bạch Hổ, Quan Phù, Điếu Khách là sao hung của năm, Long Đức Phúc Đức là sao cát giải; cổ thư luận lưu niên Thái Tuế cát hung tinh sát và 'Dương Đà bằng Thái Tuế dĩ dẫn hành'.",
+      "dieu_kien": {
+        "loai": "thai_tue"
+      },
+      "ket_luan": "Sao hạn Thái Tuế bổ sung luận năm: cung có Tang Môn/Bạch Hổ/Quan Phù lưu niên thì phương diện đó cần thận trọng; Long Đức/Phúc Đức lưu niên thì có giải cứu.",
+      "linh_vuc": "sự nghiệp",
+      "dieu_kien_pha": "Vòng Thái Tuế là lớp phụ: chỉ dùng sao hạn mà bỏ sao bản mệnh và Tứ Hóa lưu niên thì kết luận lệch; sao hạn hung mà cung đó bản mệnh cát mạnh thì hung giảm.",
+      "nguon": "Toàn Thư quyển ba 〈論流年太歲吉凶星殺〉; 《太微賦》: '羊陀憑太歲以引行，病符官符皆作禍'.",
+      "do_tin_cay_nguon": "da_doi_chieu",
+      "kiem_dinh_duoc_bang_code": true,
+      "ma_gia_code": "thai_tue = chi_nam_luu; vong = [(thai_tue+i)%12 for i in range(12)]"
+    }
+  ]
+}
