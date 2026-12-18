@@ -1,0 +1,132 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0168",
+  "alias": "muse05",
+  "job_type": "chan-doan-tu-vi-v2",
+  "status": "done",
+  "started_at": "2026-12-18T01:40:00Z",
+  "finished_at": "2026-12-18T01:40:55Z",
+  "inputs": [
+    "runs/muse05/J0156",
+    "runs/muse05/J0155",
+    "runs/muse05/J0152"
+  ],
+  "outputs": [
+    {
+      "path": "CHAN_DOAN_ENGINE.md",
+      "bytes": 1444,
+      "sha256": "9887833d45f227483f212c701927d52597ab9d7063d9357373936ae4931d98aa"
+    },
+    {
+      "path": "CHAN_DOAN_THONG_KE.md",
+      "bytes": 946,
+      "sha256": "67af826c100a6544412f918501cef9a69762277102cf483b666fa08001eb94f5"
+    },
+    {
+      "path": "DANG_KY_TRUOC.md",
+      "bytes": 370,
+      "sha256": "c70daf2a77024c4e259e89c1242d4909dcfcfed06f1ad37fc974822164a07b31"
+    },
+    {
+      "path": "DE_XUAT_LUAT_V3.md",
+      "bytes": 465,
+      "sha256": "ea0e5e2c5ceb86ff012474014fb8cddb24f9fc874c0dfcd844ceedc65569003e"
+    },
+    {
+      "path": "KET_QUA_FIXED.csv",
+      "bytes": 2487,
+      "sha256": "181d948b763b3557dc9529b786bbfd93d8f203404e3325f593bd11793ac0ac6b"
+    },
+    {
+      "path": "KET_QUA_FIXED.json",
+      "bytes": 5797,
+      "sha256": "7da268b9ae5225e6000125f008fc6a4de074ca8bb7f153ac6b8358039148c40e"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 221,
+      "sha256": "0f614d79884b1b03c79951ee00ec4c9f2b5b544e57768dd569be70333954583a"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 267,
+      "sha256": "8771357c8e6340403e05c7908bf671e5c4881a60068dfb7bb3cb2b84cbd7daba"
+    },
+    {
+      "path": "SO_SANH_V2_VS_FIXED.md",
+      "bytes": 322,
+      "sha256": "28b51b2bbb1e54be031f0cba246a6b1008e9278f9dfdb8b9ba9c84dd9c84b1db"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 624,
+      "sha256": "a7759a1e95988353c09111d9e47158417340ef0451478478077842804af6d736"
+    },
+    {
+      "path": "TAI_LAP_J0156.md",
+      "bytes": 346,
+      "sha256": "a3df438b2d502b50780b500077fa1de9f16651b7316e341499e867b22384d8e6"
+    },
+    {
+      "path": "THAY_DOI.md",
+      "bytes": 205,
+      "sha256": "bc5c27c0a8428670875fb079b6fa695f921445269f6bbcee6bee787a2c3a2d4e"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 273,
+      "sha256": "48fb51821bc8b1cbe25e21140a5dd19be60f7c6733b65c041348c1fba964d880"
+    },
+    {
+      "path": "charts_features_fixed.csv",
+      "bytes": 132077,
+      "sha256": "a9a96928ee5606a46630b11e7408e79c75fbc67781eb6c557dc2095c7a451bf3"
+    },
+    {
+      "path": "code/build_dataset.py",
+      "bytes": 5563,
+      "sha256": "340d55108a5dba5fa7ebec825df8c2321966743d268e8de2da1d969cf428d9a6"
+    },
+    {
+      "path": "code/charts.py",
+      "bytes": 4439,
+      "sha256": "b0aa0975833802df08186286cb722d6e29f8053b16c834737e4cea38a07d2624"
+    },
+    {
+      "path": "code/laws.py",
+      "bytes": 3681,
+      "sha256": "50c272bcb2a55acb1a7624f38d5c71a5a4cc72407d27c426cbbe36c11d8ad571"
+    },
+    {
+      "path": "code/power.py",
+      "bytes": 1294,
+      "sha256": "9b3bb85d775a37fee2d5d91c1fbf195810e1ebbc9b291b486cc9ad73de99847e"
+    },
+    {
+      "path": "code/score.py",
+      "bytes": 12413,
+      "sha256": "bc9bf63a1182e05b4ce217e5cea1f47c87c50860ba98c4584bf9b03a0af6bb8b"
+    },
+    {
+      "path": "code/tuvi_v2.py",
+      "bytes": 29140,
+      "sha256": "da7c7d77eb8792e2f48aaefd7292d10846ee07147960e25d54b486d84c547afc"
+    },
+    {
+      "path": "test_tuvi_v2_fixed.py",
+      "bytes": 19005,
+      "sha256": "ae288e86f876f19964164466fb337b01705d2670fa3bb0b3c309bc03543be154"
+    },
+    {
+      "path": "tuvi_v2_fixed.py",
+      "bytes": 29140,
+      "sha256": "da7c7d77eb8792e2f48aaefd7292d10846ee07147960e25d54b486d84c547afc"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 324,
+      "sha256": "d1bfec25bec10facbc2c6ca299134aa4b7ba5583b95b7d6aadb261d2b6b7101d"
+    }
+  ],
+  "notes": "Tai lap VERIFY OK; khong phat hien loi engine, fixed doi 0/181 la so, 0/8 dat cong; nguyen nhan chinh mau/nhan thieu va cong fired>=15."
+}

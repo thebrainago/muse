@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0168",
- "updated_at": "2026-12-18T01:40:09Z",
- "lease_until": "2026-12-18T05:40:09Z",
+ "state": "idle",
+ "job": null,
+ "updated_at": "2026-12-18T01:40:55Z",
+ "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "running Layer-1; J0164-J0167 skipped per user"
+ "note": "J0168 done; J0164-J0167 skipped per user"
 }
