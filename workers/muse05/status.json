@@ -2,9 +2,9 @@
  "alias": "muse05",
  "state": "idle",
  "job": null,
- "updated_at": "2026-12-18T18:05:42Z",
+ "updated_at": "2026-12-18T19:05:37Z",
  "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "queue/any empty; J0174 removed from queue after done"
+ "note": "queue/any empty; no queue/muse05; inbox 2fddda6"
 }
