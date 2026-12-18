@@ -1,0 +1,578 @@
+{
+ "meta": {
+  "n_charts": 181,
+  "feature_diff_charts": 0,
+  "angle_diff_charts": 64,
+  "saved_feature_mismatches": 0,
+  "arc_saved_mismatches": 0
+ },
+ "old_v2": [
+  {
+   "code": "HD01",
+   "definition": "center_Heart=1",
+   "train": {
+    "n": 40,
+    "n_fired": 14,
+    "hits": 4,
+    "precision": 0.2857142857142857,
+    "coverage": 0.35,
+    "base": 0.5,
+    "lift": -0.2142857142857143,
+    "wilson_lo": 0.11721378562701742,
+    "wilson_hi": 0.5464908452599742,
+    "fisher_p": 0.9906494369786918
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 14,
+    "hits": 7,
+    "precision": 0.5,
+    "coverage": 0.35,
+    "base": 0.5,
+    "lift": 0.0,
+    "wilson_lo": 0.2679920230881164,
+    "wilson_hi": 0.7320079769118836,
+    "fisher_p": 0.6294731884275823,
+    "perm_p": 0.6284371562843716,
+    "q_bh": 0.6294731884275823
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "HD02",
+   "definition": "channel_21_45=1",
+   "train": {
+    "n": 40,
+    "n_fired": 5,
+    "hits": 0,
+    "precision": 0.0,
+    "coverage": 0.125,
+    "base": 0.5,
+    "lift": -0.5,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.43448246865939283,
+    "fisher_p": 1.0
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 6,
+    "hits": 4,
+    "precision": 0.6666666666666666,
+    "coverage": 0.15,
+    "base": 0.5,
+    "lift": 0.16666666666666663,
+    "wilson_lo": 0.29999331299474324,
+    "wilson_hi": 0.9032285897864654,
+    "fisher_p": 0.33070983070983073,
+    "perm_p": 0.32456754324567544,
+    "q_bh": 0.4960647460647461
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "HD07",
+   "definition": "center_Sacral=1",
+   "train": {
+    "n": 40,
+    "n_fired": 32,
+    "hits": 17,
+    "precision": 0.53125,
+    "coverage": 0.8,
+    "base": 0.5,
+    "lift": 0.03125,
+    "wilson_lo": 0.36449516999131165,
+    "wilson_hi": 0.6913061300233958,
+    "fisher_p": 0.34738234738234736
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 26,
+    "hits": 16,
+    "precision": 0.6153846153846154,
+    "coverage": 0.65,
+    "base": 0.5,
+    "lift": 0.11538461538461542,
+    "wilson_lo": 0.42534849943440245,
+    "wilson_hi": 0.775714056651308,
+    "fisher_p": 0.047922783740358826,
+    "perm_p": 0.047995200479952004,
+    "q_bh": 0.14376835122107648
+   },
+   "gate_pass": false
+  }
+ ],
+ "old_fixed": [
+  {
+   "code": "HD01",
+   "definition": "center_Heart=1",
+   "train": {
+    "n": 40,
+    "n_fired": 14,
+    "hits": 4,
+    "precision": 0.2857142857142857,
+    "coverage": 0.35,
+    "base": 0.5,
+    "lift": -0.2142857142857143,
+    "wilson_lo": 0.11721378562701742,
+    "wilson_hi": 0.5464908452599742,
+    "fisher_p": 0.9906494369786918
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 14,
+    "hits": 7,
+    "precision": 0.5,
+    "coverage": 0.35,
+    "base": 0.5,
+    "lift": 0.0,
+    "wilson_lo": 0.2679920230881164,
+    "wilson_hi": 0.7320079769118836,
+    "fisher_p": 0.6294731884275823,
+    "perm_p": 0.6284371562843716,
+    "q_bh": 0.6294731884275823
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "HD02",
+   "definition": "channel_21_45=1",
+   "train": {
+    "n": 40,
+    "n_fired": 5,
+    "hits": 0,
+    "precision": 0.0,
+    "coverage": 0.125,
+    "base": 0.5,
+    "lift": -0.5,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.43448246865939283,
+    "fisher_p": 1.0
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 6,
+    "hits": 4,
+    "precision": 0.6666666666666666,
+    "coverage": 0.15,
+    "base": 0.5,
+    "lift": 0.16666666666666663,
+    "wilson_lo": 0.29999331299474324,
+    "wilson_hi": 0.9032285897864654,
+    "fisher_p": 0.33070983070983073,
+    "perm_p": 0.32456754324567544,
+    "q_bh": 0.4960647460647461
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "HD07",
+   "definition": "center_Sacral=1",
+   "train": {
+    "n": 40,
+    "n_fired": 32,
+    "hits": 17,
+    "precision": 0.53125,
+    "coverage": 0.8,
+    "base": 0.5,
+    "lift": 0.03125,
+    "wilson_lo": 0.36449516999131165,
+    "wilson_hi": 0.6913061300233958,
+    "fisher_p": 0.34738234738234736
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 26,
+    "hits": 16,
+    "precision": 0.6153846153846154,
+    "coverage": 0.65,
+    "base": 0.5,
+    "lift": 0.11538461538461542,
+    "wilson_lo": 0.42534849943440245,
+    "wilson_hi": 0.775714056651308,
+    "fisher_p": 0.047922783740358826,
+    "perm_p": 0.047995200479952004,
+    "q_bh": 0.14376835122107648
+   },
+   "gate_pass": false
+  }
+ ],
+ "new_fixed_exploratory": [
+  {
+   "code": "N01",
+   "definition": "Type Manifestor hoặc Manifesting Generator (motor nối Throat)",
+   "train": {
+    "n": 40,
+    "n_fired": 17,
+    "hits": 5,
+    "precision": 0.29411764705882354,
+    "coverage": 0.425,
+    "base": 0.5,
+    "lift": -0.20588235294117646,
+    "wilson_lo": 0.1327998952626943,
+    "wilson_hi": 0.5313311024822815,
+    "fisher_p": 0.995234945735502
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 19,
+    "hits": 9,
+    "precision": 0.47368421052631576,
+    "coverage": 0.475,
+    "base": 0.5,
+    "lift": -0.026315789473684237,
+    "wilson_lo": 0.27329805032541393,
+    "wilson_hi": 0.6829219089514051,
+    "fisher_p": 0.7363730079162686,
+    "perm_p": 0.7308269173082692,
+    "q_bh": 0.9455128205128205
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N02",
+   "definition": "Authority Ego (Manifested hoặc Projected)",
+   "train": {
+    "n": 40,
+    "n_fired": 1,
+    "hits": 0,
+    "precision": 0.0,
+    "coverage": 0.025,
+    "base": 0.5,
+    "lift": -0.5,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.7934506882081973,
+    "fisher_p": 1.0
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 1,
+    "hits": 0,
+    "precision": 0.0,
+    "coverage": 0.025,
+    "base": 0.5,
+    "lift": -0.5,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.7934506882081973,
+    "fisher_p": 1.0,
+    "perm_p": 1.0,
+    "q_bh": 1.0
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N03",
+   "definition": "Số trung tâm định nghĩa >= 6",
+   "train": {
+    "n": 40,
+    "n_fired": 10,
+    "hits": 6,
+    "precision": 0.6,
+    "coverage": 0.25,
+    "base": 0.5,
+    "lift": 0.09999999999999998,
+    "wilson_lo": 0.3126737679211953,
+    "wilson_hi": 0.831819671473593,
+    "fisher_p": 0.3582132775681163
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 12,
+    "hits": 7,
+    "precision": 0.5833333333333334,
+    "coverage": 0.3,
+    "base": 0.5,
+    "lift": 0.08333333333333337,
+    "wilson_lo": 0.31951131084242423,
+    "wilson_hi": 0.8067396875653928,
+    "fisher_p": 0.3655470735559723,
+    "perm_p": 0.3565643435656434,
+    "q_bh": 0.7310941471119446
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N04",
+   "definition": "Definition = Single",
+   "train": {
+    "n": 40,
+    "n_fired": 16,
+    "hits": 8,
+    "precision": 0.5,
+    "coverage": 0.4,
+    "base": 0.5,
+    "lift": 0.0,
+    "wilson_lo": 0.27999563470387406,
+    "wilson_hi": 0.7200043652961259,
+    "fisher_p": 0.6262363587168926
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 15,
+    "hits": 7,
+    "precision": 0.4666666666666667,
+    "coverage": 0.375,
+    "base": 0.5,
+    "lift": -0.033333333333333326,
+    "wilson_lo": 0.24809535232620925,
+    "wilson_hi": 0.6988302012468901,
+    "fisher_p": 0.7427622283017166,
+    "perm_p": 0.7418258174182581,
+    "q_bh": 0.9455128205128205
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N05",
+   "definition": "Profile hào 1 = 4 (4/6 hoặc 4/1)",
+   "train": {
+    "n": 40,
+    "n_fired": 5,
+    "hits": 2,
+    "precision": 0.4,
+    "coverage": 0.125,
+    "base": 0.5,
+    "lift": -0.09999999999999998,
+    "wilson_lo": 0.11762077314099711,
+    "wilson_hi": 0.7692757205908813,
+    "fisher_p": 0.8291753291753291
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 6,
+    "hits": 5,
+    "precision": 0.8333333333333334,
+    "coverage": 0.15,
+    "base": 0.5,
+    "lift": 0.33333333333333337,
+    "wilson_lo": 0.4364971749742326,
+    "wilson_hi": 0.969946630588185,
+    "fisher_p": 0.09088209088209087,
+    "perm_p": 0.0918908109189081,
+    "q_bh": 0.7310941471119446
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N06",
+   "definition": "channel_26_44=1 (kênh Đầu hàng, Heart–Spleen)",
+   "train": {
+    "n": 40,
+    "n_fired": 1,
+    "hits": 1,
+    "precision": 1.0,
+    "coverage": 0.025,
+    "base": 0.5,
+    "lift": 0.5,
+    "wilson_lo": 0.2065493117918027,
+    "wilson_hi": 1.0,
+    "fisher_p": 0.5
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 2,
+    "hits": 1,
+    "precision": 0.5,
+    "coverage": 0.05,
+    "base": 0.5,
+    "lift": 0.0,
+    "wilson_lo": 0.09453120463920084,
+    "wilson_hi": 0.9054687953607992,
+    "fisher_p": 0.7564102564102564,
+    "perm_p": 0.7509249075092491,
+    "q_bh": 0.9455128205128205
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N07",
+   "definition": "center_Throat=1",
+   "train": {
+    "n": 40,
+    "n_fired": 28,
+    "hits": 12,
+    "precision": 0.42857142857142855,
+    "coverage": 0.7,
+    "base": 0.5,
+    "lift": -0.07142857142857145,
+    "wilson_lo": 0.2650854701640365,
+    "wilson_hi": 0.6092921450416022,
+    "fisher_p": 0.9588206114902444
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 28,
+    "hits": 15,
+    "precision": 0.5357142857142857,
+    "coverage": 0.7,
+    "base": 0.5,
+    "lift": 0.0357142857142857,
+    "wilson_lo": 0.35812689108225854,
+    "wilson_hi": 0.704684301314922,
+    "fisher_p": 0.3655470735559723,
+    "perm_p": 0.3731626837316268,
+    "q_bh": 0.7310941471119446
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N08",
+   "definition": "Điểm tổng hợp >= 3 (xem composite_score)",
+   "train": {
+    "n": 40,
+    "n_fired": 8,
+    "hits": 1,
+    "precision": 0.125,
+    "coverage": 0.2,
+    "base": 0.5,
+    "lift": -0.375,
+    "wilson_lo": 0.022417491199971912,
+    "wilson_hi": 0.47088818505608376,
+    "fisher_p": 0.9983619983619983
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 10,
+    "hits": 6,
+    "precision": 0.6,
+    "coverage": 0.25,
+    "base": 0.5,
+    "lift": 0.09999999999999998,
+    "wilson_lo": 0.3126737679211953,
+    "wilson_hi": 0.831819671473593,
+    "fisher_p": 0.3582132775681163,
+    "perm_p": 0.36206379362063795,
+    "q_bh": 0.7310941471119446
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N09",
+   "definition": "center_G=1",
+   "train": {
+    "n": 40,
+    "n_fired": 29,
+    "hits": 12,
+    "precision": 0.41379310344827586,
+    "coverage": 0.725,
+    "base": 0.5,
+    "lift": -0.08620689655172414,
+    "wilson_lo": 0.25513177237414897,
+    "wilson_hi": 0.5926216414412274,
+    "fisher_p": 0.9845248474280733
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 25,
+    "hits": 14,
+    "precision": 0.56,
+    "coverage": 0.625,
+    "base": 0.5,
+    "lift": 0.06000000000000005,
+    "wilson_lo": 0.37067331734646203,
+    "wilson_hi": 0.7333436123222912,
+    "fisher_p": 0.2572377716982834,
+    "perm_p": 0.25707429257074293,
+    "q_bh": 0.7310941471119446
+   },
+   "gate_pass": false
+  },
+  {
+   "code": "N10",
+   "definition": "Profile hào 1 = 5 (5/1 hoặc 5/2)",
+   "train": {
+    "n": 40,
+    "n_fired": 5,
+    "hits": 3,
+    "precision": 0.6,
+    "coverage": 0.125,
+    "base": 0.5,
+    "lift": 0.09999999999999998,
+    "wilson_lo": 0.23072427940911855,
+    "wilson_hi": 0.8823792268590028,
+    "fisher_p": 0.5
+   },
+   "test": {
+    "n": 40,
+    "n_fired": 6,
+    "hits": 0,
+    "precision": 0.0,
+    "coverage": 0.15,
+    "base": 0.5,
+    "lift": -0.5,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.39033429165637346,
+    "fisher_p": 1.0,
+    "perm_p": 1.0,
+    "q_bh": 1.0
+   },
+   "gate_pass": false
+  }
+ ],
+ "auc_n08": {
+  "train": 0.2725,
+  "test": 0.5175
+ },
+ "ablation_design": {
+  "HD01": {
+   "45": {
+    "precision": 0.36363636363636365,
+    "coverage": 0.275,
+    "n_fired": 11
+   },
+   "135": {
+    "precision": 0.4375,
+    "coverage": 0.4,
+    "n_fired": 16
+   }
+  },
+  "HD02": {
+   "45": {
+    "precision": 0.5,
+    "coverage": 0.1,
+    "n_fired": 4
+   },
+   "135": {
+    "precision": 0.5,
+    "coverage": 0.1,
+    "n_fired": 4
+   }
+  },
+  "HD07": {
+   "45": {
+    "precision": 0.52,
+    "coverage": 0.625,
+    "n_fired": 25
+   },
+   "135": {
+    "precision": 0.5769230769230769,
+    "coverage": 0.65,
+    "n_fired": 26
+   }
+  }
+ },
+ "ablation_shuffle": {
+  "HD01": {
+   "obs_precision": 0.5,
+   "pct_ge_obs": 63.160000000000004,
+   "n_shuffle": 10000
+  },
+  "HD02": {
+   "obs_precision": 0.6666666666666666,
+   "pct_ge_obs": 33.64,
+   "n_shuffle": 10000
+  },
+  "HD07": {
+   "obs_precision": 0.6153846153846154,
+   "pct_ge_obs": 4.590000000000001,
+   "n_shuffle": 10000
+  },
+  "N08": {
+   "obs_precision": 0.6,
+   "pct_ge_obs": 36.33,
+   "n_shuffle": 10000
+  }
+ },
+ "nperm": 10000,
+ "nshuffle": 10000,
+ "registration_checkpoint": "7af5959"
+}

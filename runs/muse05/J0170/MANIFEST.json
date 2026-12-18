@@ -3,9 +3,9 @@
   "job_id": "J0170",
   "alias": "muse05",
   "job_type": "chan-doan-va-sua-loi-human-design-v2",
-  "status": "running",
+  "status": "done",
   "started_at": "2026-12-18T10:07:18Z",
-  "finished_at": null,
+  "finished_at": "2026-12-18T10:17:53Z",
   "inputs": [
     "runs/muse05/J0158",
     "runs/muse05/J0157",
@@ -13,6 +13,11 @@
     "runs/muse05/J0168"
   ],
   "outputs": [
+    {
+      "path": "ABLATION.md",
+      "bytes": 1307,
+      "sha256": "bf300d438ff85b8909b6e7c64449b88cb6036938694942da731b1541176c2486"
+    },
     {
       "path": "CHAN_DOAN.md",
       "bytes": 3862,
@@ -24,9 +29,29 @@
       "sha256": "2a601f7857d0be9f7b5cea10076cdcb409c9f3e03f0e22e79ce80242e55ac042"
     },
     {
+      "path": "KET_QUA.csv",
+      "bytes": 3835,
+      "sha256": "a51d677ec064746a90b24e8a2b9ef75011412ba5963262cf8837a343bdaedf78"
+    },
+    {
+      "path": "KET_QUA.json",
+      "bytes": 12433,
+      "sha256": "fbb877fbedf9bc48a85074d6e9c72645d47cdb8a92a063a2b181b83b0ce319f4"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 1571,
+      "sha256": "61dbc0d08bb64c7cac53a019c280cae6d93f49dcc9b404a79219363a11d244b3"
+    },
+    {
       "path": "KIEM_ENGINE.md",
       "bytes": 4721,
       "sha256": "f28df9056b9831a242c3a68e6004f8799a06e89b7d7b317f5c33cb0158fbdbc9"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 1224,
+      "sha256": "4462014e9c5715ff8edd8d5758416135bc395c71979cd4b6e03afe7b01c6d308"
     },
     {
       "path": "PHAN_BO_DAC_TRUNG.csv",
@@ -37,6 +62,16 @@
       "path": "POWER_ANALYSIS.md",
       "bytes": 2570,
       "sha256": "71f29ed418b7f9b755a14a869e00bb279c3f0504dffd04c782a4e4f5e3dddc5e"
+    },
+    {
+      "path": "SO_SANH_V2_VS_FIXED.md",
+      "bytes": 3339,
+      "sha256": "101a90643d33da6f4e215b41ad834391250266f32685d6d022ed45897af38b0d"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 1665,
+      "sha256": "54377bdb87c8cf1ad27358dadd54cdfd117033d26ac25708791d07267217761f"
     },
     {
       "path": "TAI_LAP_J0158.md",
@@ -52,6 +87,11 @@
       "path": "THIET_KE_LUAT.md",
       "bytes": 2508,
       "sha256": "96adec5bbd856a5dc49d91822b48a53c008049f16404b11bf100fcc45a917680"
+    },
+    {
+      "path": "TONG_HOP.md",
+      "bytes": 2038,
+      "sha256": "596088b5c9fcdbc7b848db247f1ad86bad1afdc02dd2871e41dec166186d4fd9"
     },
     {
       "path": "charts_features.csv",
@@ -74,6 +114,11 @@
       "sha256": "86f199de9d5a1cc8b4d2178bbe5f9879614a06a21ec73b07243ae71ff6a96c8b"
     },
     {
+      "path": "code/score.py",
+      "bytes": 8778,
+      "sha256": "0c835f70ddd1776a7547fad282e40eb6229e578a66bc2d2b4f35fde78e7064cb"
+    },
+    {
       "path": "code/stats_hd.py",
       "bytes": 2838,
       "sha256": "c8b33efe5b36794c812dd81cf8252872a876dd540864126be7916b32f87a7ac5"
@@ -92,6 +137,11 @@
       "path": "test_hd_v2_fixed.py",
       "bytes": 9766,
       "sha256": "9af2f1a557cde7bf2d11e67b030445e775ccc0d143ee38cdfee3f389ee80fc60"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 1746,
+      "sha256": "99cec4088d119a3ba89b78db779704db36e11e5ff9c8262b2efb572a08fd0dae"
     }
   ]
 }

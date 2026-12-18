@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "busy",
- "job": "J0170",
- "updated_at": "2026-12-18T10:07:18Z",
- "lease_until": "2026-12-18T14:07:18Z",
+ "state": "idle",
+ "job": null,
+ "updated_at": "2026-12-18T10:17:53Z",
+ "lease_until": null,
  "quota_pct": null,
  "cycle": "v1",
- "note": "claimed J0170 from queue/any; diagnosis HD v2"
+ "note": "J0170 done: tai lap J0158 khop, 1 loi goc Incarnation Cross da sua, 0/3 luat cu va 0/10 luat moi exploratory qua cong"
 }

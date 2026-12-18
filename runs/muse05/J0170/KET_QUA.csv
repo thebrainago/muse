@@ -1,0 +1,33 @@
+family,engine,code,definition,split,n,n_fired,hits,precision,coverage,base,lift,wilson_lo,wilson_hi,fisher_p,perm_p,q_bh,gate_pass
+old,v2,HD01,center_Heart=1,train,40,14,4,0.2857,0.35,0.5,-0.2143,0.1172,0.5465,0.9906,,,
+old,v2,HD01,center_Heart=1,test,40,14,7,0.5,0.35,0.5,0.0,0.268,0.732,0.6295,0.6284,0.6295,False
+old,v2,HD02,channel_21_45=1,train,40,5,0,0.0,0.125,0.5,-0.5,0.0,0.4345,1.0,,,
+old,v2,HD02,channel_21_45=1,test,40,6,4,0.6667,0.15,0.5,0.1667,0.3,0.9032,0.3307,0.3246,0.4961,False
+old,v2,HD07,center_Sacral=1,train,40,32,17,0.5312,0.8,0.5,0.0312,0.3645,0.6913,0.3474,,,
+old,v2,HD07,center_Sacral=1,test,40,26,16,0.6154,0.65,0.5,0.1154,0.4253,0.7757,0.0479,0.048,0.1438,False
+old,fixed,HD01,center_Heart=1,train,40,14,4,0.2857,0.35,0.5,-0.2143,0.1172,0.5465,0.9906,,,
+old,fixed,HD01,center_Heart=1,test,40,14,7,0.5,0.35,0.5,0.0,0.268,0.732,0.6295,0.6284,0.6295,False
+old,fixed,HD02,channel_21_45=1,train,40,5,0,0.0,0.125,0.5,-0.5,0.0,0.4345,1.0,,,
+old,fixed,HD02,channel_21_45=1,test,40,6,4,0.6667,0.15,0.5,0.1667,0.3,0.9032,0.3307,0.3246,0.4961,False
+old,fixed,HD07,center_Sacral=1,train,40,32,17,0.5312,0.8,0.5,0.0312,0.3645,0.6913,0.3474,,,
+old,fixed,HD07,center_Sacral=1,test,40,26,16,0.6154,0.65,0.5,0.1154,0.4253,0.7757,0.0479,0.048,0.1438,False
+new_exploratory,fixed,N01,Type Manifestor hoặc Manifesting Generator (motor nối Throat),train,40,17,5,0.2941,0.425,0.5,-0.2059,0.1328,0.5313,0.9952,,,
+new_exploratory,fixed,N01,Type Manifestor hoặc Manifesting Generator (motor nối Throat),test,40,19,9,0.4737,0.475,0.5,-0.0263,0.2733,0.6829,0.7364,0.7308,0.9455,False
+new_exploratory,fixed,N02,Authority Ego (Manifested hoặc Projected),train,40,1,0,0.0,0.025,0.5,-0.5,0.0,0.7935,1.0,,,
+new_exploratory,fixed,N02,Authority Ego (Manifested hoặc Projected),test,40,1,0,0.0,0.025,0.5,-0.5,0.0,0.7935,1.0,1.0,1.0,False
+new_exploratory,fixed,N03,Số trung tâm định nghĩa >= 6,train,40,10,6,0.6,0.25,0.5,0.1,0.3127,0.8318,0.3582,,,
+new_exploratory,fixed,N03,Số trung tâm định nghĩa >= 6,test,40,12,7,0.5833,0.3,0.5,0.0833,0.3195,0.8067,0.3655,0.3566,0.7311,False
+new_exploratory,fixed,N04,Definition = Single,train,40,16,8,0.5,0.4,0.5,0.0,0.28,0.72,0.6262,,,
+new_exploratory,fixed,N04,Definition = Single,test,40,15,7,0.4667,0.375,0.5,-0.0333,0.2481,0.6988,0.7428,0.7418,0.9455,False
+new_exploratory,fixed,N05,Profile hào 1 = 4 (4/6 hoặc 4/1),train,40,5,2,0.4,0.125,0.5,-0.1,0.1176,0.7693,0.8292,,,
+new_exploratory,fixed,N05,Profile hào 1 = 4 (4/6 hoặc 4/1),test,40,6,5,0.8333,0.15,0.5,0.3333,0.4365,0.9699,0.0909,0.0919,0.7311,False
+new_exploratory,fixed,N06,"channel_26_44=1 (kênh Đầu hàng, Heart–Spleen)",train,40,1,1,1.0,0.025,0.5,0.5,0.2065,1.0,0.5,,,
+new_exploratory,fixed,N06,"channel_26_44=1 (kênh Đầu hàng, Heart–Spleen)",test,40,2,1,0.5,0.05,0.5,0.0,0.0945,0.9055,0.7564,0.7509,0.9455,False
+new_exploratory,fixed,N07,center_Throat=1,train,40,28,12,0.4286,0.7,0.5,-0.0714,0.2651,0.6093,0.9588,,,
+new_exploratory,fixed,N07,center_Throat=1,test,40,28,15,0.5357,0.7,0.5,0.0357,0.3581,0.7047,0.3655,0.3732,0.7311,False
+new_exploratory,fixed,N08,Điểm tổng hợp >= 3 (xem composite_score),train,40,8,1,0.125,0.2,0.5,-0.375,0.0224,0.4709,0.9984,,,
+new_exploratory,fixed,N08,Điểm tổng hợp >= 3 (xem composite_score),test,40,10,6,0.6,0.25,0.5,0.1,0.3127,0.8318,0.3582,0.3621,0.7311,False
+new_exploratory,fixed,N09,center_G=1,train,40,29,12,0.4138,0.725,0.5,-0.0862,0.2551,0.5926,0.9845,,,
+new_exploratory,fixed,N09,center_G=1,test,40,25,14,0.56,0.625,0.5,0.06,0.3707,0.7333,0.2572,0.2571,0.7311,False
+new_exploratory,fixed,N10,Profile hào 1 = 5 (5/1 hoặc 5/2),train,40,5,3,0.6,0.125,0.5,0.1,0.2307,0.8824,0.5,,,
+new_exploratory,fixed,N10,Profile hào 1 = 5 (5/1 hoặc 5/2),test,40,6,0,0.0,0.15,0.5,-0.5,0.0,0.3903,1.0,1.0,1.0,False
