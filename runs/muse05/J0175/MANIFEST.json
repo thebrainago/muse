@@ -1,0 +1,81 @@
+{
+  "schema": "muse-manifest/1",
+  "job_id": "J0175",
+  "alias": "muse05",
+  "job_type": "du-lieu-rodden",
+  "status": "partial",
+  "started_at": "2026-12-19T05:43:00Z",
+  "finished_at": "2026-12-19T05:51:41Z",
+  "inputs": [
+    "shared/datasets/adb_master_400.csv",
+    "vedastro.org/astro-databank"
+  ],
+  "outputs": [
+    {
+      "path": "DATASET_v3.csv",
+      "bytes": 69422,
+      "sha256": "e3652b5523cf02b24c888465a10c93ffd36708654b68d690f587948be615dbfc"
+    },
+    {
+      "path": "DATASET_v3.json",
+      "bytes": 234920,
+      "sha256": "9241934e5d96b8845301c962e8cb7d17050a907105d1cb8e689a3211bb0814b7"
+    },
+    {
+      "path": "DINH_NGHIA_NHAN.md",
+      "bytes": 406,
+      "sha256": "ca0a7ebb2098d06ce72f279054fa76495172b06098244ceaf854cf0fdbf69166"
+    },
+    {
+      "path": "KHOANG_TRONG.md",
+      "bytes": 241,
+      "sha256": "4cc8913c7f71fda7e0fb0499932240d4080010bcb0e89441789c331b4ae02d37"
+    },
+    {
+      "path": "KIEM_TRA_CHAT_LUONG.md",
+      "bytes": 487,
+      "sha256": "f4a9258156c8634e3c5f7b54ab92101e8369380c3a75a167d652163ae4bdc439"
+    },
+    {
+      "path": "LOAI_TRU.csv",
+      "bytes": 127,
+      "sha256": "a55120e8135ce52d4835977a2407c8beecaf05d6d1cdb4b1d9016f997d82c8d0"
+    },
+    {
+      "path": "NOTES.md",
+      "bytes": 186,
+      "sha256": "118a4ee4eedc1f05b3b5d4582708205dcdd757dd742ead832d0ecc9c9678bb67"
+    },
+    {
+      "path": "PROVENANCE.csv",
+      "bytes": 27391,
+      "sha256": "e0b0e7875b4fa842f04391c0aaa503a702150c2c87602f9fcf1c64d6ee3edba5"
+    },
+    {
+      "path": "SUMMARY.md",
+      "bytes": 432,
+      "sha256": "93d6e830d03bc6cae254614792a349dcdb18c21a7aa28ba424d2671747381b46"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 332,
+      "sha256": "29f045af949e556d787e155137bc66e6e095258d2aa47ea0c35044306181eb33"
+    },
+    {
+      "path": "THONG_KE.json",
+      "bytes": 299,
+      "sha256": "4896f0ec8d711bd764f9cd7181e9c4646bafb85387b87148b4c8edd978446478"
+    },
+    {
+      "path": "code/build.py",
+      "bytes": 4270,
+      "sha256": "5dc77f8de613551674bd56257468b782d12ddaf2d42efec0cc836cbfd29b374b"
+    },
+    {
+      "path": "tests/test_dataset.py",
+      "bytes": 930,
+      "sha256": "849a12de1f39ada35c3b01d767ab1d57ac01418511a4311376de83caab9d4270"
+    }
+  ],
+  "notes": "n=258 AA233 A25, moi 45; partial vi Rodden ca moi theo badge mirror chua doi chieu ADB goc, thieu mui gio/nhan ca moi."
+}
