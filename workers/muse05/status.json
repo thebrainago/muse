@@ -1,10 +1,10 @@
 {
  "alias": "muse05",
- "state": "idle",
- "job": null,
- "updated_at": "2026-12-19T05:05:43Z",
- "lease_until": null,
+ "state": "busy",
+ "job": "J0175",
+ "updated_at": "2026-12-19T05:43:18Z",
+ "lease_until": "2026-12-19T09:43:18Z",
  "quota_pct": null,
  "cycle": "v1",
- "note": "queue/any empty; no queue/muse05; inbox 2fddda6"
+ "note": "running J0175"
 }
